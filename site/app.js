@@ -267,7 +267,7 @@
   const byType = (...types) => C.docs.filter((d) => types.includes(d.docType)).sort((a, b) => a.id.localeCompare(b.id));
   const renderDocs = () => {
     $('govList').innerHTML = byType('governance').map(docCard).join('');
-    $('pbList').innerHTML = byType('playbook', 'sop', 'reference', 'template').map(docCard).join('');
+    $('pbList').innerHTML = byType('playbook', 'sop', 'reference', 'framework', 'template').map(docCard).join('');
     $('intList').innerHTML = byType('interview').map(docCard).join('');
   };
   renderDocs();

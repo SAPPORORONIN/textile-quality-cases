@@ -63,5 +63,7 @@ npm test
 4. `npm run validate` 直到零错误，提交评审。
 
 ## 当前状态
-- 46 个案例、34 个文档（含 9 个 playbooks、8 个 SOPs、3 个 references、4 个 frameworks），全部为 `draft`，待指定评审人；
+- 71 个案例（服装 21、家纺 22、原料与辅料 16、体系 12），全部为 `draft`，待指定评审人；
+- 38 个文档：11 个治理文件、9 个 playbooks、8 个 SOPs、3 个 references、4 个 frameworks、2 个面试材料、1 个评审记录模板（另有构建生成的 STAR 索引）；
+- 4 个 frameworks 尚无英文译文，中英对照模式下只显示中文；
 - 法规注册表负责人未指定；未核实条目在站点“治理与健康度”页列出。

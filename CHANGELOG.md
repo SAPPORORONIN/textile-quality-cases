@@ -1,6 +1,12 @@
 # 变更日志
 
-## 未发布
+## 2.1.0 — 2026-11-10
+次版本：自 2.0.2 以来新增 25 个草稿案例（10 个 CI 案例与自动循环两轮的 15 个），并做了以下架构修正。英文版的对应版本待确认。
+- **frameworks 纳入校验与站点**：`scripts/lib.mjs` 的文档目录与文档类型加入 `frameworks` / `framework`，4 篇框架文档（FW-COQ、FW-QDA、FW-QMM、FW-SQA）此前既不被校验也不进 `dist/`；站点“模板与 SOP”页同时列出框架文档。文档数由 34 变为 38，校验零错误。框架文档尚无英文译文。
+- **APP-018 英文条目补齐**：该案例改为事故类后，`site/cases-en.js` 的英文条目缺少损失台账、处置决策与“处置”章节，`check-en.mjs` 报 4 个错误；现已逐项补齐，英文检查零错误。
+- **审计员定义与审计报告纳入版本控制**：`.gitignore` 由忽略整个 `.claude/` 改为只忽略其中的本地文件，`.claude/agents/case-auditor.md` 与 `.claude/commands/audit-cases.md` 进入仓库；补交此前未提交的 11 份审计报告（2026-10-27 全库审计及处理结果、2026-10-30 分项审计、2026-11-04/05 staging 审计）。
+- **版本号**：`package.json` 升为 2.1.0；`registry/metrics.json`、`standards.json`、`taxonomy.json` 自 2.0.0 以来有新增条目，`version` 同步升为 2.1.0。
+- **清理**：删除空目录 `staging/`（10 个 CI 案例已于 2026-11-05 移入 `cases/`）；README 的案例与文档数量更新为实际值。
 - **自动循环第 2 轮**：新增 8 个草稿案例 APP-020、APP-021、APP-022、HT-021、HT-022、RM-014、RM-015、RM-016（APP-019 编号沿用第 1 轮决定留空）；新增标准 ASTM-D737、ASTM-D3937（verifiedAt 为空）；审计报告 `audits/AUDIT-20261105-loop02.md`、复审 `audits/AUDIT-20261105-loop02-r2.md`，处理结果 `audits/AUDIT-20261105-loop02-response.md`。
 - **自动循环第 1 轮**：新增 7 个草稿案例 APP-018、HT-018、HT-019、HT-020、RM-011、RM-012、RM-013（APP-019 因复审后仍有未解决 Major 被删除）；新增标准 ASTM-D204（verifiedAt 为空）；审计报告 `audits/AUDIT-20261105-loop01.md`、复审 `audits/AUDIT-20261105-loop01-r2.md`，处理结果 `audits/AUDIT-20261105-loop01-response.md`。
 - **站点：中英对照模式**。顶栏与阅读器右上角新增 `中|EN` 按钮，开启后同时显示两种语言，与界面语言切换（`EN`/`中文`）相互独立：界面语言决定主文，另一语言作对照。

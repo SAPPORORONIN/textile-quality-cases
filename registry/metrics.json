@@ -1,5 +1,5 @@
 {
-  "version": "2.0.0",
+  "version": "2.1.0",
   "notes": "指标口径的唯一来源。案例 case.json 中的 metrics[].metric 必须引用本表 id。type=ordinal 的等级型指标禁止计算 Cpk。",
   "metrics": {
     "quality-return-rate": { "label": "质量原因退货率", "unit": "%", "type": "rate", "direction": "lower", "cpkAllowed": false, "definition": "经实物复核、归因于产品质量缺陷的退货件数 / 同期售出件数。不含尺码、偏好、页面信息、仓配原因。" },

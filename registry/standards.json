@@ -1,5 +1,5 @@
 {
-  "version": "2.0.0",
+  "version": "2.1.0",
   "notes": "检测方法与标准的唯一来源。status=withdrawn 或 kind=terminology 的条目不得作为案例的验收方法引用。verifiedAt 为空表示尚未逐条对照官方目录核实。",
   "standards": {
     "AATCC-8": { "org": "AATCC", "code": "TM8", "title": "耐摩擦色牢度（Crockmeter）", "kind": "test-method", "status": "active", "notes": "湿摩摩擦布含水率 65 ± 5% 是最敏感变量", "verifiedAt": null },
