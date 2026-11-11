@@ -4,9 +4,9 @@ title: "质量数据与指标架构"
 docType: "framework"
 owner: null
 status: "draft"
-version: "2.0.0"
+version: "2.0.1"
 reviewedAt: null
-updatedAt: "2026-10-30"
+updatedAt: "2026-11-11"
 ---
 # 质量数据与指标架构
 
@@ -173,5 +173,5 @@ WMS       ──┤
 - `registry/metrics.json` = 指标注册表
 - `case.json` 中的 `metrics` 字段 = 原始数据到结果的映射
 - `case.json` 中的 `ledger` 字段 = COQ 数据的源头
-- `scripts/validate.js` = 数据治理规则的可执行实现
+- `scripts/validate.mjs` = 数据治理规则的可执行实现
 - `governance/` = 数据治理规则的文档化
