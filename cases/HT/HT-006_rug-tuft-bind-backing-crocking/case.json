@@ -4,6 +4,7 @@
   "legacyId": "CASE_HT_06",
   "title": "簇绒地毯拔绒、背胶粉化与湿摩擦串色",
   "summary": "喂纱张力波动与背胶固化不足使簇绒拔出力仅 1.9 lbf，深色湿摩串色。变更后重做 16 CFR 1630 测试。",
+  "author": "library-owner",
   "domain": "home-textile",
   "product": "地毯",
   "stage": "post-market",

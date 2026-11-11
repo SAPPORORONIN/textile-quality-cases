@@ -4,6 +4,7 @@
   "legacyId": null,
   "title": "成衣量度 SOP 标准化：跨工厂尺寸测量一致性提升",
   "summary": "不同工厂使用不同的量度方法导致同一 SKU 的尺寸数据不可比较。统一 20 个关键量度点的 SOP（含照片、视频、量具规格），配合 MSA 验证，将工厂间尺寸测量的再现性从 kappa 0.62 提升至 0.88。",
+  "author": "library-owner",
   "domain": "apparel",
   "product": "全品类成衣",
   "stage": "production",

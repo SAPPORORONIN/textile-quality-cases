@@ -15,7 +15,7 @@ npm run build
 npm run validate
 ```
 
-校验器自测（在临时副本中注入 16 类典型错误，确认每条规则都会触发）：
+校验器自测（在临时副本中注入 24 类典型错误，确认每条规则都会触发）：
 ```bash
 npm test
 ```
@@ -24,7 +24,7 @@ npm test
 | 路径 | 内容 | 是否手工维护 |
 | :--- | :--- | :---: |
 | `governance/` | 治理文件 GOV-00 至 GOV-10 | 是 |
-| `registry/` | **唯一事实来源**：分类（taxonomy）、标准、法规、指标口径、编辑规则 | 是 |
+| `registry/` | **唯一事实来源**：分类（taxonomy）、标准、法规、指标口径、编辑规则、`case.json` 字段清单 | 是 |
 | `cases/<前缀>/<ID>_<slug>/` | `case.json`（事实与数字）+ `case.md`（叙述）+ 评审记录 | 是 |
 | `playbooks/` | 8D、FMEA、DMAIC、RCA、控制计划、SPC、MSA、AQL 模板 | 是 |
 | `sops/` | 跨部门 SOP（DFQ、IQC、召回、8D、面料风控等） | 是 |
@@ -58,7 +58,7 @@ npm test
 
 ## 新增一个案例
 1. 复制 `templates/case-incident/`（或 `case-short/`）到 `cases/<前缀>/<新ID>_<slug>/`；
-2. 填 `case.json`：枚举值取自 `registry/taxonomy.json`，指标 ID 取自 `registry/metrics.json`，标准/法规 ID 取自对应注册表（没有就先登记）；
+2. 填 `case.json`：`author` 必填，枚举值取自 `registry/taxonomy.json`，指标 ID 取自 `registry/metrics.json`，标准/法规 ID 取自对应注册表（没有就先登记）；
 3. 写 `case.md`，遵守 [GOV-02 案例编写标准](governance/GOV-02_case-writing-standard.md)；
 4. `npm run validate` 直到零错误，提交评审。
 

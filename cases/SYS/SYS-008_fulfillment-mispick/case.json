@@ -4,6 +4,7 @@
   "legacyId": "CASE_SYS_08",
   "title": "仓库拣配错发、套装缺件与退货闭环",
   "summary": "相似 SKU 分区、组件扫码与三点复核，双仓试点验证。",
+  "author": "library-owner",
   "domain": "systemic",
   "product": "家居服套装",
   "stage": "shipment",

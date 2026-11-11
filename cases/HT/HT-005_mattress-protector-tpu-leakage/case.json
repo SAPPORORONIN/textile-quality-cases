@@ -4,6 +4,7 @@
   "legacyId": "CASE_HT_05",
   "title": "床垫护垫 TPU 膜洗后渗漏",
   "summary": "膜材供应商私换聚酯型 TPU，热水洗烘后水解；叠加针孔链与包边热压不足。补做 16 CFR 1632 原型测试。",
+  "author": "library-owner",
   "domain": "home-textile",
   "product": "床垫护垫",
   "stage": "post-market",

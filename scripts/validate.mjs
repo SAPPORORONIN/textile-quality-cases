@@ -1,4 +1,4 @@
-import { loadRegistries, loadCases, loadDocs, numberVariants, resolvePath, PLACEHOLDER, LINK, DOC_TYPES } from './lib.mjs';
+import { loadRegistries, loadCases, loadDocs, numberVariants, appearsIn, resolvePath, PLACEHOLDER, LINK, DOC_TYPES } from './lib.mjs';
 import { pathToFileURL } from 'node:url';
 
 const TODAY = new Date();
@@ -16,16 +16,25 @@ export function validate() {
   const tx = reg.taxonomy;
   const caseIndex = new Map();
   const docIds = new Set([...docs.map((d) => d.id), ...GENERATED_DOCS]);
+  const schema = reg.caseSchema;
+  const prefixes = Object.values(tx.domainPrefixes);
+  const idPattern = new RegExp(`^(${prefixes.join('|')})-\\d{3}$`);
+  // 字段清单检查：required 的键必须存在，清单之外的键报错
+  const checkKeys = (where, label, obj, name) => {
+    const def = schema.objects[name];
+    for (const k of def.required) if (!(k in obj)) E(where, `${label}缺少字段 ${k}`);
+    for (const k of Object.keys(obj)) if (!def.required.includes(k) && !def.optional.includes(k)) E(where, `${label}有未知字段 ${k}（未在 registry/case-schema.json 登记）`);
+  };
 
   // ---------- 注册表 ----------
   for (const [id, s] of Object.entries(reg.standards)) {
     for (const k of ['org', 'code', 'title', 'kind', 'status']) if (!s[k]) E(`registry/standards:${id}`, `缺少字段 ${k}`);
-    if (!['active', 'withdrawn'].includes(s.status)) E(`registry/standards:${id}`, `status 非法: ${s.status}`);
+    if (!tx.standardStatuses.includes(s.status)) E(`registry/standards:${id}`, `status 非法: ${s.status}`);
     if (s.verifiedAt && !s.sourceUrl) W(`registry/standards:${id}`, '已标记核实但没有 sourceUrl');
   }
   for (const [id, r] of Object.entries(reg.regulations)) {
     for (const k of ['jurisdiction', 'agency', 'citation', 'title', 'status']) if (!r[k]) E(`registry/regulations:${id}`, `缺少字段 ${k}`);
-    if (!['in-force', 'rescinded'].includes(r.status)) E(`registry/regulations:${id}`, `status 非法: ${r.status}`);
+    if (!tx.regulationStatuses.includes(r.status)) E(`registry/regulations:${id}`, `status 非法: ${r.status}`);
     if (!r.sources?.length) W(`registry/regulations:${id}`, '没有来源链接（GOV-04）');
   }
   for (const [id, m] of Object.entries(reg.metrics)) {
@@ -40,13 +49,21 @@ export function validate() {
     c.errors.forEach((e) => E(where, e));
     const f = c.facts;
     if (!f) continue;
-    if (!/^(APP|HT|RM|SYS)-\d{3}$/.test(f.id || '')) E(where, `ID 格式错误: ${f.id}`);
+    if (!idPattern.test(f.id || '')) E(where, `ID 格式错误: ${f.id}`);
+    if (tx.domainPrefixes[f.domain] && !(f.id || '').startsWith(tx.domainPrefixes[f.domain] + '-')) E(where, `ID 前缀与领域不符：${f.domain} 应使用 ${tx.domainPrefixes[f.domain]}-`);
+    if (f.schemaVersion !== schema.schemaVersion) E(where, `schemaVersion 应为 ${schema.schemaVersion}: ${f.schemaVersion}`);
+    checkKeys(where, '', f, 'case');
+    (f.metrics || []).forEach((m) => { checkKeys(where, `指标 ${m.metric} `, m, 'metric'); if (m.display) checkKeys(where, `指标 ${m.metric}.display `, m.display, 'metric.display'); });
+    if (f.order) checkKeys(where, 'order ', f.order, 'order');
+    if (f.ledger) checkKeys(where, 'ledger ', f.ledger, 'ledger');
+    (f.disposition || []).forEach((d) => checkKeys(where, `处置「${d.scope}」`, d, 'disposition'));
+    if (f.review) checkKeys(where, 'review ', f.review, 'review');
     if (caseIndex.has(f.id)) E(where, `ID 重复: ${f.id}`);
     caseIndex.set(f.id, f);
     if (!c.folderName.startsWith(f.id + '_')) E(where, '目录名必须以 ID 开头');
     if (!c.folderName.startsWith(c.prefix + '-')) E(where, `目录前缀 ${c.prefix} 与 ID 不一致`);
     if (f.legacyId) { if (seenLegacy.has(f.legacyId)) E(where, `legacyId 重复 ${f.legacyId}`); seenLegacy.add(f.legacyId); }
-    for (const k of ['title', 'summary', 'domain', 'product', 'stage', 'caseType', 'provenance', 'review', 'version', 'updatedAt']) if (!f[k]) E(where, `缺少字段 ${k}`);
+    for (const k of ['title', 'summary', 'author', 'domain', 'product', 'stage', 'caseType', 'provenance', 'review', 'version', 'updatedAt']) if (!f[k]) E(where, `缺少字段 ${k}`);
     const en = (field, value, set) => { if (!(value in set)) E(where, `${field} 非法值: ${value}`); };
     en('domain', f.domain, tx.domains); en('stage', f.stage, tx.stages); en('caseType', f.caseType, tx.caseTypes);
     en('provenance', f.provenance, tx.provenance); en('review.status', f.review?.status, tx.reviewStatuses);
@@ -65,7 +82,11 @@ export function validate() {
       const rg = reg.regulations[r];
       if (!rg) { E(where, `引用了未登记的法规 ${r}`); continue; }
       if (rg.status === 'rescinded') E(where, `引用了已废止的法规 ${r}，请移入 historicalRegulations`);
-      if (daysSince(rg.verifiedAt) > reg.regulationPolicy.maxAgeDays) W(where, `所引用法规 ${r} 未核实或已超过 ${reg.regulationPolicy.maxAgeDays} 天`);
+      if (daysSince(rg.verifiedAt) > reg.regulationPolicy.maxAgeDays) {
+        // GOV-01：已批准案例所引用的法规必须在有效期内核实过；未批准的只提醒
+        if (f.review?.status === 'approved') E(where, `已批准案例所引用法规 ${r} 未核实或已超过 ${reg.regulationPolicy.maxAgeDays} 天（GOV-01）`);
+        else W(where, `所引用法规 ${r} 未核实或已超过 ${reg.regulationPolicy.maxAgeDays} 天`);
+      }
     }
     for (const r of f.historicalRegulations || []) if (!reg.regulations[r]) E(where, `historicalRegulations 未登记: ${r}`);
 
@@ -83,7 +104,7 @@ export function validate() {
         if (m[field] === undefined || m[field] === null) continue;
         const display = m.display?.[field];
         const variants = display ? [display] : numberVariants(m[field]);
-        if (!variants.some((v) => c.narrative.includes(v))) E(where, `指标 ${m.metric}.${field}=${display || m[field]} 未在叙述中出现（数字不一致？）`);
+        if (!appearsIn(c.narrative, variants)) E(where, `指标 ${m.metric}.${field}=${display || m[field]} 未在叙述中出现（数字不一致？）`);
       }
     }
 
@@ -92,18 +113,18 @@ export function validate() {
     if (type.requiresLedger && !f.ledger) E(where, '质量事故必须有损失台账 ledger');
     if (f.ledger) {
       const L = f.ledger;
-      if (!['FOB', '实际成本', '实际支出', '净损失'].includes(L.basis)) E(where, `ledger.basis 非法: ${L.basis}`);
+      if (!tx.ledgerBases.includes(L.basis)) E(where, `ledger.basis 非法: ${L.basis}`);
       const sum = (L.items || []).reduce((a, [, v]) => a + v, 0);
       if (Math.abs(sum - L.totalUsd) > L.totalUsd * reg.editorial.numberChecks.ledgerSumTolerance) E(where, `损失台账加总 ${sum} ≠ 合计 ${L.totalUsd}`);
       if (!L.allocation) W(where, '损失台账未写承担方 allocation');
-      if (!numberVariants(L.totalUsd).some((v) => c.narrative.includes(v))) W(where, `损失合计 ${L.totalUsd} 未在叙述中出现`);
+      if (!appearsIn(c.narrative, numberVariants(L.totalUsd))) W(where, `损失合计 ${L.totalUsd} 未在叙述中出现`);
     }
     if (type.requiresDisposition && !(f.disposition || []).length) E(where, '质量事故必须写处置 disposition');
     for (const d of f.disposition || []) {
       if (!(d.decision in tx.dispositionDecisions)) E(where, `处置决策非法: ${d.decision}`);
       if (!d.rationale) E(where, `处置缺少理由: ${d.scope}`);
     }
-    if (f.order?.quantity && !numberVariants(f.order.quantity).some((v) => c.narrative.includes(v))) W(where, `订单数量 ${f.order.quantity} 未在叙述中出现`);
+    if (f.order?.quantity && !appearsIn(c.narrative, numberVariants(f.order.quantity))) W(where, `订单数量 ${f.order.quantity} 未在叙述中出现`);
 
     // 叙述结构与措辞
     const markerLines = c.narrative.split('\n').filter((l) => l.startsWith('#') || l.includes('**'));
@@ -113,6 +134,7 @@ export function validate() {
     // 评审
     if (f.review?.status === 'approved') {
       if (!f.review.technicalReviewer) E(where, 'approved 案例必须有技术评审人');
+      for (const role of ['technicalReviewer', 'complianceReviewer']) if (f.review[role] && f.review[role] === f.author) E(where, `评审人不得是作者（${role} = ${f.author}，GOV-01）`);
       if ((f.regulations || []).length && !f.review.complianceReviewer) E(where, '引用法规的 approved 案例必须有合规评审人');
       if (!c.reviews.length) E(where, 'approved 案例必须有评审记录文件 review-YYYYMMDD.md');
     }
@@ -124,6 +146,11 @@ export function validate() {
     for (const k of ['id', 'title', 'docType', 'status', 'version']) if (!d[k]) E(d.path, `front matter 缺少 ${k}`);
     if (seenDoc.has(d.id)) E(d.path, `文档 ID 重复 ${d.id}`); seenDoc.add(d.id);
     if (!DOC_TYPES.includes(d.docType)) E(d.path, `docType 非法 ${d.docType}`);
+    if (d.status && !tx.docStatuses.includes(d.status)) E(d.path, `status 非法 ${d.status}`);
+    if (d.status === 'approved') {
+      if (!d.reviewedAt) E(d.path, 'approved 文档必须有 reviewedAt');
+      else if (d.updatedAt && d.updatedAt > d.reviewedAt) E(d.path, `文档修改晚于评审（updatedAt ${d.updatedAt} > reviewedAt ${d.reviewedAt}）：重新批准后更新 reviewedAt，或把状态改回 draft（GOV-07）`);
+    }
     const h1 = d.content.match(/^#\s+(.+)$/m)?.[1]?.trim();
     if (h1 !== d.title) E(d.path, 'title 与 H1 不一致');
     if (d.docType !== 'governance') scanText(d.path, d.content, reg, E, W, false);

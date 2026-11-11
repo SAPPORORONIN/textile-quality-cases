@@ -34,7 +34,7 @@
 每个案例一个目录：`cases/<前缀>/<ID>_<英文短名>/`，包含 `case.json` 与 `case.md`。编号接着现有最大号往下排（`coverage.mjs` 给出下一个编号）。
 
 `case.json`：
-- 以 `templates/case-incident/case.json` 为结构；`provenance: "illustrative"`；`market: "US"`；`version: "1.0.0"`；`updatedAt` 为今天；
+- 以 `templates/case-incident/case.json` 为结构；`author: "auto-loop"`；`provenance: "illustrative"`；`market: "US"`；`version: "1.0.0"`；`updatedAt` 为今天；
 - `review`：`status: "draft"`，评审人与日期为 `null`，`notes`: `自动循环第 N 轮生成，已经独立审计（audits/<报告文件名>），待指定评审人按 GOV-01 评审`；
 - 事故类必须有 `order`、`ledger`（逐项注明口径，加总等于 `totalUsd`）与 `disposition`；门禁和持续改进类照同类型现有案例的写法（`order`、`ledger`、`disposition` 为 `null`）；
 - 指标只用 `registry/metrics.json` 已有的 ID；确实没有合适的才新增（见第 5 节）。

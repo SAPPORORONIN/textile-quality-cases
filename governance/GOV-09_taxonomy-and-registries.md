@@ -4,20 +4,21 @@ title: "分类体系与注册表维护"
 docType: "governance"
 owner: null
 status: "approved"
-version: "2.1.0"
-reviewedAt: "2026-10-26"
-updatedAt: "2026-11-04"
+version: "2.2.0"
+reviewedAt: "2026-11-11"
+updatedAt: "2026-11-11"
 ---
 # 分类体系与注册表维护
 
 ## 1. 注册表一览
 | 文件 | 内容 | 维护人 | 校验器如何使用 |
 | :--- | :--- | :--- | :--- |
-| `registry/taxonomy.json` | 领域、阶段、案例类型、失效模式、专业、工具、处置决策、来源属性、评审状态 | 库主 | 案例字段必须取自这里的枚举值 |
+| `registry/taxonomy.json` | 领域、阶段、案例类型、失效模式、专业、工具、处置决策、来源属性、评审状态、ID 前缀、台账口径、注册表与文档的状态值 | 库主 | 案例字段必须取自这里的枚举值 |
 | `registry/standards.json` | 检测方法与标准：机构、编号、状态、类型、核实日期 | 注册表维护人 | 撤销或术语类标准被当作方法引用时报错 |
 | `registry/regulations.json` | 法规：辖区、机构、条款、要点、状态、来源、核实日期 | 注册表维护人（合规） | 已废止法规只能作为历史引用；未核实/过期给警告 |
 | `registry/metrics.json` | 指标定义：单位、类型、方向、是否允许 Cpk | 库主 | 指标 ID 必须存在；等级型指标禁止 Cpk |
 | `registry/editorial-rules.json` | 禁用表述、品牌名单、数字检查级别 | 库主 | 叙述扫描 |
+| `registry/case-schema.json` | `case.json` 的字段清单 | 库主 | 缺少必备字段或出现清单之外的字段时报错 |
 
 ## 2. 分类维度
 一个案例同时有以下标签，用于检索与统计：

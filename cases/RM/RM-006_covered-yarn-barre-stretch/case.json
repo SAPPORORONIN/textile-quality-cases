@@ -4,6 +4,7 @@
   "legacyId": null,
   "title": "弹力包芯纱批次混用导致针织面料横档与尺寸不稳定",
   "summary": "两批氨纶丝线密度不同（20D 与 30D）的锦纶/氨纶包芯纱在织厂仓库混放后混纬编织，染色后出现明显横档色差与拉伸回复率不一致。已织面料按横档严重度分级处置；纱线仓库按批次隔离并增加入库丝线密度抽测。",
+  "author": "library-owner",
   "domain": "raw-material",
   "product": "锦纶/氨纶弹力针织面料",
   "stage": "production",

@@ -4,6 +4,7 @@
   "legacyId": null,
   "title": "棉涤抓绒连帽卫衣面料洗涤掉毛超标",
   "summary": "起毛机针布磨损后面料厂把起毛道数由 3 道加到 4 道，转笼除绒机检修 5 周期间又跳过除绒，面料批洗涤掉毛率均值 0.9%。更换针布、起毛 3 道、除绒列为必经工序后，后续 20 批均值 0.35%。",
+  "author": "auto-loop",
   "domain": "apparel",
   "product": "男式棉涤抓绒连帽卫衣",
   "stage": "production",

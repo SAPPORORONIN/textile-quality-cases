@@ -1,0 +1,35 @@
+{
+  "version": "1.0.0",
+  "notes": "case.json 的字段清单。required 的键必须存在（值可以为 null，是否必须有值由校验器的其他规则决定）；清单之外的键会被校验器报错，用于拦截拼错的字段名。新增字段先在这里登记，并同步 templates/case-incident/case.json。",
+  "schemaVersion": 2,
+  "objects": {
+    "case": {
+      "required": ["schemaVersion", "id", "legacyId", "title", "summary", "author", "domain", "product", "stage", "caseType", "failureModes", "disciplines", "tools", "standards", "regulations", "historicalRegulations", "market", "provenance", "order", "metrics", "ledger", "disposition", "headlineText", "review", "version", "updatedAt"],
+      "optional": []
+    },
+    "metric": {
+      "required": ["metric", "after"],
+      "optional": ["baseline", "before", "target", "headline", "note", "afterQualifier", "cpk", "display"]
+    },
+    "metric.display": {
+      "required": [],
+      "optional": ["baseline", "before", "after"]
+    },
+    "order": {
+      "required": ["quantity", "unit", "fobUsd"],
+      "optional": []
+    },
+    "ledger": {
+      "required": ["basis", "items", "totalUsd", "allocation"],
+      "optional": []
+    },
+    "disposition": {
+      "required": ["scope", "quantity", "unit", "decision", "rationale"],
+      "optional": []
+    },
+    "review": {
+      "required": ["status", "technicalReviewer", "complianceReviewer", "reviewedAt", "notes"],
+      "optional": []
+    }
+  }
+}

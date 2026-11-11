@@ -4,6 +4,7 @@
   "legacyId": null,
   "title": "包芯缝纫线错贴线号导致工装裤接缝强力不足",
   "summary": "线厂同色两张订单同班络筒，Tex 27 的线筒贴了 Tex 40 标签，工装裤后裆缝断裂力只有 42 lbf。按线批追溯拆缝重缝 9,600 条，错线退回；进线按批测线密度与单纱强力，线厂贴标前核对线号。",
+  "author": "auto-loop",
   "domain": "raw-material",
   "product": "涤纶包芯缝纫线（Tex 40）",
   "stage": "production",

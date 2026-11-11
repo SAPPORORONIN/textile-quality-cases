@@ -4,6 +4,7 @@
   "legacyId": "CASE_APP_05",
   "title": "训练泳装氨纶耐氯衰减与湿态接缝开裂",
   "summary": "面料厂私换普通氨纶，叠加定形过热与高温烘干，湿态拉伸时沿针孔撕裂；18,400 件库存无法补救去标回收。",
+  "author": "library-owner",
   "domain": "apparel",
   "product": "泳装",
   "stage": "post-market",

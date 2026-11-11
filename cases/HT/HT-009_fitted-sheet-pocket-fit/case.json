@@ -4,6 +4,7 @@
   "legacyId": "CASE_HT_09",
   "title": "床笠床垫厚度适配与页面信息",
   "summary": "建立床垫厚度适配矩阵，深度档写入 SKU、箱唛与拣货规则。",
+  "author": "library-owner",
   "domain": "home-textile",
   "product": "床笠",
   "stage": "post-market",

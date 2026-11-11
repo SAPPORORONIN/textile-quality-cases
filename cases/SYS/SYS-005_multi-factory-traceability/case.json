@@ -4,6 +4,7 @@
   "legacyId": "CASE_SYS_05",
   "title": "多工厂混批追溯断链与模拟召回",
   "summary": "统一批次主键与父子关系，关键节点扫码，用无预告模拟召回验证。",
+  "author": "library-owner",
   "domain": "systemic",
   "product": "基础 T 恤",
   "stage": "production",

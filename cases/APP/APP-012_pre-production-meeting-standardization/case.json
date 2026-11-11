@@ -4,6 +4,7 @@
   "legacyId": null,
   "title": "产前会（PP Meeting）标准化：从走形式到风险拦截引擎",
   "summary": "产前会流于形式、缺乏标准化议程和追踪机制，导致面辅料配伍问题、工艺风险和法规要求在量产后才暴露。建立标准化产前会 SOP（含必检清单、风险红旗规则、行动追踪），配合 QCP 控制计划同步输出，将产前阶段拦截率从 22% 提升至 68%。",
+  "author": "library-owner",
   "domain": "apparel",
   "product": "全品类成衣",
   "stage": "development",

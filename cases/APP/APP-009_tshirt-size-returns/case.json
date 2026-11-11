@@ -4,6 +4,7 @@
   "legacyId": "CASE_APP_09",
   "title": "基础 T 恤尺码退货与推荐优化",
   "summary": "统一退货原因编码，调整大码段胸围与页面尺码信息，并做 A/B 测试。",
+  "author": "library-owner",
   "domain": "apparel",
   "product": "基础 T 恤",
   "stage": "post-market",

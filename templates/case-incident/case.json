@@ -4,6 +4,7 @@
   "legacyId": null,
   "title": "一句话描述产品与失效（不含品牌名与修饰词）",
   "summary": "根因一句话 + 处置一句话 + 纠正一句话（≤ 120 字）",
+  "author": "作者（姓名或角色；评审人不得与作者相同）",
   "domain": "apparel",
   "product": "产品名",
   "stage": "post-market",

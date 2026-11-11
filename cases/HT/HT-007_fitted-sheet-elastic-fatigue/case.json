@@ -4,6 +4,7 @@
   "legacyId": "CASE_HT_07",
   "title": "床笠松紧带疲劳与角位脱落",
   "summary": "预拉伸比过高、包覆不足，且验证未覆盖合理可预见的中温烘干。换耐热老化松紧带并重建工艺窗口。",
+  "author": "library-owner",
   "domain": "home-textile",
   "product": "床笠",
   "stage": "post-market",

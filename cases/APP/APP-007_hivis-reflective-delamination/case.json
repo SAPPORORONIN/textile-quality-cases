@@ -4,6 +4,7 @@
   "legacyId": "CASE_APP_07",
   "title": "高可视阻燃工装反光条洗后脱胶与逆反射衰减",
   "summary": "反光条底涂与阻燃整理面料不相容、热压头边缘温度不足，25 次工业洗涤后脱胶。改底涂与热压窗口，复测阻燃与电弧性能。",
+  "author": "library-owner",
   "domain": "apparel",
   "product": "高可视阻燃工装",
   "stage": "production",

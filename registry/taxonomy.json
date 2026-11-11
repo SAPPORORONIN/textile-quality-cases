@@ -1,10 +1,16 @@
 {
-  "version": "2.1.0",
+  "version": "2.2.0",
   "domains": {
     "apparel": "服装",
     "home-textile": "家纺",
     "raw-material": "原料与辅料",
     "systemic": "体系与供应链"
+  },
+  "domainPrefixes": {
+    "apparel": "APP",
+    "home-textile": "HT",
+    "raw-material": "RM",
+    "systemic": "SYS"
   },
   "stages": {
     "development": { "label": "产前/开发", "order": 1, "definition": "大货下单或开裁前：设计、打样、面辅料准入、产前门禁" },
@@ -89,6 +95,10 @@
     "finance": "财务与质量成本"
   },
   "tools": ["8D", "5-Why", "Fishbone", "PFMEA", "DFMEA", "DOE", "SPC", "MSA", "DMAIC", "QCP", "Pareto", "PDCA", "A/B Test", "Kappa"],
+  "ledgerBases": ["FOB", "实际成本", "实际支出", "净损失"],
+  "standardStatuses": ["active", "withdrawn"],
+  "regulationStatuses": ["in-force", "rescinded"],
+  "docStatuses": ["draft", "approved", "retired"],
   "provenance": {
     "illustrative": "示例案例：情景与数字为教学用途编写，量级参考行业常见水平，不对应任何真实企业或事件",
     "composite": "合成案例：由多个真实经历去标识化后合并改写，数字已调整",

@@ -4,9 +4,9 @@ title: "变更控制与版本"
 docType: "governance"
 owner: null
 status: "approved"
-version: "2.1.0"
-reviewedAt: "2026-10-26"
-updatedAt: "2026-11-04"
+version: "2.2.0"
+reviewedAt: "2026-11-11"
+updatedAt: "2026-11-11"
 ---
 # 变更控制与版本
 
@@ -25,7 +25,7 @@ updatedAt: "2026-11-04"
 | 注册表条目更新 | 注册表维护人核实后修改，`verifiedAt` 更新 | CHANGELOG |
 | 法规变更（新规/修订/废止） | 5 个工作日内更新注册表；构建报告列出引用该条目的案例；30 天内复审 | CHANGELOG + 受影响案例清单 |
 | 标准撤销或替代 | 注册表改为 `withdrawn`；校验器会在引用处报错，必须修改案例 | CHANGELOG |
-| 治理文件修改 | 库主批准 | CHANGELOG |
+| 治理文件修改 | 库主批准，批准后更新 `reviewedAt`（`approved` 文档的修改日期晚于评审日期时校验器报错） | CHANGELOG |
 
 ## 3. 退役
 - 案例过时（法规改变、工艺淘汰）或被更好的案例替代时，状态改为 `retired`，保留文件与 ID，站点默认隐藏；

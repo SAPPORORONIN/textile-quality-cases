@@ -4,6 +4,7 @@
   "legacyId": "CASE_SYS_03",
   "title": "供应商动态质量计分卡与配额联动",
   "summary": "六维线性计分卡（唯一口径）、红线停单评审、配额受负荷率与集中度上限约束。",
+  "author": "library-owner",
   "domain": "systemic",
   "product": "全品类",
   "stage": "development",

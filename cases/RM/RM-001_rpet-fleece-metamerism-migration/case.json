@@ -4,6 +4,7 @@
   "legacyId": "CASE_RM_01",
   "title": "再生涤纶抓绒同色异谱与分散染料热迁移",
   "summary": "经验拼色配方与标样光谱曲线不匹配；高温定形与柔软剂引起热迁移。已染 12 吨剥色重染或改染，其余 138 吨按新配方生产。",
+  "author": "library-owner",
   "domain": "raw-material",
   "product": "rPET 摇粒绒面料",
   "stage": "development",

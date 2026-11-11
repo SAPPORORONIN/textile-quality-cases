@@ -4,6 +4,7 @@
   "legacyId": null,
   "title": "辅料库存质量管理与保质期控制体系",
   "summary": "辅料（粘合衬、弹力带、缝纫线等）长期库存后出现性能衰减（粘合力下降、弹力带老化、缝纫线强力降低），但品牌无辅料保质期管理制度。建立辅料分类保质期标准、FIFO 执行机制和到期前复测制度，大幅减少因辅料老化导致的量产缺陷（辅料相关 8D 从季均 6.2 降至 1.1）。",
+  "author": "library-owner",
   "domain": "raw-material",
   "product": "辅料全品类",
   "stage": "production",

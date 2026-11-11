@@ -4,6 +4,7 @@
   "legacyId": null,
   "title": "C0 DWR 替代 PFAS 后喷淋拒水耐洗性衰减",
   "summary": "为满足 CA AB1817 法规要求，户外夹克面料从 C6 含氟 DWR 转为 C0 无氟 DWR。初始喷淋评级 90 分与 C6 相当，但 5 次家庭洗涤后从 90 跌至 50（客户要求 ≥ 70）。通过优化焙烘温度窗口、增加交联剂用量与引入烘干再激活工艺，洗 5 次后喷淋评级恢复到 80。",
+  "author": "library-owner",
   "domain": "raw-material",
   "product": "涤纶塔丝隆 PU 涂层户外夹克面料",
   "stage": "development",

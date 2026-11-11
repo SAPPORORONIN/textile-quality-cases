@@ -4,6 +4,7 @@
   "legacyId": "CASE_APP_04",
   "title": "防水羽绒服内胆钻绒与外壳压胶静水压失效",
   "summary": "高速缝纫针温接近锦纶 6 熔点造成针孔熔扩；膜面柔软剂残留导致压胶假粘。降速细针、膜面达因管控与胶带相容性 DOE；回收 9,000 件内胆羽绒。",
+  "author": "library-owner",
   "domain": "apparel",
   "product": "防水羽绒服",
   "stage": "production",

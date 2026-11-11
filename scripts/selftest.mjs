@@ -17,6 +17,7 @@ function sandbox() {
 }
 const run = (dir) => spawnSync(process.execPath, [path.join(dir, 'scripts', 'validate.mjs')], { cwd: dir, encoding: 'utf8' });
 const editJson = (dir, fn) => { const p = path.join(dir, SAMPLE, 'case.json'); const f = JSON.parse(fs.readFileSync(p, 'utf8')); fn(f); fs.writeFileSync(p, JSON.stringify(f)); };
+const addDoc = (dir, front) => { fs.mkdirSync(path.join(dir, 'governance'), { recursive: true }); fs.writeFileSync(path.join(dir, 'governance', 'x.md'), `---\nid: "GOV-99"\ntitle: "x"\ndocType: "governance"\nversion: "1.0.0"\n${front}\n---\n# x\n`); };
 const editMd = (dir, fn) => { const p = path.join(dir, SAMPLE, 'case.md'); fs.writeFileSync(p, fn(fs.readFileSync(p, 'utf8'))); };
 
 const cases = [
@@ -36,6 +37,15 @@ const cases = [
   ['失效链接', (d) => editMd(d, (t) => t + '\n见 [x](case:APP-999)。\n'), '链接的案例不存在'],
   ['旧式 .md 路径链接', (d) => editMd(d, (t) => t + '\n见 [x](../foo.md)。\n'), '.md 文件路径'],
   ['缺少必备章节', (d) => editMd(d, (t) => t.replaceAll('处置', '安排')), '必备章节「处置」'],
+  ['数字只作为更长数字的一部分出现', (d) => { editJson(d, (f) => { f.metrics[0].after = 876543; }); editMd(d, (t) => t + '\n批号 98765432。\n'); }, '未在叙述中出现'],
+  ['拼错的字段名', (d) => editJson(d, (f) => { f.sumary = 'x'; }), '未知字段 sumary'],
+  ['缺少作者', (d) => editJson(d, (f) => { delete f.author; }), '缺少字段 author'],
+  ['评审人就是作者', (d) => editJson(d, (f) => { f.review.status = 'approved'; f.review.technicalReviewer = f.author; }), '评审人不得是作者'],
+  ['已批准案例引用未核实法规', (d) => editJson(d, (f) => { f.review.status = 'approved'; }), '已批准案例所引用法规'],
+  ['ID 前缀与领域不符', (d) => editJson(d, (f) => { f.domain = 'apparel'; }), 'ID 前缀与领域不符'],
+  ['台账口径不在注册表中', (d) => editJson(d, (f) => { f.ledger.basis = '货值'; }), 'ledger.basis 非法'],
+  ['文档状态非法', (d) => addDoc(d, 'status: "final"'), 'status 非法 final'],
+  ['已批准文档修改晚于评审', (d) => addDoc(d, 'status: "approved"\nreviewedAt: "2026-01-01"\nupdatedAt: "2026-02-01"'), '文档修改晚于评审'],
 ];
 
 let failed = 0;

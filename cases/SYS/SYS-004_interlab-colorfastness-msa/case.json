@@ -4,6 +4,7 @@
   "legacyId": "CASE_SYS_04",
   "title": "多实验室色牢度判定冲突与测量系统重建",
   "summary": "统一方法版本与取样，控制摩擦布含水率，盲样比对与 kappa 评估。",
+  "author": "library-owner",
   "domain": "systemic",
   "product": "深色针织面料",
   "stage": "development",

@@ -4,6 +4,7 @@
   "legacyId": null,
   "title": "锦纶防绒面料轧光温度失控导致透气量超标",
   "summary": "轧光机导热油温控热电偶损坏，辊面实际 152 ℃（显示 185 ℃），3、4 号批防绒面料透气量 1.9 cc/s/cm²。已裁片报废，未裁的 22,440 码返厂重轧后 0.6；面料厂逐批测透气量，轧光辊面温度每班实测。",
+  "author": "auto-loop",
   "domain": "raw-material",
   "product": "20D 锦纶高密防绒塔夫绸",
   "stage": "production",

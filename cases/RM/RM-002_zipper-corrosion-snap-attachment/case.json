@@ -4,6 +4,7 @@
   "legacyId": "CASE_TRIM_01",
   "title": "金属拉链头盐雾腐蚀与爪扣钉合牢度不足",
   "summary": "锌合金拉头镍层薄且多孔，盐雾 12 小时基材腐蚀、24 小时卡滞；打扣气压不足使爪齿未卷边；辅料未放行即上线。只处理拉头，打扣压力互锁，门襟补强，辅料放行互锁。",
+  "author": "library-owner",
   "domain": "raw-material",
   "product": "机能夹克辅料",
   "stage": "production",

@@ -4,9 +4,9 @@ title: "角色职责与评审流程"
 docType: "governance"
 owner: null
 status: "approved"
-version: "2.0.0"
-reviewedAt: "2026-10-26"
-updatedAt: "2026-10-26"
+version: "2.1.0"
+reviewedAt: "2026-11-11"
+updatedAt: "2026-11-11"
 ---
 # 角色职责与评审流程
 
@@ -47,7 +47,7 @@ stateDiagram-v2
 ```
 
 - 状态写在 `case.json` 的 `review.status`；评审人与日期写在 `review` 字段，评审意见按 `templates/review-record.md` 归档在案例目录下（`review-YYYYMMDD.md`）。
-- **进入 approved 的硬条件**：校验器零错误；评审人不是作者；涉及法规的案例必须有合规评审人；所引用法规条目的 `verifiedAt` 在 180 天以内。校验器会检查前三项中能机器判断的部分。
+- **进入 approved 的硬条件**：校验器零错误；评审人不是作者；涉及法规的案例必须有合规评审人；所引用法规条目的 `verifiedAt` 在 180 天以内。评审人与 `case.json` 的 `author` 字段比对。四项都由校验器检查，任一项不满足即报错。
 - `approved` 后的修改：错别字、格式可直接改；任何数字、结论、法规引用的修改都回到 `draft`。
 
 ## 4. 时效

@@ -4,6 +4,7 @@
   "legacyId": null,
   "title": "浴帘扣眼材质被替换为镀镍钢导致盐雾不合格",
   "summary": "五金厂缺黄铜带材，把两批扣眼换成镀镍冷轧钢且 COA 仍写黄铜，出货前盐雾 4 h 出红锈。按扣眼批追溯 6,000 件浴帘拆换黄铜扣眼，剩余钢扣眼退回；进货增加磁铁与 XRF 材质核对。",
+  "author": "auto-loop",
   "domain": "home-textile",
   "product": "涤纶浴帘（金属扣眼）",
   "stage": "production",

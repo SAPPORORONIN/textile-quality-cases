@@ -11,7 +11,7 @@ const cases = loadCases().filter((c) => c.facts).map((c) => c.facts).filter((f) 
 
 let droppedIds = [];
 try { droppedIds = JSON.parse(fs.readFileSync(path.join(root, 'loop/state.json'), 'utf8')).history.flatMap((h) => h.dropped || []); } catch { /* 没有循环状态文件时忽略 */ }
-const prefixOf = { apparel: 'APP', 'home-textile': 'HT', 'raw-material': 'RM', systemic: 'SYS' };
+const prefixOf = tx.domainPrefixes;
 const out = {};
 for (const d of Object.keys(tx.domains)) {
   const list = cases.filter((c) => c.domain === d).sort((a, b) => a.id.localeCompare(b.id));

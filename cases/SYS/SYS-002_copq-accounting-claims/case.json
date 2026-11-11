@@ -4,6 +4,7 @@
   "legacyId": "CASE_SYS_02",
   "title": "COPQ 核算、故障成本削减与供应商追偿",
   "summary": "PAF 框架统一口径，故障成本与追偿分开报告，并监控 FOB 防止成本转嫁。",
+  "author": "library-owner",
   "domain": "systemic",
   "product": "全品类",
   "stage": "production",

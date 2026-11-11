@@ -4,6 +4,7 @@
   "legacyId": "CASE_HT_08",
   "title": "重力毯填充珠迁移与格袋破裂产前验证",
   "summary": "粒径分布过宽、袋格过大与按时间灌装，循环载荷后角区增重 31%。产前完成结构与灌装控制改进，并补充使用安全警示。",
+  "author": "library-owner",
   "domain": "home-textile",
   "product": "重力毯",
   "stage": "development",

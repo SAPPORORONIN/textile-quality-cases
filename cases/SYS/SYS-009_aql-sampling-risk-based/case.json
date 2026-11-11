@@ -4,6 +4,7 @@
   "legacyId": null,
   "title": "风险分级动态抽检方案：从统一 AQL 到 Skip-Lot 与加严切换",
   "summary": "全供应商统一 Normal/II/2.5 AQL 导致优质工厂过度检验、高风险工厂检出率不足。按供应商质量历史分四级，动态切换加严-正常-放宽-跳批，授权工厂覆盖的订单检验等待缩短、品牌检验资源向高风险端集中。",
+  "author": "library-owner",
   "domain": "systemic",
   "product": "全品类",
   "stage": "shipment",

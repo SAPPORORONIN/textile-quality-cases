@@ -4,6 +4,7 @@
   "legacyId": "CASE_APP_06",
   "title": "免烫衬衫洗后扭斜、领围缩小与袖长漂移",
   "summary": "纬斜未矫正、预缩波动，以及领衬被降本替换造成缩率不匹配。在库与在制品按测试分档处置，辅料替换纳入 ECN。",
+  "author": "library-owner",
   "domain": "apparel",
   "product": "免烫衬衫",
   "stage": "post-market",

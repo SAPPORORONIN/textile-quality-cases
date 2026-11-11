@@ -4,6 +4,7 @@
   "legacyId": "CASE_SYS_07",
   "title": "退货原因主数据、Pareto 与跨部门 PDCA",
   "summary": "统一原因树并关联订单与批次，周度 Pareto 驱动小项目。",
+  "author": "library-owner",
   "domain": "systemic",
   "product": "电商全品类",
   "stage": "post-market",

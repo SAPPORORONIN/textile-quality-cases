@@ -4,6 +4,7 @@
   "legacyId": "CASE_SYS_01",
   "title": "从末端验货到供应商 DQA 自检认证与飞行稽核",
   "summary": "盲样考核授权、飞行稽核用一致率与 kappa 管理 DQA；成果按同一工厂队列、稽核口径与全口径成本计，并单列转由工厂承担的成本。",
+  "author": "library-owner",
   "domain": "systemic",
   "product": "全品类",
   "stage": "production",

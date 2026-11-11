@@ -4,6 +4,7 @@
   "legacyId": "CASE_RM_02",
   "title": "水性胶浆印花湿摩擦、龟裂与洗后脱落",
   "summary": "固含偏低、烘焙实温不足、叠印残水与过量柔软助剂。可后固化的放行，配方问题批次降级。",
+  "author": "library-owner",
   "domain": "raw-material",
   "product": "印花卫衣",
   "stage": "production",

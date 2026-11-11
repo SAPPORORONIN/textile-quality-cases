@@ -4,6 +4,7 @@
   "legacyId": null,
   "title": "PU 涂层锦纶塔夫绸卷装粘连",
   "summary": "烘箱排风阀检修后全开，末区布面温度比设定低约 22 ℃，叠加交联剂手工加料波动，涂层交联不足，卷装粘连批次中位数 2 级。锁定排风阀并每周测温、交联剂改计量泵、收卷前冷却，40 批中 37 批达到 4 级以上。",
+  "author": "auto-loop",
   "domain": "raw-material",
   "product": "PU 涂层锦纶塔夫绸面料",
   "stage": "production",

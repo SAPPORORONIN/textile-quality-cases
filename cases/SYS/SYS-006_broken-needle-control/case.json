@@ -4,6 +4,7 @@
   "legacyId": "CASE_SYS_06",
   "title": "断针碎片追溯与含金属辅料款检针盲区",
   "summary": "断针拼图与纸质记录缩小隔离范围，事后建立扫码时间戳；此前绕过检针机的同款批次复检；含金属辅料款优先非铁磁辅料或分段检针。",
+  "author": "library-owner",
   "domain": "systemic",
   "product": "含金属拉链成衣",
   "stage": "production",

@@ -15,7 +15,8 @@ export function loadRegistries() {
     regulations: readJson('registry/regulations.json').regulations,
     regulationPolicy: readJson('registry/regulations.json').reviewPolicy,
     metrics: readJson('registry/metrics.json').metrics,
-    editorial: readJson('registry/editorial-rules.json')
+    editorial: readJson('registry/editorial-rules.json'),
+    caseSchema: readJson('registry/case-schema.json')
   };
 }
 
@@ -105,6 +106,13 @@ export function numberVariants(v) {
   if (abs >= 1e6) { add((abs / 1e6).toFixed(2) + 'M'); add((abs / 1e6).toFixed(1) + 'M'); add(String(abs / 1e6) + 'M'); }
   if (abs >= 1e4) { add(String(abs / 1e4) + ' 万'); add(String(abs / 1e4) + '万'); }
   return [...out].filter((s) => !(v < 0) || s.startsWith('-') || s.startsWith('−'));
+}
+
+// 数字按完整数字匹配：前面不能紧接数字、小数点或千分位逗号，后面不能紧接数字或“.5”“,000”这样的延续。
+// 这样 3 不会被 33、1.3 或 3,000 满足。
+const escapeRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+export function appearsIn(text, variants) {
+  return variants.some((v) => new RegExp(`(^|[^0-9.,])${escapeRe(v)}(?![0-9]|[.,][0-9])`, 'm').test(text));
 }
 
 export const PLACEHOLDER = /\{\{([A-Z]+-\d{3}(?:\.[A-Za-z0-9-]+)+)\}\}/g;

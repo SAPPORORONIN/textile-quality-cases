@@ -4,6 +4,7 @@
   "legacyId": "CASE_APP_08",
   "title": "大码女西装放码失真与动态试穿受限产前拦截",
   "summary": "固定厘米等量放码导致大码段袖窿与胸宽失衡。分段放码并用 16 人动态试穿验证。",
+  "author": "library-owner",
   "domain": "apparel",
   "product": "女西装",
   "stage": "development",

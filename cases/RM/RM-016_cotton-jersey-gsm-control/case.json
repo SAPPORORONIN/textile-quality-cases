@@ -4,6 +4,7 @@
   "legacyId": null,
   "title": "精梳棉单面汗布成品克重偏低的过程改进",
   "summary": "为满足可裁幅宽，定形门幅拉到 72 in，部分织机线圈长度偏长，汗布 40 批克重均值 143 g/m²（规格 150 ± 5%）。逐台校线长、定形门幅改为 68 in、排料改为 66 in 可裁幅宽后，50 批均值 151 g/m²，洗后幅宽缩率同时改善。",
+  "author": "auto-loop",
   "domain": "raw-material",
   "product": "精梳棉单面汗布（150 g/m²）",
   "stage": "production",

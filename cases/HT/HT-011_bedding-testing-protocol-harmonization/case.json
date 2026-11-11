@@ -4,6 +4,7 @@
   "legacyId": null,
   "title": "床品测试协议统一化：从碎片化测试到品类测试矩阵",
   "summary": "床品品类（床单、被芯、枕芯、床垫保护套、床裙）缺乏统一的测试协议，不同采购员凭经验指定测试项，导致遗漏关键测试或重复测试。建立品类测试矩阵，按法规/客户/行业三层分级，减少测试遗漏的同时降低 18% 的测试费用。",
+  "author": "library-owner",
   "domain": "home-textile",
   "product": "床品全品类",
   "stage": "development",
