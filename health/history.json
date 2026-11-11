@@ -3,11 +3,11 @@
   "snapshots": [
     {
       "date": "2026-11-11",
-      "libraryVersion": "2.3.0",
+      "libraryVersion": "2.4.0",
       "cases": 71,
       "docs": 39,
       "errors": 0,
-      "warnings": 26,
+      "warnings": 0,
       "caseStatus": {
         "draft": 71,
         "technical-review": 0,
@@ -22,7 +22,7 @@
       "docsWithoutOwner": 39,
       "regulations": {
         "inForce": 21,
-        "unverifiedOrStale": 15,
+        "unverifiedOrStale": 0,
         "ownerAssigned": false
       },
       "standards": {

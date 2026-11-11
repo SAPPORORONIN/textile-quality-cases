@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "libraryVersion": "2.3.0",
-  "builtAt": "2026-11-11T00:23:32.213Z",
+  "libraryVersion": "2.4.0",
+  "builtAt": "2026-11-11T10:56:01.304Z",
   "taxonomy": {
     "version": "2.2.0",
     "domains": {
@@ -878,31 +878,39 @@
       "status": "in-force",
       "appliesTo": "儿童睡衣（按尺码）",
       "requirements": [
-        "平均炭长 ≤ 7.0 in，单块不得全长炭化",
-        "原样及 50 次洗烘后测试",
-        "紧身款与 9 个月及以下婴儿服装按尺寸条件豁免性能要求，须按规定标签"
+        "平均炭长 ≤ 7.0 in，任一试样炭长不得达到 10 in（全长）（1615.3(b) / 1616.3(b)）",
+        "成品（原样或洗烘一次后）及 50 次洗烘后测试；无法承受 50 次洗涤的按使用寿命终点测试",
+        "1615 不适用于婴儿服装（≤ 9 个月、连体长 ≤ 64.8 cm、符合 1610/1611 并标月龄）与紧身款；1616 只排除紧身款",
+        "紧身款须符合尺寸表，并有尺码标签、“For child's safety, garment should fit snugly.” 吊牌和 “Wear Snug-fitting, Not Flame Resistant” 标签"
       ],
       "sources": [
-        "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-D/part-1615"
+        "https://www.law.cornell.edu/cfr/text/16/1615.1",
+        "https://www.law.cornell.edu/cfr/text/16/1615.3",
+        "https://www.law.cornell.edu/cfr/text/16/1615.4",
+        "https://www.law.cornell.edu/cfr/text/16/1616.2",
+        "https://www.law.cornell.edu/cfr/text/16/1616.3"
       ],
-      "verifiedAt": null
+      "verifiedAt": "2026-11-11"
     },
     "CFR-16-1630-1631": {
       "jurisdiction": "US-Federal",
       "agency": "CPSC",
       "citation": "16 CFR 1630 / 1631",
-      "title": "地毯表面燃烧性（大地毯 / 小地毯）",
+      "title": "地毯表面燃烧性（地毯 / 小地毯）",
       "status": "in-force",
       "appliesTo": "地毯与小块地毯",
       "requirements": [
-        "乌洛托品片剂法",
-        "大地毯：面积 > 24 ft² 且一边 > 6 ft",
-        "小地毯不合格可附警示标签销售"
+        "乌洛托品片剂法（1630.4 / 1631.4）",
+        "1630 地毯：一边 > 6 ft（1.83 m）且面积 > 24 ft²（2.23 m²）；1631 小地毯：无一边 > 6 ft 且面积 ≤ 24 ft²",
+        "一边 > 6 ft 但面积 ≤ 24 ft² 的条形地毯两个定义都不完全落入，须按 CPSC 解释或客户要求处理",
+        "小地毯不合格时，须在投放市场前永久标注 1631.5 规定的警示（含 “SHOULD NOT BE USED NEAR SOURCES OF IGNITION”）"
       ],
       "sources": [
-        "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-D/part-1630"
+        "https://www.law.cornell.edu/cfr/text/16/1630.1",
+        "https://www.law.cornell.edu/cfr/text/16/1631.1",
+        "https://www.law.cornell.edu/cfr/text/16/1631.5"
       ],
-      "verifiedAt": null
+      "verifiedAt": "2026-11-11"
     },
     "CFR-16-1632": {
       "jurisdiction": "US-Federal",
@@ -951,14 +959,16 @@
       "status": "in-force",
       "appliesTo": "12 岁及以下儿童产品",
       "requirements": [
-        "油漆与表面涂层 ≤ 90 ppm",
-        "可触及基材 ≤ 100 ppm",
-        "纺织纤维本身（不含印花、涂层、金属、塑料）依 16 CFR 1500.91 免第三方铅测试"
+        "油漆与表面涂层 ≤ 0.009%（90 ppm）（16 CFR 1303.1）",
+        "可触及部件总铅 ≤ 100 ppm（CPSIA 101）",
+        "16 CFR 1500.91(d)(7)：只经染料处理的所列纺织品判定不超铅限，CPSC 免其第三方铅测试；含非染料处理或附加物（如印花、涂层）以及金属、塑料部件的不适用"
       ],
       "sources": [
-        "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-B/part-1303"
+        "https://www.law.cornell.edu/cfr/text/16/1303.1",
+        "https://www.law.cornell.edu/cfr/text/16/1500.91",
+        "https://www.cpsc.gov/Business--Manufacturing/Business-Education/Lead/Total-Lead-Content"
       ],
-      "verifiedAt": null
+      "verifiedAt": "2026-11-11"
     },
     "CFR-16-1307": {
       "jurisdiction": "US-Federal",
@@ -966,15 +976,18 @@
       "citation": "16 CFR 1307",
       "title": "邻苯二甲酸酯",
       "status": "in-force",
-      "appliesTo": "儿童玩具与儿童护理用品（含 3 岁及以下睡衣、围兜）",
+      "appliesTo": "儿童玩具与儿童护理用品（为 3 岁及以下儿童睡眠、喂食、吸吮或出牙设计的产品）",
       "requirements": [
-        "8 种邻苯各 ≤ 0.1%",
+        "DEHP、DBP、BBP、DINP、DIBP、DPENP、DHEXP、DCHP 各 ≤ 0.1%（1307.3），含塑化部件",
+        "是否属儿童护理用品按 1307.2(b) 定义判断；3 岁及以下睡衣、围兜按定义通常落入，但 CPSC 现行页面未逐项列举",
         "普通童装不在法定范围，按客户 RSL"
       ],
       "sources": [
-        "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-B/part-1307"
+        "https://www.law.cornell.edu/cfr/text/16/1307.2",
+        "https://www.law.cornell.edu/cfr/text/16/1307.3",
+        "https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Phthalates-Information"
       ],
-      "verifiedAt": null
+      "verifiedAt": "2026-11-11"
     },
     "CFR-16-1501": {
       "jurisdiction": "US-Federal",
@@ -984,12 +997,13 @@
       "status": "in-force",
       "appliesTo": "3 岁以下儿童玩具与物品（豁免儿童服装与附件）",
       "requirements": [
-        "服装附件虽豁免，但可脱落小部件仍可能被认定为实质性产品危害"
+        "1501.3(d) 豁免儿童服装与附件（如鞋带扣、纽扣）",
+        "豁免只针对 1501 本身；可脱落部件造成窒息风险的，仍按 CPSA 15 缺陷与报告义务评估"
       ],
       "sources": [
-        "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-C/part-1501"
+        "https://www.law.cornell.edu/cfr/text/16/1501.3"
       ],
-      "verifiedAt": null
+      "verifiedAt": "2026-11-11"
     },
     "CPSC-CERT-EFILING": {
       "jurisdiction": "US-Federal",
@@ -1016,12 +1030,15 @@
       "status": "in-force",
       "appliesTo": "制造商、进口商、经销商、零售商",
       "requirements": [
-        "知悉可能构成实质性产品危害的信息后须及时报告"
+        "制造商、进口商、经销商、零售商获知信息合理支持以下结论时须立即报告：缺陷可能构成实质性产品危害、不符合适用的消费品安全规则、或造成严重伤害/死亡的不合理风险",
+        "CPSC 将“立即”解释为 24 小时内（16 CFR 1115.14(e)）；为判断而调查一般不应超过 10 个工作日（1115.14(d)）",
+        "另有儿童玩具窒息事件与特定诉讼（CPSA 37）的报告义务"
       ],
       "sources": [
-        "https://www.cpsc.gov/Business--Manufacturing/Recall-Guidance"
+        "https://www.cpsc.gov/Business--Manufacturing/Recall-Guidance/Duty-to-Report-to-the-CPSC-Your-Rights-and-Responsibilities",
+        "https://www.law.cornell.edu/cfr/text/16/1115.14"
       ],
-      "verifiedAt": null
+      "verifiedAt": "2026-11-11"
     },
     "CPSA-17": {
       "jurisdiction": "US-Federal",
@@ -1031,13 +1048,15 @@
       "status": "in-force",
       "appliesTo": "进口消费品",
       "requirements": [
-        "不合格货物可被拒绝入境",
-        "可申请在监管下整改，否则退运或销毁"
+        "不符合适用的消费品安全规则或存在构成实质性产品危害缺陷的货物，须拒绝入境（17(a)）",
+        "CPSC 可推迟最终决定，允许在担保下整改，整改受 CPSC 与财政部监督（17(c)(d)）",
+        "被拒货物默认销毁；经申请可获准出口，获准后 90 日内未出口则销毁（17(e)）"
       ],
       "sources": [
+        "https://www.law.cornell.edu/uscode/text/15/2066",
         "https://www.cpsc.gov/Business--Manufacturing/Import-Safety"
       ],
-      "verifiedAt": null
+      "verifiedAt": "2026-11-11"
     },
     "CPSA-20-PENALTY": {
       "jurisdiction": "US-Federal",
@@ -1081,14 +1100,17 @@
       "status": "in-force",
       "appliesTo": "纺织品",
       "requirements": [
-        "通用纤维名称",
-        "±3 个百分点容差，“100%/All”不适用",
-        "原产国与 RN/企业名称"
+        "≥ 5% 的纤维按通用名称和重量百分比标注（303.16(a)(1)；人造纤维通用名见 303.7）",
+        "容差：偏差不得超过总纤维重量的 3%（303.43(a)）；单一纤维产品不适用容差（303.43(c)）；装饰可注明 “exclusive of ornamentation” 另计",
+        "进口产品标原产国（303.33）；标制造商/经销商名称或 RN（303.16(a)(2)）"
       ],
       "sources": [
-        "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-303"
+        "https://www.law.cornell.edu/cfr/text/16/303.7",
+        "https://www.law.cornell.edu/cfr/text/16/303.16",
+        "https://www.law.cornell.edu/cfr/text/16/303.33",
+        "https://www.law.cornell.edu/cfr/text/16/303.43"
       ],
-      "verifiedAt": null
+      "verifiedAt": "2026-11-11"
     },
     "FTC-300": {
       "jurisdiction": "US-Federal",
@@ -1098,12 +1120,15 @@
       "status": "in-force",
       "appliesTo": "羊毛制品",
       "requirements": [
-        "羊毛成分与产地标识"
+        "标注纤维通用名称与重量百分比，羊毛或再生羊毛的百分比必须标明（300.3(a)(1)、300.3(b)）",
+        "标制造商名称或 RN（300.3(a)(3)）；进口产品标原产国（300.25）"
       ],
       "sources": [
-        "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-300"
+        "https://www.law.cornell.edu/cfr/text/16/part-300",
+        "https://www.law.cornell.edu/cfr/text/16/300.3",
+        "https://www.law.cornell.edu/cfr/text/16/300.25"
       ],
-      "verifiedAt": null
+      "verifiedAt": "2026-11-11"
     },
     "FTC-260": {
       "jurisdiction": "US-Federal",
@@ -1113,12 +1138,15 @@
       "status": "in-force",
       "appliesTo": "再生、环保等营销声明",
       "requirements": [
-        "声明须有合格依据并如实限定"
+        "环保声明发布前须有合理依据，常需合格可靠的科学证据（260.2）",
+        "限定与披露须清晰、显著、易懂（260.3(a)）",
+        "现行版本为 2012 年修订；FTC 2022-12 起的复审截至 2026-11 未发布新版"
       ],
       "sources": [
-        "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-260"
+        "https://www.law.cornell.edu/cfr/text/16/part-260",
+        "https://www.ftc.gov/news-events/topics/truth-advertising/green-guides"
       ],
-      "verifiedAt": null
+      "verifiedAt": "2026-11-11"
     },
     "FTC-ACT-5": {
       "jurisdiction": "US-Federal",
@@ -1128,12 +1156,14 @@
       "status": "in-force",
       "appliesTo": "全部营销与标签声明（含羽绒、支数、低过敏）",
       "requirements": [
-        "客观声明须事先有充分依据"
+        "禁止商业中的不公平或欺骗性行为",
+        "客观声明须在发布前具备合理依据，否则构成不公平和欺骗性行为（1984 年广告依据政策声明）"
       ],
       "sources": [
-        "https://www.ftc.gov/legal-library/browse/statutes/federal-trade-commission-act"
+        "https://www.ftc.gov/legal-library/browse/statutes/federal-trade-commission-act",
+        "https://www.ftc.gov/legal-library/browse/ftc-policy-statement-regarding-advertising-substantiation"
       ],
-      "verifiedAt": null
+      "verifiedAt": "2026-11-11"
     },
     "FTC-253": {
       "jurisdiction": "US-Federal",
@@ -1154,34 +1184,38 @@
     "CA-PROP65": {
       "jurisdiction": "US-CA",
       "agency": "OEHHA",
-      "citation": "Prop 65",
+      "citation": "Prop 65（HSC 25249.5–25249.13）",
       "title": "加州 65 号提案",
       "status": "in-force",
       "appliesTo": "在加州销售的产品",
       "requirements": [
-        "超过安全港须按规定格式警示（警示义务，不是禁用限值）",
-        "私人执行人 60 日通知"
+        "在经营中明知且故意使人接触清单化学品前须给出清晰合理的警示（25249.6）；能证明无显著风险（安全港）的接触不需警示（25249.10(c)）——是警示义务，不是禁用限值",
+        "私人起诉须先向总检察长和当地检察官发出违规通知，满 60 日后方可起诉（25249.7(d)）"
       ],
       "sources": [
+        "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=HSC&division=20.&title=&part=&chapter=6.6.&article=",
         "https://www.p65warnings.ca.gov/"
       ],
-      "verifiedAt": null
+      "verifiedAt": "2026-11-11"
     },
     "CA-AB1817": {
       "jurisdiction": "US-CA",
       "agency": "California",
-      "citation": "AB 1817",
+      "citation": "AB 1817（HSC 108970–108971）",
       "title": "纺织品 PFAS 限制",
       "status": "in-force",
-      "appliesTo": "纺织品",
+      "appliesTo": "纺织品（服装、床品、毛巾、窗帘、家具布等）；不含地毯（归 Safer Consumer Products 管辖）、车辆、船舶、航空器、工业过滤等",
       "requirements": [
-        "2025-01-01 起禁止有意添加 PFAS",
-        "总有机氟 ≥ 100 ppm 视为受管制，2027-01-01 起 50 ppm"
+        "2025-01-01 起禁止制造、分销、销售含受管制 PFAS 的新纺织品（108971(a)(1)）",
+        "受管制 PFAS：有意添加且有功能作用的，或总有机氟 ≥ 100 ppm；2027-01-01 起 ≥ 50 ppm（108970(g)）",
+        "严酷湿态户外服 2028-01-01 前豁免，但须标 “Made with PFAS chemicals”（含线上）",
+        "制造商须向销售方提供签字合规证书；销售方善意依赖证书可免责（108971(c)(d)）"
       ],
       "sources": [
-        "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AB1817"
+        "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202120220AB1817",
+        "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=HSC&division=104.&title=&part=3.&chapter=13.5.&article="
       ],
-      "verifiedAt": null
+      "verifiedAt": "2026-11-11"
     },
     "UFLPA": {
       "jurisdiction": "US-Federal",
@@ -1191,13 +1225,15 @@
       "status": "in-force",
       "appliesTo": "全部进口货物，棉制品为高风险",
       "requirements": [
-        "涉疆或实体清单供应链适用可反驳推定",
-        "须有逐级溯源文件"
+        "全部或部分在新疆生产、或由 UFLPA 实体清单企业生产的货物，推定使用强迫劳动、禁止进口；须以清晰且令人信服的证据推翻",
+        "适用于 2022-06-21 起进口的货物；棉花为优先执法行业",
+        "须提供完整交易记录与逐级供应链文件，证明原产地及原料未混入受禁物料"
       ],
       "sources": [
-        "https://www.cbp.gov/trade/forced-labor/UFLPA"
+        "https://www.cbp.gov/trade/forced-labor/UFLPA",
+        "https://www.cbp.gov/trade/forced-labor/faqs-uflpa-enforcement"
       ],
-      "verifiedAt": null
+      "verifiedAt": "2026-11-11"
     },
     "STATE-LAW-LABEL": {
       "jurisdiction": "US-States",
@@ -1207,10 +1243,15 @@
       "status": "in-force",
       "appliesTo": "含填充物的床品、毯类",
       "requirements": [
-        "部分州要求注册与法定标签，须按销售州核实"
+        "床品法规由各州管理，无联邦统一规定",
+        "部分州要求年度许可/注册（如康涅狄格、犹他、宾夕法尼亚、罗德岛、纽约），并要求法定标签；俄亥俄已于 2017 年取消宠物床品与玩具注册，德州 2015 年废止相关条款",
+        "以上来自行业协会 IABFLO 汇总，不是州法原文；须按销售州向主管机关核实"
       ],
-      "sources": [],
-      "verifiedAt": null
+      "sources": [
+        "https://iabflo.org/USA-States",
+        "https://iabflo.org/Bedding-and-Furniture"
+      ],
+      "verifiedAt": "2026-11-11"
     }
   },
   "metrics": {
@@ -8072,112 +8113,7 @@
   ],
   "health": {
     "errors": [],
-    "warnings": [
-      {
-        "where": "registry/regulations:STATE-LAW-LABEL",
-        "msg": "没有来源链接（GOV-04）"
-      },
-      {
-        "where": "cases/APP/APP-002_kids-hoodie-drawstring-lead",
-        "msg": "所引用法规 CPSIA-101-LEAD 未核实或已超过 180 天"
-      },
-      {
-        "where": "cases/APP/APP-002_kids-hoodie-drawstring-lead",
-        "msg": "所引用法规 CPSA-17 未核实或已超过 180 天"
-      },
-      {
-        "where": "cases/APP/APP-020_poly-tee-plastisol-print-blocking",
-        "msg": "所引用法规 FTC-303 未核实或已超过 180 天"
-      },
-      {
-        "where": "cases/HT/HT-001_sateen-bedding-tear-slippage",
-        "msg": "所引用法规 FTC-ACT-5 未核实或已超过 180 天"
-      },
-      {
-        "where": "cases/HT/HT-002_blackout-curtain-blocking-nfpa701",
-        "msg": "所引用法规 CA-PROP65 未核实或已超过 180 天"
-      },
-      {
-        "where": "cases/HT/HT-004_down-duvet-oxygen-odor-microbial",
-        "msg": "所引用法规 FTC-ACT-5 未核实或已超过 180 天"
-      },
-      {
-        "where": "cases/HT/HT-004_down-duvet-oxygen-odor-microbial",
-        "msg": "所引用法规 STATE-LAW-LABEL 未核实或已超过 180 天"
-      },
-      {
-        "where": "cases/HT/HT-006_rug-tuft-bind-backing-crocking",
-        "msg": "所引用法规 CFR-16-1630-1631 未核实或已超过 180 天"
-      },
-      {
-        "where": "cases/HT/HT-008_weighted-blanket-fill-migration",
-        "msg": "所引用法规 STATE-LAW-LABEL 未核实或已超过 180 天"
-      },
-      {
-        "where": "cases/HT/HT-008_weighted-blanket-fill-migration",
-        "msg": "所引用法规 FTC-303 未核实或已超过 180 天"
-      },
-      {
-        "where": "cases/HT/HT-011_bedding-testing-protocol-harmonization",
-        "msg": "所引用法规 CPSIA-101-LEAD 未核实或已超过 180 天"
-      },
-      {
-        "where": "cases/HT/HT-011_bedding-testing-protocol-harmonization",
-        "msg": "所引用法规 FTC-303 未核实或已超过 180 天"
-      },
-      {
-        "where": "cases/HT/HT-018_polycotton-sheet-pilling",
-        "msg": "所引用法规 FTC-303 未核实或已超过 180 天"
-      },
-      {
-        "where": "cases/HT/HT-021_shower-curtain-grommet-corrosion",
-        "msg": "所引用法规 FTC-ACT-5 未核实或已超过 180 天"
-      },
-      {
-        "where": "cases/RM/RM-001_rpet-fleece-metamerism-migration",
-        "msg": "所引用法规 FTC-260 未核实或已超过 180 天"
-      },
-      {
-        "where": "cases/RM/RM-002_zipper-corrosion-snap-attachment",
-        "msg": "所引用法规 CA-PROP65 未核实或已超过 180 天"
-      },
-      {
-        "where": "cases/RM/RM-003_water-based-print-crocking",
-        "msg": "所引用法规 CA-PROP65 未核实或已超过 180 天"
-      },
-      {
-        "where": "cases/RM/RM-004_merino-felting-shrinkage",
-        "msg": "所引用法规 FTC-300 未核实或已超过 180 天"
-      },
-      {
-        "where": "cases/RM/RM-006_covered-yarn-barre-stretch",
-        "msg": "所引用法规 FTC-303 未核实或已超过 180 天"
-      },
-      {
-        "where": "cases/RM/RM-007_recycled-cotton-contamination",
-        "msg": "所引用法规 FTC-260 未核实或已超过 180 天"
-      },
-      {
-        "where": "cases/RM/RM-007_recycled-cotton-contamination",
-        "msg": "所引用法规 FTC-303 未核实或已超过 180 天"
-      },
-      {
-        "where": "cases/RM/RM-008_pfas-free-dwr-durability",
-        "msg": "所引用法规 CA-AB1817 未核实或已超过 180 天"
-      },
-      {
-        "where": "cases/SYS/SYS-003_vendor-scorecard-qbr",
-        "msg": "所引用法规 UFLPA 未核实或已超过 180 天"
-      },
-      {
-        "where": "cases/SYS/SYS-012_recall-simulation-drill",
-        "msg": "所引用法规 CPSA-15B 未核实或已超过 180 天"
-      },
-      {
-        "where": "cases/SYS/SYS-012_recall-simulation-drill",
-        "msg": "所引用法规 CPSA-17 未核实或已超过 180 天"
-      }
-    ],
+    "warnings": [],
     "reviewStatus": {
       "draft": 71,
       "technical-review": 0,
@@ -8185,83 +8121,7 @@
       "approved": 0,
       "retired": 0
     },
-    "unverifiedRegulations": [
-      {
-        "id": "CFR-16-1615-1616",
-        "citation": "16 CFR 1615 / 1616",
-        "referencedBy": 0
-      },
-      {
-        "id": "CFR-16-1630-1631",
-        "citation": "16 CFR 1630 / 1631",
-        "referencedBy": 1
-      },
-      {
-        "id": "CPSIA-101-LEAD",
-        "citation": "CPSIA Sec. 101(a)/(f); 16 CFR 1303",
-        "referencedBy": 2
-      },
-      {
-        "id": "CFR-16-1307",
-        "citation": "16 CFR 1307",
-        "referencedBy": 0
-      },
-      {
-        "id": "CFR-16-1501",
-        "citation": "16 CFR 1501",
-        "referencedBy": 0
-      },
-      {
-        "id": "CPSA-15B",
-        "citation": "CPSA Sec. 15(b)",
-        "referencedBy": 1
-      },
-      {
-        "id": "CPSA-17",
-        "citation": "CPSA Sec. 17",
-        "referencedBy": 2
-      },
-      {
-        "id": "FTC-303",
-        "citation": "16 CFR 303",
-        "referencedBy": 6
-      },
-      {
-        "id": "FTC-300",
-        "citation": "16 CFR 300",
-        "referencedBy": 1
-      },
-      {
-        "id": "FTC-260",
-        "citation": "16 CFR 260",
-        "referencedBy": 2
-      },
-      {
-        "id": "FTC-ACT-5",
-        "citation": "FTC Act Sec. 5",
-        "referencedBy": 3
-      },
-      {
-        "id": "CA-PROP65",
-        "citation": "Prop 65",
-        "referencedBy": 3
-      },
-      {
-        "id": "CA-AB1817",
-        "citation": "AB 1817",
-        "referencedBy": 1
-      },
-      {
-        "id": "UFLPA",
-        "citation": "Public Law 117-78",
-        "referencedBy": 1
-      },
-      {
-        "id": "STATE-LAW-LABEL",
-        "citation": "各州填充物法规",
-        "referencedBy": 2
-      }
-    ],
+    "unverifiedRegulations": [],
     "unverifiedStandards": 71,
     "totalStandards": 77,
     "totalRegulations": 22,

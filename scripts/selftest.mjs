@@ -41,7 +41,7 @@ const cases = [
   ['拼错的字段名', (d) => editJson(d, (f) => { f.sumary = 'x'; }), '未知字段 sumary'],
   ['缺少作者', (d) => editJson(d, (f) => { delete f.author; }), '缺少字段 author'],
   ['评审人就是作者', (d) => editJson(d, (f) => { f.review.status = 'approved'; f.review.technicalReviewer = f.author; }), '评审人不得是作者'],
-  ['已批准案例引用未核实法规', (d) => editJson(d, (f) => { f.review.status = 'approved'; }), '已批准案例所引用法规'],
+  ['已批准案例引用未核实法规', (d) => { editJson(d, (f) => { f.review.status = 'approved'; }); const p = path.join(d, 'registry', 'regulations.json'); const r = JSON.parse(fs.readFileSync(p, 'utf8')); for (const x of Object.values(r.regulations)) x.verifiedAt = null; fs.writeFileSync(p, JSON.stringify(r)); }, '已批准案例所引用法规'],
   ['ID 前缀与领域不符', (d) => editJson(d, (f) => { f.domain = 'apparel'; }), 'ID 前缀与领域不符'],
   ['台账口径不在注册表中', (d) => editJson(d, (f) => { f.ledger.basis = '货值'; }), 'ledger.basis 非法'],
   ['英文文件有拼错的字段名', (d) => { const p = path.join(d, SAMPLE, 'case.en.json'); const f = JSON.parse(fs.readFileSync(p, 'utf8')); f.sumary = 'x'; fs.writeFileSync(p, JSON.stringify(f)); }, 'case.en.json 有未知字段 sumary'],
