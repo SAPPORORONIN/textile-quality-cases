@@ -4,9 +4,9 @@ title: "独立审计"
 docType: "governance"
 owner: null
 status: "approved"
-version: "2.0.1"
-reviewedAt: "2026-10-26"
-updatedAt: "2026-10-26"
+version: "2.1.0"
+reviewedAt: "2026-11-11"
+updatedAt: "2026-11-11"
 ---
 # 独立审计
 
@@ -23,7 +23,7 @@ updatedAt: "2026-10-26"
 审计员只负责发现问题；修改由作者完成，并按 GOV-01 重新评审。
 
 ## 2. 审计代理
-- 定义文件：`.claude/agents/case-auditor.md`
+- 定义文件：`.claude/agents/case-auditor.md`，是审查维度、严重度与置信度的唯一出处。自动循环的审计（[GOV-11](doc:GOV-11)）使用同一份定义，`loop/AUDITOR.md` 只写循环特有的补充。
 - 角色：资深、严厉、冷静、客观；先运行校验器，只报告机器查不出的问题；每条发现带位置、原文、依据、严重度与置信度；报告前自我反驳以减少误报。
 - 权限：只读（读文件、搜索、运行 `npm run validate` / `npm test`、上网核实官方来源）；不得修改文件，不得运行 `npm run build`。
 - 调用：在 Claude Code 中运行 `/audit-cases <范围>`，范围可以是案例 ID（如 `APP-001`）、前缀（如 `HT`）或 `all`。报告保存到 `audits/AUDIT-YYYYMMDD-<范围>.md`。

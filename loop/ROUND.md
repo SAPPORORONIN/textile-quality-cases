@@ -14,7 +14,7 @@
 4. `npm run validate` 必须是 0 errors。如果开始时就有错误，说明有人改坏了仓库：不要修，在 `loop/log.md` 记录错误，释放锁（`state.lock = null`），提交推送后结束。
 
 ## 1. 必读材料（每轮都读，不凭记忆）
-- `governance/GOV-02_case-writing-standard.md`（编写标准，全文）、`GOV-03`（指标口径）、`GOV-05`（来源属性与保密）、`GOV-06`（评审清单）、`GOV-10`（独立审计）；
+- `governance/GOV-02_case-writing-standard.md`（编写标准，全文）、`GOV-03`（指标口径）、`GOV-05`（来源属性与保密）、`GOV-06`（评审清单）、`GOV-10`（独立审计）、`GOV-11`（自动扩充循环：本规程的权限边界）；
 - `registry/` 下全部注册表；
 - 风格参照各读一个完整案例（`case.json` 与 `case.md`）：事故类 `APP-001`，门禁类 `APP-008` 或 `HT-008`，持续改进类 `HT-009`；
 - `loop/log.md` 的最近三轮记录（避免重复、吸取审计教训）。
@@ -61,12 +61,11 @@
 ## 6. 机器检查
 依次运行，全部通过才能进入审计：
 ```bash
-npm run validate
-npm test
 node scripts/build.mjs
+npm run check
 node scripts/check-en.mjs --strict <本轮全部新 ID>
-node scripts/check-en.mjs
 ```
+`npm run check` 依次运行校验器、校验器自测、`dist/` 检查与英文检查，与 GitHub Actions 上运行的内容相同。
 `validate` 须 0 errors（warnings 可以有，但不得比开始时多出与新案例无关的警告）；`check-en` 须 0 errors。不通过就修改新案例本身，直到通过。
 
 ## 7. 独立审计
@@ -86,4 +85,4 @@ node scripts/check-en.mjs
 
 ## 9. 出错时
 - 任何一步无法继续（工具不可用、命令被拦截且没有替代办法、推送反复失败）：尽量把已完成且通过检查的案例提交推送；否则至少释放锁并在 `log.md` 记录原因再推送。不要留下 `lock` 不释放。
-- 不得为了通过检查而修改校验器、测试、构建脚本、`check-en.mjs` 或治理文件。
+- 不得为了通过检查而修改校验器、测试、构建脚本、`check-en.mjs`、`check-dist.mjs`、`.github/` 下的工作流或治理文件。

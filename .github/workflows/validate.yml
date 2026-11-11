@@ -1,0 +1,28 @@
+name: validate
+
+# 每次推送与拉取请求都运行校验器、校验器自测、英文检查，并确认 dist/ 已随源文件重新构建。
+# 项目没有第三方依赖，不需要 npm install。
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: 校验器（0 错误）
+        run: npm run validate
+      - name: 校验器自测
+        run: npm test
+      - name: dist/ 与源文件一致
+        run: npm run check:dist
+      - name: 英文检查（0 错误）
+        run: npm run check:en

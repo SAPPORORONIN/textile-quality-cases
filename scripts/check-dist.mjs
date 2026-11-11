@@ -1,0 +1,28 @@
+// 检查 dist/ 是否与源文件一致：改了源文件却没有重新构建时报错（GOV-07 §4：dist/ 不得手改，改源文件后重新构建）。
+// 用法：node scripts/check-dist.mjs
+// 不比较两类随时间变化的内容：构建时间 builtAt；校验器警告 health.warnings（法规核实是否过期取决于当天日期）。
+import fs from 'node:fs';
+import path from 'node:path';
+import { ROOT } from './lib.mjs';
+import { buildCatalog } from './build.mjs';
+
+const strip = (c) => JSON.stringify({ ...c, builtAt: null, health: { ...c.health, warnings: null } });
+const fail = (msg) => { console.log(`ERROR ${msg}\n运行 npm run build 后把 dist/ 一并提交。`); process.exit(1); };
+
+const jsonPath = path.join(ROOT, 'dist', 'catalog.json');
+const jsPath = path.join(ROOT, 'dist', 'catalog.js');
+if (!fs.existsSync(jsonPath) || !fs.existsSync(jsPath)) fail('dist/catalog.json 或 dist/catalog.js 不存在');
+
+const onDisk = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
+const fresh = buildCatalog();
+if (strip(onDisk) !== strip(fresh)) {
+  const keys = Object.keys(fresh).filter((k) => k !== 'builtAt' && JSON.stringify(k === 'health' ? { ...onDisk.health, warnings: null } : onDisk[k]) !== JSON.stringify(k === 'health' ? { ...fresh.health, warnings: null } : fresh[k]));
+  fail(`dist/catalog.json 已过期，与源文件不一致的部分：${keys.join('、')}`);
+}
+
+const PREFIX = 'window.__CATALOG__ = ';
+const js = fs.readFileSync(jsPath, 'utf8').trim();
+if (!js.startsWith(PREFIX) || !js.endsWith(';')) fail('dist/catalog.js 格式不符');
+if (JSON.stringify(JSON.parse(js.slice(PREFIX.length, -1))) !== JSON.stringify(onDisk)) fail('dist/catalog.js 与 dist/catalog.json 内容不一致');
+
+console.log(`dist/ 与源文件一致（${onDisk.cases.length} 个案例，${onDisk.docs.length} 个文档，版本 ${onDisk.libraryVersion}）`);

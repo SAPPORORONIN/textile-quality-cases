@@ -1,0 +1,34 @@
+{
+  "notes": "健康度快照，由 npm run snapshot 追加，不手工修改。每条是某一天的校验结果与评审、核实进度，用于季度复盘比较。",
+  "snapshots": [
+    {
+      "date": "2026-11-11",
+      "libraryVersion": "2.2.0",
+      "cases": 71,
+      "docs": 39,
+      "errors": 0,
+      "warnings": 26,
+      "caseStatus": {
+        "draft": 71,
+        "technical-review": 0,
+        "compliance-review": 0,
+        "approved": 0,
+        "retired": 0
+      },
+      "docStatus": {
+        "approved": 13,
+        "draft": 26
+      },
+      "docsWithoutOwner": 39,
+      "regulations": {
+        "inForce": 21,
+        "unverifiedOrStale": 15,
+        "ownerAssigned": false
+      },
+      "standards": {
+        "total": 77,
+        "unverified": 71
+      }
+    }
+  ]
+}

@@ -20,10 +20,20 @@ npm run validate
 npm test
 ```
 
+提交前的全套检查（校验器、自测、`dist/` 是否已重新构建、英文检查），与 GitHub Actions 上每次推送运行的内容相同：
+```bash
+npm run check
+```
+
+记录一条健康度快照（发布版本或季度复盘时运行，写入 `health/history.json`）：
+```bash
+npm run snapshot
+```
+
 ## 目录
 | 路径 | 内容 | 是否手工维护 |
 | :--- | :--- | :---: |
-| `governance/` | 治理文件 GOV-00 至 GOV-10 | 是 |
+| `governance/` | 治理文件 GOV-00 至 GOV-11 | 是 |
 | `registry/` | **唯一事实来源**：分类（taxonomy）、标准、法规、指标口径、编辑规则、`case.json` 字段清单 | 是 |
 | `cases/<前缀>/<ID>_<slug>/` | `case.json`（事实与数字）+ `case.md`（叙述）+ 评审记录 | 是 |
 | `playbooks/` | 8D、FMEA、DMAIC、RCA、控制计划、SPC、MSA、AQL 模板 | 是 |
@@ -32,7 +42,9 @@ npm test
 | `frameworks/` | 质量架构论（成熟度模型、COQ、供应商架构、数据架构） | 是 |
 | `interview/` | 高频问答、冲突情景（STAR 索引由构建生成） | 是 |
 | `templates/` | 新案例模板、评审记录模板 | 是 |
-| `scripts/` | 校验器、构建脚本、校验器自测、英文版检查（`check-en.mjs`）、覆盖情况（`coverage.mjs`） | 是 |
+| `scripts/` | 校验器、构建脚本、校验器自测、英文版检查（`check-en.mjs`）、构建产物检查（`check-dist.mjs`）、健康度快照（`snapshot.mjs`）、覆盖情况（`coverage.mjs`） | 是 |
+| `health/history.json` | 健康度快照：各时间点的警告数、案例与文档状态、法规与标准核实进度 | 否，由 `npm run snapshot` 写入 |
+| `.github/workflows/validate.yml` | 每次推送与拉取请求自动运行全套检查 | 是 |
 | `audits/` | 独立审计报告存档 | 由 `/audit-cases` 或自动循环生成，不删除 |
 | `loop/` | 自动扩充循环：单轮规程、审计员指令、参数、进度与日志（见 [loop/README.md](loop/README.md)） | 规程与参数手工维护；进度与日志由循环写入 |
 | `.claude/agents/case-auditor.md` | 独立审计代理定义 | 是 |
@@ -54,7 +66,7 @@ npm test
 /audit-cases HT
 /audit-cases all
 ```
-审计代理 `case-auditor` 以资深审计员身份工作：只读、只找问题、不代写；先跑校验器，只报告机器查不出的问题；每条发现带位置、原文、依据、严重度（Critical/Major/Minor/Observation）与置信度。报告保存在 `audits/`。规则见 [GOV-10](governance/GOV-10_independent-audit.md)。
+审计代理 `case-auditor` 以资深审计员身份工作：只读、只找问题、不代写；先跑校验器，只报告机器查不出的问题；每条发现带位置、原文、依据、严重度（Critical/Major/Minor/Observation）与置信度。报告保存在 `audits/`。规则见 [GOV-10](governance/GOV-10_independent-audit.md)。自动循环使用同一份审计标准，其权限边界见 [GOV-11](governance/GOV-11_automated-expansion-loop.md)。
 
 ## 新增一个案例
 1. 复制 `templates/case-incident/`（或 `case-short/`）到 `cases/<前缀>/<新ID>_<slug>/`；
@@ -64,6 +76,6 @@ npm test
 
 ## 当前状态
 - 71 个案例（服装 21、家纺 22、原料与辅料 16、体系 12），全部为 `draft`，待指定评审人；
-- 38 个文档：11 个治理文件、9 个 playbooks、8 个 SOPs、3 个 references、4 个 frameworks、2 个面试材料、1 个评审记录模板（另有构建生成的 STAR 索引）；
+- 39 个文档：12 个治理文件、9 个 playbooks、8 个 SOPs、3 个 references、4 个 frameworks、2 个面试材料、1 个评审记录模板（另有构建生成的 STAR 索引）；
 - 4 个 frameworks 尚无英文译文，中英对照模式下只显示中文；
 - 法规注册表负责人未指定；未核实条目在站点“治理与健康度”页列出。
