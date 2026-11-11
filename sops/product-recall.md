@@ -4,9 +4,9 @@ title: "产品召回与市场纠正行动标准作业程序"
 docType: "sop"
 owner: null
 status: "draft"
-version: "2.0.0"
+version: "2.0.1"
 reviewedAt: null
-updatedAt: "2026-10-30"
+updatedAt: "2026-11-11"
 ---
 # 产品召回与市场纠正行动标准作业程序
 
@@ -115,7 +115,7 @@ updatedAt: "2026-10-30"
 
 1. **CPSC 报告评估**：法务按 CPSC《Recall Handbook》评估是否构成"实质性产品危害"
 2. **初步报告**：如确定需要报告，通过 CPSC 的 saferproducts.gov 在线系统提交初步报告，或电话联系 CPSC Compliance Officer
-3. **时限**：16 CFR 1115.13(c) 要求"立即"报告——实践中 24 小时内联系 CPSC 是合理的时限
+3. **时限**：16 CFR 1115.13(c) 要求"立即"提交初始报告，1115.14(e) 把"立即"定义为 24 小时内
 4. **内容**：产品描述、已知风险、受影响数量、已采取的措施、拟定的纠正行动
 5. **后续**：与 CPSC 协商具体的召回方案（退款 / 换货 / 维修 / 通知）
 

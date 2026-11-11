@@ -8,7 +8,7 @@
   The event took place in the second half of 2026, after certificate eFiling under 16 CFR 1110 had taken effect (from 2026-07-08). The first lot of 40,000 pcs was entered with the original CPC data filed electronically with the entry, and was sampled by CPSC at the **Port of Long Beach**. CPSC then issued a notice of violation:
   1. **Hood drawstring**: the hood had a polyester drawstring with plastic cord stoppers on both ends. For children's upper outerwear in sizes 2T–12, a hood/neck drawstring is itself a substantial product hazard under 16 CFR 1120.3, regardless of length.
   2. **Lead in coating**: the green coating on the center-front metal zipper pull had **240 ppm** total lead, above the **90 ppm** limit of CPSIA Sec. 101(f) / 16 CFR 1303.
-  - **Possible consequences**: under CPSA Section 17, nonconforming goods are refused admission; the importer may apply within the deadline to recondition under supervision, or else must re-export or destroy them. The goods had not entered US commerce, so after Legal's assessment no market recall was triggered; administrative penalties are not an automatic consequence of detention.
+  - **Possible consequences**: under CPSA Section 17, nonconforming goods are refused admission; the importer may apply to recondition them under bond, supervised by CPSC and Customs; goods not reconditioned are destroyed by default unless export is permitted on application. The goods had not entered US commerce, so after Legal's assessment no market recall was triggered; administrative penalties are not an automatic consequence of detention.
 
 ---
 
