@@ -4,9 +4,9 @@ title: "质量成本（COQ）框架"
 docType: "framework"
 owner: null
 status: "draft"
-version: "2.0.0"
+version: "2.0.1"
 reviewedAt: null
-updatedAt: "2026-10-30"
+updatedAt: "2026-11-11"
 ---
 # 质量成本（COQ）框架
 
@@ -74,7 +74,7 @@ updatedAt: "2026-10-30"
 | 零售商扣款 | Chargeback / Deduction | [SYS-011](case:SYS-011) |
 | 客户索赔 | B2B 客户的质量索赔 | [SYS-011](case:SYS-011) |
 | 召回 | 产品召回的全部费用 | [SYS-012](case:SYS-012) |
-| 空运 | 因质量问题补货的空运费（替代海运） | [APP-001](case:APP-001) |
+| 空运 | 因质量问题补货的空运费（替代海运） | [APP-004](case:APP-004) |
 | 品牌声誉损失 | 难以量化但影响最大 | — |
 | 法律/罚款 | CPSC 罚款、消费者诉讼 | — |
 
@@ -150,8 +150,8 @@ updatedAt: "2026-10-30"
 
 | 案例 | 损失金额 | COQ 类别 |
 | :--- | :--- | :--- |
-| [APP-001](case:APP-001) | 按 case.json ledger | 外部失败（返工 + 空运） |
-| [RM-005](case:RM-005) | $76,520 | 内部/外部失败（退货 + 返工） |
+| [APP-001](case:APP-001) | 按 case.json ledger | 外部/内部失败（在库报废 + 退货处理 + 面料拒收） |
+| [RM-005](case:RM-005) | $76,520 | 内部失败（返工 + 降级） |
 | [RM-006](case:RM-006) | $124,500 | 内部失败（面料报废/降等） |
 | [SYS-011](case:SYS-011) | 索赔回收率提升 | 外部失败成本的回收 |
 
