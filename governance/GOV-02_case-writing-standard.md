@@ -4,7 +4,7 @@ title: "案例编写标准"
 docType: "governance"
 owner: null
 status: "approved"
-version: "2.2.0"
+version: "2.3.0"
 reviewedAt: "2026-11-11"
 updatedAt: "2026-11-11"
 ---
@@ -17,6 +17,7 @@ updatedAt: "2026-11-11"
 | :--- | :--- | :--- |
 | `case.json` | 结构化事实：作者、分类、订单、指标、损失台账、处置、标准/法规引用、评审状态、来源属性 | 手工维护，是数字的**唯一来源** |
 | `case.md` | 叙述：背景、过程、机理、措施、STAR | 手工维护，数字必须与 `case.json` 一致 |
+| `case.en.json`、`case.en.md` | 英文译文：标题、摘要、台账、处置等字段，以及英文叙述 | 手工维护，章节与段落与 `case.md` 一一对应（§3.8）；站点读取的 `dist/cases-en.js` 由构建生成 |
 | `review-YYYYMMDD.md` | 评审记录（可选，approved 时必需） | 按 `templates/review-record.md` |
 
 - ID 规则：`APP-` 服装、`HT-` 家纺、`RM-` 原料与辅料、`SYS-` 体系；三位流水号，**永不复用**。退役案例保留 ID，状态改为 `retired`。

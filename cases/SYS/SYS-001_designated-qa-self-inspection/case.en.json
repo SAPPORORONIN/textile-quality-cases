@@ -1,0 +1,14 @@
+{
+  "title": "From end-of-line inspection to supplier designated-QA self-inspection with unannounced audits",
+  "summary": "DQA authorized by blind-sample assessment and managed by agreement rate and kappa in unannounced audits; results measured on the same factory cohort, the audited basis and full cost, with costs shifted to factories listed separately.",
+  "headline": "Same-cohort audited FTR 86.4% ⟴ 95.1% / annual net saving in brand inspection spend about $0.89M",
+  "product": "All categories",
+  "disposition": [],
+  "metricNotes": {
+    "ftr-audited": "All suppliers, for comparison",
+    "qa-cost-net": "Full brand spend, excluding about $660K of DQA labor shifted to factories",
+    "release-wait-days": "Average across all lots covered by the 38 authorized factories",
+    "quality-return-rate": "Orders covered by the 38 factories"
+  },
+  "reviewNotes": "Migrated from v1; revised after two rounds of expert audit, awaiting assigned reviewers; revised on 2026-10-27 per audits/AUDIT-20261027-all.md of the Chinese edition (responses in that edition's audits/AUDIT-20261027-all-response.md); must be re-reviewed under GOV-01"
+}

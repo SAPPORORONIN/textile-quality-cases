@@ -1,0 +1,34 @@
+{
+  "title": "High-visibility flame-resistant workwear: reflective tape delamination and retroreflectivity loss after laundering",
+  "summary": "The reflective tape primer was incompatible with the flame-resistant finished fabric, and the heat-press platen edges ran too cool, so the tape delaminated after 25 industrial launderings. Primer and heat-press window changed; flame resistance and arc performance retested.",
+  "headline": "Retroreflection after laundering 186 ⟴ 286 cd/lx/m²",
+  "product": "High-visibility flame-resistant workwear",
+  "order": {
+    "unit": "pcs"
+  },
+  "ledger": {
+    "basis": "actual cost",
+    "items": [
+      [
+        "1,100 pcs scrapped (FOB)",
+        27500
+      ],
+      [
+        "Edge-stitching rework on 5,700 pcs (actual spend)",
+        9000
+      ]
+    ],
+    "allocation": "Shared by the reflective tape supplier and the garment factory"
+  },
+  "disposition": [
+    {
+      "scope": "Tape already applied (14 passing decision lots)",
+      "rationale": "With customer approval, edge-stitched along the tape with aramid thread without covering the reflective surface; per 'platen × production day' decision lot, 3 pcs passed a 25-cycle industrial laundering retest"
+    },
+    {
+      "scope": "Tape already applied (3 failing decision lots + destructive-test specimens from passing lots)",
+      "rationale": "3 decision lots from platen No. 2 failed the retest (1,058 pcs), plus 42 destructive-test specimens"
+    }
+  ],
+  "reviewNotes": "Migrated from v1; revised after two rounds of expert audit, awaiting assigned reviewers; revised on 2026-10-27 per audits/AUDIT-20261027-all.md of the Chinese edition (responses in that edition's audits/AUDIT-20261027-all-response.md); must be re-reviewed under GOV-01"
+}

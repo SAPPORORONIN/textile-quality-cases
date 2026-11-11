@@ -1,0 +1,53 @@
+{
+  "title": "800 FP goose down duvet inserts: oxygen number, odor and microbial counts over the limits",
+  "summary": "Raw feathers spoiled in storage, the number of wash baths was cut, and residual fat was high. Down was recovered from 11,000 opened inserts, rewashed and moved to 750 FP products, and an unsupported ‘hypoallergenic’ claim was removed.",
+  "headline": "Oxygen number 28.5 ⟴ 4.8 mg O₂/100 g",
+  "product": "Down duvet insert",
+  "order": {
+    "unit": "pcs"
+  },
+  "ledger": {
+    "basis": "actual cost",
+    "items": [
+      [
+        "Return freight from the DC",
+        38000
+      ],
+      [
+        "Opening 11,000 inserts to recover down",
+        66000
+      ],
+      [
+        "Rewashing about 18 tonnes of down",
+        90000
+      ],
+      [
+        "11,000 outer shells scrapped",
+        154000
+      ],
+      [
+        "Price difference on about 18 tonnes of down moved from 800 FP to 750 FP",
+        270000
+      ],
+      [
+        "Delay air freight and allowances",
+        72000
+      ]
+    ],
+    "allocation": "Down washing plant 85% (cut washing without approval, insufficient drying) / brand 15% (filled before releasing by wash lot)"
+  },
+  "disposition": [
+    {
+      "scope": "Filled inserts at the DC and the factory",
+      "rationale": "Rewashed down passed but reached only 760 FP; moved to the 750 FP product line; outer shells scrapped"
+    },
+    {
+      "scope": "Washed down intended for the unfilled inserts",
+      "rationale": "From failing wash lots; after rewashing with the new process hygiene passed, fill power 755–770 FP; moved to the 750 FP product line"
+    }
+  ],
+  "metricNotes": {
+    "quality-return-rate": "All quality reasons; odor-related 0.4%"
+  },
+  "reviewNotes": "Migrated from v1; revised after two rounds of expert audit, awaiting assigned reviewers; revised on 2026-10-27 per audits/AUDIT-20261027-all.md of the Chinese edition (responses in that edition's audits/AUDIT-20261027-all-response.md); must be re-reviewed under GOV-01"
+}

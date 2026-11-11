@@ -1,0 +1,14 @@
+{
+  "title": "Weighted blanket: fill bead migration and pocket rupture caught in pre-production verification",
+  "summary": "A wide bead size distribution, oversized pockets and time-based filling left the corners 31% heavier after cyclic loading. Construction and filling control were improved before production, and safety warnings for use were added.",
+  "headline": "Corner weight deviation 31 ⟴ 7 %",
+  "product": "Weighted blanket",
+  "order": {
+    "unit": "blankets"
+  },
+  "disposition": [],
+  "metricNotes": {
+    "corner-weight-deviation": "Mean of 5 blankets; customer limit ≤ 10%"
+  },
+  "reviewNotes": "Migrated from v1; revised after two rounds of expert audit, awaiting assigned reviewers; revised on 2026-10-27 per audits/AUDIT-20261027-all.md of the Chinese edition (responses in that edition's audits/AUDIT-20261027-all-response.md); must be re-reviewed under GOV-01"
+}

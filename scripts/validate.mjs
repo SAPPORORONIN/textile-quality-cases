@@ -58,6 +58,7 @@ export function validate() {
     if (f.ledger) checkKeys(where, 'ledger ', f.ledger, 'ledger');
     (f.disposition || []).forEach((d) => checkKeys(where, `处置「${d.scope}」`, d, 'disposition'));
     if (f.review) checkKeys(where, 'review ', f.review, 'review');
+    if (c.en?.facts) checkKeys(where, 'case.en.json ', c.en.facts, 'en');
     if (caseIndex.has(f.id)) E(where, `ID 重复: ${f.id}`);
     caseIndex.set(f.id, f);
     if (!c.folderName.startsWith(f.id + '_')) E(where, '目录名必须以 ID 开头');

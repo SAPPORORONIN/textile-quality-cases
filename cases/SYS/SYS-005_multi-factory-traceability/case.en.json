@@ -1,0 +1,11 @@
+{
+  "title": "Broken traceability across mixed multi-factory lots and mock recalls",
+  "summary": "Unified lot keys and parent-child relationships, scanning at key nodes, verified by unannounced mock recalls.",
+  "headline": "Trace time 9 days ⟴ 6 hours",
+  "product": "Basic T-shirt",
+  "disposition": [],
+  "metricNotes": {
+    "trace-time-hours": "Forward trace (dye lot → garment lots, carton numbers, shipping documents), round 2 unannounced drill"
+  },
+  "reviewNotes": "Migrated from v1; revised after two rounds of expert audit, awaiting assigned reviewers; revised on 2026-10-27 per audits/AUDIT-20261027-all.md of the Chinese edition (responses in that edition's audits/AUDIT-20261027-all-response.md); must be re-reviewed under GOV-01"
+}

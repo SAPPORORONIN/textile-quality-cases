@@ -1,0 +1,14 @@
+{
+  "title": "Waffle throw that feels too thin: improving fabric weight and weave density",
+  "summary": "After launch, consumers said the cotton waffle throw was \"too thin\", \"lets light through like gauze\" and \"won't last a few washes\"; thin/flimsy complaints stood out among low-score reviews. Root causes were fabric weight cut in cost optimization, shallow waffle cells giving little texture, and a finer yarn count making the hand feel thin. Restoring fabric weight, deepening the waffle cells and changing the yarn spec cut the thin/flimsy complaint rate significantly.",
+  "headline": "Thinness complaint rate 2.4 ⟴ 0.5 %",
+  "product": "Cotton waffle throw",
+  "order": null,
+  "ledger": null,
+  "disposition": null,
+  "metricNotes": {
+    "thin-complaint-rate": "Thin/flimsy complaint rate (thin/fragile-related negative reviews / total reviews in the same period × 100%)",
+    "fabric-gsm": "Fabric weight, g/m2 (ASTM D3776)"
+  },
+  "reviewNotes": "Draft CI case based on public consumer review data; pending audit"
+}

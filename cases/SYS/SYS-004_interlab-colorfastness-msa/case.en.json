@@ -1,0 +1,11 @@
+{
+  "title": "Conflicting colorfastness verdicts across labs and rebuilding the measurement system",
+  "summary": "Unified the method edition and sampling, controlled crock cloth wet pick-up, and assessed agreement with blind samples and kappa.",
+  "headline": "Inter-lab agreement 75 ⟴ 94 %",
+  "product": "Dark knit fabric",
+  "disposition": [],
+  "metricNotes": {
+    "interlab-agreement": "3 labs, 32 blind samples per round, all pass/fail verdicts identical; kappa 0.48 → 0.87"
+  },
+  "reviewNotes": "Migrated from v1; revised after two rounds of expert audit, awaiting assigned reviewers; revised on 2026-10-27 per audits/AUDIT-20261027-all.md of the Chinese edition (responses in that edition's audits/AUDIT-20261027-all-response.md); must be re-reviewed under GOV-01"
+}

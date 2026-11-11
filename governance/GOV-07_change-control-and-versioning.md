@@ -4,7 +4,7 @@ title: "变更控制与版本"
 docType: "governance"
 owner: null
 status: "approved"
-version: "2.2.0"
+version: "2.3.0"
 reviewedAt: "2026-11-11"
 updatedAt: "2026-11-11"
 ---
@@ -41,4 +41,4 @@ v1 的内容已全部迁移到 v2 结构，v1 文件与一次性迁移脚本已�
 - 英文版由本版 2.0.2（案例 2.1.0）翻译而来。两版的 ID、数字、注册表键与校验规则一致。
 - 两版作为独立的库维护。一版的事实、数字、结论或法规引用发生变化，应在同一评审周期内同步到另一版；每条 CHANGELOG 记录注明另一版的对应版本。
 - 审计报告不翻译，两版各自保留 `audits/` 历史；英文版的审计历史从零开始。
-- 本库站点的英文界面与中英对照模式读取 `site/cases-en.js`、`site/docs-en.js`、`site/registry-en.js` 中的英文版内容。这三个文件不由 `npm run build` 生成，英文版更新后要替换；中文版修改后若英文版未同步，对照模式会显示旧译文，或出现只有一侧有内容的章节。
+- 本库站点的英文界面与中英对照模式读取三处英文内容：案例译文在各案例目录下的 `case.en.json` 与 `case.en.md`，由 `npm run build` 生成 `dist/cases-en.js`；`site/docs-en.js` 与 `site/registry-en.js` 不由构建生成，英文版更新后要替换。中文版修改后若英文版未同步，对照模式会显示旧译文，或出现只有一侧有内容的章节。

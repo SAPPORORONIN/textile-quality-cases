@@ -1,0 +1,101 @@
+## 1. Background
+
+- **Company**: U.S. apparel and home textiles brand, annual shipments of ~15 million pieces, working with ~90 suppliers
+- **Previous Inspection Model**: All suppliers across all product categories used a uniform ANSI/ASQ Z1.4 Normal Inspection Level II, with AQL Critical = 0 / Major = 2.5 / Minor = 4.0. Regardless of a factory's historical quality performance, every lot was inspected under the same plan.
+- **Pain Points**:
+  1. **Over-inspection of high-performing factories**: Established factories with 20+ consecutive lots at zero Majors were still subjected to full inspection every lot. QA inspectors spent significant time at these factories with almost no interception value; average shipping wait was 2.8 days;
+  2. **Insufficient detection at high-risk factories**: New factories in their first quarter or those with recent 8D cases were also only on Normal; the AQL 2.5 sample size was insufficient for detecting sporadic defects in small lots;
+  3. **Resource waste**: The brand's annual inspection expenditure was approximately **$1,850,000**, but 60% was spent on low-risk factories that contributed only 15% of interceptions.
+- **Improvement Goal**: Establish a risk-based dynamic inspection scheme that concentrates inspection resources toward the high-risk end without reducing overall interception capability.
+
+---
+
+## 2. Risk Classification Model
+
+### 2.1 Supplier Quality Risk Tiers
+
+Based on rolling 12-month data, suppliers were classified into four tiers:
+
+| Risk Level | Qualification Criteria | Corresponding Inspection Plan |
+| :--- | :--- | :--- |
+| **Level 1 (Skip-Lot)** | >= 15 consecutive lots passed under Normal, [SYS-003](case:SYS-003) scorecard Tier 1, no Critical defects | Skip-Lot: 1 out of every 5 lots receives full Normal/II inspection; the other 4 are released based on the factory's DQA report (must be a [SYS-001](case:SYS-001) authorized factory) |
+| **Level 2 (Reduced)** | >= 10 consecutive lots passed under Normal, scorecard Tier 1 or Tier 2 | Reduced Inspection: per Z1.4 Reduced plan, sample size ~40% of Normal |
+| **Level 3 (Normal)** | Default level; starting level for new factories after completing the transition period | Normal Inspection: Z1.4 Normal/II, AQL 0/2.5/4.0 |
+| **Level 4 (Tightened)** | 2 out of the last 5 lots rejected, or a Critical defect occurred, or scorecard Tier 4 | Tightened Inspection: per Z1.4 Tightened plan; 5 consecutive rejections triggers order suspension and a [SYS-003](case:SYS-003) red-line review |
+
+### 2.2 Switching Rules
+
+Strictly follow Z1.4 switching rules without simplification:
+
+```mermaid
+stateDiagram-v2
+    [*] --> Normal: New factory transition period complete
+    Normal --> Tightened: 2 out of 5 lots rejected
+    Tightened --> Normal: 5 consecutive lots passed
+    Tightened --> OrderSuspension: 5 consecutive rejections (while in Tightened)
+    Normal --> Reduced: 10 consecutive lots passed + scorecard Tier 1/2
+    Reduced --> Normal: 1 lot rejected
+    Normal --> SkipLot: 15 consecutive lots passed + Tier 1 + DQA authorized
+    SkipLot --> Normal: Selected lot rejected
+```
+
+- **Minimum switching unit**: Tracked per "supplier x product category" combination; shirts and bedding from the same supplier follow two independent switching tracks.
+- **New factories**: First 5 lots mandated as Tightened (regardless of scorecard); after 5 consecutive passes, transitions to Normal — transition period complete. Aligned with the [SYS-010](case:SYS-010) new supplier onboarding process.
+- **Seasonal categories**: Combinations with no shipments for over 6 months revert one level upon resumption (Skip-Lot → Reduced → Normal).
+
+### 2.3 Product Category Risk Weighting
+
+Not all categories carry the same risk. For the following high-risk categories, AQL Major was tightened from 2.5 to 1.5:
+- Children's products (regulatory compliance; severe consequences for Critical defects)
+- High-visibility safety apparel (functional requirements, ANSI/ISEA 107)
+- Filled bedding (fill uniformity, labeling compliance)
+
+---
+
+## 3. Implementation and Resource Reallocation
+
+### 3.1 Inspection Resource Allocation Changes
+
+| Risk Level | No. of Suppliers | Shipment Volume Share | Pre-Improvement Resource Share | Post-Improvement Resource Share |
+| :--- | :---: | :---: | :---: | :---: |
+| Level 1 (Skip-Lot) | 12 | 28% | 28% | 8% |
+| Level 2 (Reduced) | 22 | 30% | 30% | 18% |
+| Level 3 (Normal) | 41 | 32% | 32% | 42% |
+| Level 4 (Tightened) | 15 | 10% | 10% | 32% |
+
+After the change, **74% of inspection resources were concentrated on Level 3 and Level 4** (previously only 42%). For Level 4 tightened factories, inspector density was reduced from an average of 1 inspector per 3 factories to 1 inspector focused on 1–2 factories, and inspection frequency changed from a single pre-shipment inspection to in-line inspection + pre-shipment final inspection.
+
+### 3.2 Data System Support
+
+- Every lot inspection result is entered in real time into the quality data platform; the system automatically calculates the next lot's inspection level per switching rules — inspectors cannot manually override;
+- Monthly auto-generated switching trajectory reports for each supplier are reviewed by the QA Manager for anomalies (e.g., factories frequently toggling between Normal and Tightened — potentially indicating a systemic but unstable problem).
+
+---
+
+## 4. Quantified Results
+
+After 12 months of implementation (compared with the prior 12-month period, same supplier cohort):
+
+| KPI | Before | After | Notes |
+| :--- | :---: | :---: | :--- |
+| **FTR (audit basis, all-supplier weighted)** | **89.2%** | **93.5%** | Primary contribution from Level 4 factories whose FTR improved from 72% to 84% (tightened plan + concentrated resources); Level 1/2 factories' FTR dropped slightly from 96% to 95.2%, within expectations |
+| **Shipping wait time (all-supplier weighted)** | **3.2 days** | **1.4 days** | Skip-lot factories: 0.3 days (released on DQA report only); tightened factories: 4.1 days (dual inspection) |
+| **Brand inspection expenditure (total)** | **$1,850,000/year** | **$1,520,000/year** | Net savings of ~$330,000 (18%), primarily from reduced Level 1/2 inspection frequency; Level 4 expenditure increased by ~$120,000 |
+| Level 4 → Level 3 transitions | — | 6 out of 15 | Transitioned to Normal after 5 consecutive Tightened passes; improvement is sustainable |
+| Level 4 order suspensions | — | 2 out of 15 | 5 consecutive Tightened rejections triggered [SYS-003](case:SYS-003) red-line review |
+
+**Methodological Notes**: The FTR improvement cannot be attributed entirely to the inspection scheme change — tightened factories simultaneously received more on-site guidance and in-line inspections during the same period. The scheme adjustment and resource reallocation worked in combination. The slight FTR decline at Level 1/2 factories (96% → 95.2%) requires continued monitoring: further declines may indicate that skip-lot frequency is too high and reversion rules need tightening.
+
+---
+
+## 5. Interview STAR Script
+
+> **Interviewer Question**: "How would you design a scientific inspection scheme to balance cost and risk?"
+
+- **Situation**: "All 90 suppliers were inspected under the same AQL plan. 60% of inspection resources were spent generating only 15% of interceptions. Annual inspection expenditure was $1.85 million, but detection capability at high-risk factories was insufficient."
+- **Task**: "I led the redesign of the inspection system, with the goal of concentrating resources toward the high-risk end without lowering overall FTR."
+- **Action**:
+  1. Classified suppliers into four tiers based on 12-month quality history and scorecard ratings, each mapped to Z1.4 skip-lot, reduced, normal, and tightened plans; switching rules strictly followed Z1.4 switching rules;
+  2. Freed inspection resources from Level 1/2 and concentrated them on Level 3/4; increased in-line inspections at tightened factories;
+  3. System automatically calculates switching levels — inspectors cannot manually override; monthly review of switching trajectory anomalies.
+- **Result**: "Overall FTR improved from 89.2% to 93.5%, primarily driven by Level 4 factories improving from 72% to 84%. Shipping wait time dropped from 3.2 days to 1.4 days. Inspection expenditure saved approximately $330,000. However, Level 1/2 FTR dipped by 0.8 percentage points — flagged for ongoing monitoring."

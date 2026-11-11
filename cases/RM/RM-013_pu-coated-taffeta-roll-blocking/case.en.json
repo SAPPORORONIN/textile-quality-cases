@@ -1,0 +1,13 @@
+{
+  "title": "PU-coated nylon taffeta: blocking in the roll",
+  "summary": "After an overhaul the oven exhaust damper was left fully open, so last-zone fabric temperature ran about 22 °C below set point; combined with variable hand-dosed crosslinker, the coating was under-crosslinked and the median lot blocking grade was 2. After locking the damper with weekly temperature surveys, dosing crosslinker by metering pump and cooling before winding, 37 of 40 lots reached grade 4 or better.",
+  "headline": "Anti-blocking grade 2 ⟴ 4 grade",
+  "product": "PU-coated nylon taffeta fabric",
+  "order": null,
+  "ledger": null,
+  "disposition": null,
+  "metricNotes": {
+    "blocking-grade": "Customer roll-simulation method (5 cm × 5 cm specimens, coated face against back, 5 kg load about 20 kPa, 50 °C / 24 h), median of coating lots; 30 lots before and 40 lots after"
+  },
+  "reviewNotes": "Generated in loop round 1 and independently audited (audits/AUDIT-20261105-loop01.md); pending review by an assigned reviewer per GOV-01"
+}

@@ -8,14 +8,14 @@
 ```bash
 npm run build
 ```
-构建会先运行校验器（有错误就停止），再生成 `dist/catalog.json` 与 `dist/catalog.js`。之后直接用浏览器打开 `index.html` 即可离线浏览；也可以在项目根目录起一个静态服务器。
+构建会先运行校验器（有错误就停止），再生成 `dist/catalog.json`、`dist/catalog.js` 与 `dist/cases-en.js`。之后直接用浏览器打开 `index.html` 即可离线浏览；也可以在项目根目录起一个静态服务器。
 
 只做检查：
 ```bash
 npm run validate
 ```
 
-校验器自测（在临时副本中注入 24 类典型错误，确认每条规则都会触发）：
+校验器自测（在临时副本中注入 26 类典型错误，确认每条规则都会触发）：
 ```bash
 npm test
 ```
@@ -35,7 +35,7 @@ npm run snapshot
 | :--- | :--- | :---: |
 | `governance/` | 治理文件 GOV-00 至 GOV-11 | 是 |
 | `registry/` | **唯一事实来源**：分类（taxonomy）、标准、法规、指标口径、编辑规则、`case.json` 字段清单 | 是 |
-| `cases/<前缀>/<ID>_<slug>/` | `case.json`（事实与数字）+ `case.md`（叙述）+ 评审记录 | 是 |
+| `cases/<前缀>/<ID>_<slug>/` | `case.json`（事实与数字）+ `case.md`（叙述）+ `case.en.json`、`case.en.md`（英文译文）+ 评审记录 | 是 |
 | `playbooks/` | 8D、FMEA、DMAIC、RCA、控制计划、SPC、MSA、AQL 模板 | 是 |
 | `sops/` | 跨部门 SOP（DFQ、IQC、召回、8D、面料风控等） | 是 |
 | `references/` | 法规指南（CPSIA/燃烧性等）、检测矩阵（解释性，与注册表冲突时以注册表为准） | 是 |
@@ -50,7 +50,7 @@ npm run snapshot
 | `.claude/agents/case-auditor.md` | 独立审计代理定义 | 是 |
 | `.claude/commands/audit-cases.md` | `/audit-cases` 命令 | 是 |
 | `site/` + `index.html` | 数据驱动的浏览站点，不写死任何内容 | 是 |
-| `dist/` | 构建产物 | **否，禁止手改** |
+| `dist/` | 构建产物：`catalog.json`、`catalog.js`，以及由各案例英文译文生成的 `cases-en.js` | **否，禁止手改** |
 
 ## 设计要点
 1. **数字只写一次**：指标、损失台账、处置决策写在 `case.json`；卡片标题、STAR 索引由构建生成；叙述中的数字由校验器与 `case.json` 比对。
@@ -72,7 +72,8 @@ npm run snapshot
 1. 复制 `templates/case-incident/`（或 `case-short/`）到 `cases/<前缀>/<新ID>_<slug>/`；
 2. 填 `case.json`：`author` 必填，枚举值取自 `registry/taxonomy.json`，指标 ID 取自 `registry/metrics.json`，标准/法规 ID 取自对应注册表（没有就先登记）；
 3. 写 `case.md`，遵守 [GOV-02 案例编写标准](governance/GOV-02_case-writing-standard.md)；
-4. `npm run validate` 直到零错误，提交评审。
+4. 写英文译文 `case.en.json` 与 `case.en.md`，章节与段落与中文一一对应；
+5. `npm run build` 后运行 `npm run check`，直到零错误，提交评审。
 
 ## 当前状态
 - 71 个案例（服装 21、家纺 22、原料与辅料 16、体系 12），全部为 `draft`，待指定评审人；

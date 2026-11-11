@@ -1,0 +1,10 @@
+{
+  "title": "Product recall process building and annual simulation drills",
+  "summary": "The brand had a written recall procedure but had never drilled it; the first tabletop exercise exposed a 72-hour trace time and a broken communication chain. Built a four-tier response process and embedded annual live drills; the second drill cut trace time to 8 hours.",
+  "headline": "Trace time 72 ⟴ 8 hours",
+  "product": "All categories",
+  "metricNotes": {
+    "trace-time-hours": "Simulation scenario: time from activation to locating all affected carton numbers and lot numbers"
+  },
+  "reviewNotes": "New case, pending reviewer sign-off"
+}

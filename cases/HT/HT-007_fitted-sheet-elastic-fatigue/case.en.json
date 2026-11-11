@@ -1,0 +1,34 @@
+{
+  "title": "Fitted sheets: elastic fatigue and corners slipping off",
+  "summary": "Pre-stretch ratio too high and elastic encasement too narrow, and verification did not cover reasonably foreseeable medium-heat tumble drying. Switched to a heat-aging-resistant elastic and rebuilt the process window.",
+  "headline": "Elastic recovery after laundering 58 ⟴ 86 %",
+  "product": "Fitted sheet",
+  "order": {
+    "unit": "pcs"
+  },
+  "ledger": {
+    "basis": "actual cost",
+    "items": [
+      [
+        "Net loss on downgrading 14,000 pcs in stock",
+        120000
+      ],
+      [
+        "About 1,800 quality returns from sold goods (FOB)",
+        26100
+      ],
+      [
+        "Return logistics and handling (actual spend)",
+        10800
+      ]
+    ],
+    "allocation": "Garment factory 50% (pre-stretch ratio, encasement width) / elastic supplier 50% (insufficient heat-aging resistance)"
+  },
+  "disposition": [
+    {
+      "scope": "In stock",
+      "rationale": "Unpicking the overlock would damage the fabric edge, so the elastic cannot be replaced alone; a permanent care label sewn on stating Line dry with a Do not tumble dry warning"
+    }
+  ],
+  "reviewNotes": "Migrated from v1; revised after two rounds of expert audit, awaiting assigned reviewers; revised on 2026-10-27 per audits/AUDIT-20261027-all.md of the Chinese edition (responses in that edition's audits/AUDIT-20261027-all-response.md); must be re-reviewed under GOV-01"
+}

@@ -1,0 +1,45 @@
+{
+  "title": "Poly-cotton sheet set: pilling after laundering",
+  "summary": "Without notice the spinning mill replaced low-pill polyester staple with regular polyester and lowered the twist factor; the sheets pilled at grade 2.0 after laundering. 18,000 packed sets were de-labeled and downgraded, unprinted fabric was redeployed as pocketing, and the rest was re-spun and rewoven; fiber and twist are now locked parameters in the fabric specification.",
+  "headline": "Pilling grade 2.0 ⟴ 3.5 grade",
+  "product": "Poly-cotton sheet set",
+  "order": {
+    "unit": "sets"
+  },
+  "ledger": {
+    "basis": "actual cost",
+    "items": [
+      [
+        "18,000 packed sets de-labeled and downgraded (FOB less about 35% residual value)",
+        163800
+      ],
+      [
+        "Price difference on 162,500 m of fabric redeployed as pocketing (45% of $0.95/m)",
+        69469
+      ],
+      [
+        "Late-delivery discount (5% of FOB on 42,000 sets)",
+        29400
+      ],
+      [
+        "Testing, spinning trial and re-inspection (actual spend)",
+        6500
+      ]
+    ],
+    "allocation": "The fabric supply contract prohibits changing fiber specifications without written consent, so the downgrade loss and fabric price difference are borne by the fabric mill (including spinning); the late-delivery discount and testing costs are split equally between the fabric mill and the bedding factory, whose incoming inspection did not test pilling"
+  },
+  "disposition": [
+    {
+      "scope": "Packed and awaiting shipment",
+      "rationale": "Pilling comes from the fiber and yarn structure; finished goods cannot be singed or sheared, and an anti-pilling finish trialed on retained samples reached only 2.5-3.0. With the customer's written consent brand labels were removed and the goods sold unbranded to an off-price channel, relabeled for fiber content, country of origin and dealer identity under 16 CFR 303"
+    },
+    {
+      "scope": "Bleached fabric awaiting printing",
+      "rationale": "The customer's print had not been applied; the mill redeployed it as pocketing fabric, which has no pilling requirement, sold under its actual content and specification"
+    }
+  ],
+  "metricNotes": {
+    "pilling-grade": "ASTM D3512 random tumble 30 min, after 5 home launderings per AATCC 135; after = minimum of the first 6 fabric lots from the new yarn"
+  },
+  "reviewNotes": "Generated in loop round 1 and independently audited (audits/AUDIT-20261105-loop01.md); pending review by an assigned reviewer per GOV-01"
+}

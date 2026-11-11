@@ -1,0 +1,38 @@
+{
+  "title": "Children’s hoodies detained at port for hood drawstrings and lead in zipper-pull coating",
+  "summary": "Hood drawstrings in sizes 4–12 are a substantial product hazard under 16 CFR 1120.3, and the zipper-pull coating had 240 ppm lead. With approval, every piece was reconditioned under supervision, retested and recertified with a new CPC; the root cause was that the CPC test samples were not the same lot as the bulk trims.",
+  "headline": "Port detention ⟴ released after supervised reconditioning",
+  "product": "Children's hoodie",
+  "order": {
+    "unit": "pcs"
+  },
+  "ledger": {
+    "basis": "actual spend",
+    "items": [
+      [
+        "Reconditioning in the bonded warehouse, air-freighted zipper pulls, storage and demurrage, testing, legal fees",
+        250000
+      ],
+      [
+        "Factory rework and delay",
+        90000
+      ]
+    ],
+    "allocation": "The portion related to the outsourced coating is borne by the zipper supplier"
+  },
+  "disposition": [
+    {
+      "scope": "At the Port of Long Beach",
+      "rationale": "After written CPSC approval, every piece had the drawstring removed, the channel closed and the zipper pull replaced, with independent re-verification"
+    },
+    {
+      "scope": "Packed at the factory",
+      "rationale": "Cartons opened, reworked and retested"
+    },
+    {
+      "scope": "In production at the factory",
+      "rationale": "ECN changed the hood to an elastic-bound hood"
+    }
+  ],
+  "reviewNotes": "Migrated from v1; revised after two rounds of expert audit, awaiting assigned reviewers; revised on 2026-10-27 per audits/AUDIT-20261027-all.md of the Chinese edition (responses in that edition's audits/AUDIT-20261027-all-response.md); must be re-reviewed under GOV-01"
+}

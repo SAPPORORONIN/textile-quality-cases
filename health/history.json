@@ -3,7 +3,7 @@
   "snapshots": [
     {
       "date": "2026-11-11",
-      "libraryVersion": "2.2.0",
+      "libraryVersion": "2.3.0",
       "cases": 71,
       "docs": 39,
       "errors": 0,

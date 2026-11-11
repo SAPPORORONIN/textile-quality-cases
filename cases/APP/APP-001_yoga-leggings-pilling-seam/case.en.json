@@ -1,0 +1,57 @@
+{
+  "title": "High-stretch yoga leggings: pilling in wear and flatlock seam cracking",
+  "summary": "Heavy brushing broke the surface nylon filaments and caused pilling; too little thread reserve in the looper thread made seams crack at 42% elongation. 35,000 pairs in stock and 60 tonnes of finished fabric were dispositioned, and the brushing window and stitch parameters were rebuilt.",
+  "headline": "Quality return rate 7.4 ⟴ 0.9 %",
+  "product": "Athletic leggings",
+  "order": {
+    "unit": "pcs"
+  },
+  "ledger": {
+    "basis": "actual cost",
+    "items": [
+      [
+        "35,000 pcs in stock scrapped (FOB)",
+        525000
+      ],
+      [
+        "About 1,110 quality returns plus customer service and logistics handling",
+        55000
+      ],
+      [
+        "About 2,940 returned for other reasons, recycled with inventory (FOB)",
+        44100
+      ],
+      [
+        "60 tonnes of finished fabric rejected",
+        720000
+      ],
+      [
+        "Testing, expediting and administration (actual spend)",
+        100000
+      ]
+    ],
+    "allocation": "Fabric losses borne by the fabric mill; finished-goods losses split 60% fabric cause / 40% stitch cause, with the stitch share negotiated between the garment factory and the brand"
+  },
+  "disposition": [
+    {
+      "scope": "DC inventory and store withdrawals",
+      "rationale": "Pilling is a fabric surface-structure problem and cannot be reworked; unpicking and resewing costs more than the product is worth"
+    },
+    {
+      "scope": "Sold and returned (other reasons)",
+      "rationale": "Same lot with the same defects; not resold, recycled with labels removed together with inventory"
+    },
+    {
+      "scope": "Fabric already re-brushed",
+      "rationale": "Still only grade 2.5–3.0 after an anti-pilling finish"
+    },
+    {
+      "scope": "Unbrushed greige",
+      "rationale": "Used after finishing within the new brushing window"
+    }
+  ],
+  "metricNotes": {
+    "pilling-grade": "ASTM D4970, after 3 launderings"
+  },
+  "reviewNotes": "Migrated from v1; revised after two rounds of expert audit, awaiting assigned reviewers; revised on 2026-10-27 per audits/AUDIT-20261027-all.md of the Chinese edition (responses in that edition's audits/AUDIT-20261027-all-response.md); must be re-reviewed under GOV-01"
+}

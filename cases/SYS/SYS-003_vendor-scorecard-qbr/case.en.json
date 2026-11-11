@@ -1,0 +1,12 @@
+{
+  "title": "Dynamic vendor quality scorecard linked to order allocation",
+  "summary": "A six-dimension linear scorecard (the single definition), red-line stop-order reviews, and allocation constrained by load rate and a concentration cap.",
+  "headline": "FTR (audited basis) 86.9 ⟴ 91.9 %",
+  "product": "All categories",
+  "disposition": [],
+  "metricNotes": {
+    "ftr-audited": "Fixed cohort of 74 retained suppliers",
+    "vendor-quality-return-rate": "All suppliers; retained suppliers' own improvement about 0.47 percentage points"
+  },
+  "reviewNotes": "Migrated from v1; revised after two rounds of expert audit, awaiting assigned reviewers; revised on 2026-10-27 per audits/AUDIT-20261027-all.md of the Chinese edition (responses in that edition's audits/AUDIT-20261027-all-response.md); must be re-reviewed under GOV-01"
+}

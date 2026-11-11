@@ -1,0 +1,42 @@
+{
+  "title": "Zero-twist bath towels: lint shedding and loss of absorbency",
+  "summary": "Short fiber blended into the raw cotton lost its hold once the PVA dissolved; excess amino silicone formed a hydrophobic layer. 90,000 towels in the US warehouse still failed after a prewash trial and were downgraded.",
+  "headline": "Lint loss in laundering 2.85 ⟴ 0.32 %",
+  "product": "Bath towel",
+  "order": {
+    "unit": "pcs"
+  },
+  "ledger": {
+    "basis": "actual cost",
+    "items": [
+      [
+        "90,000 pcs in the US warehouse downgraded (FOB less about 25% recovery)",
+        1215000
+      ],
+      [
+        "About 680 quality returns from sold goods (FOB)",
+        12240
+      ],
+      [
+        "Return handling (actual spend)",
+        6800
+      ],
+      [
+        "Quarantine storage, label removal and liquidation logistics (actual spend)",
+        52960
+      ],
+      [
+        "Prewash remediation trial and third-party testing (actual spend)",
+        13000
+      ]
+    ],
+    "allocation": "Spinning mill 65% (breached the PO yarn specification '100% combed long-staple cotton') / dyeing and finishing mill 35% (silicone dosage above the process sheet)"
+  },
+  "disposition": [
+    {
+      "scope": "US warehouse",
+      "rationale": "Lint loss still 1.4% after prewash; labels removed and liquidated"
+    }
+  ],
+  "reviewNotes": "Migrated from v1; revised after two rounds of expert audit, awaiting assigned reviewers; revised on 2026-10-27 per audits/AUDIT-20261027-all.md of the Chinese edition (responses in that edition's audits/AUDIT-20261027-all-response.md); must be re-reviewed under GOV-01"
+}

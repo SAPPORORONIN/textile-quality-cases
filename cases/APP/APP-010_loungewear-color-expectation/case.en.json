@@ -1,0 +1,11 @@
+{
+  "title": "Knit loungewear: screen color mismatch, metamerism and returns for unmatched sets",
+  "summary": "Three factors combined: uncalibrated photography, set pieces shipped from different dye lots, and metamerism of muted colors under warm home lighting.",
+  "headline": "Color return rate 3.2 ⟴ 1.4 %",
+  "product": "Knit loungewear",
+  "disposition": [],
+  "metricNotes": {
+    "metamerism-index": "Gray-violet, D65 → A; sage green 1.4 → 0.5"
+  },
+  "reviewNotes": "Migrated from v1; revised after two rounds of expert audit, awaiting assigned reviewers; revised on 2026-10-27 per audits/AUDIT-20261027-all.md of the Chinese edition (responses in that edition's audits/AUDIT-20261027-all-response.md); must be re-reviewed under GOV-01"
+}

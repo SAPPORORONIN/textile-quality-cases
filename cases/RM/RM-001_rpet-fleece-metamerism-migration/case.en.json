@@ -1,0 +1,41 @@
+{
+  "title": "Recycled polyester fleece: metamerism and thermal migration of disperse dyes",
+  "summary": "An experience-based dye recipe did not match the standard’s spectral reflectance curve; high-temperature heat-setting and softener caused thermal migration. 12 tonnes already dyed were stripped and redyed or dyed over; the other 138 tonnes were produced with the new recipe.",
+  "headline": "Metamerism index (MI) 2.85 ⟴ 0.28",
+  "product": "rPET polar fleece fabric",
+  "order": {
+    "unit": "tonnes of fabric"
+  },
+  "ledger": {
+    "basis": "actual cost",
+    "items": [
+      [
+        "Stripping and redyeing 9 tonnes, dyeing over 3 tonnes",
+        54000
+      ],
+      [
+        "Re-shearing and retesting 9 tonnes",
+        6000
+      ],
+      [
+        "Knitting 3 tonnes of replacement greige (for the 3 tonnes redeployed)",
+        9600
+      ]
+    ],
+    "allocation": "Borne by the dye house"
+  },
+  "disposition": [
+    {
+      "scope": "Dyed fabric",
+      "rationale": "Reduction-stripped and redyed with the new recipe; pilling at grade 2.5–3.0 failed, so re-sheared and released after lot-by-lot retests of pilling grade 3.5, weight, burst and dimensions"
+    },
+    {
+      "scope": "Dyed fabric",
+      "rationale": "Uneven ground shade after stripping; dyed over to black and used as lining"
+    }
+  ],
+  "metricNotes": {
+    "staining-grade": "The worse of the nylon and polyester adjacent fabrics"
+  },
+  "reviewNotes": "Migrated from v1; revised after two rounds of expert audit, awaiting assigned reviewers; revised on 2026-10-27 per audits/AUDIT-20261027-all.md of the Chinese edition (responses in that edition's audits/AUDIT-20261027-all-response.md); must be re-reviewed under GOV-01"
+}

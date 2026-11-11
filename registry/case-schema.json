@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "notes": "case.json 的字段清单。required 的键必须存在（值可以为 null，是否必须有值由校验器的其他规则决定）；清单之外的键会被校验器报错，用于拦截拼错的字段名。新增字段先在这里登记，并同步 templates/case-incident/case.json。",
+  "version": "1.1.0",
+  "notes": "case.json 的字段清单。required 的键必须存在（值可以为 null，是否必须有值由校验器的其他规则决定）；清单之外的键会被校验器报错，用于拦截拼错的字段名。新增字段先在这里登记，并同步 templates/case-incident/case.json。en 是英文译文文件 case.en.json 的字段清单。",
   "schemaVersion": 2,
   "objects": {
     "case": {
@@ -26,6 +26,10 @@
     "disposition": {
       "required": ["scope", "quantity", "unit", "decision", "rationale"],
       "optional": []
+    },
+    "en": {
+      "required": ["title", "summary", "headline", "product", "reviewNotes"],
+      "optional": ["order", "ledger", "disposition", "metricNotes"]
     },
     "review": {
       "required": ["status", "technicalReviewer", "complianceReviewer", "reviewedAt", "notes"],

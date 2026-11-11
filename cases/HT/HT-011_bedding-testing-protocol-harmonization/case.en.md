@@ -1,0 +1,119 @@
+## 1. Background
+
+- **Company Profile**: An American home textile brand with product lines covering sheet sets, comforters, pillows, mattress protectors, bed skirts, and more; annual procurement of approximately 2 million pieces/sets sourced from about 20 suppliers in Asia
+- **Current State**: The brand had laboratory testing requirements, but three systemic issues existed in execution:
+  1. **Test items assigned based on experience**: Different merchandisers specified different test items for different POs — some remembered to test flammability, some did not; some tested colorfastness on every shipment, others only on the first. There was no unified protocol defining "what tests should a sheet set undergo"
+  2. **Test omissions and redundancies coexisted**: A review of the previous fiscal year's test reports found that 18% of POs were missing at least 1 regulatory mandatory test (e.g., 16 CFR 1632 flammability for mattress protectors), while 35% of POs redundantly tested unnecessary items (e.g., formaldehyde tested on every shipment — formaldehyde only requires first-shipment + annual retest)
+  3. **Confusion between regulatory, customer, and industry requirements**: The team was unclear on which tests were federally mandated (must do), which were customer-specific requirements, and which were industry best practices
+- **Triggering Event**: A batch of mattress protectors was shipped without the 16 CFR 1632 flammability test. The omission was discovered only when the retail customer requested the test report. Emergency supplemental testing passed, but the customer's confidence in the brand's compliance management was damaged
+- **Improvement Objective**: Establish category-level testing matrices to eliminate omissions and reduce unnecessary redundant testing
+
+---
+
+## 2. Root Cause Analysis
+
+### 2.1 Baseline Assessment
+
+A Pareto analysis was conducted on all 480 bedding PO test reports from the previous fiscal year:
+
+| Issue Type | Incidence | Impact |
+| :--- | :--- | :--- |
+| Missing regulatory mandatory test | 18% (86 POs) | Compliance risk |
+| Missing customer-specified test | 12% (58 POs) | Customer chargebacks/trust |
+| Redundant testing (items tested every shipment that only needed first-shipment testing) | 35% (168 POs) | Cost waste |
+| Incorrect test method version (outdated standard used) | 8% (38 POs) | Result validity questionable |
+
+### 2.2 Root Causes
+
+| Root Cause | Description |
+| :--- | :--- |
+| **No category-level testing protocol** | The brand had no standardized document defining "what to test for sheets, what to test for comforters" |
+| **Decentralized test assignment authority** | Test items were filled in by merchandisers when placing POs, without QA review |
+| **Regulatory/customer/industry requirements not tiered** | The team was unclear about the source and mandatory level of each test item |
+| **No testing frequency rules** | No rules defined for "full testing on first shipment vs. routine per-shipment vs. annual retest" |
+
+---
+
+## 3. System Development
+
+### 3.1 Category Testing Matrix
+
+A testing matrix was established for each bedding sub-category, tiered by **requirement source** into three levels:
+
+| Code | Source | Meaning | Consequence of Omission |
+| :--- | :--- | :--- | :--- |
+| **R** — Regulatory | Federal/state regulations | Legally mandated | Fines, recalls, litigation |
+| **C** — Customer | Retail customer contract requirements | Contractual obligation | Chargebacks, order cancellation |
+| **I** — Industry | Industry best practices | Voluntary but recommended | Quality risk |
+
+**Example: Sheet Set Testing Matrix**
+
+| Test Item | Test Method | Source | First Shipment | Per Shipment | Annual | On Change |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| Fiber content | AATCC 20/20A | **R** (16 CFR 303) | ● | | | ● |
+| Flammability | 16 CFR 1610 | **R** | ● | | | ● |
+| Formaldehyde | AATCC 112 | **C** | ● | | ● | |
+| Lead content (children's product line only) | CPSC-CH-E1001 | **R** (CPSIA) | ● | | ● | |
+| Shrinkage | AATCC 135 | **C** | ● | ● | | |
+| Colorfastness — laundering | AATCC 61 | **C** | ● | ● | | |
+| Colorfastness — crocking | AATCC 8 | **C** | ● | ● | | |
+| GSM | ASTM D3776 | **I** | ● | ● | | |
+| Tear strength | ASTM D1424 | **C** | ● | | ● | |
+| Pilling | ASTM D3512 | **I** | ● | | ● | |
+| pH | AATCC 81 | **I** | ● | | ● | |
+
+Similar matrices were created separately for comforters, pillows, mattress protectors, and bed skirts.
+
+### 3.2 Test Assignment Process Reform
+
+**Before**: Merchandiser places PO → manually fills in test items → factory submits for testing
+**After**: Merchandiser places PO → system auto-populates the category testing matrix → QA reviews and confirms/supplements → factory submits for testing
+
+- Regulatory mandatory test items (R) are auto-selected and cannot be removed
+- Customer-required test items (C) are auto-selected; removal requires QA manager approval
+- Industry-recommended test items (I) are selected by default; QA engineers can adjust based on risk assessment
+
+### 3.3 Testing Frequency Standardization
+
+| Frequency | Definition | Applicable Scope |
+| :--- | :--- | :--- |
+| **First shipment** | First incoming material or first PO for that fabric/product combination | All test items |
+| **Per shipment** | Each PO or each fabric lot | Key quality metrics (shrinkage, colorfastness, GSM, etc.) |
+| **Annual** | Retest every 12 months | Safety/chemical indicators (lead, formaldehyde, flammability, etc.) |
+| **On change** | When fabric composition/supplier/process changes | Fiber content, flammability, full first-shipment testing |
+
+### 3.4 Test Method Version Management
+
+- Test method versions in the testing matrix are synced with `registry/standards.json`
+- When a standard is updated, QA engineers assess the impact and update the matrix
+- After an old standard is withdrawn, the system blocks references to it
+
+---
+
+## 4. Verified Results
+
+Three quarters after testing matrix release + process reform implementation:
+
+| Metric | Before | After |
+| :--- | :---: | :---: |
+| FTR (bedding category) | **88.7%** | **94.8%** |
+| Regulatory test omission rate | 18% | 0.4% (1 PO — an R item was manually deleted during review) |
+| Customer test omission rate | 12% | 2.1% |
+| Unnecessary redundant testing rate | 35% | 8% |
+| Annual testing cost (bedding) | **$285,000** | **$234,000** (-18%) |
+
+**Note**: The 18% reduction in testing costs primarily resulted from eliminating unnecessary redundant testing (e.g., no longer testing formaldehyde and flammability on every shipment). The FTR improvement is directly attributable to the elimination of regulatory test omissions, which prevented compliance-risk-driven rework and delays.
+
+---
+
+## 5. Interview STAR Script
+
+> **Interviewer question**: "How do you manage product testing and regulatory compliance?"
+
+- **Situation**: "18% of our bedding POs were missing federally mandated tests, while 35% had unnecessary redundant testing. The root cause was the absence of a category-level testing protocol — test items were assigned by merchandisers based on experience."
+- **Task**: "I was responsible for establishing a standardized testing management system."
+- **Action**:
+  1. Built a testing matrix for each bedding sub-category, tiered by regulatory / customer / industry sources, with clear first-shipment / per-shipment / annual / on-change testing frequencies;
+  2. Reformed the test assignment process — the system auto-populates the category matrix, regulatory mandatory items cannot be removed, and QA reviews and confirms;
+  3. Synced test method versions with the standards registry, with automatic blocking of withdrawn standards.
+- **Result**: "Regulatory test omissions dropped from 18% to 0.4%, redundant testing from 35% to 8%, and annual testing costs from $285K to $234K (-18%). Investment included: compiling testing matrices for 5 sub-categories and developing the system auto-population feature. The core shift was from 'people remembering what to test' to 'the system ensuring what gets tested.'"

@@ -1,0 +1,13 @@
+{
+  "title": "Process improvement for low finished weight of combed cotton single jersey",
+  "summary": "To meet the cuttable width, the stenter was stretched to 72 in, and some knitting machines ran long loops, so 40 jersey lots averaged 143 g/m² (specification 150 ± 5%). With loop length set machine by machine, stenter width changed to 68 in and the marker moved to a 66 in cuttable width, 50 lots averaged 151 g/m², and width shrinkage after laundering improved too.",
+  "headline": "Fabric weight 143 ⟴ 151 g/m²",
+  "product": "Combed cotton single jersey (150 g/m²)",
+  "order": null,
+  "ledger": null,
+  "disposition": null,
+  "metricNotes": {
+    "fabric-gsm": "ASTM D3776, tested after 24 h conditioning per ASTM D1776, 5 specimens per lot; average of lot means, before over 40 lots, after over 50 lots following the change; specification 142.5-157.5 g/m²"
+  },
+  "reviewNotes": "Generated in loop round 2 and independently audited (audits/AUDIT-20261105-loop02.md); pending review by an assigned reviewer per GOV-01"
+}

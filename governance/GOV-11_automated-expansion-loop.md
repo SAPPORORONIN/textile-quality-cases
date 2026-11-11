@@ -4,14 +4,14 @@ title: "自动扩充循环"
 docType: "governance"
 owner: null
 status: "approved"
-version: "1.0.0"
+version: "1.1.0"
 reviewedAt: "2026-11-11"
 updatedAt: "2026-11-11"
 ---
 # 自动扩充循环
 
 ## 1. 定位
-自动扩充循环是一个无人值守的流程：按轮选题、编写案例及其英文条目、运行机器检查、做独立审计并修改，然后推送到 `main`。它在本库中的角色是**自动作者**，不是评审人。
+自动扩充循环是一个无人值守的流程：按轮选题、编写案例及其英文译文、运行机器检查、做独立审计并修改，然后推送到 `main`。它在本库中的角色是**自动作者**，不是评审人。
 
 | | 自动循环 | 人工编写 |
 | :--- | :--- | :--- |
@@ -29,7 +29,7 @@ updatedAt: "2026-11-11"
 - 运行参数（每轮案例数、领域与类型配比、轮数上限等）只在 `loop/config.json` 维护；执行步骤只在 `loop/ROUND.md` 维护。本文件规定边界，不重复参数。
 
 ## 3. 允许的操作
-1. 在 `cases/` 下新增案例目录（`case.json` 与 `case.md`），并在 `site/cases-en.js` 新增对应的英文条目；
+1. 在 `cases/` 下新增案例目录（`case.json`、`case.md` 以及英文译文 `case.en.json`、`case.en.md`）；
 2. 在 `registry/standards.json` 新增标准条目，`verifiedAt` 必须为 `null`，名称不确定的写入 `notes`；
 3. 在 `registry/metrics.json` 新增指标、在 `registry/taxonomy.json` 新增失效模式，并补齐站点的中英文名称；
 4. 在 `audits/` 写入本轮的审计报告、处理结果与复审报告；
@@ -47,7 +47,7 @@ updatedAt: "2026-11-11"
 一轮的产物只有同时满足以下条件才能推送：
 1. `npm run check` 全部通过：校验器零错误、校验器自测通过、`dist/` 与源文件一致、英文检查零错误；本轮新案例另按 `--strict` 做英文检查；
 2. 每个新案例都经过独立审计。Critical 与 Major 发现已修正，或有站得住的不同意理由，并写入处理结果；
-3. 复审后仍有未解决 Critical 或 Major 的案例从该轮删除（目录与英文条目一并删除），原因写入日志。被删的编号留空，不回收（[GOV-02](doc:GOV-02) §1）。
+3. 复审后仍有未解决 Critical 或 Major 的案例从该轮删除（删除案例目录，英文译文在目录内），原因写入日志。被删的编号留空，不回收（[GOV-02](doc:GOV-02) §1）。
 
 审计标准以 `.claude/agents/case-auditor.md` 为准；`loop/AUDITOR.md` 只写循环特有的补充（见 [GOV-10](doc:GOV-10) §2）。
 

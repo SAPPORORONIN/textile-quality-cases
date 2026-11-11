@@ -1,0 +1,57 @@
+{
+  "title": "Core-spun sewing thread mislabeled by size: low seam strength in work trousers",
+  "summary": "The thread mill wound two same-shade orders on one shift and Tex 27 cones received Tex 40 labels; the back rise seam of work trousers broke at only 42 lbf. 9,600 pcs traced by thread lot were unpicked and resewn and the wrong thread returned; incoming thread is now tested by lot for linear density and single-end strength, and the mill checks thread size before labeling.",
+  "headline": "Seam breaking force 42 ⟴ 64 lbf",
+  "product": "Polyester core-spun sewing thread (Tex 40)",
+  "order": {
+    "unit": "pcs"
+  },
+  "ledger": {
+    "basis": "actual cost",
+    "items": [
+      [
+        "Unpicking and resewing 7,200 pcs in process (labor and thread)",
+        7920
+      ],
+      [
+        "Unpacking, unpicking, resewing and repacking 2,400 packed pcs",
+        6240
+      ],
+      [
+        "144 pcs scrapped for damage during unpicking (FOB)",
+        1944
+      ],
+      [
+        "Testing and tracing (actual spend)",
+        2800
+      ],
+      [
+        "Air freight for 3,000 pcs to hold delivery (actual spend)",
+        9600
+      ]
+    ],
+    "allocation": "The thread mill mislabeled the cones, so under the trim supply agreement it bears thread replacement, unpick-and-resew labor and scrap; air freight is split equally between the thread mill and the garment factory, whose incoming inspection checked only shade and quantity"
+  },
+  "disposition": [
+    {
+      "scope": "Unused and partly used mislabeled cones",
+      "rationale": "Measured Tex 27, not matching the label; returned to the thread mill for replacement"
+    },
+    {
+      "scope": "In process (back rise and inseam sewn, not finished)",
+      "rationale": "The 301 and 516 seams sewn with the wrong thread were unpicked and resewn with Tex 40 thread through the original needle holes; 5 pcs per lot tested at back rise seam breaking force ≥ 50 lbf before release; another 120 pcs had fabric cut during unpicking and were moved to scrap"
+    },
+    {
+      "scope": "Packed awaiting shipment",
+      "rationale": "Unpacked, bartacks and related seams unpicked and resewn, at a cost below the goods' value; repacked after sample testing passed; another 24 pcs had fabric cut during unpicking and were moved to scrap"
+    },
+    {
+      "scope": "Fabric cut during unpicking",
+      "rationale": "Fabric cut by the seam ripper; cannot be repaired"
+    }
+  ],
+  "metricNotes": {
+    "seam-break-force-lbf": "Back rise seam, customer finished-seam method (referencing ASTM D1683), mean of 5 specimens per lot"
+  },
+  "reviewNotes": "Generated in loop round 1 and independently audited (audits/AUDIT-20261105-loop01.md); pending review by an assigned reviewer per GOV-01"
+}

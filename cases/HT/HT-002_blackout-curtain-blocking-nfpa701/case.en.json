@@ -1,0 +1,45 @@
+{
+  "title": "Full blackout curtains: coating blocking and delamination, and NFPA 701 failure",
+  "summary": "Under-crosslinked coating caused blocking in ocean transit and delamination after washing; ordinary polyester drips had an afterflame of 8.5 seconds. The hotel version was rewoven in inherently flame-resistant polyester; goods at the port were returned, post-cured and moved to retail with no flame-resistance claim.",
+  "headline": "Mean afterflame of drips 8.5 ⟴ 0 s",
+  "product": "Blackout curtains",
+  "order": {
+    "unit": "panels"
+  },
+  "ledger": {
+    "basis": "actual cost",
+    "items": [
+      [
+        "Return shipping, post-curing (goods at port, at the factory and fabric in stock), scrap and retesting",
+        160000
+      ],
+      [
+        "Re-weaving for the hotel project and delay compensation",
+        520000
+      ]
+    ],
+    "allocation": "Return shipping, post-curing, scrap and retesting borne by the coating mill; re-weaving for the hotel project and delay compensation borne by the brand"
+  },
+  "disposition": [
+    {
+      "scope": "Damaged by blocking at port",
+      "rationale": "Coating torn"
+    },
+    {
+      "scope": "Remaining goods at port",
+      "rationale": "Moved to retail after post-curing and passing retests, with no flame-resistance claim"
+    },
+    {
+      "scope": "Finished retail panels at the factory (135 °C coating, not shipped)",
+      "rationale": "Post-cured in a mesh-belt oven; 5 panels per 1,000 retested for blocking and laundering, shipped as the retail version after passing"
+    },
+    {
+      "scope": "Coated fabric in stock (for the remaining 10,000 hotel panels)",
+      "rationale": "Ordinary polyester cannot be used for the hotel; post-cured in rolls on a continuous curing range, retested by roll and moved to retail fabric after passing"
+    }
+  ],
+  "metricNotes": {
+    "quality-return-rate": "All quality reasons for the retail version; coating-related 0.5%"
+  },
+  "reviewNotes": "Migrated from v1; revised after two rounds of expert audit, awaiting assigned reviewers; revised on 2026-10-27 per audits/AUDIT-20261027-all.md of the Chinese edition (responses in that edition's audits/AUDIT-20261027-all-response.md); must be re-reviewed under GOV-01"
+}

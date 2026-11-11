@@ -1,0 +1,13 @@
+{
+  "title": "Fiber pillow insert seams tear along the needle line after the switch to roll packing",
+  "summary": "After pillow inserts moved to compressed roll packing, the high-density cotton shell sewn with Nm 110 needles at 14 SPI had been weakened along the needle line, and seams tore open there during roll packing. A needle and stitch density gradient led to Nm 90 light ball point needles at 11 SPI with slower compression; seam breaking force rose from 168 N to 245 N.",
+  "headline": "Seam breaking force (N) 168 ⟴ 245 N",
+  "product": "Polyester fiber pillow insert (high-density cotton shell)",
+  "order": null,
+  "ledger": null,
+  "disposition": null,
+  "metricNotes": {
+    "seam-break-force-N": "Customer seam method (referencing the ASTM D1683 grab method), 301 lockstitch around the shell, Tex 40 polyester core-spun thread, taken from the middle of the long side, seam perpendicular to the load, mean of 5 specimens"
+  },
+  "reviewNotes": "Generated in loop round 2 and independently audited (audits/AUDIT-20261105-loop02.md); pending review by an assigned reviewer per GOV-01"
+}

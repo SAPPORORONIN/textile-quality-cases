@@ -1,0 +1,39 @@
+{
+  "title": "Quick-dry polyester polo: absorbency loss after laundering",
+  "summary": "The hydrophilic finish was moved from exhaust in the dye bath to padding on the stenter, and an amino silicone softener was added to the same bath; absorbency time after 10 washes rose to 33 s (mean of failing lots). After restoring exhaust application, switching to a hydrophilic-modified silicone and locking the process card, the lot average fell to 3.5 s.",
+  "headline": "Absorbency time 33 ⟴ 3.5 s",
+  "product": "Men's quick-dry polyester polo shirt",
+  "order": null,
+  "ledger": {
+    "basis": "actual cost",
+    "items": [
+      [
+        "Rework of 12 fabric lots (rewash to strip softener + exhaust re-application of hydrophilic agent in the dyeing machine)",
+        3600
+      ],
+      [
+        "Retest of 20 lots by AATCC 79 after 10 washes (third-party lab)",
+        2000
+      ],
+      [
+        "Removing the \"moisture-wicking\" hangtag from 8 garment lots (labor)",
+        480
+      ]
+    ],
+    "allocation": "The dyehouse changed the finishing process without notice, so under the dyeing and finishing agreement it bears the rework of the 12 fabric lots; retesting and re-tagging are borne by the brand (retesting is part of the brand's quality confirmation process, and the concession release had the customer's written consent)"
+  },
+  "disposition": [
+    {
+      "scope": "12 fabric lots not yet cut",
+      "rationale": "Rewashed to strip the softener and re-treated with hydrophilic agent by exhaust in the dyeing machine; used after passing a retest"
+    },
+    {
+      "scope": "8 lots already cut into garments",
+      "rationale": "Released on concession with the customer's written consent; the \"moisture-wicking\" hangtag was removed and the product page makes no such claim"
+    }
+  ],
+  "metricNotes": {
+    "absorbency-s": "AATCC 79 after 10 home launderings per AATCC 135; before = mean of the 20 failing lots on the new process, after = mean of the following 24 lots"
+  },
+  "reviewNotes": "Generated in loop round 1 and independently audited (audits/AUDIT-20261105-loop01.md); pending review by an assigned reviewer per GOV-01"
+}

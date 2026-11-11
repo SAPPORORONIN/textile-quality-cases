@@ -14,7 +14,7 @@
 - **永久停止**：在 claude.ai 的定时任务列表中停用或删除该任务；或者跑满 `maxRounds` 后循环自动停用。
 
 ## 每轮留下什么
-- 新案例：`cases/<前缀>/<ID>_<短名>/`，状态一律 `draft`；英文条目在 `site/cases-en.js`。
+- 新案例：`cases/<前缀>/<ID>_<短名>/`，状态一律 `draft`；英文译文在同一目录下的 `case.en.json` 与 `case.en.md`。
 - 审计报告与处理结果：`audits/AUDIT-<日期>-loop<轮次>.md` 及 `-response.md`（复审为 `-r2.md`）。
 - 进度：`loop/state.json`；每轮记录：`loop/log.md`；`CHANGELOG.md` 的“未发布”部分。
 - 每轮一个提交（另有一个加锁的 start 提交），可以按提交回退。

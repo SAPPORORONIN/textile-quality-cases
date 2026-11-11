@@ -1,0 +1,17 @@
+{
+  "title": "English title (same meaning as title in case.json)",
+  "summary": "English summary",
+  "headline": "<Metric name in English> <before> ⟴ <after> <unit>",
+  "product": "Product name",
+  "order": { "unit": "pcs" },
+  "ledger": {
+    "basis": "FOB",
+    "items": [["Inventory scrapped", 0], ["Returns handling", 0]],
+    "allocation": "Who bears the loss and on what basis"
+  },
+  "disposition": [
+    { "scope": "In stock at the US DC", "rationale": "Why it cannot be reworked" }
+  ],
+  "metricNotes": {},
+  "reviewNotes": ""
+}

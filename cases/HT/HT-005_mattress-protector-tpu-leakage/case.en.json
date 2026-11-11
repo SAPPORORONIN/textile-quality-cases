@@ -1,0 +1,38 @@
+{
+  "title": "Mattress protector: TPU membrane leaking after laundering",
+  "summary": "The membrane supplier switched to polyester-type TPU without notice, which hydrolyzed after hot washing and drying; needle-hole chains and insufficient heat-sealing at the binding added to it. A 16 CFR 1632 prototype test was redone.",
+  "headline": "Hydrostatic pressure 620 ⟴ 8500 mm",
+  "product": "Mattress protector",
+  "order": {
+    "unit": "pcs"
+  },
+  "ledger": {
+    "basis": "actual cost",
+    "items": [
+      [
+        "Net loss on downgrading 30,000 pcs in stock and in production",
+        310000
+      ],
+      [
+        "About 4,200 quality returns from sold goods (FOB)",
+        63000
+      ],
+      [
+        "Return logistics and handling (actual spend)",
+        33600
+      ]
+    ],
+    "allocation": "Borne by the membrane supplier that switched material without approval"
+  },
+  "disposition": [
+    {
+      "scope": "In stock and in production",
+      "rationale": "16 CFR 1632 prototype test redone first; after passing, labels removed and downgraded, not labeled 'waterproof'"
+    }
+  ],
+  "metricNotes": {
+    "hydrostatic-mm": "Plain area, after 10 launderings",
+    "quality-return-rate": "All quality reasons; leakage-related 0.6% / 3.6% / 0.5%"
+  },
+  "reviewNotes": "Migrated from v1; revised after two rounds of expert audit, awaiting assigned reviewers; revised on 2026-10-27 per audits/AUDIT-20261027-all.md of the Chinese edition (responses in that edition's audits/AUDIT-20261027-all-response.md); must be re-reviewed under GOV-01"
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Warehouse mis-picks, missing set pieces and closing the returns loop",
+  "summary": "Similar SKUs separated by zone, component-level scanning and a three-point check, verified in a two-warehouse pilot.",
+  "headline": "Mis-ship return rate 2.7 ⟴ 0.6 %",
+  "product": "Loungewear sets",
+  "disposition": [],
+  "metricNotes": {
+    "misship-return-rate": "Pilot warehouses A and B, counted after the return window closed; control warehouses 1.2% → 1.1%"
+  },
+  "reviewNotes": "Migrated from v1; revised after two rounds of expert audit, awaiting assigned reviewers; revised on 2026-10-27 per audits/AUDIT-20261027-all.md of the Chinese edition (responses in that edition's audits/AUDIT-20261027-all-response.md); must be re-reviewed under GOV-01"
+}

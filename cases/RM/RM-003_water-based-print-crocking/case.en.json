@@ -1,0 +1,42 @@
+{
+  "title": "Water-based plastisol-alternative print: wet crocking, cracking and loss after laundering",
+  "summary": "Low ink solids, actual cure temperature too low, residual water between overprinted layers, and excess softening additive. Pieces that could be post-cured were released; lots with the ink formula problem were downgraded.",
+  "headline": "Wet crocking grade 1.5 ⟴ 4 grade",
+  "product": "Printed sweatshirt",
+  "order": {
+    "unit": "pcs"
+  },
+  "ledger": {
+    "basis": "actual cost",
+    "items": [
+      [
+        "3,400 pcs downgraded (FOB less about 40% salvage)",
+        40800
+      ],
+      [
+        "Post-curing 5,600 pcs (actual spend)",
+        7000
+      ],
+      [
+        "Chemical screening and retesting (actual spend)",
+        4500
+      ]
+    ],
+    "allocation": "Borne by the print shop (subcontract quality clause: pays the garment FOB loss less salvage, plus rework and testing costs)"
+  },
+  "disposition": [
+    {
+      "scope": "Already printed",
+      "rationale": "Ink lots A and B (under-cured); post-cured at a measured print-surface temperature of 150 °C for 2.5 min; 5 pcs per print lot reached wet crocking grade 3.5 with no loss after washing, and formaldehyde and odor retests passed"
+    },
+    {
+      "scope": "Already printed",
+      "rationale": "Ink lot C had 32% solids and 9% plasticizing additive, still only grade 2.0 after full cure, cannot be saved; sold only in the brand's own outlet stores, statutory labels kept, care label changed to hand wash cold, line dry"
+    },
+    {
+      "scope": "Remaining unprinted",
+      "rationale": "Produced after first-piece release under the new process window (solids, measured print-surface temperature, residual water after flash drying)"
+    }
+  ],
+  "reviewNotes": "Migrated from v1; revised after two rounds of expert audit, awaiting assigned reviewers; revised on 2026-10-27 per audits/AUDIT-20261027-all.md of the Chinese edition (responses in that edition's audits/AUDIT-20261027-all-response.md); must be re-reviewed under GOV-01"
+}

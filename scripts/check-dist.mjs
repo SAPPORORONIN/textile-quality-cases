@@ -4,7 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { ROOT } from './lib.mjs';
-import { buildCatalog } from './build.mjs';
+import { buildCatalog, buildCasesEn } from './build.mjs';
 
 const strip = (c) => JSON.stringify({ ...c, builtAt: null, health: { ...c.health, warnings: null } });
 const fail = (msg) => { console.log(`ERROR ${msg}\n运行 npm run build 后把 dist/ 一并提交。`); process.exit(1); };
@@ -24,5 +24,12 @@ const PREFIX = 'window.__CATALOG__ = ';
 const js = fs.readFileSync(jsPath, 'utf8').trim();
 if (!js.startsWith(PREFIX) || !js.endsWith(';')) fail('dist/catalog.js 格式不符');
 if (JSON.stringify(JSON.parse(js.slice(PREFIX.length, -1))) !== JSON.stringify(onDisk)) fail('dist/catalog.js 与 dist/catalog.json 内容不一致');
+
+const enPath = path.join(ROOT, 'dist', 'cases-en.js');
+const EN_PREFIX = 'window.__CASES_EN__ = ';
+if (!fs.existsSync(enPath)) fail('dist/cases-en.js 不存在');
+const en = fs.readFileSync(enPath, 'utf8').trim();
+if (!en.startsWith(EN_PREFIX) || !en.endsWith(';')) fail('dist/cases-en.js 格式不符');
+if (en.slice(EN_PREFIX.length, -1) !== JSON.stringify(buildCasesEn())) fail('dist/cases-en.js 已过期，与各案例目录下的 case.en.json / case.en.md 不一致');
 
 console.log(`dist/ 与源文件一致（${onDisk.cases.length} 个案例，${onDisk.docs.length} 个文档，版本 ${onDisk.libraryVersion}）`);

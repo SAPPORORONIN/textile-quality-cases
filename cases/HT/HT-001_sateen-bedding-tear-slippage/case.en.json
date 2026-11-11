@@ -1,0 +1,49 @@
+{
+  "title": "400TC Egyptian cotton sateen bedding: tear strength and seam slippage",
+  "summary": "A machine change with a higher curing temperature caused excessive crosslinking, and tear strength fell to 1.4 lbf; excess silicone softener and narrow seam allowances caused seam slippage. Dispositioned in tiers by finishing lot, and labeled at the actual 400TC.",
+  "headline": "Tear strength 1.4 ⟴ 3.9 lbf",
+  "product": "Bedding set",
+  "order": {
+    "unit": "sets"
+  },
+  "ledger": {
+    "basis": "actual cost",
+    "items": [
+      [
+        "18,000 finished sets (actual cost, less about 35% salvage)",
+        643500
+      ],
+      [
+        "90,000 m of nonconforming fabric (actual cost, less about 20% salvage)",
+        230400
+      ],
+      [
+        "5% delay discount on the remaining 32,000 sets",
+        120000
+      ],
+      [
+        "Retesting, expediting and administration",
+        76100
+      ]
+    ],
+    "allocation": "Borne under the contract by the dye mill that changed the finishing parameters without approval; $640,000 recovered by case closure, the remaining $430,000 deducted over 6 months"
+  },
+  "disposition": [
+    {
+      "scope": "Fabric from passing finishing lots",
+      "rationale": "Tear 3.0–3.3 lbf"
+    },
+    {
+      "scope": "Nonconforming fabric",
+      "rationale": "Crosslinking damage is irreversible; sold for non-bedding uses"
+    },
+    {
+      "scope": "Packed finished goods",
+      "rationale": "Labels removed and sold as seconds, relabeled per FTC requirements"
+    }
+  ],
+  "metricNotes": {
+    "tear-strength-lbf": "Weft"
+  },
+  "reviewNotes": "Migrated from v1; revised after two rounds of expert audit, awaiting assigned reviewers; revised on 2026-10-27 per audits/AUDIT-20261027-all.md of the Chinese edition (responses in that edition's audits/AUDIT-20261027-all-response.md); must be re-reviewed under GOV-01"
+}

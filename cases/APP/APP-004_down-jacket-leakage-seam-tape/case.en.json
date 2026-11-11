@@ -1,0 +1,50 @@
+{
+  "title": "Waterproof down jacket: down leakage through the inner shell and loss of hydrostatic pressure at taped shell seams",
+  "summary": "Needle temperature during high-speed sewing approached the melting point of nylon 6 and melted the needle holes open; softener residue on the membrane caused false bonding of the seam tape. Slower speed and finer needles, dyne control of the membrane, and a tape-compatibility DOE; down recovered from 9,000 inner shells.",
+  "headline": "Hydrostatic pressure 1800 ⟴ 9000 mm",
+  "product": "Waterproof down jacket",
+  "order": {
+    "unit": "pcs"
+  },
+  "ledger": {
+    "basis": "actual cost",
+    "items": [
+      [
+        "12,000 shells scrapped",
+        210000
+      ],
+      [
+        "Down recovery and retesting",
+        45000
+      ],
+      [
+        "Down-proof fabric and sewing labor of 9,000 dismantled inner shells",
+        81000
+      ],
+      [
+        "Price difference on about 540 kg of recovered down moved from 800 FP to 750 FP",
+        10800
+      ],
+      [
+        "Delay and partial air freight",
+        60000
+      ]
+    ],
+    "allocation": "Shell losses: fabric mill 60% / garment factory 40%; inner-shell rework, inner-shell fabric and labor, and the down downgrade price difference borne by the garment factory"
+  },
+  "disposition": [
+    {
+      "scope": "Seam-taped shells",
+      "rationale": "Peeling the tape would damage the PU membrane"
+    },
+    {
+      "scope": "Down-filled inner shells",
+      "rationale": "Recovered down retested by lot; ≥ 800 FP reused in this style, the rest moved to 750 FP products"
+    }
+  ],
+  "metricNotes": {
+    "hydrostatic-mm": "Seam, before laundering",
+    "quality-return-rate": "All quality reasons (incl. warranty); down leakage and water leakage 0.6%"
+  },
+  "reviewNotes": "Migrated from v1; revised after two rounds of expert audit, awaiting assigned reviewers; revised on 2026-10-27 per audits/AUDIT-20261027-all.md of the Chinese edition (responses in that edition's audits/AUDIT-20261027-all-response.md); must be re-reviewed under GOV-01"
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Home textile e-commerce returns data governance and quality improvement closed loop",
+  "summary": "Home textile e-commerce return rate was high but return reason labels were too coarse (65% tagged as ‘other’), preventing quality-driven action. Rebuilt the return reason taxonomy, introduced photo+text return quality audits, and established a returns-to-8D closed loop. Return rate dropped from 14.2% to 9.8%, and quality-related returns went from unknown to a measurable 38%.",
+  "headline": "Attributable return share 35 ⟴ 65 %",
+  "product": "All home textile e-commerce categories",
+  "metricNotes": {
+    "total-return-rate": "Home textile e-commerce overall return rate — influenced by non-quality factors such as e-commerce operations and description accuracy; not used as a standalone quality KPI",
+    "attributable-return-share": "Attributable return share — the core goal of returns data governance is to improve traceability of return reasons",
+    "quality-return-rate": "Post-improvement quality-related return rate (9.8% x 38% ≈ 3.7%); pre-improvement not measurable"
+  },
+  "reviewNotes": "New case, pending reviewer sign-off"
+}

@@ -1,0 +1,46 @@
+{
+  "title": "Elastic covered yarn lot mix-up causing knit fabric barre and dimensional instability",
+  "summary": "Two lots of nylon/spandex covered yarn with different spandex deniers (20D vs 30D) were mixed in the knitting mill warehouse and weft-knitted together; after dyeing, pronounced barre and inconsistent stretch recovery appeared. Fabric was graded by barre severity; the yarn warehouse was reorganized with lot segregation and incoming denier spot-checks.",
+  "headline": "Elongation retention after cycling 72 ⟴ 91 %",
+  "product": "Nylon/spandex stretch knit fabric",
+  "order": {
+    "unit": "tonnes of fabric"
+  },
+  "ledger": {
+    "basis": "actual cost",
+    "items": [
+      [
+        "3.6 tonnes severely banded fabric scrapped",
+        46800
+      ],
+      [
+        "4.2 tonnes mildly banded fabric downgraded (~50% residual value deducted from FOB)",
+        27300
+      ],
+      [
+        "3.6 tonnes replacement fabric (yarn + knitting + dyeing/finishing)",
+        50400
+      ]
+    ],
+    "allocation": "Knitting mill bears cost: warehouse management error caused yarn mixing; mill compensates scrap and replacement; downgrade loss shared 60:40 between brand and mill per contract"
+  },
+  "disposition": [
+    {
+      "scope": "Dyed fabric",
+      "rationale": "Banding spacing < 5 cm, visual shade difference 3.5 grade; cutting layout cannot avoid bands; different spandex denier causes dye-uptake variation across zones, not correctable by additional finishing"
+    },
+    {
+      "scope": "Dyed fabric",
+      "rationale": "Banding spacing > 15 cm, visual shade difference 4.0 grade; cutting layout can partially avoid bands; redirected to dark-color base layers and sport tanks where banding is not visible on finished garments"
+    },
+    {
+      "scope": "Dyed fabric",
+      "rationale": "Non-mixed batches; lightbox inspection under D65 and CWF shows no visible banding; stretch recovery and dimensional stability passed"
+    }
+  ],
+  "metricNotes": {
+    "elongation-retention": "Warp direction 50% fixed elongation, after 10 wash-dry cycles",
+    "area-shrinkage": "AATCC 135 Procedure (1)(V)(Aiii), after 1 wash-dry cycle"
+  },
+  "reviewNotes": "New case, pending reviewer sign-off"
+}

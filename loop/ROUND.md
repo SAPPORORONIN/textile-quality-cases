@@ -46,10 +46,9 @@
 - 机理要在物理/化学上成立，根因要有验证试验（对比试验、分层复测）支撑，量级要可信。宁可写得朴素，也不要编造不存在的标准条款或检测方法。
 
 ## 4. 写英文版
-- 在 `site/cases-en.js` 的 `window.__CASES_EN__` 中为每个新案例加条目，字段与现有条目一致：`title, summary, headline, product, narrative, order, ledger, disposition, metricNotes, reviewNotes`。持续改进/门禁类的 `order`、`ledger`、`disposition` 为 `null`；事故类要逐项翻译台账与处置（条目数与中文相同）；
-- `narrative` 的章节、段落、列表、表格与中文**一一对应**，标题编号用 `## 1.` 而不是 `## 一、`；中文的每个数字都要在英文中出现（写阿拉伯数字，“万”换算成完整数字）；`headline` 的格式与现有条目一致（`<指标英文名> <前值> ⟴ <后值> <单位>`）；
-- 修改 `site/cases-en.js` 时用脚本读入、合并、按原格式写回（单行 JSON，保留开头的 BOM），不要手工改这个单行文件；新条目放在同前缀案例的末尾；
-- 每次修改了 `site/cases-en.js`、`site/registry-en.js` 或 `site/i18n.js`，把 `index.html` 中对应 `<script>` 的 `?v=` 数字加 1。
+- 在每个新案例的目录下写两个文件：`case.en.json`（字段与现有案例一致：`title, summary, headline, product, order, ledger, disposition, metricNotes, reviewNotes`）与 `case.en.md`（英文叙述）。站点用的 `dist/cases-en.js` 由构建生成，不要手工修改。持续改进/门禁类的 `order`、`ledger`、`disposition` 为 `null`；事故类要逐项翻译台账与处置（条目数与中文相同）；
+- `case.en.md` 的章节、段落、列表、表格与 `case.md` **一一对应**，标题编号用 `## 1.` 而不是 `## 一、`；中文的每个数字都要在英文中出现（写阿拉伯数字，“万”换算成完整数字）；`headline` 的格式与现有条目一致（`<指标英文名> <前值> ⟴ <后值> <单位>`）；
+- 每次修改了 `site/registry-en.js` 或 `site/i18n.js`，把 `index.html` 中对应 `<script>` 的 `?v=` 数字加 1。
 
 ## 5. 注册表（尽量不动）
 - **法规**：不新增、不修改 `registry/regulations.json`；只引用已有条目。需要的法规不在注册表里，就换选题。
@@ -73,7 +72,7 @@ node scripts/check-en.mjs --strict <本轮全部新 ID>
 2. 把子代理返回的报告原文保存为 `audits/AUDIT-<YYYYMMDD>-loop<轮次两位数>.md`。
 3. 逐条处理发现，写入 `audits/AUDIT-<YYYYMMDD>-loop<轮次>-response.md`：每条写“已修正（改了什么）/ 不同意（理由）/ 需更多信息”。Critical 与 Major 必须修正或给出站得住的不同意理由；Minor 能改就改。
 4. 有 Critical 或 Major 的案例，修正后重新运行第 6 节检查，再用**新的**子代理只复审这些案例（报告存为 `...-loop<轮次>-r2.md`）。最多 `config.maxAuditPasses` 轮。
-5. 最后一轮审计后仍有未解决 Critical/Major 的案例：从本轮**删除**（删目录与英文条目），在日志中写明原因。被删的编号可以留空，不必回收。
+5. 最后一轮审计后仍有未解决 Critical/Major 的案例：从本轮**删除**（删除案例目录，英文译文在目录内，一并删除），在日志中写明原因。被删的编号可以留空，不必回收。
 
 ## 8. 收尾与推送
 1. 再完整运行一次第 6 节检查，全部通过。

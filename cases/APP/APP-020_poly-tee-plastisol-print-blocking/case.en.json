@@ -1,0 +1,65 @@
+{
+  "title": "Plastisol print blocking to polybags after sea freight on polyester athletic T-shirts",
+  "summary": "The print shop raised the curable reducer to 20% (ink maker limit 10%) and folded and bagged shirts about 2 minutes after the dryer, so prints blocked to the polybags during sea freight. The DC sorted 100%: marked pieces were downgraded and the rest repacked with release paper; with the 8% formula and cooling step restored, anti-blocking reached grade 4.",
+  "headline": "Anti-blocking grade 2 ⟴ 4 grade",
+  "product": "Men's polyester knit athletic T-shirt (plastisol print)",
+  "order": {
+    "unit": "pcs"
+  },
+  "ledger": {
+    "basis": "actual cost",
+    "items": [
+      [
+        "4,650 marked pcs from the first shipment downgraded (FOB less discount recovery)",
+        24645
+      ],
+      [
+        "3,420 marked pcs from the second shipment downgraded (FOB less discount recovery)",
+        18126
+      ],
+      [
+        "Unbagging, sorting and repacking 48,000 pcs at the DC with release paper (actual spend)",
+        20640
+      ],
+      [
+        "Unbagging and repacking 7,000 pcs in factory stock with release paper (actual spend)",
+        1050
+      ],
+      [
+        "Testing and tracing (actual spend)",
+        2200
+      ]
+    ],
+    "allocation": "The garment factory changed the approved print formula and packing operation without notice and bears 80%; the buyer asked for a softer hand at TOP review without requesting retesting, and the customer's QA accepted that the brand bears 20%"
+  },
+  "disposition": [
+    {
+      "scope": "First shipment in DC stock (unmarked after 100% inspection)",
+      "rationale": "Blocking peels off with no mark on the print surface; new bag with silicone release paper over the print, rated grade 4.5 by the customer method with release paper, then released"
+    },
+    {
+      "scope": "First shipment in DC stock (marked or edge lifted after peeling)",
+      "rationale": "Glossy marks and film residue on the print cannot be repaired, and a plastisol print cannot be stripped and reprinted; brand identification removed and sold at a discount to off-price channels, keeping fiber content, origin and care labels (including the RN number)"
+    },
+    {
+      "scope": "Second shipment (in transit, 100% inspected at the DC, unmarked)",
+      "rationale": "Same as the unmarked first-shipment pieces: rebagged with release paper and released"
+    },
+    {
+      "scope": "Second shipment (marked after peeling)",
+      "rationale": "Same as the marked first-shipment pieces"
+    },
+    {
+      "scope": "Printed and packed at the factory, not shipped",
+      "rationale": "Not exposed to sea-freight heat and unmarked after peeling; still the 20% reducer formula, only grade 3 by the customer method after cooling, so the customer agreed in writing to a concession release with release paper (grade 4.5)"
+    },
+    {
+      "scope": "Cut, not printed",
+      "rationale": "Printed with the 8% reducer formula and cooling step, anti-blocking grade 4, released normally"
+    }
+  ],
+  "metricNotes": {
+    "blocking-grade": "Customer packaged-aging blocking method: print face against PE polybag film, about 3.5 kPa, 50 °C for 24 h, peeled and rated after 30 min cooling; before is first-shipment retained samples, after is corrected bulk"
+  },
+  "reviewNotes": "Generated in loop round 2 and independently audited (audits/AUDIT-20261105-loop02.md); pending review by an assigned reviewer per GOV-01"
+}

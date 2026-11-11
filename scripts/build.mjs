@@ -58,10 +58,24 @@ export function buildCatalog() {
   };
 }
 
+// 由各案例目录下的 case.en.json 与 case.en.md 生成英文条目，供站点的英文界面与中英对照模式使用。
+export function buildCasesEn() {
+  const out = {};
+  for (const c of loadCases()) {
+    if (!c.facts || !c.en?.facts || c.en.narrative === undefined) continue;
+    const { title, summary, headline, product, ...rest } = c.en.facts;
+    out[c.facts.id] = { title, summary, headline, product, narrative: c.en.narrative, ...rest };
+  }
+  return out;
+}
+
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   const catalog = buildCatalog();
+  const casesEn = buildCasesEn();
   fs.mkdirSync(path.join(ROOT, 'dist'), { recursive: true });
   fs.writeFileSync(path.join(ROOT, 'dist', 'catalog.json'), JSON.stringify(catalog, null, 2) + '\n', 'utf8');
   fs.writeFileSync(path.join(ROOT, 'dist', 'catalog.js'), `window.__CATALOG__ = ${JSON.stringify(catalog)};\n`, 'utf8');
+  fs.writeFileSync(path.join(ROOT, 'dist', 'cases-en.js'), `window.__CASES_EN__ = ${JSON.stringify(casesEn)};\n`, 'utf8');
+  console.log(`Built dist/cases-en.js (${Object.keys(casesEn).length} cases)`);
   console.log(`Built dist/catalog (${catalog.cases.length} cases, ${catalog.docs.length} docs, ${catalog.health.errors.length} errors, ${catalog.health.warnings.length} warnings)`);
 }

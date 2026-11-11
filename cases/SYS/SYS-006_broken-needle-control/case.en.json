@@ -1,0 +1,47 @@
+{
+  "title": "Tracing broken needle fragments and the needle-detection blind spot for styles with metal trims",
+  "summary": "Needle reassembly and paper records narrowed the isolation scope, with scan timestamps set up afterward; earlier lots of the style that had bypassed the needle detector were re-inspected; styles with metal trims now prefer non-ferrous trims or staged needle detection.",
+  "headline": "Broken-needle isolation time 95 ⟴ 25 min",
+  "product": "Garment with metal zipper",
+  "ledger": {
+    "basis": "actual cost",
+    "items": [
+      [
+        "Line stop and re-inspection labor",
+        4000
+      ],
+      [
+        "X-ray and needle-detection re-inspection of earlier lots of the style (at the factory and the DC)",
+        18500
+      ]
+    ],
+    "allocation": "Borne by the garment factory (quality agreement: costs caused by unapproved deviation from the needle-detection procedure are borne by the factory)"
+  },
+  "disposition": [
+    {
+      "scope": "Within the time window, containing the needle tip",
+      "rationale": "Hole left in the fabric after removing the tip; scrapped with QA supervisor sign-off"
+    },
+    {
+      "scope": "Within the time window, WIP without zipper",
+      "rationale": "Whole-piece needle detection found nothing; returned to the line for further sewing"
+    },
+    {
+      "scope": "Within the time window, zipper attached",
+      "rationale": "Local needle detection avoiding the trim area + manual check found nothing"
+    },
+    {
+      "scope": "Rest of this isolation scope",
+      "rationale": "Fragments fully reassembled; these also bypassed the detector, so released after zipper-area X-ray + local needle detection found nothing"
+    },
+    {
+      "scope": "Earlier finished goods of the style at the factory",
+      "rationale": "Zipper-area X-ray + local needle detection found nothing"
+    },
+    {
+      "scope": "Earlier goods of the style at the DC, not yet on shelves",
+      "rationale": "Quarantined at the DC; a third party re-inspected with the same plan and found nothing"
+    }
+  ],
+  "reviewNotes": "Migrated from v1; revised after two rounds of expert audit, awaiting assigned reviewers; revised on 2026-10-27 per audits/AUDIT-20261027-all.md of the Chinese edition (responses in that edition's audits/AUDIT-20261027-all-response.md); must be re-reviewed under GOV-01"
+}

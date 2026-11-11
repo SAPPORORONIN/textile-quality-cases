@@ -1,0 +1,13 @@
+{
+  "title": "Cotton sateen duvet cover and polyester velvet cushion cover: metamerism within a set, caught pre-production",
+  "summary": "Reactive dyes on cotton and disperse dyes on polyester were matched only under D65; MI between set components was 2.6 and the pieces clearly mismatched under store lighting. Before production the velvet was reformulated for spectral shape, bringing MI to 0.7 with colorfastness retested; lab dips for mixed-fiber sets now gate on component-to-component MI and three-illuminant visual assessment.",
+  "headline": "Metamerism index (MI) 2.6 ⟴ 0.7",
+  "product": "Coordinated bedding set (cotton sateen duvet cover + polyester velvet cushion cover)",
+  "order": null,
+  "ledger": null,
+  "disposition": null,
+  "metricNotes": {
+    "metamerism-index": "Velvet cushion cover against cotton sateen duvet cover; customer method: reference illuminant D65, test illuminant TL84, 10° observer"
+  },
+  "reviewNotes": "Generated in loop round 1 and independently audited (audits/AUDIT-20261105-loop01.md); pending review by an assigned reviewer per GOV-01"
+}

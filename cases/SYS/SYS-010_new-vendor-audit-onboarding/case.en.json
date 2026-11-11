@@ -1,0 +1,11 @@
+{
+  "title": "New supplier quality audit and phased onboarding model",
+  "summary": "New factories went into bulk production without a structured quality assessment; first-quarter FTR was only 74% and quality return rate 3.1%. Established a four-phase flow—desktop screening, on-site audit, trial-order validation, formal onboarding—with a scoring model and a mentor program for the first quarter, raising first-quarter FTR to 88%.",
+  "headline": "FTR (audited basis) 74 ⟴ 88 %",
+  "product": "All categories",
+  "metricNotes": {
+    "ftr-audited": "New factory first season (factories onboarded within the preceding 12 months), audit basis",
+    "vendor-quality-return-rate": "New factory first-season shipments"
+  },
+  "reviewNotes": "New case, pending reviewer sign-off"
+}

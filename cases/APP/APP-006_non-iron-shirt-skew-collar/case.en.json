@@ -1,0 +1,58 @@
+{
+  "title": "Non-iron shirts: twist, collar shrinkage and sleeve-length drift after laundering",
+  "summary": "Uncorrected skew, unstable compacting, and a collar interlining swapped to cut cost created a shrinkage mismatch. Inventory and WIP were dispositioned in tiers by test results, and trim substitutions were brought under ECN control.",
+  "headline": "Garment twist after laundering 6.5 ⟴ 1.8 %",
+  "product": "Non-iron shirt",
+  "order": {
+    "unit": "pcs"
+  },
+  "ledger": {
+    "basis": "actual cost",
+    "items": [
+      [
+        "4,400 pcs at the DC returned to vendor (FOB)",
+        110000
+      ],
+      [
+        "5,200 pcs at the DC to the discount channel (40% of FOB as allowance)",
+        52000
+      ],
+      [
+        "Interlining replacement rework on 4,300 pcs and retesting (actual spend)",
+        19250
+      ],
+      [
+        "4,500 pcs downgraded at the factory (70% of FOB)",
+        78750
+      ]
+    ],
+    "allocation": "Shared by root cause between the fabric mill (skew, compacting) and the garment factory (interlining substitution)"
+  },
+  "disposition": [
+    {
+      "scope": "DC lots with skew ≤ 3%",
+      "rationale": "Twist passes but collar is out of tolerance; discount channel with updated product description"
+    },
+    {
+      "scope": "Other DC lots",
+      "rationale": "Both twist and collar fail"
+    },
+    {
+      "scope": "Factory, collars not yet attached, finishing lots with skew ≤ 3%",
+      "rationale": "Interlining replaced; 5 pcs per finishing lot washed 3 times and retested for twist, collar and sleeve length, released only when all meet the customer requirements"
+    },
+    {
+      "scope": "Factory, collars not yet attached, finishing lots with skew > 3%",
+      "rationale": "Panels already cut on the skewed grain; replacing the interlining cannot correct twist"
+    },
+    {
+      "scope": "Factory finished goods, failed sampling",
+      "rationale": "Twist, collar or sleeve length fails; downgraded"
+    },
+    {
+      "scope": "Factory finished goods, passed sampling",
+      "rationale": "Twist, collar and sleeve length all pass"
+    }
+  ],
+  "reviewNotes": "Migrated from v1; revised after two rounds of expert audit, awaiting assigned reviewers; revised on 2026-10-27 per audits/AUDIT-20261027-all.md of the Chinese edition (responses in that edition's audits/AUDIT-20261027-all-response.md); must be re-reviewed under GOV-01"
+}

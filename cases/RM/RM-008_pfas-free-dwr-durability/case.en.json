@@ -1,0 +1,14 @@
+{
+  "title": "C0 DWR replacing PFAS: spray-rating washdown after laundering",
+  "summary": "To comply with CA AB 1817, an outdoor jacket fabric switched from C6 fluorinated DWR to C0 non-fluorinated DWR. Initial spray rating of 90 matched C6, but after 5 home washes it dropped from 90 to 50 (customer requirement ≥ 70). By optimizing the curing temperature window, increasing crosslinker dosage and introducing a tumble-dry reactivation step, the post-5-wash spray rating was restored to 80.",
+  "headline": "Spray rating 50 ⟴ 80",
+  "product": "Polyester taslan PU-coated outdoor jacket fabric",
+  "order": {
+    "unit": "tonnes of fabric"
+  },
+  "metricNotes": {
+    "spray-rating": "AATCC 22, after 5 washes per AATCC 135 Procedure (1)(V)(Aiii)",
+    "hydrostatic-mm": "AATCC 127, PU-coated face, after 5 washes; DWR change did not affect coating"
+  },
+  "reviewNotes": "New case, pending reviewer sign-off"
+}

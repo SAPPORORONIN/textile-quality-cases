@@ -1,0 +1,14 @@
+{
+  "title": "Down pillow insert losing loft quickly: improving fill weight and construction",
+  "summary": "After launch, consumers said the down pillow \"went flat after two nights\" and had \"no support at all\"; loft collapse was the top complaint in low-score reviews. Root causes were fill weight at the bottom of the spec, a low down cluster ratio giving poor loft recovery, and no internal baffle, so fill migrated and settled heavily. Raising fill weight, tightening the minimum down cluster ratio and adding an internal chamber cut loft-related complaints significantly.",
+  "headline": "Loft complaint rate 2.6 ⟴ 0.7 %",
+  "product": "Down pillow insert",
+  "order": null,
+  "ledger": null,
+  "disposition": null,
+  "metricNotes": {
+    "loft-complaint-rate": "Loft/collapse complaint rate (loft-related negative reviews / total reviews in the same period × 100%)",
+    "loft-retention-pct": "Loft retention after 50 compression-recovery cycles, %"
+  },
+  "reviewNotes": "Draft CI case based on public consumer review data; pending audit"
+}

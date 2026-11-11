@@ -1,0 +1,12 @@
+{
+  "title": "Complaint and internal quality issue 8D closure-time management",
+  "summary": "Median 8D closure cycle reduced from 67 to 23 days; repeat issue rate from 34% to 12%. Severity-tiered SLAs, cross-functional escalation, and a monthly Pareto driving repeat-issue PDCA projects.",
+  "headline": "8D closure cycle 67 ⟴ 23 days",
+  "product": "All categories",
+  "metricNotes": {
+    "8d-closure-days": "Median of all 8Ds; Critical SLA 14 days, Major SLA 30 days",
+    "repeat-issue-rate": "Same supplier x same failure mode re-opened within 12 months",
+    "claim-recovery-rate": "Claim recovery rate after integration with SYS-002 COPQ system"
+  },
+  "reviewNotes": "New case, pending reviewer sign-off"
+}

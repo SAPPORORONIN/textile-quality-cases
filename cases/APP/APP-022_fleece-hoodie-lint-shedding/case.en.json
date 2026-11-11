@@ -1,0 +1,13 @@
+{
+  "title": "Excess lint loss in laundering of cotton/polyester fleece hoodie fabric",
+  "summary": "After the raising machine's card clothing wore, the mill increased raising from 3 passes to 4, and it then skipped de-linting while the tumble de-linter was under repair for 5 weeks; the lot mean lint loss was 0.9%. With new card clothing, 3 raising passes and de-linting made mandatory, the next 20 lots averaged 0.35%.",
+  "headline": "Lint loss in laundering 0.9 ⟴ 0.35 %",
+  "product": "Men's cotton/polyester fleece hoodie",
+  "order": null,
+  "ledger": null,
+  "disposition": null,
+  "metricNotes": {
+    "lint-loss": "Customer gravimetric method: 3 overlocked specimens of 50 × 50 cm per fabric lot, weighed after ASTM D1776 conditioning, washed and dried 3 times under AATCC 135 conditions and weighed again after conditioning; lot means, before over 18 lots, after over 20 lots following the change"
+  },
+  "reviewNotes": "Generated in loop round 2 and independently audited (audits/AUDIT-20261105-loop02.md); pending review by an assigned reviewer per GOV-01"
+}

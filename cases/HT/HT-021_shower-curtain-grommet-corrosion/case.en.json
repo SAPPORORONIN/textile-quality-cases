@@ -1,0 +1,57 @@
+{
+  "title": "Shower curtain grommets substituted with nickel-plated steel fail salt spray",
+  "summary": "Short of brass strip, the hardware supplier switched two grommet lots to nickel-plated cold-rolled steel while the COA still said brass, and red rust appeared after 4 h of pre-shipment salt spray. 6,000 curtains traced by grommet lot had brass grommets reset and the remaining steel grommets were returned; incoming inspection added magnet and XRF material checks.",
+  "headline": "Salt spray hours to failure 4 ⟴ 72 h",
+  "product": "Polyester shower curtain (metal grommets)",
+  "order": {
+    "unit": "pcs"
+  },
+  "ledger": {
+    "basis": "actual cost",
+    "items": [
+      [
+        "Removing steel grommets and setting brass grommets on 6,000 pcs (labor)",
+        5400
+      ],
+      [
+        "180 pcs scrapped for headers cut during removal (FOB)",
+        756
+      ],
+      [
+        "72,000 sets of replacement brass grommets",
+        1440
+      ],
+      [
+        "Testing and tracing (actual spend)",
+        1600
+      ],
+      [
+        "Repacking and overtime (actual spend)",
+        1300
+      ]
+    ],
+    "allocation": "The hardware supplier substituted the material without approval and issued an untrue COA, so under the trim supply agreement it bears removal and resetting labor, scrap, replacement grommets and repacking overtime; the curtain factory bears testing and tracing, because its incoming inspection checked only appearance and dimensions"
+  },
+  "disposition": [
+    {
+      "scope": "Unused steel grommets (rest of lot C and lot D)",
+      "rationale": "Magnet and XRF confirmed nickel-plated steel, not the ordered material; returned to the hardware supplier for replacement with brass grommets"
+    },
+    {
+      "scope": "Curtains fitted with steel grommets (packed)",
+      "rationale": "Steel grommet flange cut open with a grommet removal cutter and the grommet taken out, and a brass grommet of the same size set in the original hole; grommet pull-out and salt spray sampled on every lot, repacked and released after passing"
+    },
+    {
+      "scope": "Headers cut during removal and resetting",
+      "rationale": "Fabric and interlining at the hole edge cut, so the reset grommet is not secure; cannot be repaired"
+    },
+    {
+      "scope": "Curtains fitted with brass grommets (lots A and B, including those shipped)",
+      "rationale": "Magnet and XRF confirmed brass, with base-metal corrosion only after 72 h of salt spray; not affected"
+    }
+  ],
+  "metricNotes": {
+    "salt-spray-hours": "ASTM B117 (5% NaCl, 35 °C) on grommets set in the curtain; customer-defined failure is base-metal corrosion (red rust or verdigris); before is the steel grommet lots, after is the replacement brass grommets"
+  },
+  "reviewNotes": "Generated in loop round 2 and independently audited (audits/AUDIT-20261105-loop02.md); pending review by an assigned reviewer per GOV-01"
+}

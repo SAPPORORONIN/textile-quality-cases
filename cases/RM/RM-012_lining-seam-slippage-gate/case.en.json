@@ -1,0 +1,13 @@
+{
+  "title": "Polyester taffeta lining: seam slippage in a cost-down construction, caught pre-production",
+  "summary": "The mill's cost-down cut weft density from 88 to 76 picks/in and added a silicone softener; the lining's 6 mm seam opening load was only 9.5 lbf. A pre-production comparison of weft density and finish led to 90 picks/in with an anti-slip finish, giving 18.0 lbf; the gate was passed after tear strength was retested.",
+  "headline": "Seam 1/4 in opening load 9.5 ⟴ 18.0 lbf",
+  "product": "Polyester taffeta lining",
+  "order": null,
+  "ledger": null,
+  "disposition": null,
+  "metricNotes": {
+    "seam-opening-load-lbf": "ASTM D1683, 301 stitch at 12 SPI, seam parallel to weft with load along warp (weak direction), mean of 5 specimens"
+  },
+  "reviewNotes": "Generated in loop round 1 and independently audited (audits/AUDIT-20261105-loop01.md); pending review by an assigned reviewer per GOV-01"
+}

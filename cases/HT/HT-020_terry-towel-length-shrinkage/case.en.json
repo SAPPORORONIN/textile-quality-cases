@@ -1,0 +1,13 @@
+{
+  "title": "Cotton terry bath towel: excessive length shrinkage after laundering",
+  "summary": "After dyeing, towels were dried on a tenter frame at zero overfeed, stretching the warp; length shrinkage after laundering averaged 8.6% by lot. After switching to relax conveyor drying and lengthening the woven length accordingly, 40 lots averaged 4.9% and 38 passed.",
+  "headline": "Dimensional change -8.6 ⟴ -4.9 %",
+  "product": "Cotton terry bath towel",
+  "order": null,
+  "ledger": null,
+  "disposition": null,
+  "metricNotes": {
+    "dimensional-change-pct": "After 3 launderings by the AATCC 135 method, length (warp); production-lot average, 24 lots before and 40 lots after"
+  },
+  "reviewNotes": "Generated in loop round 1 and independently audited (audits/AUDIT-20261105-loop01.md); pending review by an assigned reviewer per GOV-01"
+}

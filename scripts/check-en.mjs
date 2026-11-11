@@ -1,5 +1,5 @@
 // 英文版检查：中英对照是否逐块对齐、数字是否齐全、英文里是否残留中文、注册表与标签是否有英文。
-// 用法：node scripts/check-en.mjs [--strict] [案例ID ...]   不带案例 ID 时检查全部案例。需先运行构建生成 dist/catalog.json。
+// 用法：node scripts/check-en.mjs [--strict] [案例ID ...]   不带案例 ID 时检查全部案例。需先运行构建生成 dist/catalog.json 与 dist/cases-en.js（英文条目来自各案例目录下的 case.en.json 与 case.en.md）。
 // 数字缺失默认只报警告（旧译文常写精确值或英文单词）；--strict 时按错误处理，循环新写的案例用 --strict。
 import fs from 'node:fs';
 import vm from 'node:vm';
@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const win = {};
 const ctx = vm.createContext({ window: win });
-for (const f of ['site/markdown.js', 'site/cases-en.js', 'site/registry-en.js', 'site/i18n.js']) {
+for (const f of ['site/markdown.js', 'dist/cases-en.js', 'site/registry-en.js', 'site/i18n.js']) {
   vm.runInContext(fs.readFileSync(path.join(root, f), 'utf8').replace(/^﻿/, ''), ctx, { filename: f });
 }
 const C = JSON.parse(fs.readFileSync(path.join(root, 'dist/catalog.json'), 'utf8'));

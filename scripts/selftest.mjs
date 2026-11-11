@@ -44,6 +44,8 @@ const cases = [
   ['已批准案例引用未核实法规', (d) => editJson(d, (f) => { f.review.status = 'approved'; }), '已批准案例所引用法规'],
   ['ID 前缀与领域不符', (d) => editJson(d, (f) => { f.domain = 'apparel'; }), 'ID 前缀与领域不符'],
   ['台账口径不在注册表中', (d) => editJson(d, (f) => { f.ledger.basis = '货值'; }), 'ledger.basis 非法'],
+  ['英文文件有拼错的字段名', (d) => { const p = path.join(d, SAMPLE, 'case.en.json'); const f = JSON.parse(fs.readFileSync(p, 'utf8')); f.sumary = 'x'; fs.writeFileSync(p, JSON.stringify(f)); }, 'case.en.json 有未知字段 sumary'],
+  ['英文叙述文件缺失', (d) => fs.rmSync(path.join(d, SAMPLE, 'case.en.md')), '缺少 case.en.md'],
   ['文档状态非法', (d) => addDoc(d, 'status: "final"'), 'status 非法 final'],
   ['已批准文档修改晚于评审', (d) => addDoc(d, 'status: "approved"\nreviewedAt: "2026-01-01"\nupdatedAt: "2026-02-01"'), '文档修改晚于评审'],
 ];

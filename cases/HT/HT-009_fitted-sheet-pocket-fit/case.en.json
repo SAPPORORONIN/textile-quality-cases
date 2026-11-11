@@ -1,0 +1,11 @@
+{
+  "title": "Fitted sheets: mattress depth fit and product-page information",
+  "summary": "Built a mattress-depth fit matrix and wrote the pocket-depth tier into SKUs, carton marks and picking rules.",
+  "headline": "Fit-to-product return rate 6.9 ⟴ 2.8 %",
+  "product": "Fitted sheet",
+  "disposition": [],
+  "metricNotes": {
+    "misship-return-rate": "Mis-shipment of the adjacent depth tier, by order"
+  },
+  "reviewNotes": "Migrated from v1; revised after two rounds of expert audit, awaiting assigned reviewers; revised on 2026-10-27 per audits/AUDIT-20261027-all.md of the Chinese edition (responses in that edition's audits/AUDIT-20261027-all-response.md); must be re-reviewed under GOV-01"
+}

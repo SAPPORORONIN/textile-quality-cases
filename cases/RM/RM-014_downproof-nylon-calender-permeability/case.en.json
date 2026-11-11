@@ -1,0 +1,53 @@
+{
+  "title": "Calender temperature out of control drives air permeability of nylon downproof fabric over limit",
+  "summary": "A failed thermocouple on the calender's thermal oil control left the roll surface at 152 °C (display 185 °C), and lots 3 and 4 of the downproof fabric measured 1.9 cc/s/cm². Cut panels were scrapped and the 22,440 uncut yards recalendered at the mill to 0.6; the mill now tests air permeability lot by lot and measures calender roll surface temperature every shift.",
+  "headline": "Fabric air permeability (downproofness) 1.9 ⟴ 0.6 cc/s/cm²",
+  "product": "20D nylon high-density downproof taffeta",
+  "order": {
+    "unit": "yd"
+  },
+  "ledger": {
+    "basis": "actual cost",
+    "items": [
+      [
+        "7,560 yd of lot 3 cut panels scrapped (fabric price)",
+        24192
+      ],
+      [
+        "Cutting labor lost on 4,200 pcs",
+        1470
+      ],
+      [
+        "Recalendering and roll-by-roll retesting of 22,440 yd at the mill (actual spend)",
+        4039
+      ],
+      [
+        "Testing and tracing (actual spend)",
+        2600
+      ],
+      [
+        "Transport both ways (actual spend)",
+        1900
+      ]
+    ],
+    "allocation": "The mill lost control of its equipment and did not test lot by lot for the COA, so it bears panel scrap, recalendering, transport and replacement fabric; the garment factory broke the customer's \"no cutting before lab release\" rule and bears cutting labor; testing and tracing are split equally"
+  },
+  "disposition": [
+    {
+      "scope": "Lot 3 cut panels (enough for 4,200 pcs)",
+      "rationale": "Calendering must be done on full-width continuous fabric, so panels cannot be recalendered; adding a downproof inner liner would change the product construction, which the customer did not accept"
+    },
+    {
+      "scope": "Lot 3 uncut and all of lot 4",
+      "rationale": "The fabric has no coating and can be recalendered once the roll surface is verified at 185 °C; every roll retested for air permeability and tear strength and released after passing"
+    },
+    {
+      "scope": "Lots 1 and 2, and lot 5 made after the thermocouple was replaced",
+      "rationale": "Roll-by-roll retest of air permeability at 0.5-0.8 cc/s/cm², passing"
+    }
+  ],
+  "metricNotes": {
+    "downproof-air-permeability": "ASTM D737, 125 Pa, test area 38 cm², 5 points per roll; before is the lot mean of lots 3 and 4, after is the lot mean after recalendering"
+  },
+  "reviewNotes": "Generated in loop round 2 and independently audited (audits/AUDIT-20261105-loop02.md); pending review by an assigned reviewer per GOV-01"
+}

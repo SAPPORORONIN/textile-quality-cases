@@ -1,0 +1,46 @@
+{
+  "title": "Training swimwear: chlorine degradation of spandex and seam cracking when wet",
+  "summary": "The fabric mill substituted ordinary spandex without approval; combined with overheated heat-setting and hot tumble drying, the fabric tore along needle holes when stretched wet. 18,400 pcs in stock could not be saved and were recycled with labels removed.",
+  "headline": "Elongation retention after cycling 62 ⟴ 91 %",
+  "product": "Swimwear",
+  "order": {
+    "unit": "pcs"
+  },
+  "ledger": {
+    "basis": "actual cost",
+    "items": [
+      [
+        "18,400 pcs in stock and about 400 withdrawn (FOB)",
+        263200
+      ],
+      [
+        "About 3,100 quality returns from sold goods (FOB)",
+        43400
+      ],
+      [
+        "Return logistics and customer service handling (actual spend)",
+        28600
+      ]
+    ],
+    "allocation": "Fabric mill 80% (unauthorized spandex substitution, overheated heat-setting) / garment factory 20% (hot tumble drying deviating from the process card)"
+  },
+  "disposition": [
+    {
+      "scope": "Unshipped at the factory",
+      "rationale": "The spandex grade determines chlorine resistance; it cannot be reworked"
+    },
+    {
+      "scope": "Unsold first-lot units withdrawn",
+      "rationale": "Same lot with ordinary spandex; cannot be reworked"
+    },
+    {
+      "scope": "Knit and dyed but uncut fabric with ordinary spandex",
+      "rationale": "Ordinary spandex does not meet the specification; borne by the fabric mill"
+    },
+    {
+      "scope": "Remaining unproduced order",
+      "rationale": "Re-knit and re-dyed with chlorine-resistant spandex; produced after pool-cycle verification"
+    }
+  ],
+  "reviewNotes": "Migrated from v1; revised after two rounds of expert audit, awaiting assigned reviewers; revised on 2026-10-27 per audits/AUDIT-20261027-all.md of the Chinese edition (responses in that edition's audits/AUDIT-20261027-all-response.md); must be re-reviewed under GOV-01"
+}

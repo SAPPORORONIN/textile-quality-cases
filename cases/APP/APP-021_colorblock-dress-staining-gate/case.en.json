@@ -1,0 +1,13 @@
+{
+  "title": "Navy staining onto white panels of a cotton color-block dress, caught before production",
+  "summary": "The dyehouse cut soaping after deep navy reactive dyeing from two at 95 °C to one at 80 °C, leaving unfixed hydrolyzed dye, and AATCC 61 2A cotton staining was grade 2.5. A pre-production gradient on soaping conditions led to restoring two 95 °C soapings without fixing agent: staining grade 4.0 and white garment panels grade 4 after washing; the gate was passed.",
+  "headline": "Staining grade 2.5 ⟴ 4.0 grade",
+  "product": "Women's color-block cotton knit dress",
+  "order": null,
+  "ledger": null,
+  "disposition": null,
+  "metricNotes": {
+    "staining-grade": "AATCC 61 2A, staining on the cotton strip of the multifiber fabric, rated with the AATCC EP2 Gray Scale; before is the pre-release test of the first navy bulk dye lot, after is the retest of the same lot after two additional 95 °C soapings and refinishing"
+  },
+  "reviewNotes": "Generated in loop round 2 and independently audited (audits/AUDIT-20261105-loop02.md); pending review by an assigned reviewer per GOV-01"
+}

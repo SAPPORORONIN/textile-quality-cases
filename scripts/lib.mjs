@@ -51,6 +51,15 @@ export function loadCases() {
       try { item.facts = JSON.parse(fs.readFileSync(jsonPath, 'utf8')); } catch (e) { item.errors.push(`case.json 无法解析: ${e.message}`); }
       try { item.narrative = fs.readFileSync(mdPath, 'utf8').replaceAll('\r\n', '\n'); } catch { item.errors.push('缺少 case.md'); item.narrative = ''; }
       item.reviews = fs.readdirSync(dir).filter((f) => /^review-\d{8}\.md$/.test(f));
+      // 英文译文：case.en.json（结构化字段）+ case.en.md（叙述），两个文件要么都有要么都没有
+      const enJsonPath = path.join(dir, 'case.en.json');
+      const enMdPath = path.join(dir, 'case.en.md');
+      item.en = null;
+      if (fs.existsSync(enJsonPath) || fs.existsSync(enMdPath)) {
+        item.en = {};
+        try { item.en.facts = JSON.parse(fs.readFileSync(enJsonPath, 'utf8')); } catch (e) { item.errors.push(`case.en.json 缺失或无法解析: ${e.message}`); }
+        try { item.en.narrative = fs.readFileSync(enMdPath, 'utf8').replaceAll('\r\n', '\n'); } catch { item.errors.push('有 case.en.json 但缺少 case.en.md'); }
+      }
       out.push(item);
     }
   }

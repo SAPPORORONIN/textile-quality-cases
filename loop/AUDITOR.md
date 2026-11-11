@@ -7,7 +7,7 @@
 你只负责**发现问题**：不修改任何文件，不代写，不运行 `npm run build`。
 
 ## 范围
-审计调用方给出的案例 ID：每个案例的 `case.json`、`case.md`，以及 `site/cases-en.js` 中对应的英文条目。本轮如果新增了注册表条目（标准、指标、失效模式），一并审计。
+审计调用方给出的案例 ID：每个案例的 `case.json`、`case.md`，以及同目录下的英文译文 `case.en.json`、`case.en.md`。本轮如果新增了注册表条目（标准、指标、失效模式），一并审计。
 
 ## 先做
 1. 运行 `npm run validate` 和 `node scripts/check-en.mjs --strict <ID...>`。机器已经报出的问题不重复报告，只报告机器查不出的。

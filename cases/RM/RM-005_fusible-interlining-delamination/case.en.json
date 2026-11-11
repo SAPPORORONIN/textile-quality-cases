@@ -1,0 +1,46 @@
+{
+  "title": "Fusible interlining: wash blistering, delamination and front-panel distortion",
+  "summary": "The interlining supplier changed the adhesive web model without notice; lower dot density combined with a fusing-press temperature sensor drift caused front-panel and sleeve-placket interlinings to blister and delaminate after 3 washes. Cut panels were batch-tested for peel strength; failing lots were stripped and re-fused; the trim change-lock procedure was written into the supplier manual.",
+  "headline": "Bond peel strength 2.8 ⟴ 8.5 N/cm",
+  "product": "Fusible interlining for men's dress shirts",
+  "order": {
+    "unit": "pcs"
+  },
+  "ledger": {
+    "basis": "actual cost",
+    "items": [
+      [
+        "12,000 pcs stripping and re-fusing labor and materials",
+        36000
+      ],
+      [
+        "3,200 pcs downgraded (FOB less ~45% residual value)",
+        38720
+      ],
+      [
+        "Fusing machine temperature sensor calibration and validation",
+        1800
+      ]
+    ],
+    "allocation": "Interlining supplier bears material cost difference and stripping/re-fusing labor; garment factory bears equipment calibration and downgrade residual loss"
+  },
+  "disposition": [
+    {
+      "scope": "Fused cut panels",
+      "rationale": "Bond peel strength 2.5-4.8 N/cm after 3 washes (requirement >= 6.0); stripped with steam and re-fused with correct spec interlining; 5 pcs per batch sampled, washed 3x, verified peel >= 6.0 N/cm with no visual bubbling before release"
+    },
+    {
+      "scope": "Fused cut panels",
+      "rationale": "Front-placket interlining bubbling with irreversible heat damage to base fabric; steam-stripped panels show permanent press marks; sold through brand outlet at factory-store pricing, care label changed to dry clean only"
+    },
+    {
+      "scope": "Remaining unfused panels and subsequent production",
+      "rationale": "Reverted to original spec interlining; after machine calibration, first-article peel strength 8.2-9.1 N/cm; 3-wash visual and peel test passed"
+    }
+  ],
+  "metricNotes": {
+    "bond-peel-n": "180 deg peel, 50 mm/min; tested after 3 washes",
+    "dp-grade": "AATCC 124, after 3 washes"
+  },
+  "reviewNotes": "New case, pending reviewer sign-off"
+}

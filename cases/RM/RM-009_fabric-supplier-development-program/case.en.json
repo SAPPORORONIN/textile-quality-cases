@@ -1,0 +1,10 @@
+{
+  "title": "Fabric supplier quality development program: from corrective-driven to capability building",
+  "summary": "The brand’s fabric supplier quality management was stuck in a ‘send an 8D when something goes wrong’ corrective mode, with no proactive supplier capability building. Established a fabric Supplier Quality Development (SQD) program, deploying SPC capability at 3 strategic fabric mills with online monitoring of GSM and color difference, raising fabric incoming acceptance rate from 82% to 95%.",
+  "headline": "FTR (audited basis) 82 ⟴ 95 %",
+  "product": "All fabric categories",
+  "metricNotes": {
+    "ftr-audited": "Incoming pass rate of 3 strategic fabric mills — using ftr-audited metric (brand QA/IQC first-pass judgment), not final garment inspection"
+  },
+  "reviewNotes": "New case, pending reviewer sign-off"
+}
