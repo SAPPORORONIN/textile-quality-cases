@@ -47,6 +47,8 @@ The protector from before the improvement was taken apart and the noise sources 
 | No brushed backing on the film to damp sound | Product design | 35% |
 | No mechanical softening after lamination | Process | 25% |
 
+This table is the estimate from the teardown stage. The DOE results are in the Check part of section 3: the brushed backing had the largest main effect (45%) and film thickness came second (30%), a different order from this table; the DOE result takes precedence.
+
 ---
 
 ## 3. Improvement actions (PDCA)

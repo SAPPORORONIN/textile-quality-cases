@@ -17,7 +17,7 @@
    | Tenter frame, 6% overfeed | -6.3% | -2.4% |
    | Relax conveyor dryer (low tension, oscillating hot air) | -4.6% | -3.0% |
 
-   The first row matches bulk conditions and is close to the bulk lot average. Raising overfeed alone stays close to the limit; relax drying lets the fabric fully retract while wet before drying, giving the least shrinkage in length; shrinkage in width rises slightly but stays within the limit. Why width rises was not verified separately; it is presumably related to the relax dryer having no width control, leaving the weft-direction structure not yet stable in the factory, and the magnitude is under 1 percentage point. With only 3 towels per cell, this shows direction and magnitude only.
+   The first row matches bulk conditions and is close to the bulk lot average. Raising overfeed alone still fails (-6.3% against the -6.0% limit); relax drying lets the fabric fully retract while wet before drying, giving the least shrinkage in length; shrinkage in width rises slightly but stays within the limit. Why width rises was not verified separately; it is presumably related to the relax dryer having no width control, leaving the weft-direction structure not yet stable in the factory, and the magnitude is under 1 percentage point. With only 3 towels per cell, this shows direction and magnitude only.
 4. **System cause**: To increase capacity, the factory had switched towel drying to the tenter, leaving the original relax dryer idle in the workshop, and accepted goods on finished dimensions; finished length "passed" in the stretched state, hiding the latent shrinkage.
 
 ## 3. Improvement actions

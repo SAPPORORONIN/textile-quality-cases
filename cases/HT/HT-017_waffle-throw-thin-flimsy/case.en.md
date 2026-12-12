@@ -23,7 +23,9 @@ Thinness complaints stood out among low-score reviews. Some returning customers 
 | too thin | 18 | 40% |
 | flimsy/lightweight | 12 | 27% |
 | no weight | 8 | 18% |
-| thinner than before | 7 | 15% |
+| thinner than before | 7 | 16% |
+
+Shares are rounded to whole numbers and total 101%.
 
 ### 2.2 5-Why analysis
 
@@ -58,7 +60,7 @@ Thinness complaints stood out among low-score reviews. Some returning customers 
 
 1. **Restore fabric weight**: from 280 g/m2 to 350 g/m2 (slightly above the old 340, to offset weight loss after washing)
 2. **Restore the yarn spec**: from 21S single yarn back to 16S/2 two-ply to give the waffle cells more structural support
-3. **Optimize weaving parameters**: adjust the sinker height on the waffle looms, targeting a cell height ≥ 2.0 mm
+3. **Optimize weaving parameters**: raise the weft density and adjust warp tension on the dobby looms, targeting a cell height ≥ 2.0 mm
 4. **Set up a cost optimization review gate**: any future spec change must include a subjective hand blind test and a cell structure measurement
 
 ### Do
@@ -66,13 +68,13 @@ Thinness complaints stood out among low-score reviews. Some returning customers 
 - Discuss the new spec (16S/2 two-ply yarn, 350 GSM target) with the fabric supplier and verify on samples
 - Tune cell depth parameters on the looms and weave a small 500 m trial
 - Test the new fabric's stability after washing (GSM retention after 5 home launderings)
-- Cost analysis: restoring the yarn and weight is expected to raise FOB by about $5–7 per piece
+- Cost analysis: restoring the yarn and weight is expected to raise FOB from about $32 per piece by about $5–7
 
 ### Check
 
 - Measured GSM of the new fabric was 348–355 g/m2, in spec
 - Measured cell height was 2.1 mm (old version 2.0 mm), back to the old level
-- GSM retention after 5 washes was 92% (about 320–327 g/m2 after washing), still above the old version after washing
+- GSM retention after 5 washes was 92% (about 320–327 g/m2 after washing), above the old version's about 306–313 g/m2 after 5 washes under the same conditions (old retention 90–92%)
 - The perceived heft blind test score (n=30) was 4.0 (out of 5); the earlier 2.1 and the old version's 3.8 come from the n=20 comparison test in section 2.4, with a different panel and method, so before and after can only be compared for direction
 - Tear strength rose from 12 N before improvement to 18 N, improving durability as well
 
@@ -99,7 +101,7 @@ Over a 16-week comparable observation (16 weeks after the new version launched v
 
 **Notes**:
 - In essence the improvement "corrected over-aggressive cost optimization": the product went too far in one spec cut, and consumers voted with bad reviews. Complaints dropped sharply once the spec was restored
-- FOB rose by about $5–7 per piece (about 8–10%); the thinness complaint rate and thickness score showed it was necessary, and the case does not quantify return costs. More importantly, it protected the brand's "luxury" positioning
+- FOB rose by about $5–7 per piece (about 16–22%); the thinness complaint rate and thickness score showed it was necessary, and the case does not quantify return costs. More importantly, it protected the brand's "luxury" positioning
 - The "thinner than before" complaints show that some returning customers track product quality; these consumers are the brand's most valuable source of feedback
 
 ---
@@ -121,6 +123,6 @@ Over a 16-week comparable observation (16 weeks after the new version launched v
 - **Task**: "I needed to restore the product's texture, and set up a mechanism so future cost optimization would not go too far again."
 - **Action**:
   1. Restored the yarn spec and fabric weight (280 → 350 GSM) and optimized weaving parameters to restore cell depth;
-  2. FOB rose by about $5–7 per piece (about 8–10%), and I used the complaint rate and thickness score to show it was necessary; the case does not quantify return costs;
+  2. FOB rose by about $5–7 per piece (about 16–22%), and I used the complaint rate and thickness score to show it was necessary; the case does not quantify return costs;
   3. Set up a spec change review gate: any change affecting hand must come with a subjective blind test and a structure measurement report.
 - **Result**: "After 16 weeks, the thinness complaint rate fell from 2.4% to 0.5%, and the perceived heft score recovered from 2.1 to 4.0 (different panels before and after, so this shows direction only). The biggest lesson learned: cost optimization cannot look only at lab data (GSM and strength); it must also evaluate the subjective experience consumers can perceive. A cell depth drop from 2.0 mm to 1.2 mm is just a number on a spec sheet, but consumers notice it the moment they touch it."

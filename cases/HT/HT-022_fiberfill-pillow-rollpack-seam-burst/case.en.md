@@ -3,7 +3,7 @@
 - **Product**: Standard size (20 × 26 in) pillow insert, filled with 650 g of hollow polyester fiber; the shell is 100% cotton high-density twill (233 threads per square inch), closed all around with a 301 lockstitch seam in Tex 40 polyester core-spun thread.
 - **Customer**: The home private label of a large US retail chain, sold mainly online.
 - **Change**: To cut e-commerce freight, the customer asked for pillow inserts to move from flat packing to compressed roll packing: the insert is put in a PE bag, pressed by a platen to about 1/6 of its original thickness, then rolled and boxed. The factory added a roll-packing line.
-- **Source of the requirements**: Customer specification (not a legal requirement): pillow shell seam breaking force ≥ 200 N (customer seam method, referencing the ASTM D1683 grab method, 5 specimens). The flat-pack specification covered only appearance and dimensions with no seam strength requirement; this requirement was added with roll packing.
+- **Source of the requirements**: Customer specification (not a legal requirement): pillow shell seam breaking force ≥ 200 N (customer seam method, referencing the ASTM D1683 grab method, 5 specimens, taken from the middle of the long side with the seam perpendicular to the load). The flat-pack specification covered only appearance and dimensions with no seam strength requirement; this requirement was added with roll packing.
 - **Problem**: In the 6 weeks after the roll-packing line started, **1.8%** of inserts burst at the seam during compression and rolling, exposing fiber; they were pulled in line and reworked (opened, refilled into a new shell and sewn closed). Every break tore along the needle-hole line of the seam while the thread itself stayed intact. Seam breaking force by the customer method was **168 N**, below the new specification.
 - **Goods already shipped**: For the 4 lots already shipped, 12,400 pcs in total, the customer unrolled 200 pcs at the DC; 2 had needle-line tears no longer than 2 cm at the seam, with no fiber escaping; retested by the customer's pillow pounding test (500 times), these 2 tears did not grow. After assessment the customer decided to keep selling, and customer service codes "seam open" returns separately for tracking, with the cost of these returns borne by the factory.
 
@@ -42,7 +42,7 @@
 
 - In the 8 weeks after the change, 41,600 inserts were roll-packed with 42 in-line bursts (0.1%);
 - Weekly seam breaking force checks averaged **245 N**, with a lowest single specimen of 231 N;
-- "Seam open" returns of goods already shipped (customer service code, confirmed by physical inspection): 4 pcs in the 8 weeks before the change (5,200 pcs sold in that period) and 3 pcs in the 8 weeks after (6,100 pcs sold), no increase; the customer continues to track them.
+- "Seam open" returns of goods already shipped (customer service code, confirmed by physical inspection): counting only the 12,400 pcs of old-process goods already shipped, 4 pcs in the first 8 weeks on sale (5,200 pcs sold in that period) and 3 pcs in the next 8 weeks (6,100 pcs sold), no increase; the customer continues to track them.
 
 ## 6. STAR
 
