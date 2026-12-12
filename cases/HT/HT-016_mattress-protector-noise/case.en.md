@@ -1,6 +1,6 @@
 ## 1. Background and problem
 
-A waterproof mattress protector (lyocell fabric laminated to a TPU waterproof film) from a US DTC home textile brand drew persistent complaints about **noise (crinkly / noisy)** on its e-commerce channel. The feedback was strongly worded, and the noise directly affected sleep quality:
+A waterproof mattress protector (lyocell knit fabric laminated to a TPU waterproof film) from a US DTC home textile brand drew persistent complaints about **noise (crinkly / noisy)** on its e-commerce channel. The feedback was strongly worded, and the noise directly affected sleep quality:
 
 - "Very noisy, it crinkles every time I turn over, reminds me of a diaper"
 - "Rustles all night, woke me up several times"
