@@ -41,6 +41,10 @@
     {
       "scope": "Earlier goods of the style at the DC, not yet on shelves",
       "rationale": "Quarantined at the DC; a third party re-inspected with the same plan and found nothing"
+    },
+    {
+      "scope": "Already on shelves or sold",
+      "rationale": "Cannot be re-inspected piece by piece; the 6,620 pcs re-inspected at the factory and the DC showed no fragments, so after a joint assessment the customer, Legal and QA decided not to recall, recorded the conclusion, and screened consumer complaints weekly for 6 months for the keywords \"puncture, metal, sharp object\""
     }
   ],
   "reviewNotes": "Migrated from v1; revised after two rounds of expert audit, awaiting assigned reviewers; revised on 2026-10-27 per audits/AUDIT-20261027-all.md of the Chinese edition (responses in that edition's audits/AUDIT-20261027-all-response.md); must be re-reviewed under GOV-01"

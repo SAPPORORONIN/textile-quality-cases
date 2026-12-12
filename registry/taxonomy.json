@@ -1,5 +1,5 @@
 {
-  "version": "2.2.0",
+  "version": "2.3.0",
   "domains": {
     "apparel": "服装",
     "home-textile": "家纺",
@@ -35,7 +35,8 @@
     "recycle": "去标后回收处理",
     "scrap": "报废",
     "recondition-under-supervision": "经监管机构批准的监管下整改",
-    "redesign": "未生产部分按工程变更重新设计"
+    "redesign": "未生产部分按工程变更重新设计",
+    "monitor-no-recall": "已售部分不召回、持续监测（须有评估结论与监测方案）"
   },
   "failureModes": {
     "pilling": "起毛起球",

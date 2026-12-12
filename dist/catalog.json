@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
   "libraryVersion": "2.4.1",
-  "builtAt": "2026-12-12T11:33:37.682Z",
+  "builtAt": "2026-12-12T11:34:24.188Z",
   "taxonomy": {
-    "version": "2.2.0",
+    "version": "2.3.0",
     "domains": {
       "apparel": "服装",
       "home-textile": "家纺",
@@ -95,7 +95,8 @@
       "recycle": "去标后回收处理",
       "scrap": "报废",
       "recondition-under-supervision": "经监管机构批准的监管下整改",
-      "redesign": "未生产部分按工程变更重新设计"
+      "redesign": "未生产部分按工程变更重新设计",
+      "monitor-no-recall": "已售部分不召回、持续监测（须有评估结论与监测方案）"
     },
     "failureModes": {
       "pilling": "起毛起球",
@@ -7405,6 +7406,13 @@
           "unit": "件",
           "decision": "release",
           "rationale": "DC 隔离，第三方按同方案复检无异常"
+        },
+        {
+          "scope": "已上架或已售",
+          "quantity": 1600,
+          "unit": "件",
+          "decision": "monitor-no-recall",
+          "rationale": "无法逐件复检；在厂和 DC 复检的 6,620 件未发现碎片，客户、法务与 QA 共同评估后不召回，记录评估结论，按“刺伤、金属、尖锐物”关键词逐周筛查消费者投诉 6 个月"
         }
       ],
       "headlineText": null,
@@ -7415,7 +7423,7 @@
         "reviewedAt": null,
         "notes": "v1 迁移；已经过两轮专家审计修订，待指定评审人签核；2026-10-27 按 audits/AUDIT-20261027-all.md 修订（处理结果见 audits/AUDIT-20261027-all-response.md），须按 GOV-01 重新评审"
       },
-      "version": "2.1.1",
+      "version": "2.2.0",
       "updatedAt": "2026-12-12",
       "headline": "断针隔离定位时间 95 ➔ 25 分钟",
       "folder": "cases/SYS/SYS-006_broken-needle-control",
