@@ -7,7 +7,7 @@
     .replace(/(^|[^*])\*([^*\s][^*]*)\*/g, '$1<em>$2</em>')
     .replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, label, href) => {
       const h = href.trim();
-      const internal = h.match(/^(case|doc):([A-Z0-9.-]+)$/);
+      const internal = h.match(/^(case|doc|star):([A-Z0-9.-]+)$/);
       if (internal) return `<a href="#${internal[1]}=${encodeURIComponent(internal[2])}">${label}</a>`;
       const safe = /^(?:javascript|data|vbscript):/i.test(h) ? '#' : h;
       return `<a href="${esc(safe)}" target="_blank" rel="noopener">${label}</a>`;

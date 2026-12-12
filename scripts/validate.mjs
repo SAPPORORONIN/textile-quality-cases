@@ -1,9 +1,14 @@
-import { loadRegistries, loadCases, loadDocs, numberVariants, appearsIn, resolvePath, PLACEHOLDER, LINK, DOC_TYPES } from './lib.mjs';
+import { loadRegistries, loadCases, loadDocs, numberVariants, appearsIn, resolvePath, extractNumbers, PLACEHOLDER, LINK, DOC_TYPES } from './lib.mjs';
 import { pathToFileURL } from 'node:url';
 
 const TODAY = new Date();
 const daysSince = (d) => (d ? Math.floor((TODAY - new Date(d)) / 86400000) : Infinity);
 const GENERATED_DOCS = ['INT-STAR-INDEX'];
+// STAR 讲稿 star.md 的必备章节（GOV-02 §3.7）；按出现顺序检查标题行
+const STAR_SECTIONS = ['适用问题', '30 秒版', '2 分钟版', 'Situation', 'Task', 'Action', 'Result', '追问', '易错', '复盘'];
+const STAR_MIN_FOLLOWUPS = 5;
+// 全部案例补齐讲稿后改为 true：缺少 star.md 由警告升级为错误
+const STAR_REQUIRED = false;
 
 export function validate() {
   const reg = loadRegistries();
@@ -132,6 +137,10 @@ export function validate() {
     for (const mk of type.requiredMarkers || []) if (!markerLines.some((l) => l.includes(mk))) E(where, `叙述缺少必备章节「${mk}」（GOV-02）`);
     scanText(where, c.narrative + '\n' + JSON.stringify(f), reg, E, W, true);
 
+    // STAR 讲稿
+    if (!c.star) (STAR_REQUIRED ? E : W)(where, '缺少 STAR 讲稿 star.md（GOV-02 §3.7）');
+    else checkStar(c, reg, E, W);
+
     // 评审
     if (f.review?.status === 'approved') {
       if (!f.review.technicalReviewer) E(where, 'approved 案例必须有技术评审人');
@@ -158,17 +167,53 @@ export function validate() {
   }
 
   // ---------- 引用 ----------
-  const all = [...cases.map((c) => ({ where: c.mdPath, text: c.narrative })), ...docs.map((d) => ({ where: d.path, text: d.content }))];
+  const all = [...cases.map((c) => ({ where: c.mdPath, text: c.narrative })), ...cases.filter((c) => c.star).map((c) => ({ where: c.starPath, text: c.star.content })), ...docs.map((d) => ({ where: d.path, text: d.content }))];
   for (const { where, text } of all) {
     for (const m of text.matchAll(LINK)) {
       if (m[1] === 'case' && !caseIndex.has(m[2])) E(where, `链接的案例不存在 case:${m[2]}`);
       if (m[1] === 'doc' && !docIds.has(m[2])) E(where, `链接的文档不存在 doc:${m[2]}`);
+      if (m[1] === 'star' && !cases.some((c) => c.facts?.id === m[2] && c.star)) E(where, `链接的 STAR 讲稿不存在 star:${m[2]}`);
     }
     for (const m of text.matchAll(PLACEHOLDER)) if (resolvePath(caseIndex, reg.metrics, m[1]) === undefined) E(where, `占位符无法解析 {{${m[1]}}}`);
     if (/\]\([^)]*\.md\)/.test(text)) E(where, '仍有指向 .md 文件路径的链接，请改用 case:/doc: 语法');
   }
 
   return { errors, warnings, stats: { cases: cases.length, docs: docs.length } };
+}
+
+// STAR 讲稿：front matter、必备章节、追问数量、数字只引用本案已有数字、措辞
+function checkStar(c, reg, E, W) {
+  const where = c.starPath;
+  const { meta, content } = c.star;
+  const f = c.facts;
+  for (const k of ['case', 'version', 'updatedAt']) if (!meta[k]) E(where, `front matter 缺少 ${k}`);
+  if (meta.case && meta.case !== f.id) E(where, `讲稿的 case 与案例 ID 不一致：${meta.case} ≠ ${f.id}`);
+  const h1 = content.match(/^#\s+(.+)$/m)?.[1]?.trim();
+  if (!h1 || !h1.startsWith(`STAR 讲稿：${f.id} `)) E(where, `H1 应为「STAR 讲稿：${f.id} 标题」`);
+  const lines = content.split('\n');
+  const heads = lines.filter((l) => /^#{2,4}\s/.test(l));
+  let pos = -1;
+  for (const s of STAR_SECTIONS) {
+    const i = heads.findIndex((h, k) => k > pos && h.includes(s));
+    if (i < 0) E(where, `讲稿缺少章节「${s}」或顺序不对（GOV-02 §3.7）`);
+    else pos = i;
+  }
+  const fu = lines.findIndex((l) => /^##\s/.test(l) && l.includes('追问'));
+  if (fu >= 0) {
+    const end = lines.findIndex((l, k) => k > fu && /^##\s/.test(l));
+    const n = lines.slice(fu + 1, end < 0 ? undefined : end).filter((l) => /^###\s/.test(l)).length;
+    if (n < STAR_MIN_FOLLOWUPS) E(where, `讲稿追问只有 ${n} 个，至少 ${STAR_MIN_FOLLOWUPS} 个`);
+  }
+  // 数字：正文（标题行除外）中的每个数字都要能在 case.md 或 case.json 中找到（允许按显示精度舍入；10 以内的整数不查）
+  const known = extractNumbers(c.narrative + '\n' + JSON.stringify(f)).map((x) => x.value);
+  const body = lines.filter((l) => !/^#/.test(l)).join('\n');
+  const missing = new Set();
+  for (const x of extractNumbers(body)) {
+    if (x.small) continue;
+    if (!known.some((v) => Math.abs(v - x.value) <= x.tol + 1e-9)) missing.add(x.text);
+  }
+  if (missing.size) E(where, `讲稿中的数字在案例中找不到（GOV-02 §3.7 不得增加新数字）：${[...missing].join('、')}`);
+  scanText(where, content, reg, E, W, true);
 }
 
 function scanText(where, text, reg, E, W, isCase) {

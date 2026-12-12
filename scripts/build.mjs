@@ -17,14 +17,15 @@ export function buildCatalog() {
 
   // 生成的 STAR 索引文档（不手工维护，避免数字重复）
   const domainOrder = Object.keys(reg.taxonomy.domains);
-  const starLines = ['# 案例 STAR 讲稿索引', '', '> 本页由构建脚本根据各案例的 `case.json` 自动生成，数字与案例保持一致。使用前请先阅读 [面试使用规范](doc:GOV-08)：示例案例用于学习结构与思路，不能当作本人经历讲述。', ''];
+  const starDone = cases.filter((c) => c.star).length;
+  const starLines = ['# 案例 STAR 讲稿索引', '', '> 本页由构建脚本根据各案例的 `case.json` 与 `star.md` 自动生成，数字与案例保持一致。使用前请先阅读 [面试使用规范](doc:GOV-08)：示例案例用于学习结构与思路，不能当作本人经历讲述。', '', `每份讲稿包含：适用问题、30 秒版、2 分钟版（STAR）、追问与应答要点、易错点、复盘。已完成 ${starDone} / ${cases.length} 份。`, ''];
   for (const d of domainOrder) {
     const list = cases.filter((c) => c.facts.domain === d && c.facts.review.status !== 'retired');
     if (!list.length) continue;
-    starLines.push(`## ${reg.taxonomy.domains[d]}`, '', '| 案例 | 类型 | 阶段 | 关键结果 | 损失口径 |', '| :--- | :--- | :--- | :--- | :--- |');
-    for (const { facts: f } of list) {
+    starLines.push(`## ${reg.taxonomy.domains[d]}`, '', '| 案例 | 讲稿 | 类型 | 阶段 | 关键结果 | 损失口径 |', '| :--- | :--- | :--- | :--- | :--- | :--- |');
+    for (const { facts: f, star } of list) {
       const loss = f.ledger ? `${f.ledger.basis} $${f.ledger.totalUsd.toLocaleString('en-US')}` : '—';
-      starLines.push(`| [${f.id} ${f.title}](case:${f.id}) | ${reg.taxonomy.caseTypes[f.caseType].label} | ${reg.taxonomy.stages[f.stage].label} | ${headlineText(f, reg.metrics)} | ${loss} |`);
+      starLines.push(`| [${f.id} ${f.title}](case:${f.id}) | ${star ? `[讲稿](star:${f.id})` : '—'} | ${reg.taxonomy.caseTypes[f.caseType].label} | ${reg.taxonomy.stages[f.stage].label} | ${headlineText(f, reg.metrics)} | ${loss} |`);
     }
     starLines.push('');
   }
@@ -43,7 +44,7 @@ export function buildCatalog() {
     standards: reg.standards,
     regulations: reg.regulations,
     metrics: reg.metrics,
-    cases: cases.map((c) => ({ ...c.facts, headline: headlineText(c.facts, reg.metrics), folder: c.folder, narrative: render(c.narrative), reviewRecords: c.reviews })),
+    cases: cases.map((c) => ({ ...c.facts, headline: headlineText(c.facts, reg.metrics), folder: c.folder, narrative: render(c.narrative), star: c.star ? render(c.star.content) : null, reviewRecords: c.reviews })),
     docs: docs.map((d) => ({ ...d, content: render(d.content) })),
     health: {
       errors: result.errors,

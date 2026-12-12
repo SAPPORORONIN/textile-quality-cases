@@ -50,6 +50,13 @@ export function loadCases() {
       const item = { folder: rel(dir), folderName: folder, prefix, jsonPath: rel(jsonPath), mdPath: rel(mdPath), errors: [] };
       try { item.facts = JSON.parse(fs.readFileSync(jsonPath, 'utf8')); } catch (e) { item.errors.push(`case.json 无法解析: ${e.message}`); }
       try { item.narrative = fs.readFileSync(mdPath, 'utf8').replaceAll('\r\n', '\n'); } catch { item.errors.push('缺少 case.md'); item.narrative = ''; }
+      // STAR 讲稿：star.md（可选，带 front matter）
+      const starPath = path.join(dir, 'star.md');
+      item.star = null;
+      if (fs.existsSync(starPath)) {
+        item.starPath = rel(starPath);
+        try { item.star = parseFrontmatter(fs.readFileSync(starPath, 'utf8'), item.starPath); } catch (e) { item.errors.push(`star.md: ${e.message}`); }
+      }
       item.reviews = fs.readdirSync(dir).filter((f) => /^review-\d{8}\.md$/.test(f));
       // 英文译文：case.en.json（结构化字段）+ case.en.md（叙述），两个文件要么都有要么都没有
       const enJsonPath = path.join(dir, 'case.en.json');
@@ -125,4 +132,21 @@ export function appearsIn(text, variants) {
 }
 
 export const PLACEHOLDER = /\{\{([A-Z]+-\d{3}(?:\.[A-Za-z0-9-]+)+)\}\}/g;
-export const LINK = /\]\((case|doc):([A-Z0-9.-]+)\)/g;
+export const LINK = /\]\((case|doc|star):([A-Z0-9.-]+)\)/g;
+
+// 从文本中取出数字（用于 STAR 讲稿“只引用本案已有数字”的检查）。
+// 支持千分位、“万”、M、K；每个数字带上按显示精度允许的舍入误差（“约 89 万”可以对应 886,000）。
+const MULT = { '万': 1e4, M: 1e6, K: 1e3, k: 1e3 };
+export function extractNumbers(text) {
+  const clean = String(text || '')
+    .replace(/\]\([^)]*\)/g, ']')            // 链接目标
+    .replace(/\b[A-Z]{2,}-\d+\b/g, ' ');      // GOV-08、SYS-003 这类编号
+  const out = [];
+  for (const m of clean.matchAll(/(?<![\d.])(\d{1,3}(?:,\d{3})+|\d+)(\.\d+)?\s*(万|M(?![A-Za-z])|K(?![A-Za-z])|k(?![A-Za-z]))?/g)) {
+    const raw = m[1].replaceAll(',', '') + (m[2] || '');
+    const mult = MULT[m[3]] || 1;
+    const dec = m[2] ? m[2].length - 1 : 0;
+    out.push({ text: m[0].trim(), value: parseFloat(raw) * mult, tol: (Math.pow(10, -dec) * mult) / 2, small: !m[2] && !m[3] && parseFloat(raw) <= 10 });
+  }
+  return out;
+}

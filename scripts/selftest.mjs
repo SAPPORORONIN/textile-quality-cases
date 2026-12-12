@@ -13,11 +13,15 @@ function sandbox() {
   fs.cpSync(path.join(ROOT, 'registry'), path.join(dir, 'registry'), { recursive: true });
   fs.cpSync(path.join(ROOT, 'scripts'), path.join(dir, 'scripts'), { recursive: true });
   fs.cpSync(path.join(ROOT, SAMPLE), path.join(dir, SAMPLE), { recursive: true });
+  // 沙盒里只有样例案例、没有文档：把讲稿中的 doc: 链接改成纯文本，避免基线报“链接的文档不存在”
+  const star = path.join(dir, SAMPLE, 'star.md');
+  if (fs.existsSync(star)) fs.writeFileSync(star, fs.readFileSync(star, 'utf8').replace(/\[([^\]]+)\]\(doc:[A-Z0-9.-]+\)/g, '$1'));
   return dir;
 }
 const run = (dir) => spawnSync(process.execPath, [path.join(dir, 'scripts', 'validate.mjs')], { cwd: dir, encoding: 'utf8' });
 const editJson = (dir, fn) => { const p = path.join(dir, SAMPLE, 'case.json'); const f = JSON.parse(fs.readFileSync(p, 'utf8')); fn(f); fs.writeFileSync(p, JSON.stringify(f)); };
 const addDoc = (dir, front) => { fs.mkdirSync(path.join(dir, 'governance'), { recursive: true }); fs.writeFileSync(path.join(dir, 'governance', 'x.md'), `---\nid: "GOV-99"\ntitle: "x"\ndocType: "governance"\nversion: "1.0.0"\n${front}\n---\n# x\n`); };
+const editStar = (dir, fn) => { const p = path.join(dir, SAMPLE, 'star.md'); fs.writeFileSync(p, fn(fs.readFileSync(p, 'utf8'))); };
 const editMd = (dir, fn) => { const p = path.join(dir, SAMPLE, 'case.md'); fs.writeFileSync(p, fn(fs.readFileSync(p, 'utf8'))); };
 
 const cases = [
@@ -46,6 +50,11 @@ const cases = [
   ['台账口径不在注册表中', (d) => editJson(d, (f) => { f.ledger.basis = '货值'; }), 'ledger.basis 非法'],
   ['英文文件有拼错的字段名', (d) => { const p = path.join(d, SAMPLE, 'case.en.json'); const f = JSON.parse(fs.readFileSync(p, 'utf8')); f.sumary = 'x'; fs.writeFileSync(p, JSON.stringify(f)); }, 'case.en.json 有未知字段 sumary'],
   ['英文叙述文件缺失', (d) => fs.rmSync(path.join(d, SAMPLE, 'case.en.md')), '缺少 case.en.md'],
+  ['讲稿出现案例中没有的数字', (d) => editStar(d, (t) => t + '\n损失约 $2,345,678。\n'), '讲稿中的数字在案例中找不到'],
+  ['讲稿缺少必备章节', (d) => editStar(d, (t) => t.replace('## 六、复盘：如果重来', '## 六、其他')), '讲稿缺少章节「复盘」'],
+  ['讲稿追问不足', (d) => editStar(d, (t) => t.replace(/### [3-7]\. /g, '- ')), '讲稿追问只有'],
+  ['讲稿 case 与案例不一致', (d) => editStar(d, (t) => t.replace('case: "HT-001"', 'case: "HT-002"')), '讲稿的 case 与案例 ID 不一致'],
+  ['讲稿中的绝对化措辞', (d) => editStar(d, (t) => t + '\n上市后零投诉。\n'), '禁用表述'],
   ['文档状态非法', (d) => addDoc(d, 'status: "final"'), 'status 非法 final'],
   ['已批准文档修改晚于评审', (d) => addDoc(d, 'status: "approved"\nreviewedAt: "2026-01-01"\nupdatedAt: "2026-02-01"'), '文档修改晚于评审'],
 ];

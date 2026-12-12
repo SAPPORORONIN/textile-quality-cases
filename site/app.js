@@ -89,6 +89,7 @@
     const [k, v] = h.split('=');
     if (k === 'case' && caseById.has(v)) return openCase(v);
     if (k === 'doc' && docById.has(v)) return openDoc(v);
+    if (k === 'star' && caseById.has(v) && caseById.get(v).star) return openStar(v);
     closeReader(false);
     showTab(k === 'tab' && v ? v : 'cases');
   };
@@ -191,9 +192,16 @@
 
   function openCase(id) {
     const c = caseById.get(id);
-    const meta = `<span class="badge accent">${c.id}</span> <span class="badge">${esc(tx('domains', c.domain))}</span> <span class="badge">${esc(tx('stages', c.stage))}</span> <span class="badge">${esc(tx('caseTypes', c.caseType))}</span> <span class="badge warn">${t('case.illustrative')}</span>`;
+    const meta = `<span class="badge accent">${c.id}</span> <span class="badge">${esc(tx('domains', c.domain))}</span> <span class="badge">${esc(tx('stages', c.stage))}</span> <span class="badge">${esc(tx('caseTypes', c.caseType))}</span> <span class="badge warn">${t('case.illustrative')}</span>${c.star ? ` <a class="badge ok" href="#star=${c.id}">${t('case.star')} →</a>` : ''}`;
     const eCase = EN[c.id] || {};
     openReader(meta, B(c.title, eCase.title), factsHtml(c) + body(c.narrative, eCase.narrative));
+  }
+  // STAR 讲稿目前只有中文；英文界面下附一行说明
+  function openStar(id) {
+    const c = caseById.get(id);
+    const meta = `<span class="badge accent">${c.id}</span> <span class="badge">${t('case.star')}</span> <span class="badge warn">${t('case.illustrative')}</span> <a class="badge" href="#case=${c.id}">← ${t('case.backToCase')}</a>`;
+    const strip = (md) => md.replace(/^#\s+.+\n/, '');
+    openReader(meta, `${t('case.star')}：${B(c.title, EN[c.id] && EN[c.id].title)}`, (isEn() ? `<p class="muted">${t('star.zhOnly')}</p>` : '') + toHtml(strip(c.star)));
   }
   function openDoc(id) {
     const d = docById.get(id);
