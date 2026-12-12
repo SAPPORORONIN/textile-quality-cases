@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "libraryVersion": "2.4.1",
-  "builtAt": "2026-12-12T12:42:00.333Z",
+  "builtAt": "2026-12-12T12:42:49.318Z",
   "taxonomy": {
     "version": "2.3.0",
     "domains": {
@@ -1282,20 +1282,24 @@
     "STATE-LAW-LABEL": {
       "jurisdiction": "US-States",
       "agency": "各州",
-      "citation": "各州填充物法规",
+      "citation": "各州填充物法规（如 PA 床品与软垫家具法规、Ohio Rev. Code ch. 3713、4 CCR 1126）",
       "title": "填充床品与填充物法定标签",
       "status": "in-force",
       "appliesTo": "含填充物的床品、毯类",
       "requirements": [
-        "床品法规由各州管理，无联邦统一规定",
-        "部分州要求年度许可/注册（如康涅狄格、犹他、宾夕法尼亚、罗德岛、纽约），并要求法定标签；俄亥俄已于 2017 年取消宠物床品与玩具注册，德州 2015 年废止相关条款",
-        "以上来自行业协会 IABFLO 汇总，不是州法原文；须按销售州向主管机关核实"
+        "床品填充物标签由各州立法管理，要求因州而异，须按销售州核实",
+        "宾夕法尼亚：新床品与软垫家具的制造商或进口商须注册取得统一注册号（URN），新品挂白色法定标签并显示 URN；只卖全新品的零售商无需另办许可；覆盖枕头、被子等带隐藏填充物、用来坐卧或盖的物品",
+        "俄亥俄（Ohio Rev. Code ch. 3713）：床品含被子、枕头、垫子及其他用于睡眠或休息的软包物品；进口、制造或批发前须先注册（3713.02）；在售床品须附标签，标示内容物与注册号（3713.08）",
+        "加州（4 CCR 1126）：被子、枕头、床垫保护垫等床品用 Type 6 法定标签，须有“UNDER PENALTY OF LAW THIS TAG NOT TO BE REMOVED EXCEPT BY THE CONSUMER”、全新或二手材料、填充物描述、注册号和制造商声明",
+        "其他州（IABFLO 汇总列出的康涅狄格、犹他、罗德岛、纽约等）未逐一核对州法原文，按销售州向主管机关核实"
       ],
       "sources": [
-        "https://iabflo.org/USA-States",
-        "https://iabflo.org/Bedding-and-Furniture"
+        "https://www.pa.gov/agencies/dli/programs-services/labor-management-relations/bureau-of-occupational-and-industrial-safety/bedding-and-upholstery/bedding-and-upholstery-stuffed-toy-faqs",
+        "https://codes.ohio.gov/ohio-revised-code/chapter-3713",
+        "https://law.cornell.edu/regulations/california/4-CCR-1126",
+        "https://iabflo.org/USA-States"
       ],
-      "verifiedAt": null
+      "verifiedAt": "2026-12-12"
     }
   },
   "metrics": {
@@ -8316,16 +8320,7 @@
   ],
   "health": {
     "errors": [],
-    "warnings": [
-      {
-        "where": "cases/HT/HT-004_down-duvet-oxygen-odor-microbial",
-        "msg": "所引用法规 STATE-LAW-LABEL 未核实或已超过 180 天"
-      },
-      {
-        "where": "cases/HT/HT-008_weighted-blanket-fill-migration",
-        "msg": "所引用法规 STATE-LAW-LABEL 未核实或已超过 180 天"
-      }
-    ],
+    "warnings": [],
     "reviewStatus": {
       "draft": 71,
       "technical-review": 0,
@@ -8333,13 +8328,7 @@
       "approved": 0,
       "retired": 0
     },
-    "unverifiedRegulations": [
-      {
-        "id": "STATE-LAW-LABEL",
-        "citation": "各州填充物法规",
-        "referencedBy": 2
-      }
-    ],
+    "unverifiedRegulations": [],
     "unverifiedStandards": 70,
     "totalStandards": 81,
     "totalRegulations": 22,
