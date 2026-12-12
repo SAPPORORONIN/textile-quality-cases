@@ -6,7 +6,7 @@
   2. **Test omissions and redundancies coexisted**: A review of the previous fiscal year's test reports found that 18% of POs were missing at least 1 regulatory mandatory test (e.g., 16 CFR 1632 flammability for mattress protectors), while 35% of POs redundantly tested unnecessary items (e.g., formaldehyde tested on every shipment — formaldehyde only requires first-shipment + annual retest)
   3. **Confusion between regulatory, customer, and industry requirements**: The team was unclear on which tests were federally mandated (must do), which were customer-specific requirements, and which were industry best practices
 - **Triggering Event**: A batch of mattress protectors was shipped without the 16 CFR 1632 flammability test. The omission was discovered only when the retail customer requested the test report. Emergency supplemental testing passed, but the customer's confidence in the brand's compliance management was damaged
-- **Improvement Objective**: Establish category-level testing matrices to eliminate omissions and reduce unnecessary redundant testing
+- **Improvement Objective**: Establish category-level testing matrices to eliminate omissions and reduce unnecessary redundant testing; bedding-category FTR target ≥ 93%
 
 ---
 
@@ -96,13 +96,13 @@ Three quarters after testing matrix release + process reform implementation:
 
 | Metric | Before | After |
 | :--- | :---: | :---: |
-| FTR (bedding category) | **88.7%** | **94.8%** |
+| FTR (bedding category, target ≥ 93%) | **88.7%** | **94.8%** |
 | Regulatory test omission rate | 18% | 0.4% (1 PO — an R item was manually deleted during review) |
 | Customer test omission rate | 12% | 2.1% |
 | Unnecessary redundant testing rate | 35% | 8% |
 | Annual testing cost (bedding) | **$285,000** | **$234,000** (-18%) |
 
-**Note**: The 18% reduction in testing costs primarily resulted from eliminating unnecessary redundant testing (e.g., no longer testing formaldehyde and flammability on every shipment). The FTR improvement is directly attributable to the sharp reduction in regulatory test omissions (from 18% to 0.4%), which reduced compliance-risk-driven rework and delays.
+**Note**: The 18% reduction in testing costs primarily resulted from eliminating unnecessary redundant testing (e.g., no longer testing formaldehyde and flammability on every shipment). FTR and test omission rates improved over the same period, but the case does not record the number of reworked or delayed lots, so the contribution of fewer test omissions to FTR cannot be quantified.
 
 ---
 

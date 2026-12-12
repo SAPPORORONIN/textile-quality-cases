@@ -6,7 +6,7 @@
   2. **Returned goods restocked or liquidated without inspection**: The warehouse sorted returns as "return → visual inspection → sellable/unsellable" with no quality-dimension return review
   3. **Return data not fed back to suppliers**: Even when quality issues were confirmed, there was no mechanism to relay return information to procurement and suppliers
 - **Triggering Event**: A sheet set's monthly return rate suddenly surged from 8% to 22%. Customer service reported "many consumers saying it shrank after washing," but 75% of returns in the system were tagged as "don't like it" — QA was 3 weeks late in detecting this signal, by which time 15,000 sets had already been sold
-- **Improvement Objective**: Establish a return data governance system to turn return data into an input for quality improvement
+- **Improvement Objective**: Establish a return data governance system to turn return data into an input for quality improvement; attributable return share target 80%, overall return rate target ≤ 10%
 
 ---
 
@@ -95,8 +95,9 @@ Six months after implementation of the return data governance system:
 
 | Metric | Before | After |
 | :--- | :---: | :---: |
-| Overall return rate | **14.2%** | **9.8%** |
+| Overall return rate (target ≤ 10%) | **14.2%** | **9.8%** |
 | "Other/Don't like it" share | 65% | 35% (warehouse review supplemented secondary classifications) |
+| **Attributable return share** (reason traceable to a specific category, target 80%) | **35%** | **65%** (target not yet met) |
 | Quality-related return share | Unknown | **38%** (quality-related return rate approximately **3.7%**; of which shrinkage 15%, color discrepancy 9%, pilling 8%, other 6%) |
 | Time from return signal to QA response | > 3 weeks | <= 1 week (alert mechanism) |
 | 8D cases triggered by return data | 0 | 4.2 per quarter |

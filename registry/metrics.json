@@ -1,5 +1,5 @@
 {
-  "version": "2.1.0",
+  "version": "2.1.1",
   "notes": "指标口径的唯一来源。案例 case.json 中的 metrics[].metric 必须引用本表 id。type=ordinal 的等级型指标禁止计算 Cpk。",
   "metrics": {
     "quality-return-rate": { "label": "质量原因退货率", "unit": "%", "type": "rate", "direction": "lower", "cpkAllowed": false, "definition": "经实物复核、归因于产品质量缺陷的退货件数 / 同期售出件数。不含尺码、偏好、页面信息、仓配原因。" },
@@ -30,7 +30,7 @@
     "blocking-grade": { "label": "抗粘连等级", "unit": "级", "type": "ordinal", "direction": "higher", "cpkAllowed": false, "definition": "客户包装老化抗粘连方法评级。" },
     "metamerism-index": { "label": "同色异谱指数 MI", "unit": "", "type": "continuous", "direction": "lower", "cpkAllowed": false, "definition": "按客户定义的光源对计算的同色异谱指数。" },
     "tear-strength-lbf": { "label": "撕破强力", "unit": "lbf", "type": "continuous", "direction": "higher", "cpkAllowed": true, "definition": "ASTM D1424 Elmendorf 撕破强力；须注明方向与部位。" },
-    "seam-opening-load-lbf": { "label": "接缝 1/4 in 开口载荷", "unit": "lbf", "type": "continuous", "direction": "higher", "cpkAllowed": true, "definition": "客户成品接缝方法（参考 ASTM D1683）达到 6 mm 开口所需载荷。" },
+    "seam-opening-load-lbf": { "label": "接缝 6 mm 开口载荷", "unit": "lbf", "type": "continuous", "direction": "higher", "cpkAllowed": true, "definition": "客户成品接缝方法（参考 ASTM D1683）达到 6 mm 开口所需载荷。" },
     "seam-break-force-lbf": { "label": "接缝断裂力", "unit": "lbf", "type": "continuous", "direction": "higher", "cpkAllowed": true, "definition": "客户接缝方法下的断裂力。" },
     "seam-crack-elongation": { "label": "接缝首次开裂伸长率", "unit": "%", "type": "continuous", "direction": "higher", "cpkAllowed": true, "definition": "弹性接缝在客户方法下首次出现开裂时的伸长率。" },
     "elongation-retention": { "label": "循环后伸长保持率", "unit": "%", "type": "continuous", "direction": "higher", "cpkAllowed": true, "definition": "按客户泳池/洗涤循环后定伸长测试的保持率。" },

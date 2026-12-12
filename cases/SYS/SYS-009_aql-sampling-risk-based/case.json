@@ -22,7 +22,8 @@
   ],
   "standards": [
     "ANSI-ASQ-Z1.4",
-    "ANSI-ASQ-S1"
+    "ANSI-ASQ-S1",
+    "ANSI-ISEA-107"
   ],
   "regulations": [],
   "historicalRegulations": [],
@@ -61,6 +62,6 @@
     "reviewedAt": null,
     "notes": "新建案例，待指定评审人签核"
   },
-  "version": "2.1.0",
+  "version": "2.1.1",
   "updatedAt": "2026-12-12"
 }

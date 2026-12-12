@@ -6,7 +6,7 @@
   1. **Over-inspection of high-performing factories**: Established factories with 20+ consecutive lots at zero Majors were still subjected to full inspection every lot. QA inspectors spent significant time at these factories with almost no interception value; average shipping wait was 2.8 days;
   2. **Insufficient detection at high-risk factories**: New factories in their first quarter or those with recent 8D cases were also only on Normal; the AQL 2.5 sample size was insufficient for detecting sporadic defects in small lots;
   3. **Resource waste**: The brand's annual inspection expenditure was approximately **$1,850,000**, but 60% was spent on low-risk factories that contributed only 15% of interceptions.
-- **Improvement Goal**: Establish a risk-based dynamic inspection scheme that concentrates inspection resources toward the high-risk end without reducing overall interception capability.
+- **Improvement Goal**: Establish a risk-based dynamic inspection scheme that concentrates inspection resources toward the high-risk end without reducing overall interception capability; all-supplier weighted FTR target (audit basis) ≥ 93%.
 
 ---
 
@@ -46,7 +46,7 @@ stateDiagram-v2
 ### 2.3 Product Category Risk Weighting
 
 Not all categories carry the same risk. For the following high-risk categories, AQL Major was tightened from 2.5 to 1.5:
-- Children's products (regulatory compliance; severe consequences for Critical defects)
+- Children's products (severe consequences for Critical defects; tightening the AQL is a brand requirement, as regulations do not set AQLs)
 - High-visibility safety apparel (functional requirements, ANSI/ISEA 107)
 - Filled bedding (fill uniformity, labeling compliance)
 
@@ -78,7 +78,7 @@ After 12 months of implementation (compared with the prior 12-month period, same
 
 | KPI | Before | After | Notes |
 | :--- | :---: | :---: | :--- |
-| **FTR (audit basis, all-supplier weighted)** | **89.2%** | **93.5%** | Primary contribution from Level 4 factories whose FTR improved from 72% to 84% (tightened plan + concentrated resources); Level 1/2 factories' FTR dropped slightly from 96% to 95.2%, within expectations |
+| **FTR (audit basis, all-supplier weighted; target ≥ 93%)** | **89.2%** | **93.5%** | Primary contribution from Level 4 factories whose FTR improved from 72% to 84% (tightened plan + concentrated resources); Level 1/2 factories' FTR dropped slightly from 96% to 95.2%, within expectations |
 | **Shipping wait time (all-supplier weighted)** | **3.2 days** | **1.4 days** | Skip-lot factories: 0.3 days (released on DQA report only); tightened factories: 4.1 days (dual inspection) |
 | **Brand inspection expenditure (total)** | **$1,850,000/year** | **$1,520,000/year** | Net savings of ~$330,000 (18%), primarily from reduced Level 1/2 inspection frequency; Level 4 expenditure increased by ~$120,000 |
 | Level 4 → Level 3 transitions | — | 6 out of 15 | Transitioned to Normal after 5 consecutive Tightened passes; improvement is sustainable |

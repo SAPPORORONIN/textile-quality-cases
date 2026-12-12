@@ -7,7 +7,7 @@
 //  3. 处置数量必须在正文中出现（不算简版 STAR）
 //  4. 台账承担方里的百分比必须在正文中出现；简版 STAR 提到“承担/分担”时必须带上这些百分比
 //  5. 中英台账逐项金额一致、条目数一致；承担方的百分比一致
-//  6. 正文引用的 16 CFR 条款都在 case.json 的 regulations / historicalRegulations 里登记（按注册表条目的 citation 与 requirements 中出现的条款）
+//  6. 正文引用的 16 CFR 条款都在 case.json 的 regulations / historicalRegulations 里登记（按注册表条目的 citation 与 requirements 中出现的条款；只说明不适用、只对某类触发或“若受约束”的句子不算引用）
 //  7. 疑似真实品牌或商标（editorial-rules.json 的 brandReview，中文与英文叙述都查）
 import { loadRegistries, loadCases, extractNumbers } from './lib.mjs';
 
@@ -79,7 +79,9 @@ for (const c of cases) {
   }
   // 6. 16 CFR 引用已登记
   const registered = new Set([...(f.regulations || []), ...(f.historicalRegulations || [])].flatMap((r) => cfr([reg.regulations[r]?.citation, ...(reg.regulations[r]?.requirements || [])].join(' '))));
-  const cited = [...new Set(cfr(body))].filter((p) => !registered.has(p));
+  // 只说明“不适用 / 只对某类触发 / 若受约束”的句子不算引用
+  const citing = body.split(/[。；\n]/).filter((x) => !/不适用|不在.{0,12}范围|只对|若受|不触发|不属于/.test(x)).join('\n');
+  const cited = [...new Set(cfr(citing))].filter((p) => !registered.has(p));
   if (cited.length) report(id, `正文引用的 16 CFR ${cited.join('、')} 没有登记在 case.json 的 regulations 中`);
   // 7. 疑似品牌
   for (const name of brands) {

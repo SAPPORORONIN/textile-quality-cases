@@ -7,7 +7,7 @@
   3. **No action tracking**: Issues identified in pre-production meetings were recorded in notebooks with no system to track whether they were closed — two weeks later when bulk production started, some issues remained unresolved
   4. **No QCP linkage**: Pre-production meetings and Quality Control Plans (QCP) were two separate processes — high-risk points identified in pre-production meetings were not automatically written into the QCP for enhanced inspection
 - **Triggering Event**: Three POs in a single quarter were rejected due to issues that were "known before production but not addressed" — including an interlining compatibility issue (similar to [RM-005](case:RM-005)), print registration error, and zipper color discrepancy. Post-mortem review found that all these issues had shown signals at the pre-production stage but were not systematically intercepted
-- **Improvement Objective**: Standardize the pre-production meeting process to make it a critical gate for risk interception
+- **Improvement Objective**: Standardize the pre-production meeting process to make it a critical gate for risk interception; all-category FTR target ≥ 93%
 
 ---
 
@@ -79,7 +79,7 @@ Two quarters after standardized pre-production meeting implementation:
 
 | Metric | Before | After |
 | :--- | :---: | :---: |
-| FTR (all categories) | **87.5%** | **94.2%** |
+| FTR (all categories, target ≥ 93%) | **87.5%** | **94.2%** |
 | Pre-production interception rate (proportion of issues found pre-production vs. all pre-production issues) | 22% | 68% |
 | Rejections due to "known before production but not addressed" issues | 3.2 per quarter | 0.4 per quarter |
 | Pre-production meeting convening rate | 75% | 98% |

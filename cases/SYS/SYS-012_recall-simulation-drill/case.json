@@ -24,7 +24,9 @@
   "standards": [],
   "regulations": [
     "CPSA-15B",
-    "CPSA-17"
+    "CPSIA-101-LEAD",
+    "CPSA-20-PENALTY",
+    "CFR-16-1120"
   ],
   "historicalRegulations": [],
   "market": "US",
@@ -50,6 +52,6 @@
     "reviewedAt": null,
     "notes": "新建案例，待指定评审人签核"
   },
-  "version": "2.1.0",
+  "version": "2.2.0",
   "updatedAt": "2026-12-12"
 }

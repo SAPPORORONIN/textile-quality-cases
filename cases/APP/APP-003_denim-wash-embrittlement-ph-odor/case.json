@@ -71,14 +71,14 @@
     }
   ],
   "ledger": {
-    "basis": "FOB",
+    "basis": "实际成本",
     "items": [
       [
-        "拒收货值",
+        "拒收货值（FOB）",
         1680000
       ],
       [
-        "处置与物流",
+        "处置与物流（实际支出）",
         60000
       ]
     ],
@@ -102,6 +102,6 @@
     "reviewedAt": null,
     "notes": "v1 迁移；已经过两轮专家审计修订，待指定评审人签核；2026-10-27 按 audits/AUDIT-20261027-all.md 修订（处理结果见 audits/AUDIT-20261027-all-response.md），须按 GOV-01 重新评审"
   },
-  "version": "2.1.0",
-  "updatedAt": "2026-10-27"
+  "version": "2.1.1",
+  "updatedAt": "2026-12-12"
 }

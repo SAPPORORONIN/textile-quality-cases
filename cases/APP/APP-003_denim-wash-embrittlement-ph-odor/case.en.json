@@ -7,14 +7,14 @@
     "unit": "pcs"
   },
   "ledger": {
-    "basis": "FOB",
+    "basis": "actual cost",
     "items": [
       [
-        "Value of rejected goods",
+        "Value of rejected goods (FOB)",
         1680000
       ],
       [
-        "Disposal and logistics",
+        "Disposal and logistics (actual spend)",
         60000
       ]
     ],
