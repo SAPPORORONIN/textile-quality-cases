@@ -107,6 +107,13 @@
       "rationale": "起球为面料表面结构问题，无法返工；拆缝重做成本超过产品价值"
     },
     {
+      "scope": "已售退回（质量原因）",
+      "quantity": 1110,
+      "unit": "条",
+      "decision": "recycle",
+      "rationale": "起球与接缝缺陷无法返修，不再销售，随库存去标回收"
+    },
+    {
       "scope": "已售退回（其他原因）",
       "quantity": 2940,
       "unit": "条",
@@ -136,6 +143,6 @@
     "reviewedAt": null,
     "notes": "v1 迁移；已经过两轮专家审计修订，待指定评审人签核；2026-10-27 按 audits/AUDIT-20261027-all.md 修订（处理结果见 audits/AUDIT-20261027-all-response.md），须按 GOV-01 重新评审"
   },
-  "version": "2.1.1",
+  "version": "2.1.2",
   "updatedAt": "2026-12-12"
 }

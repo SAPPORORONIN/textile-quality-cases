@@ -84,6 +84,13 @@
       "unit": "件",
       "decision": "redesign",
       "rationale": "ECN 改为松紧包边风帽"
+    },
+    {
+      "scope": "同批绿色拉链头",
+      "quantity": 150000,
+      "unit": "个",
+      "decision": "reject-to-supplier",
+      "rationale": "留存证据样品后退回拉链厂报废，费用按合同由拉链厂承担"
     }
   ],
   "headlineText": "口岸扣留 ➔ 监管整改放行",
@@ -94,6 +101,6 @@
     "reviewedAt": null,
     "notes": "v1 迁移；已经过两轮专家审计修订，待指定评审人签核；2026-10-27 按 audits/AUDIT-20261027-all.md 修订（处理结果见 audits/AUDIT-20261027-all-response.md），须按 GOV-01 重新评审"
   },
-  "version": "2.1.2",
+  "version": "2.1.3",
   "updatedAt": "2026-12-12"
 }

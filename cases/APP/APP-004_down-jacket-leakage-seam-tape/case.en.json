@@ -30,7 +30,7 @@
         60000
       ]
     ],
-    "allocation": "Shell losses: fabric mill 60% / garment factory 40%; inner-shell rework, inner-shell fabric and labor, and the down downgrade price difference borne by the garment factory"
+    "allocation": "Shell losses and delay/air freight: fabric mill 60% / garment factory 40%; inner-shell rework, inner-shell fabric and labor, and the down downgrade price difference borne by the garment factory"
   },
   "disposition": [
     {
@@ -40,6 +40,14 @@
     {
       "scope": "Down-filled inner shells",
       "rationale": "Recovered down retested by lot; ≥ 800 FP reused in this style, the rest moved to 750 FP products"
+    },
+    {
+      "scope": "Low-dyne fabric in stock (passed after rewash)",
+      "rationale": "Used after the fabric mill rewashed it and dyne level, front spray rating and laminate peel all passed retest; rewash cost borne by the fabric mill"
+    },
+    {
+      "scope": "Low-dyne fabric in stock (still failing after rewash)",
+      "rationale": "Dyne level still below threshold or DWR reduced; no longer used for taped shells, returned to the fabric mill at a discount"
     }
   ],
   "metricNotes": {

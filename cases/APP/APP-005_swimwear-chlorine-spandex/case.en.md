@@ -32,6 +32,7 @@ After 20 cycles under the customer's pool conditions (specified free chlorine, p
 3. **Hot garment drying**: the factory used hot tumble drying in garment finishing instead of the customer-specified low-temperature drying/line drying, accelerating thermal aging of the spandex;
 4. **Construction**: waistband seam allowance and SPI had not been verified at maximum wet elongation, and the concentrated needle holes became tear starting points when stretched wet;
 5. **System**: incoming fabric was verified only for initial performance; "retention after pool cycling" and "proof of spandex grade" were not release conditions.
+6. **Dark-shade fading**: some acid dyes originally used for dark shades had poor chlorine fastness and faded under residual pool chlorine; this caused the fading, unrelated to the spandex failure, but it added to the returns in the same period.
 
 ## 4. Corrective Actions and Verification
 
@@ -41,7 +42,7 @@ After 20 cycles under the customer's pool conditions (specified free chlorine, p
 - Garment finishing changed to low-temperature drying or line drying, written into the process card.
 - Waistband and crotch sewn with low-damage ball-point needles, a zigzag lockstitch (304) or flatlock, with wider seam allowances; confirmed by cyclic stretching to 1.8 × original length (80% elongation) when wet.
 - Built a five-factor verification matrix: free chlorine, pH, temperature, number of cycles, drying conditions. After 20 pool cycles, representative lots retained **91%** elongation, wet seams did not crack, and color change after chlorine reached grade 4.
-- **Timeline**: about 2 weeks after discovery, the document trace and additive comparison confirmed the substitution; chlorine-resistant spandex arrived in about 2 weeks, re-knitting and dyeing took about 4 weeks, and 20-cycle pool verification of the new fabric took about 2 weeks; the remaining 71,600 pcs shipped in two lots after sewing resumed, about 8 weeks later than originally planned.
+- **Timeline**: about 2 weeks after discovery, the document trace and additive comparison confirmed the substitution; chlorine-resistant spandex arrived in about 2 weeks, re-knitting and dyeing took about 4 weeks, and 20-cycle pool verification of the new fabric took about 2 weeks, about 10 weeks in total; the original schedule had about 2 weeks of slack before shipment, so the remaining 71,600 pcs shipped in two lots after sewing resumed, a net delay of about 8 weeks.
 - One quarter after relaunch, the quality return rate fell to **0.9%**.
 
 ## 5. Preventing recurrence

@@ -35,12 +35,14 @@ graph TD
 | Hood drawstring | 16 CFR 1120.3(b); ASTM F1816 | No hood/neck drawstrings on upper outerwear in sizes 2T–12 (waist/bottom have separate rules) | 14-inch drawstring threaded through the hood, with hard cord stoppers on both ends | S = 10 |
 | Total lead in coating | CPSIA Sec. 101(f); 16 CFR 1303; method CPSC-CH-E1003 | ≤ 90 ppm | Green zipper-pull coating **240 ppm** | S = 10 |
 
+The two items differ in kind: coating lead is a children's product safety rule that must be tested by a CPSC-accepted third-party lab and covered by the CPC; the hood drawstring is a substantial product hazard determined under CPSA 15(j) in 16 CFR 1120.3, which is not a rule that third-party testing and the CPC cover, so only design rules and physical inspection can catch it.
+
 - **Scope**: 40,000 pcs at the port; 40,000 pcs packed at the factory; 40,000 pcs in production. All three used the same style and the same lot of green zipper pulls.
 
 ### D3: Containment and Disposition
 1. **Port**: within the deadline set by CPSA Section 17, counsel submitted a reconditioning application describing the rework method, location, staff, verification and retest plan; the goods were held in a customs bonded warehouse pending approval.
 2. **Factory**: the 40,000 packed pcs were stopped from shipping and red-tagged; production of the 40,000 in-process pcs was stopped.
-3. **Trims**: 150,000 green zipper pulls from the same lot were sealed, and a quality notice was sent to the zipper supplier with evidence preserved.
+3. **Trims**: 150,000 green zipper pulls from the same lot were sealed, and a quality notice was sent to the zipper supplier with evidence preserved. After evidence samples were retained, the rest were returned to the zipper supplier for scrapping, not to be used on any style, at the supplier's cost under the contract.
 4. **Market check**: confirmed that no other lot of the style had entered and been sold; all other children's styles supplied by the same zipper maker were sent for testing.
 5. **Disposition by portion**: the 40,000 pcs in port were reconditioned under supervision (D5); the 40,000 packed pcs were reworked at the factory; the 40,000 in-process pcs were redesigned through an ECN.
 

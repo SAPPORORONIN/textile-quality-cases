@@ -38,6 +38,10 @@
       "rationale": "Pilling is a fabric surface-structure problem and cannot be reworked; unpicking and resewing costs more than the product is worth"
     },
     {
+      "scope": "Sold and returned (quality reasons)",
+      "rationale": "Pilling and seam defects cannot be repaired; not resold, recycled with labels removed together with inventory"
+    },
+    {
       "scope": "Sold and returned (other reasons)",
       "rationale": "Same lot with the same defects; not resold, recycled with labels removed together with inventory"
     },

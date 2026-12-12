@@ -32,6 +32,10 @@
     {
       "scope": "In production at the factory",
       "rationale": "ECN changed the hood to an elastic-bound hood"
+    },
+    {
+      "scope": "Green zipper pulls from the same lot",
+      "rationale": "After evidence samples were retained, returned to the zipper supplier for scrapping at its cost under the contract"
     }
   ],
   "reviewNotes": "Migrated from v1; revised after two rounds of expert audit, awaiting assigned reviewers; revised on 2026-10-27 per audits/AUDIT-20261027-all.md of the Chinese edition (responses in that edition's audits/AUDIT-20261027-all-response.md); must be re-reviewed under GOV-01"

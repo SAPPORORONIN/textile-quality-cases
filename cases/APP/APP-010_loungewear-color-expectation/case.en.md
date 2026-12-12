@@ -33,6 +33,6 @@ A knit loungewear collection had no concentrated complaints or regulatory issues
 ## 6. STAR Talking Points
 
 - **Situation**: loungewear had no major quality incident, but returns related to color expectation were high.
-- **Task**: separate three factors: screen rendering, dye-lot shade variation and set allocation.
-- **Action**: calibrated the content production chain, set up shade-band pairing and stratified return text.
+- **Task**: separate three factors: screen and photography rendering, cross-dye-lot set allocation, and metamerism under warm home lighting.
+- **Action**: calibrated the content production chain, set up shade-band pairing and stratified return text, changed the dye combination and added warm home lighting to the lot-approval light sources.
 - **Result**: color-related returns fell from 3.2% to 1.4%, creating a joint mechanism between content and quality.

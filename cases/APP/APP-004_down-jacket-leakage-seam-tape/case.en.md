@@ -77,7 +77,7 @@ flowchart TD
 
 ### D8: Loss
 - 12,000 shells scrapped (fabric and labor) about $210,000; down recovery and retesting about $45,000; for the 9,000 opened inner shells, the quilted down-proof fabric and sewing labor could not be reused, about $81,000 (fabric about $6/pc, labor about $3/pc); about 30% of recovered down (about 540 kg) moved from 800 FP to 750 FP products, at a purchase price difference of about $20/kg, about $10,800; delay and partial air freight about $60,000; a total of about $406,800 (actual cost).
-- Shell losses: 60% borne by the fabric mill (membrane contamination) and 40% by the garment factory (taping parameters); inner-shell rework, inner-shell fabric and labor, and the down downgrade price difference borne by the garment factory (the root cause of leakage was speed and needle temperature).
+- Shell losses: 60% borne by the fabric mill (membrane contamination) and 40% by the garment factory (taping parameters); delay and partial air freight, mostly incurred to remake the shells, were split in the same proportion (fabric mill 60% / garment factory 40%); inner-shell rework, inner-shell fabric and labor, and the down downgrade price difference borne by the garment factory (the root cause of leakage was speed and needle temperature).
 
 ---
 

@@ -82,7 +82,7 @@
       ]
     ],
     "totalUsd": 406800,
-    "allocation": "外壳损失面料厂 60% / 成衣厂 40%；内胆返工、内胆面料工时与羽绒降级价差由成衣厂承担"
+    "allocation": "外壳损失与延误空运面料厂 60% / 成衣厂 40%；内胆返工、内胆面料工时与羽绒降级价差由成衣厂承担"
   },
   "disposition": [
     {
@@ -98,6 +98,20 @@
       "unit": "件",
       "decision": "redeploy",
       "rationale": "回收羽绒按批复测，≥ 800 FP 回用本款，其余转 750 FP 产品"
+    },
+    {
+      "scope": "在库低达因面料（返洗合格）",
+      "quantity": 104,
+      "unit": "卷",
+      "decision": "reprocess",
+      "rationale": "面料厂返洗后达因值、喷淋拒水、复合剥离三项复测合格后使用，返洗费用由面料厂承担"
+    },
+    {
+      "scope": "在库低达因面料（返洗后仍不合格）",
+      "quantity": 16,
+      "unit": "卷",
+      "decision": "reject-to-supplier",
+      "rationale": "达因值仍低于阈值或 DWR 下降，不再用于压胶外壳，退面料厂折价处理"
     }
   ],
   "headlineText": null,
@@ -108,6 +122,6 @@
     "reviewedAt": null,
     "notes": "v1 迁移；已经过两轮专家审计修订，待指定评审人签核；2026-10-27 按 audits/AUDIT-20261027-all.md 修订（处理结果见 audits/AUDIT-20261027-all-response.md），须按 GOV-01 重新评审"
   },
-  "version": "2.1.0",
-  "updatedAt": "2026-10-27"
+  "version": "2.1.1",
+  "updatedAt": "2026-12-12"
 }
