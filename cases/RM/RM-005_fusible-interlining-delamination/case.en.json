@@ -1,6 +1,6 @@
 {
   "title": "Fusible interlining: wash blistering, delamination and front-panel distortion",
-  "summary": "The interlining supplier changed the adhesive web model without notice; lower dot density combined with a fusing-press temperature sensor drift caused front-panel and sleeve-placket interlinings to blister and delaminate after 3 washes. Cut panels were batch-tested for peel strength; failing lots were stripped and re-fused; the trim change-lock procedure was written into the supplier manual.",
+  "summary": "The interlining supplier changed the adhesive web model, and its change notice reached only Purchasing, not QA or Engineering; lower dot density combined with a fusing-press temperature sensor drift caused front-panel and sleeve-placket interlinings to blister and delaminate after 3 washes. Cut panels were batch-tested for peel strength; failing lots were stripped and re-fused; the trim change-lock procedure was written into the supplier manual.",
   "headline": "Bond peel strength 2.8 ⟴ 8.5 N/cm",
   "product": "Fusible interlining for men's dress shirts",
   "order": {

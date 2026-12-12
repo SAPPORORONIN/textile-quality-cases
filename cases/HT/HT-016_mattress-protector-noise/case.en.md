@@ -104,7 +104,7 @@ Over a 12-week comparable observation (12 weeks after the improved product launc
 **Notes**:
 - The three improvements were optimized together through DOE, so the noise reduction is a combined effect. DOE analysis shows the brushed backing contributed most to damping
 - Thinning the film lowered hydrostatic pressure from 8500 mm to 6200 mm, but this is still far above the 3000 mm industry standard, leaving ample waterproofing margin
-- Cost: the brushed backing and mechanical softening step raised FOB by about $1.50–2.00 per piece (about 8–10%), but the fewer returns from the sharp drop in noise complaints more than cover it
+- Cost: the brushed backing and mechanical softening step raised FOB by about $1.50–2.00 per piece (about 8–10%); noise complaints dropped sharply, and the case does not quantify the matching return benefit
 **Compliance note**: The TPU film thickness change (0.025 mm → 0.018 mm) is a change in product construction. Following the HT-005 precedent in this library and the requirements of 16 CFR 1632, the new construction must be retested for cigarette smoldering ignition as a prototype and the GCC updated. The improved lot has completed prototype testing: on all specimens, char length from the nearest point of the cigarette was ≤ 0.5 in (requirement ≤ 2 in), a pass.
 
 ---
@@ -129,4 +129,4 @@ Over a 12-week comparable observation (12 weeks after the improved product launc
   1. Broke down the noise sources: TPU film too thick and too hard, no damping layer on the back of the film, and no softening after lamination;
   2. Used DOE to optimize the combination of three variables: thinning the film to 0.018 mm, adding a brushed knit backing layer, and adding a mechanical softening step;
   3. Monitored hydrostatic pressure throughout to keep waterproofing above the 3000 mm standard.
-- **Result**: "After 12 weeks, the noise complaint rate fell from 3.1% to 0.6%, and noise from 58 dB to 39 dB. Hydrostatic pressure fell from 8500 to 6200 mm but stayed far above the 3000 mm standard. The biggest insight was that a thin brushed backing layer had the strongest damping effect, 45% of main effects in the DOE, for a cost increase of less than $1."
+- **Result**: "After 12 weeks, the noise complaint rate fell from 3.1% to 0.6%, and noise from 58 dB to 39 dB. Hydrostatic pressure fell from 8500 to 6200 mm but stayed far above the 3000 mm standard. The biggest insight was that a thin brushed backing layer had the strongest damping effect, 45% of main effects in the DOE; the brushed backing and softening step raised FOB by about $1.50–2.00 per piece (about 8–10%)."

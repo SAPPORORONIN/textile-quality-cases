@@ -3,7 +3,7 @@
   "id": "RM-004",
   "legacyId": "CASE_RM_03",
   "title": "美利奴针织面料毡化缩水产前准入",
-  "summary": "标称可机洗却未做防毡缩处理，3 次洗后面积缩 12.6%。采用低氯防毡缩并按 TM31 思路验证护理标签。",
+  "summary": "标称可机洗却未做防毡缩处理，3 次洗后面积缩 12.6%。采用低氯防毡缩，按 ISO 6330 4G、平摊晾干洗 3 次和 10 次验证护理标签。",
   "author": "library-owner",
   "domain": "raw-material",
   "product": "美利奴针织面料",
@@ -58,6 +58,6 @@
     "reviewedAt": null,
     "notes": "v1 迁移；已经过两轮专家审计修订，待指定评审人签核；2026-10-27 按 audits/AUDIT-20261027-all.md 修订（处理结果见 audits/AUDIT-20261027-all-response.md），须按 GOV-01 重新评审"
   },
-  "version": "2.1.0",
-  "updatedAt": "2026-10-27"
+  "version": "2.1.1",
+  "updatedAt": "2026-12-12"
 }

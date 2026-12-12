@@ -42,6 +42,7 @@ flowchart TD
    - Total interlining removal and re-fusing: approximately 12,000 pieces; labor and trim costs approximately $36,000. 3,200 downgraded pieces: loss approximately $38,720 (FOB minus approximately 45% salvage value).
 4. **Equipment**: Fusing machine temperature sensor calibration cost $1,800.
 5. **Total loss**: Approximately **$76,520**. The interlining supplier bore the trim price differential and interlining removal/re-fusing labor costs; the garment factory bore the equipment calibration cost and downgrade salvage value loss.
+6. **Delivery**: line stop and batch wash testing took about 2 days; restocking the original interlining, calibrating the fusing press and the 3-wash first-article check about 3 days; stripping and re-fusing 12,000 pcs with lot-by-lot retesting about 5 days; delivery slipped about 10 days in total.
 
 ### D4: Root Cause Analysis
 
@@ -87,4 +88,4 @@ When bonding strength is insufficient, the differential swelling rates of the fa
   1. Batch sampling revealed progressively worsening peel strength in later batches; traced back to the supplier switching adhesive web models (dot density reduced by approximately 20%), compounded by an approximately 8 degrees C fusing machine temperature sensor deviation;
   2. 12,000 pieces were steam-stripped and re-fused with original specification interlining, with wash re-verification per batch; 3,200 pieces with irreversible thermal damage to the base fabric were downgraded to the outlet channel with care labels changed to dry clean;
   3. Published a Trim Change Notification and Re-Validation SOP requiring QA sign-off on any supplier change before production can proceed.
-- **Result**: "Peel strength recovered to 8.5 N/cm, durable press appearance to 3.5. The cost was approximately $76,520 in rework and downgrade losses plus approximately 10 days of delivery delay. Systemically, we closed the gap where trim changes went unnoticed."
+- **Result**: "Peel strength recovered to 8.5 N/cm, durable press appearance to 3.5. The cost was approximately $76,520 in rework and downgrade losses plus approximately 10 days of delivery delay. Systemically, we closed the gap where only Purchasing knew about trim changes."

@@ -58,6 +58,7 @@ A 2³ full factorial DOE (8 treatment combinations, 3 specimens per combination)
 2. **Hydrostatic Head**: PU-coated side AATCC 127 post-5-wash results were **10,300–10,700 mm** (mean **10,500 mm**); the DWR change did not affect coating performance.
 3. **TOF Compliance**: Third-party laboratory testing via combustion ion chromatography (CIC) showed C0 DWR fabric TOF < 20 ppm (well below the CA AB1817 threshold of 100 ppm); C6 DWR fabric showed TOF ~800–1,200 ppm as a control.
 4. **Process Card Lock-Down**: DWR concentration, curing temperature (165 +/- 3°C), curing time (50 +/- 5 s), softener concentration and application sequence were documented in the controlled process card; the finishing mill is not permitted to change these independently.
+5. **Timeline**: mechanism analysis and DOE design took about 1 week; finishing the 8 DOE groups and washing each 5 times about 2 weeks; the confirmation trial about 1 week; bulk validation on 5 dye lots in parallel with third-party TOF testing about 1 week; fabric development ran about 5 weeks over plan.
 
 ---
 

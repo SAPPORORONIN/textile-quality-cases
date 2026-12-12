@@ -99,7 +99,7 @@ Over a 16-week comparable observation (16 weeks after the new version launched v
 
 **Notes**:
 - In essence the improvement "corrected over-aggressive cost optimization": the product went too far in one spec cut, and consumers voted with bad reviews. Complaints dropped sharply once the spec was restored
-- FOB rose by about $5–7 per piece (about 8–10%), but the gains from fewer returns and a recovered rating far outweighed the cost increase. More importantly, it protected the brand's "luxury" positioning
+- FOB rose by about $5–7 per piece (about 8–10%); the thinness complaint rate and thickness score showed it was necessary, and the case does not quantify return costs. More importantly, it protected the brand's "luxury" positioning
 - The "thinner than before" complaints show that some returning customers track product quality; these consumers are the brand's most valuable source of feedback
 
 ---
@@ -121,6 +121,6 @@ Over a 16-week comparable observation (16 weeks after the new version launched v
 - **Task**: "I needed to restore the product's texture, and set up a mechanism so future cost optimization would not go too far again."
 - **Action**:
   1. Restored the yarn spec and fabric weight (280 → 350 GSM) and optimized weaving parameters to restore cell depth;
-  2. FOB rose by about 8–10%, and I made the ROI case with fewer returns and a recovered rating;
+  2. FOB rose by about $5–7 per piece (about 8–10%), and I used the complaint rate and thickness score to show it was necessary; the case does not quantify return costs;
   3. Set up a spec change review gate: any change affecting hand must come with a subjective blind test and a structure measurement report.
 - **Result**: "After 16 weeks, the thinness complaint rate fell from 2.4% to 0.5%, and the perceived heft score recovered from 2.1 to 4.0. The biggest lesson learned: cost optimization cannot look only at lab data (GSM and strength); it must also evaluate the subjective experience consumers can perceive. A cell depth drop from 2.0 mm to 1.2 mm is just a number on a spec sheet, but consumers notice it the moment they touch it."
