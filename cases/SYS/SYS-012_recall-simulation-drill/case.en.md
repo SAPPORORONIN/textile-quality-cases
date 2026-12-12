@@ -5,7 +5,7 @@
   1. **No live drill had ever been conducted**: The procedure existed only on paper; no one had ever walked through the complete process;
   2. **Traceability capability unknown**: No one knew how long it would take — or whether it was even possible — to trace backward from a consumer complaint to the specific factory, production lot, and fabric lot number;
   3. **Communication chain unclear**: After a safety issue is discovered, who QA should notify, within what timeframe, and with what content was poorly defined; some roles listed in the procedure had since left or been reassigned.
-- **Triggering Event**: One day, QA received an email — a third-party lab report showed that a children's hooded jacket's coating had a lead content of **110 ppm** (CPSIA Sec. 101 limit: 90 ppm). The result came from annual retesting of bulk production retained samples, not from pre-shipment testing (which had passed). The QA Manager decided not to file a CPSA 15(b) report immediately (the affected lot scope and whether it constituted a substantial product hazard still needed confirmation), but this incident exposed the fragility of the entire response chain — it took **72 hours** to preliminarily determine the affected lot scope, during which critical data was repeatedly unavailable.
+- **Triggering Event**: One day, QA received an email — a third-party lab report showed that a children's hooded jacket's coating had a lead content of **110 ppm** (CPSIA Sec. 101 limit: 90 ppm). The result came from annual retesting of bulk production retained samples, not from pre-shipment testing (which had passed). The QA Manager decided not to file a CPSA 15(b) report immediately (on the grounds that the affected lot scope and whether it constituted a substantial product hazard still needed confirmation). A later review found this decision was wrong: failing a lead limit enforced by CPSC is itself a 15(b) reporting trigger, with no need to first show a substantial product hazard; under CPSC's interpretation (16 CFR 1115.14), the report is due within 24 hours of knowing, and the lot scope can be supplemented afterwards. The incident also exposed the fragility of the entire response chain — it took **72 hours** to preliminarily determine the affected lot scope, during which critical data was repeatedly unavailable.
 - **Improvement Goal**: Build an actionable recall response process and validate it through annual simulation drills; reduce traceability turnaround time to <= 24 hours.
 
 ---
@@ -34,7 +34,7 @@ After the lead content incident was resolved, the QA Director organized a cross-
 
 | Level | Definition | Response Timeline | Decision Authority |
 | :--- | :--- | :--- | :--- |
-| **Level 1: Safety Recall** | Confirmed or reasonably suspected substantial product hazard (CPSA Sec. 15(b)) | Activate response team within 4 hours | VP-level approval |
+| **Level 1: Safety Recall** | Confirmed or reasonably suspected substantial product hazard, or failure to comply with a rule, limit or ban enforced by CPSC (e.g. lead, flammability) (CPSA Sec. 15(b)) | Activate response team within 4 hours | VP-level approval |
 | **Level 2: Voluntary Corrective Action** | Regulatory non-compliance but no safety hazard (e.g., labeling error, composition discrepancy) | Initiate within 24 hours | QA Director approval |
 | **Level 3: Quality Recall** | Serious quality issue causing large-scale returns or brand reputation risk, but no safety concern | Initiate within 48 hours | QA Director + Sourcing VP joint decision |
 | **Level 4: Monitoring** | Signal unclear; requires further investigation before escalation or closure | Complete preliminary assessment within 5 business days | QA Manager |
@@ -58,7 +58,7 @@ flowchart TD
 
 - **Recall Response Core Team (RCRT)** is convened by the QA Director; members include designated representatives and alternates (2 per role) from each function;
 - **Contact list updated quarterly**; each role must have a primary and alternate contact with mobile numbers;
-- **CPSA 15(b) determination**: Legal assesses per CPSC's Recall Handbook definition of "substantial product hazard" — this is not QA's sole judgment. If a substantial hazard is reasonably suspected but not yet confirmed, the "upon knowing" reporting principle requires contacting CPSC within 24 hours — the penalty risk for late reporting (CPSA Sec. 20) far exceeds the cost of a premature report.
+- **CPSA 15(b) determination**: Legal assesses per CPSC's Recall Handbook definition of "substantial product hazard" — this is not QA's sole judgment. If a substantial hazard is reasonably suspected but not yet confirmed, the "upon knowing" reporting principle requires contacting CPSC within 24 hours — the penalty risk for late reporting (CPSA Sec. 20) far exceeds the cost of a premature report. When a product fails a rule, limit or ban enforced by CPSC (such as excess lead), there is no need to first assess a substantial product hazard; it is reported under 15(b) directly.
 
 ### 3.3 Traceability System Enhancement
 

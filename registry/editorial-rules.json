@@ -71,5 +71,23 @@
     "ledgerSumTolerance": 0.01,
     "ledgerTotalShouldAppearInNarrative": "warning",
     "orderValueShouldAppearInNarrative": "warning"
+  },
+  "brandReview": {
+    "severity": "warning",
+    "scope": "cases",
+    "reason": "疑似真实品牌、型号或商标名，示例案例应改为通用名称（GOV-05 §2，如“某品牌 SES 型机针”“莱赛尔”）",
+    "names": [
+      "Groz-Beckert",
+      "Schmetz",
+      "Organ Needle",
+      "天丝",
+      "Tencel",
+      "Lycra",
+      "莱卡",
+      "Coolmax",
+      "Gore-Tex",
+      "Polartec",
+      "Thinsulate"
+    ]
   }
 }

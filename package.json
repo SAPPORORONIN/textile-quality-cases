@@ -11,7 +11,8 @@
     "test": "node scripts/selftest.mjs",
     "check:en": "node scripts/check-en.mjs",
     "check:dist": "node scripts/check-dist.mjs",
-    "check": "node scripts/validate.mjs && node scripts/selftest.mjs && node scripts/check-dist.mjs && node scripts/check-en.mjs",
+    "check:consistency": "node scripts/check-consistency.mjs",
+    "check": "node scripts/validate.mjs && node scripts/selftest.mjs && node scripts/check-dist.mjs && node scripts/check-en.mjs && node scripts/check-consistency.mjs",
     "snapshot": "node scripts/snapshot.mjs",
     "coverage": "node scripts/coverage.mjs"
   }

@@ -27,11 +27,15 @@ unknown.forEach((id) => E(id, '不在 dist/catalog.json 中（是否已构建？
 
 const CJK = /[㐀-鿿！-～　-〿]/;
 // "68 万" 与英文 "680,000"、"$0.68M" 视为同一个数
-const wan = (s) => String(s || '').replace(/(\d+(?:\.\d+)?)\s*万/g, (_, n) => String(Math.round(parseFloat(n) * 10000)));
-const mega = (s) => String(s || '').replace(/(\d+(?:\.\d+)?)\s*M\b/g, (_, n) => String(Math.round(parseFloat(n) * 1e6)));
+// 先去掉千分位逗号（"1,680,000"、"2,000 万"），再换算单位
+const commas = (s) => String(s || '').replace(/(\d),(?=\d{3}(?!\d))/g, '$1');
+const wan = (s) => s.replace(/(\d+(?:\.\d+)?)\s*万/g, (_, n) => String(Math.round(parseFloat(n) * 10000)));
+// "$1.44M"、"$2.8 million"、"24.5 million"、"$90K" 与 1440000、2800000、24500000、90000 视为同一个数
+const mega = (s) => s.replace(/(\d+(?:\.\d+)?)\s*(?:M\b|million\b)/g, (_, n) => String(Math.round(parseFloat(n) * 1e6)));
+const kilo = (s) => s.replace(/(\d+(?:\.\d+)?)\s*K\b/g, (_, n) => String(Math.round(parseFloat(n) * 1e3)));
 const WORDS = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12 };
 const words = (s) => String(s || '').replace(/\b(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)\b/gi, (w) => String(WORDS[w.toLowerCase()]));
-const nums = (s) => (mega(wan(s)).replace(/(\d),(\d{3})/g, '$1$2').match(/\d+(?:\.\d+)?/g) || []);
+const nums = (s) => (kilo(mega(wan(commas(s)))).match(/\d+(?:\.\d+)?/g) || []);
 const tally = (a) => a.reduce((m, x) => ((m[x] = (m[x] || 0) + 1), m), {});
 
 for (const c of cases) {
@@ -50,7 +54,10 @@ for (const c of cases) {
   // 3. 中文叙述中的每个数字在英文中都出现（英文可多出章节编号等）
   for (const [field, zh, en] of [['narrative', c.narrative, e.narrative], ['summary', c.summary, e.summary]]) {
     const a = tally(nums(zh)), b = tally(nums(words(en)));
-    const miss = Object.keys(a).filter((k) => (b[k] || 0) < a[k]).map((k) => `${k}×${a[k] - (b[k] || 0)}`);
+    // 中文写约数、英文写精确值时（"约 41 万" 与 "$406,800"），按中文的有效位数舍入后相等也算出现
+    const enVals = Object.keys(b).map(Number);
+    const rounds = (k) => { const v = Number(k); const z = (String(Math.round(v)).match(/0+$/) || [''])[0].length; if (!Number.isInteger(v) || z < 3) return false; const p = 10 ** z; return enVals.some((x) => x !== v && Math.round(x / p) * p === v && Math.abs(x - v) / v < 0.05); };
+    const miss = Object.keys(a).filter((k) => (b[k] || 0) < a[k] && !rounds(k)).map((k) => `${k}×${a[k] - (b[k] || 0)}`);
     if (miss.length) (strict ? E : W)(c.id, `${field} 英文缺少数字：${miss.join(' ')}`);
   }
   // 4. 结构化字段一一对应

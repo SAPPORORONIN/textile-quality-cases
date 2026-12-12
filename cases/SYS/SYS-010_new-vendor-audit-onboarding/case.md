@@ -57,7 +57,7 @@ graph LR
 - 检针机缺失或校验记录造假
 - 无任何过程检验记录
 - 使用品牌禁用的受限物质且无替代方案
-- UFLPA 实体清单关联（16 CFR 1110 与 UFLPA 进口合规，参见 [CPSC-CERT-EFILING](reg:CPSC-CERT-EFILING)）
+- UFLPA 实体清单关联（UFLPA 进口合规，由 CBP 执法：在新疆生产或有实体清单企业参与的货物推定为强迫劳动产品，不得进口）
 
 ### 阶段 3: 试单验证（Trial Order）
 

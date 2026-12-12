@@ -59,7 +59,29 @@ const cases = [
   ['已批准文档修改晚于评审', (d) => addDoc(d, 'status: "approved"\nreviewedAt: "2026-01-01"\nupdatedAt: "2026-02-01"'), '文档修改晚于评审'],
 ];
 
+// 一致性检查（check-consistency.mjs --strict）：同样在沙盒里注入错误
+const runC = (dir) => spawnSync(process.execPath, [path.join(dir, 'scripts', 'check-consistency.mjs'), '--strict'], { cwd: dir, encoding: 'utf8' });
+const editEnJson = (dir, fn) => { const p = path.join(dir, SAMPLE, 'case.en.json'); const f = JSON.parse(fs.readFileSync(p, 'utf8')); fn(f); fs.writeFileSync(p, JSON.stringify(f)); };
+const consistency = [
+  ['一致性基线：样例案例零错误', () => {}, null],
+  ['简版 STAR 出现正文没有的数字', (d) => editMd(d, (t) => t + '\n代价约 $8,765,432。\n'), '简版 STAR 中的数字'],
+  ['台账金额在正文中找不到', (d) => editJson(d, (f) => { f.ledger.items[0][1] = 654321; f.ledger.totalUsd += 654321 - 643500; }), '台账金额在正文中找不到'],
+  ['中英台账金额不同', (d) => editEnJson(d, (f) => { f.ledger.items[0][1] = 1; }), '中英台账第 1 项金额不同'],
+  ['简版 STAR 写承担却没有比例', (d) => { editJson(d, (f) => { f.ledger.allocation = '染厂 70%、品牌 30%'; }); editMd(d, (t) => t.replace('## 一、 案例背景', '## 一、 案例背景\n\n染厂 70%、品牌 30%。') + '\n损失由染厂承担。\n'); }, '没有写出台账的比例'],
+  ['正文引用未登记的 16 CFR', (d) => editMd(d, (t) => t.replace('## 一、 案例背景', '## 一、 案例背景\n\n参照 16 CFR 1632。')), '没有登记在 case.json 的 regulations 中'],
+];
+
 let failed = 0;
+for (const [name, mutate, expect] of consistency) {
+  const dir = sandbox();
+  mutate(dir);
+  const r = runC(dir);
+  const out = r.stdout + r.stderr;
+  const ok = expect === null ? r.status === 0 : (r.status === 1 && out.includes(expect));
+  console.log(`${ok ? 'PASS' : 'FAIL'}  ${name}`);
+  if (!ok) { failed += 1; console.log(out.split('\n').filter((l) => l.startsWith('ERROR')).slice(0, 5).join('\n')); }
+  fs.rmSync(dir, { recursive: true, force: true });
+}
 for (const [name, mutate, expect] of cases) {
   const dir = sandbox();
   mutate(dir);

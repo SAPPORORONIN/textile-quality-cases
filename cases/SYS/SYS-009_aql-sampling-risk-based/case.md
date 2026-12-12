@@ -18,14 +18,14 @@
 
 | 风险等级 | 准入条件 | 对应抽检方案 |
 | :--- | :--- | :--- |
-| **Level 1（跳批）** | 连续 ≥ 15 批 Normal 合格，且 [SYS-003](case:SYS-003) 计分卡 Tier 1，无 Critical 缺陷 | Skip-Lot：每 5 批抽 1 批做 Normal/II 全套抽检，其余 4 批凭工厂 DQA 报告放行（须为 [SYS-001](case:SYS-001) 授权工厂） |
+| **Level 1（跳批）** | 连续 ≥ 15 批 Normal 合格，且 [SYS-003](case:SYS-003) 计分卡 Tier 1，无 Critical 缺陷 | Skip-Lot（Z1.4 不含跳批，本程序参考 ANSI/ASQ S1 自定）：每 5 批抽 1 批做 Normal/II 全套抽检，其余 4 批凭工厂 DQA 报告放行（须为 [SYS-001](case:SYS-001) 授权工厂） |
 | **Level 2（放宽）** | 连续 ≥ 10 批 Normal 合格，计分卡 Tier 1 或 Tier 2 | Reduced Inspection：按 Z1.4 Reduced 方案，样本量约为 Normal 的 40% |
 | **Level 3（正常）** | 默认等级，新工厂过渡期完成后的起始等级 | Normal Inspection：Z1.4 Normal/II，AQL 0/2.5/4.0 |
 | **Level 4（加严）** | 最近 5 批中有 2 批拒收，或出现 Critical 缺陷，或计分卡 Tier 4 | Tightened Inspection：按 Z1.4 Tightened 方案；连续 5 批拒收则暂停接单，触发 [SYS-003](case:SYS-003) 红线评审 |
 
 ### 2.2 切换规则
 
-严格按 Z1.4 的 switching rules 执行，不做简化：
+Normal、Reduced、Tightened 之间的切换以 Z1.4 的 switching rules 为底线，不做简化；品牌另加的计分卡与 Critical 缺陷条件只会让切换更严。Z1.4 本身没有跳批，Skip-Lot 的进入与退出是参考 ANSI/ASQ S1 自定的规则：
 
 ```mermaid
 stateDiagram-v2
@@ -95,7 +95,7 @@ stateDiagram-v2
 - **Situation**："90 家供应商全部用同一 AQL 方案检验，60% 的检验资源花在 15% 的拦截量上，年检验支出 185 万美元，但高风险工厂的检出力不足。"
 - **Task**："我主导重新设计抽检体系，目标是把资源向高风险端集中，同时不降低整体 FTR。"
 - **Action**：
-  1. 按 12 个月质量历史和计分卡等级把供应商分四级，分别对应 Z1.4 的跳批、放宽、正常和加严方案，切换规则严格按 Z1.4 switching rules 执行；
+  1. 按 12 个月质量历史和计分卡等级把供应商分四级，分别对应跳批（参考 ANSI/ASQ S1 自定）以及 Z1.4 的放宽、正常和加严方案，Z1.4 部分的切换严格按 switching rules 执行；
   2. 检验资源从 Level 1/2 释放出来集中到 Level 3/4，加严工厂增加在线巡检；
   3. 系统自动计算切换等级，验货员不能手动覆盖，月度审阅切换轨迹异常。
 - **Result**："全体 FTR 从 89.2% 提到 93.5%，主要是 Level 4 工厂从 72% 到 84%；出货等待从 3.2 天降到 1.4 天；检验支出节省约 33 万美元。但 Level 1/2 的 FTR 微降了 0.8 个百分点，列入持续监控。"

@@ -95,4 +95,4 @@ flowchart TD
   2. Proved with a comparison wash of the same raw feathers that the primary cause was the cut in wash baths; overlong storage of raw feathers was only a possible contributing factor, not verified separately, so a 24-hour limit was added as prevention;
   3. Restored the washing process, used validated drying conditions to bring counts within limits, and released by wash lot;
   4. With Legal, removed the unsupported 'hypoallergenic' claim and backed the origin and RDS claims with traceability evidence.
-- **Result**: "With the new process, oxygen number was 3.9–4.8, odor ≤ 1 and counts passed, with fill power kept above 800. The loss of about $690,000 was borne by the washing plant; more importantly, every packaging claim is now backed by evidence."
+- **Result**: "With the new process, oxygen number was 3.9–4.8, odor ≤ 1 and counts passed, with fill power kept above 800. Under the contract, the washing plant bore 85% of the loss of about $690,000 and the brand 15%; more importantly, every packaging claim is now backed by evidence."

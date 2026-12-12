@@ -18,14 +18,14 @@ Based on rolling 12-month data, suppliers were classified into four tiers:
 
 | Risk Level | Qualification Criteria | Corresponding Inspection Plan |
 | :--- | :--- | :--- |
-| **Level 1 (Skip-Lot)** | >= 15 consecutive lots passed under Normal, [SYS-003](case:SYS-003) scorecard Tier 1, no Critical defects | Skip-Lot: 1 out of every 5 lots receives full Normal/II inspection; the other 4 are released based on the factory's DQA report (must be a [SYS-001](case:SYS-001) authorized factory) |
+| **Level 1 (Skip-Lot)** | >= 15 consecutive lots passed under Normal, [SYS-003](case:SYS-003) scorecard Tier 1, no Critical defects | Skip-Lot (Z1.4 has no skip-lot procedure; this one is company-defined with reference to ANSI/ASQ S1): 1 out of every 5 lots receives full Normal/II inspection; the other 4 are released based on the factory's DQA report (must be a [SYS-001](case:SYS-001) authorized factory) |
 | **Level 2 (Reduced)** | >= 10 consecutive lots passed under Normal, scorecard Tier 1 or Tier 2 | Reduced Inspection: per Z1.4 Reduced plan, sample size ~40% of Normal |
 | **Level 3 (Normal)** | Default level; starting level for new factories after completing the transition period | Normal Inspection: Z1.4 Normal/II, AQL 0/2.5/4.0 |
 | **Level 4 (Tightened)** | 2 out of the last 5 lots rejected, or a Critical defect occurred, or scorecard Tier 4 | Tightened Inspection: per Z1.4 Tightened plan; 5 consecutive rejections triggers order suspension and a [SYS-003](case:SYS-003) red-line review |
 
 ### 2.2 Switching Rules
 
-Strictly follow Z1.4 switching rules without simplification:
+Switching among Normal, Reduced and Tightened follows the Z1.4 switching rules as a minimum, without simplification; the scorecard and Critical-defect conditions the brand adds only make switching stricter. Z1.4 itself has no skip-lot procedure, so entry to and exit from Skip-Lot follow company rules set with reference to ANSI/ASQ S1:
 
 ```mermaid
 stateDiagram-v2
@@ -95,7 +95,7 @@ After 12 months of implementation (compared with the prior 12-month period, same
 - **Situation**: "All 90 suppliers were inspected under the same AQL plan. 60% of inspection resources were spent generating only 15% of interceptions. Annual inspection expenditure was $1.85 million, but detection capability at high-risk factories was insufficient."
 - **Task**: "I led the redesign of the inspection system, with the goal of concentrating resources toward the high-risk end without lowering overall FTR."
 - **Action**:
-  1. Classified suppliers into four tiers based on 12-month quality history and scorecard ratings, each mapped to Z1.4 skip-lot, reduced, normal, and tightened plans; switching rules strictly followed Z1.4 switching rules;
+  1. Classified suppliers into four tiers based on 12-month quality history and scorecard ratings, mapped to skip-lot (company-defined with reference to ANSI/ASQ S1) and to the Z1.4 reduced, normal and tightened plans; switching within Z1.4 strictly followed its switching rules;
   2. Freed inspection resources from Level 1/2 and concentrated them on Level 3/4; increased in-line inspections at tightened factories;
   3. System automatically calculates switching levels — inspectors cannot manually override; monthly review of switching trajectory anomalies.
 - **Result**: "Overall FTR improved from 89.2% to 93.5%, primarily driven by Level 4 factories improving from 72% to 84%. Shipping wait time dropped from 3.2 days to 1.4 days. Inspection expenditure saved approximately $330,000. However, Level 1/2 FTR dipped by 0.8 percentage points — flagged for ongoing monitoring."

@@ -57,7 +57,7 @@ Red-line items (automatic disqualification regardless of total score):
 - Needle detector missing or calibration records falsified
 - No process inspection records whatsoever
 - Use of brand-prohibited restricted substances with no alternative plan
-- UFLPA Entity List association (16 CFR 1110 and UFLPA import compliance, see [CPSC-CERT-EFILING](reg:CPSC-CERT-EFILING))
+- UFLPA Entity List association (UFLPA import compliance, enforced by CBP: goods made in Xinjiang or with an Entity List company involved are presumed made with forced labor and barred from import)
 
 ### Stage 3: Trial Order
 
