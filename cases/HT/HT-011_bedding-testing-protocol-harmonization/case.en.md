@@ -69,7 +69,7 @@ Similar matrices were created separately for comforters, pillows, mattress prote
 **Before**: Merchandiser places PO → manually fills in test items → factory submits for testing
 **After**: Merchandiser places PO → system auto-populates the category testing matrix → QA reviews and confirms/supplements → factory submits for testing
 
-- Regulatory mandatory test items (R) are auto-selected and cannot be removed
+- Regulatory mandatory test items (R) are auto-selected and cannot be removed (draft POs already created before go-live were not covered by the lock at first; see section 4)
 - Customer-required test items (C) are auto-selected; removal requires QA manager approval
 - Industry-recommended test items (I) are selected by default; QA engineers can adjust based on risk assessment
 
@@ -79,7 +79,7 @@ Similar matrices were created separately for comforters, pillows, mattress prote
 | :--- | :--- | :--- |
 | **First shipment** | First incoming material or first PO for that fabric/product combination | All test items |
 | **Per shipment** | Each PO or each fabric lot | Key quality metrics (shrinkage, colorfastness, GSM, etc.) |
-| **Annual** | Retest every 12 months | Safety/chemical indicators (lead, formaldehyde, flammability, etc.) |
+| **Annual** | Retest every 12 months | Safety/chemical indicators (lead, formaldehyde, etc.; flammability is tested at first shipment and on change per the matrix, with no annual retest) |
 | **On change** | When fabric composition/supplier/process changes | Fiber content, flammability, full first-shipment testing |
 
 ### 3.4 Test Method Version Management
@@ -97,7 +97,7 @@ Three quarters after testing matrix release + process reform implementation:
 | Metric | Before | After |
 | :--- | :---: | :---: |
 | FTR (bedding category, target ≥ 93%) | **88.7%** | **94.8%** |
-| Regulatory test omission rate | 18% | 0.4% (1 PO — an R item was manually deleted during review) |
+| Regulatory test omission rate | 18% | 0.4% (1 PO: the merchandiser created the draft before the lock went live and submitted it afterward; existing drafts were not covered by the lock, and an R item was deleted on the old draft during review. The system then reapplied the lock to all existing drafts) |
 | Customer test omission rate | 12% | 2.1% |
 | Unnecessary redundant testing rate | 35% | 8% |
 | Annual testing cost (bedding) | **$285,000** | **$234,000** (-18%) |

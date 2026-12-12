@@ -10,7 +10,7 @@ An organic cotton percale sheet set (200TC plain weave) from a US DTC home texti
 
 Percale is known for a crisp, cool hand (compared with silky sateen), but the complaints went well beyond the normal "percale feels a bit crisp" range, and some consumers said it "did not improve after washing", pointing to both a process problem and a product communication problem.
 
-**Touch complaint rate**: 0.48% (touch-related negative reviews / total reviews in the same period), high for the category.
+**Touch complaint rate**: 0.48% (touch-related negative reviews / total reviews in the same period; 10 of 2,080 reviews in the 16 weeks before improvement, and the lifetime total of 34 / 7,046 is also about 0.48%), high for the category.
 
 ---
 
@@ -67,7 +67,7 @@ Percale is known for a crisp, cool hand (compared with silky sateen), but the co
 ### Act
 
 - The new desizing plus bio-polishing process is written into the fabric purchase specification and run by the supplier in bulk
-- One lot per quarter is sampled for Handle-O-Meter testing to confirm process stability
+- Every bulk fabric lot is tested on the Handle-O-Meter before leaving the mill, and lots scoring below 3.5 are not released; in addition, one lot per quarter is retested to confirm process stability
 - All percale products use the updated product description template
 
 **Cost note**: The process improvement (optimized desizing plus a new cellulase bio-polish) raises fabric processing cost by about $0.30–0.50/m (about 3–5%); the case does not record any matching return or rating benefit.
@@ -76,7 +76,7 @@ Percale is known for a crisp, cool hand (compared with silky sateen), but the co
 
 ## 4. Verified results
 
-Over a 16-week comparable observation (16 weeks before vs 16 weeks after, excluding holiday-season effects):
+Over a 16-week comparable observation (16 weeks before vs 16 weeks after, excluding holiday-season effects; the touch complaint rate was 10 / 2,080 before and 3 / 2,450 after):
 
 | Metric | Before | After | Target |
 | :--- | :---: | :---: | :---: |
@@ -93,7 +93,7 @@ Over a 16-week comparable observation (16 weeks before vs 16 weeks after, exclud
 ## 5. Standardization
 
 1. Add acceptance criteria for residual size and post-bio-polish softness to the organic cotton percale fabric purchase specification
-2. Every bulk fabric lot is tested on the Handle-O-Meter before leaving the mill; lots scoring below 3.5 are not released
+2. Every bulk fabric lot is tested on the Handle-O-Meter before leaving the mill; lots scoring below 3.5 are not released; in addition, one lot per quarter is retested to confirm process stability
 3. Before launch, new percale products must use the standardized product description template, including the break-in explanation
 4. Monitor touch keywords in consumer reviews monthly, with alert thresholds
 

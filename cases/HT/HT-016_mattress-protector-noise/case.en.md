@@ -72,15 +72,17 @@ The protector from before the improvement was taken apart and the noise sources 
 | Back lamination | None | 30 g/m2 polyester short pile |
 | Mechanical softening | None | Yes (tumbling 3 minutes) |
 
+Both film thickness levels used the new film formula (Shore A 82); the original film (0.025 mm / Shore A 88, no back lamination, no softening) was not in the DOE, and the before-improvement values below were measured on the original product separately.
+
 Responses: noise level in decibels (simulated turning-over scenario), hydrostatic pressure (AATCC 127)
 
 ### Check
 
 DOE results:
 - The best combination was 0.018 mm film + brushed backing + mechanical softening
-- Noise fell from 58 dB before improvement to 39 dB (close to the 35 dB of bedding with no film)
+- The best combination measured 39 dB (close to the 35 dB of bedding with no film); the product before improvement measured 58 dB separately and was not part of the DOE design
 - Hydrostatic pressure (plain area, before laundering) fell from 8500 mm before improvement to 6200 mm, still far above the 3000 mm requirement
-- The brushed backing contributed most to damping (45% of main effects), followed by film thickness (30%) and mechanical softening (25%)
+- The brushed backing contributed most to damping (45% of main effects), followed by film thickness (30%, covering only the 0.020 → 0.018 mm range at the same hardness) and mechanical softening (25%)
 
 ### Act
 

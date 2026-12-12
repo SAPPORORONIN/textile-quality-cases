@@ -105,6 +105,8 @@ Six months after implementation of the return data governance system:
 
 **Note**: The return rate reduction from 14.2% to 9.8% is not entirely attributable to quality improvement — the e-commerce operations team also improved product descriptions (reducing "not as described" returns) and sizing recommendations (reducing "doesn't fit" returns) during the same period. The transformation of quality-related returns from "unknown" to "38% and traceable to specific defect types" represents the core system capability built.
 
+**Basis**: secondary classifications come from the warehouse QA sample. About 172,000 returns came in over the 6 months, and about 39,600 (about 23%) were actually inspected. Within each SKU, the sample's secondary classification shares were extrapolated to all returns, weighted by that SKU's return count, giving 35%, 65% and 38%; the sampling error on 38% is about ±0.5 percentage points (95% confidence). The 3.7% quality return rate is derived as 9.8% × 38%; every quality judgment was made on physical review, but the extrapolated portion was not reviewed item by item.
+
 ---
 
 ## 5. Interview STAR Script

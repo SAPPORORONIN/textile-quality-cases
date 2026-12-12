@@ -73,7 +73,7 @@ Thinness complaints stood out among low-score reviews. Some returning customers 
 - Measured GSM of the new fabric was 348–355 g/m2, in spec
 - Measured cell height was 2.1 mm (old version 2.0 mm), back to the old level
 - GSM retention after 5 washes was 92% (about 320–327 g/m2 after washing), still above the old version after washing
-- The perceived heft blind test score (n=30) rose from 2.1 to 4.0 (out of 5), close to the old version's 3.8
+- The perceived heft blind test score (n=30) was 4.0 (out of 5); the earlier 2.1 and the old version's 3.8 come from the n=20 comparison test in section 2.4, with a different panel and method, so before and after can only be compared for direction
 - Tear strength rose from 12 N before improvement to 18 N, improving durability as well
 
 ### Act
@@ -95,7 +95,7 @@ Over a 16-week comparable observation (16 weeks after the new version launched v
 | Thinness complaint rate | **2.4%** | **0.5%** | 0.8% |
 | Fabric GSM (ASTM D3776) | 280 | 350 | ≥ 340 |
 | Cell height mm | 1.2 | 2.1 | ≥ 2.0 |
-| Perceived heft score (5-point scale) | 2.1 | 4.0 | ≥ 3.5 |
+| Perceived heft score (5-point scale; before: n=20 comparison test, after: n=30 blind test, different basis) | 2.1 | 4.0 | ≥ 3.5 |
 
 **Notes**:
 - In essence the improvement "corrected over-aggressive cost optimization": the product went too far in one spec cut, and consumers voted with bad reviews. Complaints dropped sharply once the spec was restored
@@ -123,4 +123,4 @@ Over a 16-week comparable observation (16 weeks after the new version launched v
   1. Restored the yarn spec and fabric weight (280 → 350 GSM) and optimized weaving parameters to restore cell depth;
   2. FOB rose by about $5–7 per piece (about 8–10%), and I used the complaint rate and thickness score to show it was necessary; the case does not quantify return costs;
   3. Set up a spec change review gate: any change affecting hand must come with a subjective blind test and a structure measurement report.
-- **Result**: "After 16 weeks, the thinness complaint rate fell from 2.4% to 0.5%, and the perceived heft score recovered from 2.1 to 4.0. The biggest lesson learned: cost optimization cannot look only at lab data (GSM and strength); it must also evaluate the subjective experience consumers can perceive. A cell depth drop from 2.0 mm to 1.2 mm is just a number on a spec sheet, but consumers notice it the moment they touch it."
+- **Result**: "After 16 weeks, the thinness complaint rate fell from 2.4% to 0.5%, and the perceived heft score recovered from 2.1 to 4.0 (different panels before and after, so this shows direction only). The biggest lesson learned: cost optimization cannot look only at lab data (GSM and strength); it must also evaluate the subjective experience consumers can perceive. A cell depth drop from 2.0 mm to 1.2 mm is just a number on a spec sheet, but consumers notice it the moment they touch it."

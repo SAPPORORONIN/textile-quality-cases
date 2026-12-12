@@ -7,7 +7,7 @@
   "ledger": null,
   "disposition": null,
   "metricNotes": {
-    "touch-complaint-rate": "Touch complaint rate (touch-related negative reviews / total reviews in the same period × 100%)",
+    "touch-complaint-rate": "Touch complaint rate (touch-related negative reviews / total reviews in the same period × 100%); 10 / 2,080 in the 16 weeks before, 3 / 2,450 in the 16 weeks after",
     "hand-feel-score": "Handle-O-Meter softness score (modified AATCC TM 202); higher is softer, 5-point scale"
   },
   "reviewNotes": "Draft CI case based on public consumer review data; pending audit"
