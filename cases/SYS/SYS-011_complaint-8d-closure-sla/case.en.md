@@ -94,7 +94,7 @@ After 12 months of implementation (compared with the prior 12 months, same organ
 
 **Methodological Notes**:
 - The improvement in claim recovery rate cannot be attributed entirely to 8D timeliness — during the same period, the Finance department also streamlined the claim approval process (from 3-tier sign-off to 2-tier), and quality penalty clauses were added to supplier contracts.
-- The 12-month window for repeat issue rate means the improvement effect requires at least one full year to be fully reflected; in the first 6 months 13 of 62 cases were repeats (21%); in the second 6 months, after return-analysis triggers were connected, cases rose to 138 with 11 repeats (8%), most of the new cases being new failure modes; for the year, 24 of 200 cases were repeats, i.e. 12%. The 12-month window for second-half cases has not yet run its course, so 8% is optimistic and only shows a positive trend.
+- The 12-month window for repeat issue rate means the improvement effect requires at least one full year to be fully reflected; in the first 6 months 13 of 62 cases were repeats (21%); in the second 6 months, after return-analysis triggers were connected, cases rose to 138 with 11 repeats (8%), most of the new cases being new failure modes; for the year, 24 of 200 cases were repeats, i.e. 12%. The 12-month window for cases opened in the second 6 months has not yet run its course, so 8% is optimistic and only shows a positive trend.
 
 ---
 
