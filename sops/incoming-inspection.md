@@ -4,7 +4,7 @@ title: "面辅料来料检验标准作业程序"
 docType: "sop"
 owner: null
 status: "draft"
-version: "2.1.1"
+version: "2.1.2"
 reviewedAt: null
 updatedAt: "2026-12-12"
 ---
@@ -54,7 +54,7 @@ updatedAt: "2026-12-12"
 
 | 供应商等级 | 正常检验 | 加严条件 | 跳批条件 |
 | :--- | :--- | :--- | :--- |
-| **优选（Skip-Lot 资格）** | 每 5 批抽 1 批 | 1 批不合格即恢复 Normal | 连续 20 批合格 + DQA 授权 |
+| **优选（Skip-Lot 资格）** | 每 5 批抽 1 批 | 1 批不合格即恢复 Normal | 连续 15 批合格 + DQA 授权 |
 | **良好（Reduced）** | 每批按 Reduced/II，样本量约为 Normal 的 40% | 1 批不合格、或不合格数介于 Ac 和 Re 之间、或供货不规律 → Normal | 转入条件：Normal 下前 10 批全部合格，10 批不合格品总数不超过 Z1.4 表 VIII 界限数，供货稳定，经 QA 批准 |
 | **合格（Normal）** | 每批按 Normal/II | 连续 5 批中 2 批不合格 → Tightened | — |
 | **观察（Tightened）** | 每批按 Tightened/II | 加严期间累计 5 批不合格 → 暂停供货 | 连续 5 批合格 → Normal |

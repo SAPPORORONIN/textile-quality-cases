@@ -4,7 +4,7 @@ title: "纺织服装 AQL 抽检方案设计手册"
 docType: "playbook"
 owner: null
 status: "draft"
-version: "2.0.1"
+version: "2.0.2"
 reviewedAt: null
 updatedAt: "2026-12-12"
 ---
@@ -68,7 +68,7 @@ Z1.4 的切换规则是风险分级动态抽检的基础，详见 [SYS-009](case
 ```
 Normal → Tightened: 连续 5 批中 2 批拒收
 Tightened → Normal: 连续 5 批合格
-Tightened → 暂停: 累计 5 批仍处于 Tightened（未能恢复 Normal）→ 暂停接单
+Tightened → 暂停: 加严期间累计 5 批拒收 → 暂停接单
 Normal → Reduced: 前 10 批正常检验全部合格 + 10 批不合格品总数 ≤ 表 VIII 界限数 + 生产稳定 + 负责部门批准
 Reduced → Normal: 1 批拒收、或不合格数介于 Ac 和 Re 之间（该批接收）、或生产不规律、或其他条件
 ```
