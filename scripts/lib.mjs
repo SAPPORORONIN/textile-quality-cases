@@ -57,6 +57,13 @@ export function loadCases() {
         item.starPath = rel(starPath);
         try { item.star = parseFrontmatter(fs.readFileSync(starPath, 'utf8'), item.starPath); } catch (e) { item.errors.push(`star.md: ${e.message}`); }
       }
+      // 英文讲稿：star.en.md（可选，带 front matter；version 记翻译所依据的中文讲稿版本）
+      const starEnPath = path.join(dir, 'star.en.md');
+      item.starEn = null;
+      if (fs.existsSync(starEnPath)) {
+        item.starEnPath = rel(starEnPath);
+        try { item.starEn = parseFrontmatter(fs.readFileSync(starEnPath, 'utf8'), item.starEnPath); } catch (e) { item.errors.push(`star.en.md: ${e.message}`); }
+      }
       item.reviews = fs.readdirSync(dir).filter((f) => /^review-\d{8}\.md$/.test(f));
       // 英文译文：case.en.json（结构化字段）+ case.en.md（叙述），两个文件要么都有要么都没有
       const enJsonPath = path.join(dir, 'case.en.json');

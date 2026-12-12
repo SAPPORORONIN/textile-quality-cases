@@ -65,7 +65,7 @@ export function buildCasesEn() {
   for (const c of loadCases()) {
     if (!c.facts || !c.en?.facts || c.en.narrative === undefined) continue;
     const { title, summary, headline, product, ...rest } = c.en.facts;
-    out[c.facts.id] = { title, summary, headline, product, narrative: c.en.narrative, ...rest };
+    out[c.facts.id] = { title, summary, headline, product, narrative: c.en.narrative, ...rest, ...(c.starEn ? { star: c.starEn.content, starMeta: c.starEn.meta } : {}) };
   }
   return out;
 }

@@ -35,7 +35,7 @@ npm run snapshot
 | :--- | :--- | :---: |
 | `governance/` | 治理文件 GOV-00 至 GOV-11 | 是 |
 | `registry/` | **唯一事实来源**：分类（taxonomy）、标准、法规、指标口径、编辑规则、`case.json` 字段清单 | 是 |
-| `cases/<前缀>/<ID>_<slug>/` | `case.json`（事实与数字）+ `case.md`（叙述）+ `case.en.json`、`case.en.md`（英文译文）+ 评审记录 | 是 |
+| `cases/<前缀>/<ID>_<slug>/` | `case.json`（事实与数字）+ `case.md`（叙述）+ `case.en.json`、`case.en.md`（英文译文）+ `star.md`、`star.en.md`（中英文 STAR 讲稿）+ 评审记录 | 是 |
 | `playbooks/` | 8D、FMEA、DMAIC、RCA、控制计划、SPC、MSA、AQL 模板 | 是 |
 | `sops/` | 跨部门 SOP（DFQ、IQC、召回、8D、面料风控等） | 是 |
 | `references/` | 法规指南（CPSIA/燃烧性等）、检测矩阵（解释性，与注册表冲突时以注册表为准） | 是 |

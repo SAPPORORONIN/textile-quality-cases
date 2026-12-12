@@ -1,4 +1,4 @@
-// 英文版检查：中英对照是否逐块对齐、数字是否齐全、英文里是否残留中文、注册表与标签是否有英文。
+// 英文版检查：中英对照是否逐块对齐、数字是否齐全、英文里是否残留中文、注册表与标签是否有英文、英文 STAR 讲稿与中文结构是否一致。
 // 用法：node scripts/check-en.mjs [--strict] [案例ID ...]   不带案例 ID 时检查全部案例。需先运行构建生成 dist/catalog.json 与 dist/cases-en.js（英文条目来自各案例目录下的 case.en.json 与 case.en.md）。
 // 数字缺失默认只报警告（旧译文常写精确值或英文单词）；--strict 时按错误处理，循环新写的案例用 --strict。
 import fs from 'node:fs';
@@ -37,6 +37,39 @@ const WORDS = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, ei
 const words = (s) => String(s || '').replace(/\b(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)\b/gi, (w) => String(WORDS[w.toLowerCase()]));
 const nums = (s) => (kilo(mega(wan(commas(s)))).match(/\d+(?:\.\d+)?/g) || []);
 const tally = (a) => a.reduce((m, x) => ((m[x] = (m[x] || 0) + 1), m), {});
+
+// 全部 71 份英文讲稿完成后改为 true：缺少 star.en.md 即报错
+const STAR_EN_REQUIRED = false;
+let starEnCount = 0;
+const fmVersion = (file) => { const m = fs.existsSync(file) && fs.readFileSync(file, 'utf8').match(/^---\n[\s\S]*?^version:\s*"([^"]+)"/m); return m ? m[1] : null; };
+const headings = (md) => (String(md || '').match(/^#{1,4} /gm) || []).map((h) => h.trim()).join('');
+function checkStarEn(c, e) {
+  const where = `${c.id} star.en.md`;
+  if (!e.star) { if (c.star && STAR_EN_REQUIRED) E(where, '缺少英文讲稿'); return; }
+  starEnCount++;
+  if (!c.star) { E(where, '有英文讲稿但没有中文 star.md'); return; }
+  const m = e.starMeta || {};
+  if (m.case !== c.id) E(where, `front matter case 应为 ${c.id}`);
+  const zhV = fmVersion(path.join(root, c.folder, 'star.md'));
+  if (m.version !== zhV) E(where, `front matter version 应等于所依据的中文讲稿版本 ${zhV}（中文讲稿改过后英文需同步）`);
+  if (!e.star.startsWith(`# STAR Script: ${c.id} `)) E(where, `标题应以 "# STAR Script: ${c.id} " 开头`);
+  if (headings(e.star) !== headings(c.star)) E(where, `标题层级与中文不一致：中文 ${headings(c.star).replace(/ /g, '')} 英文 ${headings(e.star).replace(/ /g, '')}`);
+  // 对照模式逐块对齐（与站点 openStar 一致，去掉 H1 后比较）
+  const strip = (md) => md.replace(/^#\s+.+\n/, '');
+  const bh = win.MD.toBilingualHtml(strip(c.star), strip(e.star));
+  const bsec = (bh.match(/bi-sec/g) || []).length, bgap = (bh.match(/bi-gap/g) || []).length;
+  if (bsec) E(where, `${bsec} 个章节段落数与中文不一致（对照模式退回整节对照）`);
+  if (bgap) E(where, `${bgap} 个章节只有一种语言有`);
+  const han = e.star.match(new RegExp(CJK.source, 'g'));
+  if (han) E(where, `英文中有中文或全角字符：${[...new Set(han)].join('')}`);
+  // 中文讲稿里 10 以上的数字（与 validate 一致，小整数不计）都要在英文中出现
+  const a = tally(nums(c.star).filter((x) => !(Number.isInteger(Number(x)) && Number(x) <= 10)));
+  const b = tally(nums(words(e.star)));
+  const enVals = Object.keys(b).map(Number);
+  const rounds = (k) => { const v = Number(k); const z = (String(Math.round(v)).match(/0+$/) || [''])[0].length; if (!Number.isInteger(v) || z < 3) return false; const p = 10 ** z; return enVals.some((x) => x !== v && Math.round(x / p) * p === v && Math.abs(x - v) / v < 0.05); };
+  const miss = Object.keys(a).filter((k) => !b[k] && !rounds(k));
+  if (miss.length) E(where, `英文缺少数字：${miss.join(' ')}`);
+}
 
 for (const c of cases) {
   const e = EN[c.id];
@@ -80,11 +113,13 @@ for (const c of cases) {
   for (const s of c.standards) if (!REG.standards[s]) E(c.id, `标准 ${s} 在 registry-en.js 中没有英文`);
   for (const r of [...c.regulations, ...(c.historicalRegulations || [])]) if (!REG.regulations[r]) E(c.id, `法规 ${r} 在 registry-en.js 中没有英文`);
   for (const f of c.failureModes) for (const l of ['zh', 'en']) if (!(I.tIn(l, 'tx.failureModes') || {})[f]) E(c.id, `失效模式 ${f} 在 i18n.js 中缺少 ${l} 名称`);
+  // 6. 英文 STAR 讲稿（star.en.md）：与中文 star.md 结构一致、无中文、数字齐全
+  checkStarEn(c, e);
 }
 // 注册表里的指标方向都要有显示名称
 for (const [k, m] of Object.entries(C.metrics)) for (const l of ['zh', 'en']) if (!(I.tIn(l, 'reg.met.dir') || {})[m.direction]) E(`registry/metrics:${k}`, `方向 ${m.direction} 在 i18n.js 中缺少 ${l} 名称`);
 
 for (const x of warnings) console.log('WARN  ' + x);
 for (const x of errors) console.log('ERROR ' + x);
-console.log(`\n英文检查：${cases.length} 个案例，${errors.length} 个错误，${warnings.length} 个警告${strict ? '（--strict）' : ''}`);
+console.log(`\n英文检查：${cases.length} 个案例（英文讲稿 ${starEnCount} 份），${errors.length} 个错误，${warnings.length} 个警告${strict ? '（--strict）' : ''}`);
 process.exit(errors.length ? 1 : 0);

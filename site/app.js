@@ -198,12 +198,13 @@
     const eCase = EN[c.id] || {};
     openReader(meta, B(c.title, eCase.title), factsHtml(c) + body(c.narrative, eCase.narrative));
   }
-  // STAR 讲稿目前只有中文；英文界面下附一行说明
+  // STAR 讲稿：有 star.en.md 时英文界面显示英文，对照模式中英并排；没有英文时英文界面附一行说明
   function openStar(id) {
     const c = caseById.get(id);
+    const eStar = EN[c.id] && EN[c.id].star;
     const meta = `<span class="badge accent">${c.id}</span> <span class="badge">${t('case.star')}</span> <span class="badge warn">${t('case.illustrative')}</span> <a class="badge" href="#case=${c.id}">← ${t('case.backToCase')}</a>`;
     const strip = (md) => md.replace(/^#\s+.+\n/, '');
-    openReader(meta, `${t('case.star')}：${B(c.title, EN[c.id] && EN[c.id].title)}`, (isEn() ? `<p class="muted">${t('star.zhOnly')}</p>` : '') + toHtml(strip(c.star)));
+    openReader(meta, `${t('case.star')}：${B(c.title, EN[c.id] && EN[c.id].title)}`, (isEn() && !eStar ? `<p class="muted">${t('star.zhOnly')}</p>` : '') + body(strip(c.star), eStar ? strip(eStar) : undefined));
   }
   function openDoc(id) {
     const d = docById.get(id);
