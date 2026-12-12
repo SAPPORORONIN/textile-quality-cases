@@ -32,6 +32,8 @@ function splitStar(md) {
 const values = (text) => extractNumbers(text).map((x) => x.value);
 const has = (pool, v, tol = 0) => pool.some((x) => Math.abs(x - v) <= Math.max(tol, Math.abs(v) * 0.005) + 1e-9);
 const pcts = (s) => [...String(s || '').matchAll(/(\d+(?:\.\d+)?)\s*%/g)].map((m) => parseFloat(m[1])).sort((a, b) => a - b);
+// 承担比例：去掉引号里的规格原文（如“100% 精梳长绒棉”），那不是承担比例
+const allocPcts = (s) => pcts(String(s || '').replace(/“[^”]*”|"[^"]*"|(^|[\s(])'[^']*'/g, '$1'));
 const cfr = (s) => [...String(s || '').matchAll(/16\s*CFR\s*(?:Part\s*)?(\d{3,4})/g)].map((m) => m[1]);
 
 const brands = reg.editorial.brandReview?.names || [];
@@ -58,7 +60,7 @@ for (const c of cases) {
     if (!has(bodyNums, d.quantity)) report(id, `处置「${d.scope}」数量 ${d.quantity}${d.unit || ''} 在正文中找不到`);
   }
   // 4. 承担比例
-  const allocP = pcts(f.ledger?.allocation);
+  const allocP = allocPcts(f.ledger?.allocation);
   if (allocP.length) {
     const missP = allocP.filter((p) => !has(values(body), p));
     if (missP.length) report(id, `台账承担方的比例 ${missP.join('%、')}% 在正文中找不到`);
@@ -75,7 +77,7 @@ for (const c of cases) {
     if (zi.length !== ei.length) report(id, `中英台账条目数不同：${zi.length} / ${ei.length}`);
     zi.forEach(([, v], k) => { if (ei[k] && ei[k][1] !== v) report(id, `中英台账第 ${k + 1} 项金额不同：${v} / ${ei[k][1]}`); });
     if (el.totalUsd !== undefined && el.totalUsd !== f.ledger.totalUsd) report(id, `中英台账合计不同：${f.ledger.totalUsd} / ${el.totalUsd}`);
-    if (allocP.join() !== pcts(el.allocation).join()) report(id, `中英台账承担比例不同：[${allocP}] / [${pcts(el.allocation)}]`);
+    if (allocP.join() !== allocPcts(el.allocation).join()) report(id, `中英台账承担比例不同：[${allocP}] / [${allocPcts(el.allocation)}]`);
   }
   // 6. 16 CFR 引用已登记
   const registered = new Set([...(f.regulations || []), ...(f.historicalRegulations || [])].flatMap((r) => cfr([reg.regulations[r]?.citation, ...(reg.regulations[r]?.requirements || [])].join(' '))));

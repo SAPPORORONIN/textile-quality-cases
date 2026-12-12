@@ -95,7 +95,7 @@ After 12 months of implementation (compared with the prior 12-month period, same
 | Level 4 → Level 3 transitions | — | 6 out of 15 | Transitioned to Normal after 5 consecutive Tightened passes; improvement is sustainable |
 | Level 4 order suspensions | — | 2 out of 15 | A cumulative 5 lots rejected while on Tightened triggered [SYS-003](case:SYS-003) red-line review |
 
-**Methodological Notes**: The FTR improvement cannot be attributed entirely to the inspection scheme change — tightened factories simultaneously received more on-site guidance and in-line inspections during the same period. The scheme adjustment and resource reallocation worked in combination. The slight FTR decline at Level 1/2 factories (96% → 95.2%) requires continued monitoring: further declines may indicate that skip-lot frequency is too high and reversion rules need tightening.
+**Methodological Notes**: The FTR improvement cannot be attributed entirely to the inspection scheme change — tightened factories simultaneously received more on-site guidance and in-line inspections during the same period. The scheme adjustment and resource reallocation worked in combination. The slight FTR decline at Level 1/2 factories (96% → 95.2%, down 0.8 percentage points) requires continued monitoring: further declines may indicate that skip-lot frequency is too high and reversion rules need tightening.
 
 ---
 

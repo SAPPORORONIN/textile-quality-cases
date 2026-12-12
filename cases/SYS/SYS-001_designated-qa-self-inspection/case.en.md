@@ -107,7 +107,7 @@ After 18 months, 45 core strategic suppliers (about 70% of shipments) entered th
 > **Interviewer**: "As a quality director or senior manager, how do you see the relationship between 'adding inspectors' and 'building a quality system'? Have you led a system-level change that fundamentally raised supplier quality maturity?"
 
 ### Director-level answer
-- **Situation**: "We shipped 30 million units a year and spent nearly $3 million on end-of-line inspection, yet the pass rate was stuck at 83%. I realized the traditional approach of throwing inspectors at the problem had reached its limit: it slowed delivery and could not remove hidden quality risks."
+- **Situation**: "We shipped 30 million units a year and spent about $2.8 million a year on third-party inspection fees and in-house inspection staff and travel, yet the pass rate was stuck at 83%. I realized the traditional approach of throwing inspectors at the problem had reached its limit: it slowed delivery and could not remove hidden quality risks."
 - **Task**: "I led the group's strategic shift to a designated QA system (DQA / factory empowerment), aiming to cut brand inspection spend by more than 30% without lowering the quality floor, and to raise audited FTR at authorized factories above 95%."
 - **Action (showing management scope and system design)**:
   1. **A demanding certification and enablement mechanism**: built an 80-hour theory and practical curriculum with a strict 'double-blind defect box' assessment, and gave qualified factory self-inspectors an authorization stamp and release authority;

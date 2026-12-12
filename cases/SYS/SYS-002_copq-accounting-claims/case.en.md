@@ -4,7 +4,7 @@ In many multinational apparel and home-textile companies, quality problems stay 
 - **Pain point 1: quality losses are a muddle**: rework labor, air freight differences, fabric scrap, overseas carton re-sorting and complaint penalties are scattered across production, logistics and merchandising, with no unified **COPQ (cost of poor quality)** database;
 - **Pain point 2: endless disputes over claims (low claim recovery rate)**: after a bulk quality incident, suppliers deflect responsibility with "the spec sheet wasn't clear", "the sample was approved" or "the delivery date was too tight"; the historical actual claim recovery rate was only **28%**, and the company silently absorbed about $2 million a year in hidden losses;
 - **Transformation goal**:
-  The QA lead, with Finance and Purchasing, uses PAF as the framework for total cost of quality, puts internal and external failure costs on a single COPQ basis, and builds a cross-border mechanism for assigning responsibility and recovering claims, raising quality management to the level of the P&L.
+  The QA lead, with Finance and Purchasing, uses PAF as the framework for total cost of quality, puts internal and external failure costs on a single COPQ basis, and builds a cross-border mechanism for assigning responsibility and recovering claims, raising quality management to the level of the P&L. The goals are to cut failure cost by more than 30% and raise recovery on confirmed claims above 90%.
 
 ---
 

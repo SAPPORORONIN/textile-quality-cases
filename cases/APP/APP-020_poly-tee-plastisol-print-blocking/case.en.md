@@ -86,4 +86,4 @@ From week 2 a second printing press was added, sharing one dryer tunnel with the
   1. Sampling stratified by print week showed marks only in the hot-bagging weeks; a reducer gradient test and a hot-bagging reproduction then confirmed two causes, an over-soft formula and hot bagging, and ruled out under-curing;
   2. 100% sorting at the DC: marked pieces downgraded with labels removed, unmarked pieces repacked with release paper, under a written customer concession;
   3. The 8% formula and cooling rack restored, the formula and cooling written into the QCP, and anti-blocking sampled on every lot.
-- **Result**: "After correction anti-blocking recovered from grade 2 to grade 4. The cost was about $66,661 in downgrades, sorting and repacking, with 8,070 pcs sold as downgrades and the first shipment going on shelf about 3 weeks late; the garment factory bore 80%."
+- **Result**: "After correction anti-blocking recovered from grade 2 to grade 4. The cost was about $66,661 in downgrades, sorting and repacking, with 8,070 pcs sold as downgrades and the first shipment going on shelf about 3 weeks late; the garment factory bore 80% and the brand 20%."
