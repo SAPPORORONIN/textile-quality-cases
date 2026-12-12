@@ -4,9 +4,9 @@ title: "指标与数据口径"
 docType: "governance"
 owner: null
 status: "approved"
-version: "2.0.0"
-reviewedAt: "2026-10-26"
-updatedAt: "2026-10-26"
+version: "2.1.0"
+reviewedAt: "2026-12-12"
+updatedAt: "2026-12-12"
 ---
 # 指标与数据口径
 
@@ -34,6 +34,7 @@ updatedAt: "2026-10-26"
 
 ## 4. 损失台账（case.json → ledger）
 - `basis` 必填：`FOB`、`实际成本`、`实际支出`、`净损失` 之一。
+- 各项口径不同（例如降级与已售退货按 FOB 计，物流与测试是实际支出）时，`basis` 写 `实际成本`，每一项在名称后的括号里注明本项口径；正文写合计时同样说明哪几项按 FOB 计，不能只写“实际成本”。
 - 只计入确实发生的损失：已售出且未退回的产品不是损失；“货值”不等于“挽救的金额”。
 - `items` 之和 = `totalUsd`（容差 1%）。
 
