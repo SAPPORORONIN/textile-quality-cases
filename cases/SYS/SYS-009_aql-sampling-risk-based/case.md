@@ -21,7 +21,7 @@
 | **Level 1（跳批）** | 连续 ≥ 15 批 Normal 合格，且 [SYS-003](case:SYS-003) 计分卡 Tier 1，无 Critical 缺陷 | Skip-Lot（Z1.4 不含跳批，本程序参考 ANSI/ASQ S1 自定）：每 5 批抽 1 批做 Normal/II 全套抽检，其余 4 批凭工厂 DQA 报告放行（须为 [SYS-001](case:SYS-001) 授权工厂） |
 | **Level 2（放宽）** | 连续 ≥ 10 批 Normal 合格，计分卡 Tier 1 或 Tier 2 | Reduced Inspection：按 Z1.4 Reduced 方案，样本量约为 Normal 的 40% |
 | **Level 3（正常）** | 默认等级，新工厂过渡期完成后的起始等级 | Normal Inspection：Z1.4 Normal/II，AQL 0/2.5/4.0 |
-| **Level 4（加严）** | 最近 5 批中有 2 批拒收，或出现 Critical 缺陷，或计分卡 Tier 4 | Tightened Inspection：按 Z1.4 Tightened 方案；连续 5 批拒收则暂停接单，触发 [SYS-003](case:SYS-003) 红线评审 |
+| **Level 4（加严）** | 最近 5 批中有 2 批拒收，或出现 Critical 缺陷，或计分卡 Tier 4 | Tightened Inspection：按 Z1.4 Tightened 方案；加严期间累计 5 批拒收则暂停接单，触发 [SYS-003](case:SYS-003) 红线评审 |
 
 ### 2.2 切换规则
 
@@ -32,7 +32,7 @@ stateDiagram-v2
     [*] --> Normal: 新工厂过渡期结束
     Normal --> Tightened: 5 批中 2 批拒收
     Tightened --> Normal: 连续 5 批合格
-    Tightened --> 暂停接单: 连续 5 批拒收（Tightened 状态下）
+    Tightened --> 暂停接单: 加严期间累计 5 批拒收
     Normal --> Reduced: 连续 10 批合格 + 计分卡 Tier 1/2
     Reduced --> Normal: 1 批拒收
     Normal --> SkipLot: 连续 15 批合格 + Tier 1 + DQA 授权
@@ -84,7 +84,7 @@ stateDiagram-v2
 | **出货等待（全体加权）** | **3.2 天** | **1.4 天** | 跳批工厂 0.3 天（仅凭 DQA 报告放行）；加严工厂 4.1 天（双重检验） |
 | **品牌检验支出（自有验货、第三方验货与飞行稽核；不含数据平台与培训）** | **$1,850,000/年** | **$1,520,000/年** | 净节省约 $330,000（18%），主要来自 Level 1/2 检验频次降低（合计约 −$677,000）；Level 4 支出增加约 $301,000，Level 3 增加约 $46,000 |
 | Level 4 → Level 3 转化 | — | 15 家中 6 家 | 连续 5 批 Tightened 合格后转 Normal，改善可持续 |
-| Level 4 暂停接单 | — | 15 家中 2 家 | 连续 5 批 Tightened 拒收，触发 SYS-003 红线评审 |
+| Level 4 暂停接单 | — | 15 家中 2 家 | Tightened 期间累计 5 批拒收，触发 SYS-003 红线评审 |
 
 **口径说明**：FTR 改善不能全部归因于抽检方案变化——加严工厂同期也接受了更多驻厂指导和在线巡检，方案调整与资源再分配共同作用。Level 1/2 工厂的 FTR 微降（96% → 95.2%）需持续监控：如果进一步下降可能说明跳批频率过高，需收紧回退规则。
 

@@ -4,9 +4,9 @@ title: "面辅料来料检验标准作业程序"
 docType: "sop"
 owner: null
 status: "draft"
-version: "2.0.0"
+version: "2.1.0"
 reviewedAt: null
-updatedAt: "2026-10-30"
+updatedAt: "2026-12-12"
 ---
 # 面辅料来料检验标准作业程序
 
@@ -56,7 +56,7 @@ updatedAt: "2026-10-30"
 | :--- | :--- | :--- | :--- |
 | **优选（Skip-Lot 资格）** | 每 5 批抽 1 批 | 1 批不合格即恢复 Normal | 连续 20 批合格 + DQA 授权 |
 | **合格（Normal）** | 每批按 Normal/II | 连续 5 批中 2 批不合格 → Tightened | — |
-| **观察（Tightened）** | 每批按 Tightened/II | 连续 5 批不合格 → 暂停供货 | 连续 5 批合格 → Normal |
+| **观察（Tightened）** | 每批按 Tightened/II | 加严期间累计 5 批不合格 → 暂停供货 | 连续 5 批合格 → Normal |
 | **新供应商** | 首 3 批 100% 检验 + 全项测试 | — | — |
 
 ---

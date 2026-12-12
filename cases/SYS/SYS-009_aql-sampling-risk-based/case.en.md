@@ -21,7 +21,7 @@ Based on rolling 12-month data, suppliers were classified into four tiers:
 | **Level 1 (Skip-Lot)** | >= 15 consecutive lots passed under Normal, [SYS-003](case:SYS-003) scorecard Tier 1, no Critical defects | Skip-Lot (Z1.4 has no skip-lot procedure; this one is company-defined with reference to ANSI/ASQ S1): 1 out of every 5 lots receives full Normal/II inspection; the other 4 are released based on the factory's DQA report (must be a [SYS-001](case:SYS-001) authorized factory) |
 | **Level 2 (Reduced)** | >= 10 consecutive lots passed under Normal, scorecard Tier 1 or Tier 2 | Reduced Inspection: per Z1.4 Reduced plan, sample size ~40% of Normal |
 | **Level 3 (Normal)** | Default level; starting level for new factories after completing the transition period | Normal Inspection: Z1.4 Normal/II, AQL 0/2.5/4.0 |
-| **Level 4 (Tightened)** | 2 out of the last 5 lots rejected, or a Critical defect occurred, or scorecard Tier 4 | Tightened Inspection: per Z1.4 Tightened plan; 5 consecutive rejections triggers order suspension and a [SYS-003](case:SYS-003) red-line review |
+| **Level 4 (Tightened)** | 2 out of the last 5 lots rejected, or a Critical defect occurred, or scorecard Tier 4 | Tightened Inspection: per Z1.4 Tightened plan; a cumulative 5 lots rejected while on Tightened triggers order suspension and a [SYS-003](case:SYS-003) red-line review |
 
 ### 2.2 Switching Rules
 
@@ -32,7 +32,7 @@ stateDiagram-v2
     [*] --> Normal: New factory transition period complete
     Normal --> Tightened: 2 out of 5 lots rejected
     Tightened --> Normal: 5 consecutive lots passed
-    Tightened --> OrderSuspension: 5 consecutive rejections (while in Tightened)
+    Tightened --> OrderSuspension: cumulative 5 lots rejected while on Tightened
     Normal --> Reduced: 10 consecutive lots passed + scorecard Tier 1/2
     Reduced --> Normal: 1 lot rejected
     Normal --> SkipLot: 15 consecutive lots passed + Tier 1 + DQA authorized
@@ -84,7 +84,7 @@ After 12 months of implementation (compared with the prior 12-month period, same
 | **Shipping wait time (all-supplier weighted)** | **3.2 days** | **1.4 days** | Skip-lot factories: 0.3 days (released on DQA report only); tightened factories: 4.1 days (dual inspection) |
 | **Brand inspection expenditure (in-house inspection, third-party inspection and unannounced audits; excluding the data platform and training)** | **$1,850,000/year** | **$1,520,000/year** | Net savings of ~$330,000 (18%), primarily from reduced Level 1/2 inspection frequency (about −$677,000 combined); Level 4 expenditure increased by about $301,000 and Level 3 by about $46,000 |
 | Level 4 → Level 3 transitions | — | 6 out of 15 | Transitioned to Normal after 5 consecutive Tightened passes; improvement is sustainable |
-| Level 4 order suspensions | — | 2 out of 15 | 5 consecutive Tightened rejections triggered [SYS-003](case:SYS-003) red-line review |
+| Level 4 order suspensions | — | 2 out of 15 | A cumulative 5 lots rejected while on Tightened triggered [SYS-003](case:SYS-003) red-line review |
 
 **Methodological Notes**: The FTR improvement cannot be attributed entirely to the inspection scheme change — tightened factories simultaneously received more on-site guidance and in-line inspections during the same period. The scheme adjustment and resource reallocation worked in combination. The slight FTR decline at Level 1/2 factories (96% → 95.2%) requires continued monitoring: further declines may indicate that skip-lot frequency is too high and reversion rules need tightening.
 
