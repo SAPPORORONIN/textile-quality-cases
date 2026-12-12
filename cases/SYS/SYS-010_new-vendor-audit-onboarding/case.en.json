@@ -4,8 +4,8 @@
   "headline": "FTR (audited basis) 74 ⟴ 88 %",
   "product": "All categories",
   "metricNotes": {
-    "ftr-audited": "New factory first season (factories onboarded within the preceding 12 months), audit basis",
-    "vendor-quality-return-rate": "New factory first-season shipments"
+    "ftr-audited": "First quarter of the 16 factories onboarded in the 18 months of the new process, against the 14 onboarded in the prior 18 months, audit basis",
+    "vendor-quality-return-rate": "New factory first-quarter shipments; returns attributed to factory manufacturing defects after physical review"
   },
   "reviewNotes": "New case, pending reviewer sign-off"
 }

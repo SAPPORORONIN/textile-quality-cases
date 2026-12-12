@@ -5,7 +5,7 @@
   1. New factories had a **first-quarter FTR (audit basis) of only 74%**, well below the 91% of established factories;
   2. New factories' first-quarter **quality-related return rate was 3.1%**, more than 2.5x the 1.2% of established factories;
   3. Approximately 30% of new factories were placed in [SYS-003](case:SYS-003) scorecard Tier 3/4 within their first quarter, triggering quota freezes or exits and wasting upfront development investment.
-- **Improvement Goal**: Establish a phased new-supplier onboarding process with a scoring model to identify and close quality capability gaps before mass production; raise new-factory first-quarter FTR to >= 85%.
+- **Improvement Goal**: Establish a phased new-supplier onboarding process with a scoring model to identify and close quality capability gaps before mass production; raise new-factory first-quarter FTR to >= 85% and cut the first-quarter quality-related return rate to <= 2.0%.
 
 ---
 
@@ -80,7 +80,7 @@ After passing the trial order, the factory is formally added to the Approved Sup
 
 ## 3. Quantified Results
 
-Over 18 months of implementation, covering 16 factories onboarded through the new process (compared with 14 factories onboarded under the old process during the prior 18 months, same period and similar categories):
+Over 18 months of implementation, covering 16 factories onboarded through the new process (compared with 14 factories onboarded under the old process during the prior 18 months, with a similar category mix):
 
 | KPI | Before (Old-Process New Factories, First Quarter) | After (New-Process New Factories, First Quarter) |
 | :--- | :---: | :---: |
@@ -93,7 +93,8 @@ Over 18 months of implementation, covering 16 factories onboarded through the ne
 **Methodological Notes**:
 - FTR and return rate comparisons use first-quarter data from new factories; category mix and complexity were not perfectly identical between the two groups, but the sourcing team confirmed similar category distribution (basics 60%, moderate complexity 30%, high complexity 10%).
 - The onboarding cycle extended from 6–8 weeks to 14–18 weeks — this is an intentional front-loaded investment. Reduced first-quarter quality issues translated into significantly lower hidden costs from rework, replacement shipments, and 8D resolution. Using the [SYS-002](case:SYS-002) COPQ framework, new-process factories' first-quarter failure costs were estimated at approximately 40% of old-process factories'.
-- Mentorship program labor cost was approximately $2,500/factory/quarter (Senior QA time allocation); $40,000/year for all 16 factories, compared with first-quarter COPQ savings of ~$180,000/year — a positive return on investment.
+- The quality-related return rate counts returns attributed to factory manufacturing defects after physical review / units shipped, excluding non-quality reasons such as size or style.
+- Mentorship program labor cost was approximately $2,500/factory/quarter (Senior QA time allocation): about $40,000 for the first quarter of all 16 factories, plus about $5,000 for 2 factories whose first-quarter FTR was 75–84% and whose mentorship was extended by 1 quarter, about $45,000 over the 18 months; over the same 18 months, the estimated first-quarter COPQ savings of the 16 factories were about $180,000 — a positive return on investment.
 
 ---
 

@@ -46,10 +46,10 @@
       "note": "全体供应商加权平均；跳批工厂 0.3 天、加严工厂 4.1 天"
     },
     {
-      "metric": "qa-cost-net",
+      "metric": "inspection-spend",
       "before": 1850000,
       "after": 1520000,
-      "note": "品牌检验支出全口径；减少的部分主要来自跳批工厂检验频次降低"
+      "note": "品牌检验支出（自有验货、第三方验货与飞行稽核），不含数据平台与培训；减少的部分主要来自 Level 1/2 检验频次降低"
     }
   ],
   "ledger": null,
@@ -62,6 +62,6 @@
     "reviewedAt": null,
     "notes": "新建案例，待指定评审人签核"
   },
-  "version": "2.2.0",
+  "version": "2.3.0",
   "updatedAt": "2026-12-12"
 }

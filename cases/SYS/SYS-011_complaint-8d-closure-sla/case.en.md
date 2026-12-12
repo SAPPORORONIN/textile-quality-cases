@@ -13,7 +13,7 @@
 
 A Pareto analysis of closure times for all 8D cases from the past 18 months identified the primary causes of delay:
 
-| Cause of Delay | Cumulative % | Description |
+| Cause of Delay | Share | Description |
 | :--- | :---: | :--- |
 | Supplier non-responsive or delays submitting root cause report | 35% | No contractual obligation or consequences; brand QA can only "follow up" |
 | Waiting for verification data (must wait for next bulk shipment to verify) | 22% | Corrective action verification window out of sync with production schedule |
@@ -50,7 +50,7 @@ flowchart TD
     E -->|Yes| F[Level 2: QA Manager intervenes; call with supplier senior management]
     F --> G{Overdue + 7 days?}
     G -->|No| C
-    G -->|Yes| H[Level 3: Quality Director escalation; freeze new orders for supplier until 8D closed]
+    G -->|Yes| H[Level 3: Quality Director escalation; freeze new orders for supplier, lifted once the D4 root cause report passes review]
     H --> I{Overdue + 14 days?}
     I -->|No| C
     I -->|Yes| J[Level 4: VP-level review; decide whether to terminate partnership]
@@ -75,7 +75,7 @@ Freezing new orders (Level 3) is the most effective lever — most suppliers sub
 
 ### 3.5 Integration with COPQ Claims
 
-- 8D closure simultaneously triggers the [SYS-002](case:SYS-002) claims process: once D4 root cause confirms the responsible party, QA submits a claim intent notice to Sourcing within 48 hours — without waiting for D8 closure;
+- Once the D4 root cause confirms the responsible party, the [SYS-002](case:SYS-002) claims process is triggered: QA submits a claim intent notice to Sourcing within 48 hours — without waiting for D8 closure;
 - 8D cases closed within SLA have complete evidence chains (retained samples, test reports, root cause reports, corrective action records, verification data), significantly reducing the supplier's ability to contest on contractual time-limit grounds.
 
 ---
@@ -89,12 +89,12 @@ After 12 months of implementation (compared with the prior 12 months, same organ
 | **8D median closure time** | **67 days** | **23 days** | Critical median 11 days, Major 22 days, Minor 38 days; "conditional closures" accounted for 18%, of which 92% completed verification upon next lot shipment |
 | **Repeat issue rate** | **34%** | **12%** | Same supplier x same failure mode filed again within 12 months; Top 5 repeat combinations all had dedicated PDCA projects |
 | **Claim recovery rate** | **28%** | **61%** | After evidence chain completeness and submission timeliness improved, supplier successful contest rate dropped from 52% to 19%; 61% recovery rate still has room for improvement — ~$120K in disputed amounts |
-| Escalations to Level 3 (new order freeze) | — | 12 per year | 10 of which were resolved within 48 hours of the freeze; 2 persisted for over 1 week |
+| Escalations to Level 3 (new order freeze) | — | 12 per year | 10 of which were lifted after an acceptable root cause report within 48 hours of the freeze; 2 persisted for over 1 week |
 | Supplier training coverage | — | 82% | 82% of active suppliers attended at least 1 session of 8D training |
 
 **Methodological Notes**:
 - The improvement in claim recovery rate cannot be attributed entirely to 8D timeliness — during the same period, the Finance department also streamlined the claim approval process (from 3-tier sign-off to 2-tier), and quality penalty clauses were added to supplier contracts.
-- The 12-month window for repeat issue rate means the improvement effect requires at least one full year to be fully reflected; the first 6 months showed a repeat rate of 21%, which dropped to 8% in the second 6 months — a positive trend.
+- The 12-month window for repeat issue rate means the improvement effect requires at least one full year to be fully reflected; in the first 6 months 13 of 62 cases were repeats (21%); in the second 6 months, after return-analysis triggers were connected, cases rose to 138 with 11 repeats (8%), most of the new cases being new failure modes; for the year, 24 of 200 cases were repeats, i.e. 12%. The 12-month window for second-half cases has not yet run its course, so 8% is optimistic and only shows a positive trend.
 
 ---
 

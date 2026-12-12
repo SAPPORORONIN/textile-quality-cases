@@ -63,7 +63,7 @@ Not all categories carry the same risk. For the following high-risk categories, 
 | Level 3 (Normal) | 41 | 32% | 32% | 42% | about $592,000 | about $638,000 |
 | Level 4 (Tightened) | 15 | 10% | 10% | 32% | about $185,000 | about $486,000 |
 
-Resource share is measured as brand inspection spend (total): $1,850,000 before and $1,520,000 after.
+Resource share is measured as brand inspection spend (in-house inspection, third-party inspection and unannounced audits): $1,850,000 before and $1,520,000 after.
 
 After the change, **74% of inspection resources were concentrated on Level 3 and Level 4** (previously only 42%). For Level 4 tightened factories, inspector density was reduced from an average of 1 inspector per 3 factories to 1 inspector focused on 1–2 factories, and inspection frequency changed from a single pre-shipment inspection to in-line inspection + pre-shipment final inspection.
 
@@ -82,7 +82,7 @@ After 12 months of implementation (compared with the prior 12-month period, same
 | :--- | :---: | :---: | :--- |
 | **FTR (audit basis, all-supplier weighted; target ≥ 93%)** | **89.2%** | **93.5%** | Split by shipment-volume weighting: Level 3 factories about 82.3% → 93.4%, contributing about +3.6 percentage points (inspection resources 32% → 42%); Level 4 factories 72% → 84%, about +1.2 points (tightened plan + concentrated resources); Level 1/2 factories 96% → 95.2%, about −0.5 points, within expectations |
 | **Shipping wait time (all-supplier weighted)** | **3.2 days** | **1.4 days** | Skip-lot factories: 0.3 days (released on DQA report only); tightened factories: 4.1 days (dual inspection) |
-| **Brand inspection expenditure (total)** | **$1,850,000/year** | **$1,520,000/year** | Net savings of ~$330,000 (18%), primarily from reduced Level 1/2 inspection frequency (about −$677,000 combined); Level 4 expenditure increased by about $301,000 and Level 3 by about $46,000 |
+| **Brand inspection expenditure (in-house inspection, third-party inspection and unannounced audits; excluding the data platform and training)** | **$1,850,000/year** | **$1,520,000/year** | Net savings of ~$330,000 (18%), primarily from reduced Level 1/2 inspection frequency (about −$677,000 combined); Level 4 expenditure increased by about $301,000 and Level 3 by about $46,000 |
 | Level 4 → Level 3 transitions | — | 6 out of 15 | Transitioned to Normal after 5 consecutive Tightened passes; improvement is sustainable |
 | Level 4 order suspensions | — | 2 out of 15 | 5 consecutive Tightened rejections triggered [SYS-003](case:SYS-003) red-line review |
 

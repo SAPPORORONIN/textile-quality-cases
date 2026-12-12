@@ -6,7 +6,7 @@
   "metricNotes": {
     "ftr-audited": "Weighted average across all suppliers",
     "release-wait-days": "Weighted average across all suppliers; skip-lot factories 0.3 days, tightened factories 4.1 days",
-    "qa-cost-net": "Brand inspection expenditure (full scope); reduction mainly from decreased inspection frequency at skip-lot factories"
+    "inspection-spend": "Brand inspection spend (in-house inspection, third-party inspection and unannounced audits), excluding the data platform and training; the reduction mainly comes from lower inspection frequency at Level 1/2"
   },
   "reviewNotes": "New case, pending reviewer sign-off"
 }

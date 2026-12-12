@@ -35,14 +35,14 @@
       "after": 88,
       "target": 85,
       "headline": true,
-      "note": "新工厂首季（投产前 12 个月内准入的工厂），稽核口径"
+      "note": "新流程实施 18 个月内准入的 16 家工厂首季，对照此前 18 个月准入的 14 家，稽核口径"
     },
     {
       "metric": "vendor-quality-return-rate",
       "before": 3.1,
       "after": 1.5,
       "target": 2.0,
-      "note": "新工厂首季出货"
+      "note": "新工厂首季出货；按实物复核归因于工厂制造缺陷的退货统计"
     }
   ],
   "ledger": null,
@@ -55,6 +55,6 @@
     "reviewedAt": null,
     "notes": "新建案例，待指定评审人签核"
   },
-  "version": "2.2.0",
+  "version": "2.3.0",
   "updatedAt": "2026-12-12"
 }
