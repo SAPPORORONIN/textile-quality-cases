@@ -39,7 +39,7 @@ const nums = (s) => (kilo(mega(wan(commas(s)))).match(/\d+(?:\.\d+)?/g) || []);
 const tally = (a) => a.reduce((m, x) => ((m[x] = (m[x] || 0) + 1), m), {});
 
 // 全部 71 份英文讲稿完成后改为 true：缺少 star.en.md 即报错
-const STAR_EN_REQUIRED = false;
+const STAR_EN_REQUIRED = true;
 let starEnCount = 0;
 const fmVersion = (file) => { const m = fs.existsSync(file) && fs.readFileSync(file, 'utf8').match(/^---\n[\s\S]*?^version:\s*"([^"]+)"/m); return m ? m[1] : null; };
 const headings = (md) => (String(md || '').match(/^#{1,4} /gm) || []).map((h) => h.trim()).join('');
