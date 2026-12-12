@@ -70,7 +70,7 @@ flowchart TD
 #### 2. Sewing
 - **Looper thread**: changed to textured nylon looper thread (exact specification per the thread maker's data and incoming tests); needle thread is core-spun polyester.
 - **Stitch parameters**: SPI 12–14; looper tension and differential feed ratio set from the seam extension curve, while also checking puckering and needle holes. Raising SPI alone cannot replace control of thread reserve.
-- **Needles**: 65/9 light ball-point needles (Groz-Beckert SES), to avoid cutting the spandex.
+- **Needles**: 65/9 light ball-point needles (a brand's SES type), to avoid cutting the spandex.
 - Result: mean first-crack elongation **145%**; breaking force rose from 18.5 lbf to **56.8 lbf** (about +207%); stretched to 2× original length (100% elongation) for 10 cycles per the customer method, with no thread breaks and no visible seam grin.
 
 ### D6: Verification
@@ -94,9 +94,9 @@ flowchart TD
 > **Interviewer**: "Tell me about the toughest apparel quality crisis you've handled."
 
 - **Situation**: "Four weeks after launch, a 220 GSM nylon/spandex yoga legging's verified quality return rate rose from 1.1% for similar styles to 7.4%, because it pilled after a few wears and the seams cracked in squats. The order was 300,000 pcs, worth $4.5 million."
-- **Task**: "I was responsible for confirming the root causes by test within two weeks, deciding what to do with the inventory and the fabric, and getting production back on track."
+- **Task**: "I was responsible for confirming the root causes by test as quickly as possible, deciding what to do with the inventory and the fabric, and getting production back on track."
 - **Action**:
   1. Confirmed two root causes with comparison tests: the fabric mill had increased brushing on its own and broken the surface filaments; the looper thread and stitch parameters left too little thread reserve, so seams cracked at 42% elongation.
   2. Made the disposition decisions: 35,000 pcs in stock could not be reworked and were recycled with labels removed; 60 tonnes of brushed fabric still failed after an anti-pilling finish and were rejected; the customer cut the remaining order to 180,000 pcs.
   3. Corrected: set the brushing window by DOE; switched the looper thread to textured nylon and locked SPI and tension with a seam extension curve; wrote the per-shift test strip into the QCP.
-- **Result**: "Seam breaking force rose from 18.5 to 56.8 lbf, and pilling reached grade 3.5–4.0. In the 12 weeks after relaunch, the quality return rate fell to 0.9% and the total return rate returned to the category norm of 19.5%. The loss was about $1.44 million (goods at FOB, handling and testing at actual spend), shared by the fabric mill, the garment factory and us by responsibility. The thread and stitch requirements then became a standard for the whole category."
+- **Result**: "Seam breaking force rose from 18.5 to 56.8 lbf, and pilling reached grade 3.5–4.0. In the 12 weeks after relaunch, the quality return rate fell to 0.9% and the total return rate returned to the category norm of 19.5%. The loss was about $1.44 million (goods at FOB, handling and testing at actual spend), shared by responsibility: the fabric loss was borne by the fabric mill, and the finished-goods loss was split 60% to fabric causes and 40% to stitch causes, with the stitch share negotiated between the garment factory and us. The thread and stitch requirements then became a standard for the whole category."

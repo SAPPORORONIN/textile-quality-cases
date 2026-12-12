@@ -1,6 +1,6 @@
 {
   "title": "Tufted rugs: tuft pull-out, powdering backing adhesive and wet-crocking color transfer",
-  "summary": "Unstable yarn feed tension and under-cured backing adhesive left tuft bind at only 1.9 lbf, and dark colors transferred when wet. 16 CFR 1630 testing was redone after the changes.",
+  "summary": "A cost-down cut in backing adhesive solids left too little adhesive applied (the main cause), the oven's rear section under-cured it, and unstable yarn feed tension added to it, so tuft bind was only 1.9 lbf; insufficient washing of dark colors caused wet color transfer. 16 CFR 1630 testing was redone after the changes.",
   "headline": "Tuft bind 1.9 ⟴ 4.1 lbf",
   "product": "Rug",
   "order": {
@@ -27,7 +27,7 @@
   "disposition": [
     {
       "scope": "In stock",
-      "rationale": "Under-applied, under-cured backing adhesive cannot be repaired"
+      "rationale": "Too little adhesive applied (dry add-on 580–650 g/m²); re-baking can only improve curing; finished goods are already bound, so adhesive cannot be reapplied"
     }
   ],
   "reviewNotes": "Migrated from v1; revised after two rounds of expert audit, awaiting assigned reviewers; revised on 2026-10-27 per audits/AUDIT-20261027-all.md of the Chinese edition (responses in that edition's audits/AUDIT-20261027-all-response.md); must be re-reviewed under GOV-01"

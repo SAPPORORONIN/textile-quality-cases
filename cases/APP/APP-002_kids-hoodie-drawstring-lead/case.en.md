@@ -83,7 +83,7 @@ graph TD
 4. **Sign-off**: compliance sign-off added to the tech pack and the PP sample.
 
 ### D8: Loss
-- Reconditioning in the bonded warehouse, air-freighted zipper pulls, storage and demurrage, testing and legal fees came to about **$250,000**; factory rework and delay about $90,000.
+- Reconditioning in the bonded warehouse, air-freighted zipper pulls, storage and demurrage, testing and legal fees came to about **$250,000**; factory rework and delay about $90,000; about $340,000 in total.
 - The goods in port missed the first wave of floor sets; the customer agreed to a later floor set, and part of the goods sold at promotional prices.
 - Losses related to the subcontracted coating were borne by the zipper supplier under the contract.
 
@@ -99,4 +99,4 @@ graph TD
   1. With counsel, filed a reconditioning application; once approved, removed every drawstring, closed the channels and replaced the zipper pulls in the bonded warehouse, with an independent person verifying every piece;
   2. On root cause, found that the test samples behind the CPC were not the same lot as the bulk trims, because the zipper supplier had subcontracted the coating; and that the children's tech pack was graded down from the adult style;
   3. In the system, set drawstring rules by size range in the PLM, required children's coated trims to be tested by color and lot, and required written approval for supplier subcontracting.
-- **Result**: "The goods in port were released with approval after about 7 weeks of detention, with retested lead below 10 ppm and a reissued CPC; the goods never reached the market, so there was no recall. Direct cost was about $340,000, with the coating-related portion borne by the zipper supplier. Over the next 18 months, third-party testing and port sampling of our children's wear showed no further drawstring or coating-lead problems."
+- **Result**: "The goods in port were released with approval after about 7 weeks of detention, with retested lead below 10 ppm and a reissued CPC; the goods never reached the market, so there was no recall. Direct cost was about $340,000, with the coating-related portion borne by the zipper supplier. All other children's styles supplied by the same zipper maker were also sent for testing."

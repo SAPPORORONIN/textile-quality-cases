@@ -3,7 +3,7 @@
   "id": "HT-006",
   "legacyId": "CASE_HT_06",
   "title": "簇绒地毯拔绒、背胶粉化与湿摩擦串色",
-  "summary": "喂纱张力波动与背胶固化不足使簇绒拔出力仅 1.9 lbf，深色湿摩串色。变更后重做 16 CFR 1630 测试。",
+  "summary": "降本降低背胶固含、上胶量不足是主因，烘箱后段固化不足，叠加喂纱张力波动，簇绒拔出力仅 1.9 lbf；深色水洗不足导致湿摩串色。变更后重做 16 CFR 1630 测试。",
   "author": "library-owner",
   "domain": "home-textile",
   "product": "地毯",
@@ -76,7 +76,7 @@
       "quantity": 6500,
       "unit": "张",
       "decision": "downgrade",
-      "rationale": "背胶固化不足无法返修"
+      "rationale": "上胶量不足（干胶 580–650 g/m²），补烘只能改善固化；成品已包边，不能重新上胶"
     }
   ],
   "headlineText": null,
@@ -87,6 +87,6 @@
     "reviewedAt": null,
     "notes": "v1 迁移；已经过两轮专家审计修订，待指定评审人签核；2026-10-27 按 audits/AUDIT-20261027-all.md 修订（处理结果见 audits/AUDIT-20261027-all-response.md），须按 GOV-01 重新评审"
   },
-  "version": "2.1.1",
-  "updatedAt": "2026-11-11"
+  "version": "2.1.2",
+  "updatedAt": "2026-12-12"
 }

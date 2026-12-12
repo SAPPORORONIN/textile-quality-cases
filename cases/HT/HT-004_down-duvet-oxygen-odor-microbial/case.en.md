@@ -20,7 +20,7 @@
 flowchart TD
     D1[D1: Down biochemistry and hygiene team] --> D2[D2: Quantify: oxygen number 28.5 / odor 3.5 / turbidity 300 / counts over limit]
     D2 --> D3[D3: DC hold + stop filling + open inserts to recover down]
-    D3 --> D4[D4: Root cause: raw feathers spoiled in storage + washing cut + high residual fat + insufficient drying]
+    D3 --> D4[D4: Root cause: washing cut (main) + high residual fat + insufficient drying; raw feather storage (unverified)]
     D4 --> D5[D5: Restore raw material and washing process + drying validation]
     D5 --> D6[D6: Release by wash lot]
     D6 --> D7[D7: Down biochemical and traceability QCP + claim review]

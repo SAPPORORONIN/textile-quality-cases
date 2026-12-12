@@ -55,7 +55,7 @@ The mean diameters of all three lots are close to or right at the 23 μm thresho
   - Make 6 sets of swatches (2 grading levels x 3 finishes) and cut turtleneck collar samples from each.
 - **Check**:
   - Enhanced grading + enzyme treatment: >30 μm share **2.1%**, fiber CV% **21%**, collar prickle blind score **1.6/10**, all meeting targets;
-  - Enhanced grading + no treatment: >30 μm share 2.4%, prickle score 2.8/10, close to but not within the threshold;
+  - Enhanced grading + no treatment: >30 μm share 2.4%, prickle score 2.8/10, close to but above the ≤2/10 target (coarse fiber 2.4% met its target);
   - Standard grading + enzyme treatment: >30 μm share 5.5%, prickle score 4.2/10, not meeting targets. This shows grading is the main effect and finishing a supporting one.
 - **Act**: choose the "enhanced second grading + enzyme treatment" combination and write it into the raw material purchase spec and the finishing SOP.
 

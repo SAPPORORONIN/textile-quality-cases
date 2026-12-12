@@ -3,7 +3,7 @@
   "id": "HT-004",
   "legacyId": "CASE_HT_04",
   "title": "800FP 鹅绒被芯耗氧量、异味与微生物超标",
-  "summary": "原毛存放腐败、水洗道数被压缩、残脂偏高。11,000 条拆胆取绒复洗后降为 750 FP 产品，删除无依据的“低过敏”声明。",
+  "summary": "水洗道数被压缩是主因，残脂偏高、干燥不足叠加；原毛存放超时是未验证的可能因素。11,000 条拆胆取绒复洗后降为 750 FP 产品，删除无依据的“低过敏”声明。",
   "author": "library-owner",
   "domain": "home-textile",
   "product": "羽绒被芯",
@@ -113,6 +113,6 @@
     "reviewedAt": null,
     "notes": "v1 迁移；已经过两轮专家审计修订，待指定评审人签核；2026-10-27 按 audits/AUDIT-20261027-all.md 修订（处理结果见 audits/AUDIT-20261027-all-response.md），须按 GOV-01 重新评审"
   },
-  "version": "2.2.0",
+  "version": "2.2.1",
   "updatedAt": "2026-12-12"
 }
