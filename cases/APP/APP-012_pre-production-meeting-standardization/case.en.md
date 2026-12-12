@@ -80,7 +80,7 @@ Two quarters after standardized pre-production meeting implementation:
 | Metric | Before | After |
 | :--- | :---: | :---: |
 | FTR (all categories, target ≥ 93%) | **87.5%** | **94.2%** |
-| Pre-production interception rate (proportion of issues found pre-production vs. all pre-production issues) | 22% | 68% |
+| Pre-production interception rate (issues found and resolved at the pre-production stage / all issues known before bulk production) | 22% | 68% |
 | Rejections due to "known before production but not addressed" issues | 3.2 per quarter | 0.4 per quarter |
 | Pre-production meeting convening rate | 75% | 98% |
 | Action item on-time closure rate | No data | 91% |

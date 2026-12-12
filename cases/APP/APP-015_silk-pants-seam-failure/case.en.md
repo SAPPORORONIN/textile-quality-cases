@@ -51,8 +51,8 @@ Key factors from the fishbone analysis:
   - Switch to a high-tenacity polyester core-spun thread (20 tex) with a silicone surface finish to reduce needle-heat breakage.
 - **Do**: make 10 revised sample pants and test seam strength and seam slippage per ASTM D1683.
 - **Check**:
-  - Seam slippage fell from 9.2 mm to **4.8 mm** (target ≤6.0 mm), meeting the target;
-  - Seam breaking force rose from 45 N to **88 N** (target ≥67 N), meeting the target;
+  - Seam slippage fell from 9.2 mm to **4.8 mm** (target ≤6.0 mm; 6 mm is a common industry pass threshold), meeting the target;
+  - Seam breaking force rose from 45 N to **88 N** (target ≥67 N, about 15 lbf, the brand's internal seam strength spec for woven bottoms), meeting the target;
   - Wear simulation: 2,000 Martindale abrasion cycles on the fabric area confirmed no surface damage, and 500 tensile cycles on the seam area confirmed no thread pull-out.
 - **Act**: write the revised sewing spec into this SKU's QCP (quality control plan), with first-piece confirmation before bulk.
 

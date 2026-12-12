@@ -35,7 +35,7 @@ Measured fabric parameters:
 1. **Fabric weight too low**: 68 g/m2 crepe suits a shell for lined styles or wearing over a base layer, but as the only fabric layer of an unlined skirt its coverage is far from enough. With the same crepe construction, raising weight to 90–100 g/m2 noticeably improves coverage.
 2. **Insufficient fabric density**: the thread density is open, leaving large gaps between yarns for light to pass straight through; crepe's surface texture scatters some light but cannot make up for the lack of density.
 3. **Conflict between positioning and function**: the "lightweight" positioning was a poor match for an "unlined" design. Marketing emphasized the light hand, but consumers' basic expectation of a skirt is that it is not see-through. If the lightweight positioning is kept, the skirt should come with a lining or clearly say a slip is needed.
-4. **Dark colors cannot solve structural see-through**: dark dyes absorb visible light, but when the fabric is not dense enough, even dark shades cannot cover effectively: light passes straight through the gaps between yarns, so color changes only the tint of the transmitted light, not the amount.
+4. **Dark colors cannot solve structural see-through**: dark dyes absorb visible light, but when the fabric is not dense enough, even dark shades cannot cover effectively: light passes straight through the gaps between yarns. Color can only reduce the light passing through the yarns themselves and does nothing for light passing straight through the gaps, so darker shades ease the see-through (mentions fell 78%→61%→48%) but cannot remove it.
 
 ## 4. Improvement actions and verification
 

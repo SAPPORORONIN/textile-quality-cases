@@ -17,7 +17,7 @@
 An Attribute Agreement Analysis was conducted across 5 core factories and the brand's DQA team:
 - **Samples**: 30 garments (covering T-shirts, woven shirts, and pants, including samples at specification boundaries)
 - **Appraisers**: 2 QC inspectors from each factory + 3 brand DQA inspectors
-- **Measurement Points**: 5 key POMs (chest width, body length, sleeve length, shoulder width, hem width)
+- **Measurement Points**: 5 key POMs (tops: chest width, body length, sleeve length, shoulder width, hem width; for pants, the matching points were waist, hip, pant length, front rise and leg opening)
 - **Reference Values**: Values measured by the brand's QA engineer using a coordinate measuring table
 
 **Baseline Results**:
@@ -25,7 +25,7 @@ An Attribute Agreement Analysis was conducted across 5 core factories and the br
 | :--- | :--- |
 | Between-appraiser agreement (pass/fail determination) | 67% |
 | Agreement with reference | 72% |
-| **Cohen's kappa** | **0.62** (marginally acceptable) |
+| **Fleiss' kappa** (13 appraisers) | **0.62** (marginally acceptable) |
 | Measurement standard deviation (same sample across factories) | +/-0.8 cm (stretch fabrics +/-1.4 cm) |
 
 ### 2.2 Root Cause (5-Why)
@@ -85,11 +85,11 @@ Six months after measurement SOP release + training + measuring tool standardiza
 | :--- | :---: | :---: | :---: |
 | FTR (all categories) | **86.3%** | **93.1%** | 92% |
 | Share of rejections due to dimensions | 38% | 14% | <= 15% |
-| Factory vs. DQA measurement discrepancy rate | 55% | 12% | <= 10% |
+| Factory vs. DQA measurement discrepancy rate (share of dimensional rejections passed by factory QC but failed by DQA) | 55% | 12% | <= 10% |
 | Cross-factory kappa | 0.62 | 0.88 | >= 0.80 |
-| Dimensional 8D recurrence rate | 28% | 9% | <= 10% |
+| Dimensional 8D recurrence rate (counted within 6 months of rollout) | 28% | 9% | <= 10% |
 
-**Note**: The FTR improvement is not entirely attributable to the measurement SOP — other improvement initiatives were running concurrently. However, the reduction in the share of rejections due to dimensions from 38% to 14% is directly attributable, with approximately half due to "genuine improvement in dimensional accuracy" and the other half due to "eliminating false rejections caused by measurement method discrepancies."
+**Note**: The FTR improvement is not entirely attributable to the measurement SOP — other improvement initiatives were running concurrently. However, the reduction in the share of rejections due to dimensions from 38% to 14% is directly attributable, with approximately half due to "genuine improvement in dimensional accuracy" and the other half due to "eliminating false rejections caused by measurement method discrepancies." The factory vs. DQA discrepancy rate of 12% did not reach the <= 10% target and moved to the annual MSA for tracking by factory and POM. By the registry definition, 8D recurrence uses a 12-month window; the 9% here covers only the first 6 months after rollout and will be rechecked at 12 months.
 
 ---
 

@@ -19,8 +19,8 @@ Returned and complained-about samples were tested per AATCC 150 (dimensional cha
 
 | Test condition | Lengthwise shrinkage | Widthwise shrinkage | Industry threshold |
 |---------|---------|---------|---------|
-| Hand wash 30°C + dry flat (1 cycle) | -8.5% | -5.2% | ≤-3.0% |
-| Hand wash 30°C + dry flat (3 cycles) | -11.2% | -7.8% | ≤-5.0% |
+| Hand wash 30°C + dry flat (1 cycle) | -8.5% | -5.2% | ≥ -3.0% |
+| Hand wash 30°C + dry flat (3 cycles) | -11.2% | -7.8% | ≥ -5.0% |
 | Hand wash 30°C + dry flat (5 cycles) | -12.8% | -9.0% | — |
 | Relaxation treatment (soak in 30°C water without agitation, dry flat) | -7.7% | -4.4% | — |
 | Machine delicate 30°C + low tumble dry (1 cycle) | -14.3% | -9.1% | — |
@@ -48,7 +48,7 @@ A 5-Why analysis comparing unwashed and washed samples:
 
 **PDCA cycle (anti-shrink process optimization DOE):**
 
-- **Plan**: design a 2-factor DOE: anti-felting treatment (none / low chlorination / protease treatment) and relaxation pre-shrink step (standard setting / added overfeed relaxation + steam pre-shrink), targeting single hand wash lengthwise shrinkage ≤-3.0% and cumulative felting shrinkage after 5 washes ≤-2.0%.
+- **Plan**: design a 2-factor DOE: anti-felting treatment (none / low chlorination / protease treatment) and relaxation pre-shrink step (standard setting / added overfeed relaxation + steam pre-shrink), targeting single hand wash lengthwise shrinkage ≥ -3.0% and cumulative felting shrinkage after 5 washes ≥ -2.0%.
 - **Do**: make 6 sets of fabric swatches and test dimensional change after 1 and 5 washes per AATCC 150.
 - **Check**:
   - Protease treatment + overfeed relaxation pre-shrink: single hand wash lengthwise shrinkage **-3.2%** (close to target), cumulative felting shrinkage after 5 washes **-1.8%** (meets target), hand score 4.5/5.0 (keeps the cashmere feel);

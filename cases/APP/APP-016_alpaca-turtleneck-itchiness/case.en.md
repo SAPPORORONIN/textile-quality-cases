@@ -39,7 +39,7 @@ The mean diameters of all three lots are close to or right at the 23 μm thresho
 
 ## 3. Root cause analysis
 
-1. **Insufficient fiber grading**: the baby alpaca supplied had a mean diameter within 23 μm, but dehairing was not precise enough to remove coarse hair and guard hair effectively, leaving too heavy a coarse tail.
+1. **Insufficient fiber grading**: the baby alpaca supplied had mean diameters of 22.1–23.4 μm, close to 23 μm (lot B slightly over), but dehairing was not precise enough to remove coarse hair and guard hair effectively, leaving too heavy a coarse tail.
 2. **High CV% indicates mixed lots**: a high coefficient of variation may mean alpaca fiber of different grades and from different farms was blended without a second grading, so the share of coarse hair varies widely.
 3. **No softening finish**: the finished goods had no enzyme treatment or softener finish. For a turtleneck worn against the skin, a softening finish can further reduce surface roughness and perceived prickle even when the raw material is in spec.
 4. **Turtleneck design increases exposure to prickle**: the neck has a high density of nerve endings and a thin stratum corneum, making it far more sensitive to fiber prickle than the torso. A turtleneck keeps the fabric against the neck continuously, fundamentally different from the intermittent contact of a crew neck.
@@ -57,7 +57,7 @@ The mean diameters of all three lots are close to or right at the 23 μm thresho
   - Enhanced grading + enzyme treatment: >30 μm share **2.1%**, fiber CV% **21%**, collar prickle blind score **1.6/10**, all meeting targets;
   - Enhanced grading + no treatment: >30 μm share 2.4%, prickle score 2.8/10, close to but above the ≤2/10 target (coarse fiber 2.4% met its target);
   - Standard grading + enzyme treatment: >30 μm share 5.5%, prickle score 4.2/10, not meeting targets. This shows grading is the main effect and finishing a supporting one.
-- **Act**: choose the "enhanced second grading + enzyme treatment" combination and write it into the raw material purchase spec and the finishing SOP.
+- **Act**: choose the "enhanced second grading + enzyme treatment" combination and write it into the raw material purchase spec and the finishing SOP; the >30 μm coarse fiber share ≤3% and CV% ≤22% (internal targets) also go into the purchase spec as incoming acceptance items.
 
 **Pareto tracking:**
 
@@ -69,7 +69,7 @@ The mean diameters of all three lots are close to or right at the 23 μm thresho
 
 ## 5. STAR talking points
 
-- **Situation**: a baby alpaca turtleneck rated 4.64 overall, but about 2% of reviews reported strong itching, the return rate was 2.9%, and the turtleneck's share of complaints was far above its share of sales.
+- **Situation**: a baby alpaca turtleneck rated 4.64 overall, but about 2% of reviews reported strong itching, the itch-related return rate was 2.9%, and the turtleneck's share of complaints was far above its share of sales.
 - **Task**: find the root cause of the prickle and bring it down to an acceptable level without changing the product positioning (lightweight baby alpaca).
 - **Action**: testing found a high fiber diameter CV% and a >30 μm coarse fiber share of 6–8%, well above the 3% industry threshold; used DOE to verify the effect of "enhanced second grading + enzyme softening"; wrote the grading precision and finishing step into the purchase spec and SOP.
 - **Result**: the coarse fiber share fell from 6–8% to 2.1%, CV% from 28% to 21%, and the itch return rate from 2.9% to 1.0%, with grading as the main effect and enzyme treatment supporting it. The cost was a roughly 10–12% rise in raw material and processing cost from the added second grading and enzyme treatment.

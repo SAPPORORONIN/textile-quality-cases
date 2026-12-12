@@ -25,6 +25,7 @@
    - **De-linting comparison**: One roll from lot 12 was split in two lengths, one not de-linted and one tumble de-linted for 20 min: lint loss 1.2% and 0.44% respectively;
    - **Card clothing comparison**: From the same greige lot, worn card clothing at 4 passes and new card clothing at 3 passes (pile height and hand confirmed equal against the buyer's hand standard), both tumble de-linted: lint loss 0.45% and 0.31% respectively; under the microscope, the shed fibers from the worn card clothing sample had a clearly higher share shorter than 5 mm;
    - 3 specimens per group; conclusions are for direction and rough magnitude only.
+   - **Primary and secondary**: the direct cause was skipping de-linting while the de-linter was under repair (1.2% without, 0.44% with); the secondary cause was worn card clothing plus a 4th raising pass, which pushed the baseline close to the limit (0.45% vs 0.31%). Both had to be fixed.
 4. **System cause**: Card clothing was not inspected and replaced by running meters; de-linting was not on the mill's list of mandatory operations and could be skipped during equipment repair; the mill did not self-test lint loss, so the problem surfaced only in the customer's release test.
 
 ## 3. Improvement actions
@@ -51,5 +52,5 @@
 
 - **Situation**: 11 of 18 consecutive lots of fleece hoodie fabric failed lint loss, with a mean of 0.9% against a customer requirement of ≤ 0.5%.
 - **Task**: Find the cause and get fabric lot release back to normal.
-- **Action**: Stratified by finishing records and found the failures concentrated in lots that skipped de-linting while the de-linter was under repair, while earlier lots were already near the limit because of worn card clothing and 4 raising passes; confirmed both causes with de-linting and card clothing comparisons, replaced the card clothing, returned raising to 3 passes and made de-linting mandatory.
+- **Action**: Stratified by finishing records and found the failures concentrated in lots that skipped de-linting while the de-linter was under repair, while earlier lots were already near the limit because of worn card clothing and 4 raising passes; confirmed both causes with de-linting and card clothing comparisons (skipped de-linting as the direct cause, worn card clothing and the extra raising pass raising the baseline), replaced the card clothing, returned raising to 3 passes and made de-linting mandatory.
 - **Result**: After the change 19 of 20 lots passed, with a mean of 0.35%. The cost was additional de-linting on 9 lots, 2 lots rejected, cutting delayed by about 5 days on average, and about $0.03 more per yard at the mill.

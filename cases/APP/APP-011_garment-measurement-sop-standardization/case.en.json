@@ -5,7 +5,7 @@
   "product": "All apparel categories",
   "metricNotes": {
     "ftr-audited": "Weighted average across all categories; dimensional rejection share dropped from 38% to 14%",
-    "repeat-issue-rate": "Repeat rate of dimensional 8Ds"
+    "repeat-issue-rate": "Repeat rate of dimensional 8Ds; counted within 6 months of rollout, not the 12-month window"
   },
   "reviewNotes": "New case, pending reviewer sign-off"
 }

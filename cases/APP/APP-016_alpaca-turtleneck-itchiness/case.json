@@ -35,13 +35,15 @@
       "before": 6.8,
       "after": 2.1,
       "target": 3.0,
-      "headline": true
+      "headline": true,
+      "note": "改善前为 3 批来料（6.2%、7.8%、6.8%）的中位数"
     },
     {
       "metric": "fiber-diameter-cv-pct",
       "before": 28,
       "after": 21,
-      "target": 22
+      "target": 22,
+      "note": "改善前为 3 批来料（27.5、29.2、28.1）的均值，约 28"
     },
     {
       "metric": "itch-return-rate",
@@ -59,6 +61,6 @@
     "reviewedAt": null,
     "notes": "基于公开消费者评论数据的 CI 案例草稿，待审计"
   },
-  "version": "1.1.0",
+  "version": "1.1.1",
   "updatedAt": "2026-12-12"
 }

@@ -45,7 +45,7 @@ Compared with the stretch style, the rigid style's size chart was oversimplified
 
 - **Plan**: re-measure target population body data (referencing ASTM D5585 and the SizeUSA database), adjust the hip-to-waist difference from 32 cm to 28 cm; change thigh grading from equal steps to decreasing steps (3 cm per size in small sizes, 2.5 cm per size in large sizes); grade the inseam by size (+0.5 inch per size).
 - **Do**: make 3 revised samples (sizes 6, 10, 14) and arrange a fit evaluation with 15 people.
-- **Check**: fit satisfaction rose from 62% to 84%; "hips too big" ratings fell from 5/15 to 1/15.
+- **Check**: the same 15 people tried on both the old and revised versions; average fit satisfaction score (5-point scale) rose from 3.1 to 4.2, i.e. from 62% to 84% of the maximum; "hips too big" ratings fell from 5/15 to 1/15.
 - **Act**: apply the revised pattern to production across all sizes.
 
 **PDCA round 2 (size guidance A/B test):**

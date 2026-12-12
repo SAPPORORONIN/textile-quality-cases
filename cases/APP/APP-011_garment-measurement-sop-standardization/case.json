@@ -43,7 +43,8 @@
       "metric": "repeat-issue-rate",
       "before": 28,
       "after": 9,
-      "note": "尺寸相关 8D 的重复率"
+      "note": "尺寸相关 8D 的重复率；实施后 6 个月内统计，不是 12 个月口径",
+      "target": 10
     }
   ],
   "ledger": null,
@@ -56,6 +57,6 @@
     "reviewedAt": null,
     "notes": "新建案例，待指定评审人签核"
   },
-  "version": "2.0.1",
+  "version": "2.0.2",
   "updatedAt": "2026-12-12"
 }
