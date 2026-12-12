@@ -18,13 +18,15 @@ After the lead content incident was resolved, the QA Director organized a cross-
 
 | Step | Expected | Actual Finding |
 | :--- | :--- | :--- |
-| **Trigger reporting** | QA initiates assessment within 24 hours of discovering the issue | The "Quality Director" role listed in the procedure had been vacant for 3 months; reporting chain was broken; no alternate contacts |
+| **Trigger reporting** | QA initiates assessment within 24 hours of discovering the issue | The procedure named the "Quality Director" as recall owner, a post from the old org structure that had been merged away and vacant for 3 months; the QA Director had in practice taken over recall duties, but the procedure was never updated, so the reporting chain was broken; no alternate contacts |
 | **Lot traceability** | From finished goods carton number → PO → factory production lot → fabric/trim lot | Carton to PO was traceable (WMS), but PO to factory production lot lacked system mapping — required manual phone calls to the factory to search paper records; took **48 hours** |
 | **Scope determination** | Identify affected SKUs, lots, quantities, and distribution channels | WMS tracked inventory at SKU level only, with no lot-level tracking; unable to distinguish "safe lots of the same SKU" from "affected lots" — had to treat the entire SKU as affected, magnifying scope by 5–8x |
 | **Consumer notification** | Legal and PR teams prepare consumer notification draft within 48 hours | Legal representative stated in the exercise "I've never received this type of request"; no template existed; PR was not on the exercise participant list |
 | **Regulatory communication** | Determine whether a CPSA 15(b) report is required and the reporting timeline | Participants had inconsistent understanding of the CPSA 15(b) "upon knowing" reporting obligation; some believed "only after confirmation," others "upon reasonable suspicion" |
 | **Product isolation** | Isolate affected products in warehouse; halt retail sales | Warehouse could isolate by SKU but not by lot; retail (e-commerce and brick-and-mortar) stop-sale required IT involvement, with no weekend coverage |
 | **Total traceability time** | <= 24 hours | **72 hours** (48 hours locating factory production records + 24 hours compiling channel data) |
+
+> **Exercise note**: The traceability steps ran on the real clock. Participants actually phoned factories for production records and collected channel sales data as the procedure required, so the 48 hours and 24 hours are measured, not estimated. The 3 roles that could not be reached from the procedure's contact list were the recall owner "Quality Director" (post vacant), PR (not on the list, no contact details), and the IT staff who handle retail stop-sale (no weekend coverage).
 
 ---
 
@@ -101,7 +103,7 @@ Traceability turnaround time improved from **72 hours** to **8 hours** (target: 
 
 > **Interviewer Question**: "Does your company have recall readiness? How do you ensure the team can respond quickly in an emergency?"
 
-- **Situation**: "A children's product coating lead exceedance incident exposed that our recall procedure was just a paper document — tracing one lot took 72 hours, 3 roles in the communication chain were unreachable, and the warehouse couldn't isolate by lot."
+- **Situation**: "In a children's product coating lead exceedance incident, it took us 72 hours just to make a first cut at the affected lots. The tabletop exercise that followed showed our recall procedure was only a paper document: total traceability time was still 72 hours, 3 roles in the communication chain were unreachable, and the warehouse couldn't isolate by lot."
 - **Task**: "I was responsible for the quality system — my goal was to transform the paper procedure into an executable, drillable, and measurable recall response capability."
 - **Action**:
   1. Established a four-level response classification and cross-functional Recall Response Core Team (RCRT), with dual staffing per role and quarterly contact list updates;

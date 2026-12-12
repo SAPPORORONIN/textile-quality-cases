@@ -93,12 +93,12 @@ After 2 quarters of shelf-life management system implementation:
 
 | Metric | Before | After | Target |
 | :--- | :---: | :---: | :---: |
-| FTR (trim-related rejection improvement) | **91.2%** | **96.8%** | 95% |
+| FTR (all categories, audit basis) | **91.2%** | **96.8%** | 95% |
 | Trim-related 8D cases | 6.2 per quarter | 1.1 per quarter | — |
 | Expired trim inventory proportion | 22% | 3% | <= 5% |
 | Trim scrap cost | First quarter: $18,000 (clearing legacy expired inventory) | $2,500 per quarter average | — |
 
-**Note**: During the first quarter of implementation, $18,000 of legacy expired trims were cleared (primarily fusible interlining over 14 months old and elastic bands over 9 months old) — this was a one-time cost. Subsequently, through FIFO and early-consumption alerts, scrap costs decreased significantly.
+**Note**: FTR is the all-category audit-basis rate (lots passing first final inspection / lots inspected), not trims alone; the improvement over the period is mainly attributed to fewer trim-aging problems. During the first quarter of implementation, $18,000 of legacy expired trims were cleared (primarily fusible interlining over 14 months old and elastic bands over 9 months old) — this was a one-time cost. Subsequently, through FIFO and early-consumption alerts, scrap costs decreased significantly.
 
 ---
 

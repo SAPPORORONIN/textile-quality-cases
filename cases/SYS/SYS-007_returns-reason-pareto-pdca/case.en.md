@@ -24,14 +24,16 @@ Return reasons were named inconsistently across e-commerce platforms: the platfo
 
   | Reason category | Same period last year | After improvement |
   | :--- | :---: | :---: |
-  | Size/fit | 6.0% | 5.6% |
-  | Appearance (physically verified quality defects) | 2.1% | 1.6% |
-  | Packaging and transit damage | 0.8% | 0.5% |
-  | Mis-picks/short-ships | 0.6% | 0.5% |
+  | Size/fit | 5.4% | 5.0% |
+  | Appearance (physically verified quality defects) | 1.8% | 1.3% |
+  | Function | 0.3% | 0.3% |
+  | Packaging and transit damage | 0.6% | 0.4% |
+  | Mis-picks/short-ships | 0.5% | 0.4% |
   | Consumer preference | 4.8% | 5.0% |
+  | Unattributed (reason could not be confirmed) | 0.9% | 0.8% |
   | Total | 14.3% | 13.2% |
 
-  The improvement came mainly from size/fit, appearance, and packaging and transit; consumer preference rose slightly and is not counted as a result of this project.
+  The base period predates the unified coding, so its returns were recoded once by hand: using customer service records, review text and warehouse photos, each return's inconsistent original label was mapped into the new reason tree, and those that still could not be confirmed were listed as unattributed. Unattributed returns are about 6% in both periods (0.9 / 14.3 and 0.8 / 13.2), so the periods are comparable. The improvement came mainly from size/fit, appearance, and packaging and transit, together down 1.1 percentage points; consumer preference rose slightly and is not counted as a result of this project.
 - **Investment**: about 6 weeks of IT effort to rebuild the reason tree and integrate data; about 1.5 people per week for physical review; mandatory coding adds about 20 seconds per order for customer service.
 - Closure criteria were set as "raise the problem – test the hypothesis – small-batch trial – observation period – standardize", so one-off activities are not mislabeled as continuous improvement.
 
