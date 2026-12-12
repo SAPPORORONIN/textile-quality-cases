@@ -4,7 +4,7 @@
 - **Pain Points**:
   1. **Excessive 8D closure cycle time**: Median closure time was **67 days**, with the longest exceeding 6 months. Root causes: no SLA, responsibility shifting between departments, verification data perpetually incomplete, lack of management tracking;
   2. **High repeat issue rate**: The rate of the same supplier x same failure mode being filed again within 12 months was **34%** — indicating corrective actions were superficial or never implemented;
-  3. **Low claim recovery rate**: 8D delays resulted in incomplete evidence chains; suppliers contested claims citing "exceeded the contractually agreed statute of limitations," with a claim recovery rate of only **28%** (sharing the same root cause as the [SYS-002](case:SYS-002) COPQ system challenges).
+  3. **Low claim recovery rate**: 8D delays resulted in incomplete evidence chains; suppliers contested claims arguing that "the contractual claim deadline had passed," with a claim recovery rate of only **28%** (sharing the same root cause as the [SYS-002](case:SYS-002) COPQ system challenges).
 - **Improvement Goal**: Reduce 8D median closure time to <= 30 days; reduce repeat issue rate to <= 15%.
 
 ---
@@ -76,7 +76,7 @@ Freezing new orders (Level 3) is the most effective lever — most suppliers sub
 ### 3.5 Integration with COPQ Claims
 
 - 8D closure simultaneously triggers the [SYS-002](case:SYS-002) claims process: once D4 root cause confirms the responsible party, QA submits a claim intent notice to Sourcing within 48 hours — without waiting for D8 closure;
-- 8D cases closed within SLA have complete evidence chains (retained samples, test reports, root cause reports, corrective action records, verification data), significantly reducing the supplier's ability to contest on "statute of limitations" grounds.
+- 8D cases closed within SLA have complete evidence chains (retained samples, test reports, root cause reports, corrective action records, verification data), significantly reducing the supplier's ability to contest on contractual time-limit grounds.
 
 ---
 

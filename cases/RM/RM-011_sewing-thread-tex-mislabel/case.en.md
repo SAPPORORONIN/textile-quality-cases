@@ -1,7 +1,7 @@
 ## 1. Background
 
 - **Trim**: Polyester core-spun sewing thread (polyester filament core, polyester staple wrap), Tex 40, khaki, used on load-bearing seams of work trousers such as the back rise and inseam.
-- **Garment**: Men's work trousers, 100% cotton twill (340 GSM); the back rise seam is 301 lockstitch plus 516 safety stitch at 10 SPI.
+- **Garment**: Men's work trousers, 100% cotton twill (340 GSM); 301 lockstitch on the back rise and 516 safety stitch on the inseam, 10 SPI.
 - **Customer**: A US workwear brand. Order 40,000 pcs, FOB $13.5, value $540,000.
 - **Source of the requirements**: Customer specification (not a legal requirement): back rise seam breaking force ≥ 50 lbf (customer finished-seam method, referencing ASTM D1683, 5 specimens per lot); thread specification Tex 40, single-end breaking strength ≥ 24 N (ASTM D204).
 - **Detection**: The garment factory ran in-line seam tests on every production lot as the customer requires. One lot from line 3 averaged **42 lbf** on the back rise seam, and in all 5 specimens the thread broke first while the fabric stayed intact; lots from other lines in the same period were 62-68 lbf.
@@ -65,7 +65,7 @@ When a seam is pulled, the thread carries most of the load; when the thread brea
 
 ### D8: Loss and recovery
 - Loss about **$28,504** (actual cost, goods at FOB): unpicking and resewing 7,200 pcs in process $7,920 (including pieces later scrapped); unpacking, unpicking, resewing and repacking 2,400 packed pcs $6,240; 144 pcs scrapped $1,944; testing and tracing about $2,800; air freight for 3,000 pcs $9,600.
-- Responsibility: The thread mill mislabeled the cones, so under the trim supply agreement it bore thread replacement, unpick-and-resew labor and scrap; the air freight was split equally between the thread mill and the garment factory, because the factory's incoming inspection checked only shade and quantity and did not catch the wrong thread size.
+- Responsibility: The thread mill mislabeled the cones, so under the trim supply agreement it bore thread replacement, unpick-and-resew labor and scrap; the air freight was split equally between the thread mill and the garment factory; testing and tracing ($2,800) was borne by the garment factory, as part of its own quality confirmation and tracing process. The factory's incoming inspection checked only shade and quantity and did not catch the wrong thread size.
 
 ---
 

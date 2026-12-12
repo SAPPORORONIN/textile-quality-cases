@@ -155,11 +155,13 @@
     const e = EN[c.id] || {};
     const m = C.metrics;
     const mth = t('fact.metrics.th');
-    const rows = c.metrics.map((x) => {
+    const rows = c.metrics.map((x, i) => {
       const d = m[x.metric] || { label: x.metric, unit: '' };
       const show = (k) => fmt(x.display?.[k] ?? (k === 'after' && x.afterQualifier ? x.afterQualifier + ' ' + x[k] : x[k]));
       const mUnit = rl('metrics', x.metric, 'unit') || d.unit;
-      const enNote = e.metricNotes && e.metricNotes[x.metric];
+      const nv = e.metricNotes && e.metricNotes[x.metric];
+      // 同一指标有多行时，英文备注按行顺序写成数组
+      const enNote = Array.isArray(nv) ? nv[c.metrics.slice(0, i).filter((y) => y.metric === x.metric).length] : nv;
       const note = x.note || enNote ? B(x.note, enNote) : '—';
       return `<tr><td>${B(d.label, regEn('metrics', x.metric, 'label'), x.headline ? ' ★' : '')}</td><td>${show('baseline')}</td><td>${show('before')}</td><td>${show('after')}</td><td>${fmt(x.target)}</td><td>${esc(mUnit)}</td><td>${note}</td></tr>`;
     }).join('');

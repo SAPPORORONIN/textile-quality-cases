@@ -52,7 +52,7 @@ graph TD
                   ▼                               ▼
       Tiered per the SYS-003 scorecard          Immediate revocation
        ★ Tier 1 may apply for more volume       ★ Back to third-party AQL on every lot
-       ★ Inspection fee subsidy waived          ★ Rework and inspection costs borne by the factory per contract
+       ★ Inspection fees waived for the factory ★ Rework and inspection costs borne by the factory per contract
 ```
 
 - **Authorization eligibility (the library's single definition)**: the factory must be Tier 1 or Tier 2 on the [SYS-003](case:SYS-003) scorecard with no red lines, and its DQA staff must pass the blind-sample assessment above; Tier 3 suspends authorization, and Tier 4 or any red line revokes it; additional allocation follows the SYS-003 Tier 1 rules. Factory audit levels (Level A–D in the [Sourcing SOP](doc:SOP-SOURCING)) are only a sourcing entry threshold and do not decide DQA authorization on their own. Authorization means "DQA self-release + 15–20% unannounced audits", not an inspection waiver.

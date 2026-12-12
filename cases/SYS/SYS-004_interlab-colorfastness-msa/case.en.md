@@ -18,7 +18,7 @@ The same lot of dark knit fabric was rated wet crocking grade 2 by the brand lab
 **Paired retests** (to separate each root cause's contribution, all on the same samples):
 - Crock cloth wet pick-up: 8 dark samples were tested at the supplier lab at 50–55% and at 65% pick-up; 50–55% read on average 0.8 grade higher, the largest single source;
 - Sampling location: the same 8 samples taken at the selvedge and ≥ 10 cm from it; the selvedge read on average 0.4 grade higher;
-- Raters: the same set of specimens rated once by untrained and once by retrained raters, with an average difference of 0.2 grade;
+- Raters: the same set of specimens rated once by not-yet-retrained and once by retrained raters, with an average difference of 0.2 grade;
 - Finger load and intermediate equipment checks: within allowed limits on review, with no detectable effect on these differences.
 
 ## 4. Corrective actions and Verification

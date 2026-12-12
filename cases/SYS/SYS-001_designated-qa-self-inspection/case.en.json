@@ -5,7 +5,10 @@
   "product": "All categories",
   "disposition": [],
   "metricNotes": {
-    "ftr-audited": "All suppliers, for comparison",
+    "ftr-audited": [
+      "Same cohort of 38 authorized factories",
+      "All suppliers, for comparison"
+    ],
     "qa-cost-net": "Full brand spend, excluding about $660K of DQA labor shifted to factories",
     "release-wait-days": "Average across all lots covered by the 38 authorized factories",
     "quality-return-rate": "Orders covered by the 38 factories"

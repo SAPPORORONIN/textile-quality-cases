@@ -6,7 +6,7 @@
   2. **Non-standardized measuring tools**: Some factories used metal rulers, others used flexible tape measures, and some used custom-made measuring boards. Tension variations in flexible tapes caused measurement fluctuations of +/-1.5 cm on stretch fabrics
   3. **QC training relied on informal mentoring**: New QC inspectors learned measurement techniques based on their mentor's habits, with no standardized training materials or assessments
 - **Triggering Event**: Quarterly FTR dropped to 86.3%, with dimensional failures accounting for **38%** of all rejections. Further analysis revealed that in **55%** of dimensional rejections, the factory QC self-inspection had passed the garments, but the brand's DQA final inspection failed them — not because the dimensions were truly that far off, but because inconsistent measurement methods meant "the factory's measurements and the brand's measurements were not the same number"
-- **Improvement Objective**: Establish a cross-factory standardized garment measurement SOP, verify measurement consistency through MSA, and reduce the dimensional rejection rate to below 15%
+- **Improvement Objective**: Establish a cross-factory standardized garment measurement SOP, verify measurement consistency through MSA, and reduce the share of rejections due to dimensions to below 15%
 
 ---
 
@@ -56,7 +56,7 @@ Rebuilt the SOP for 20 key POMs (covering five major categories: T-shirts, woven
 
 | Category | Specified Tool | Precision | Calibration Frequency |
 | :--- | :--- | :--- | :--- |
-| Length measurements (body length, sleeve length, inseam) | Metal ruler | 1 mm | Annual |
+| Length measurements (body length, sleeve length, pant length (outseam)) | Metal ruler | 1 mm | Annual |
 | Circumference measurements (chest, waist, hip) | Calibrated flexible tape | 1 mm | Quarterly tension check |
 | Stretch fabric circumferences | Calibrated flexible tape + tension device (200 cN) | 1 mm | Quarterly |
 
@@ -84,12 +84,12 @@ Six months after measurement SOP release + training + measuring tool standardiza
 | Metric | Before | After | Target |
 | :--- | :---: | :---: | :---: |
 | FTR (all categories) | **86.3%** | **93.1%** | 92% |
-| Dimensional rejection rate | 38% | 14% | <= 15% |
+| Share of rejections due to dimensions | 38% | 14% | <= 15% |
 | Factory vs. DQA measurement discrepancy rate | 55% | 12% | <= 10% |
 | Cross-factory kappa | 0.62 | 0.88 | >= 0.80 |
 | Dimensional 8D recurrence rate | 28% | 9% | <= 10% |
 
-**Note**: The FTR improvement is not entirely attributable to the measurement SOP — other improvement initiatives were running concurrently. However, the reduction in dimensional rejection rate from 38% to 14% is directly attributable, with approximately half due to "genuine improvement in dimensional accuracy" and the other half due to "eliminating false rejections caused by measurement method discrepancies."
+**Note**: The FTR improvement is not entirely attributable to the measurement SOP — other improvement initiatives were running concurrently. However, the reduction in the share of rejections due to dimensions from 38% to 14% is directly attributable, with approximately half due to "genuine improvement in dimensional accuracy" and the other half due to "eliminating false rejections caused by measurement method discrepancies."
 
 ---
 
@@ -104,4 +104,4 @@ Six months after measurement SOP release + training + measuring tool standardiza
   2. Centrally procured and distributed standardized measuring tools to eliminate tool variation;
   3. Conducted face-to-face training + practical assessment at each factory, with kappa >= 0.80 required to pass;
   4. Institutionalized annual MSA comparisons, making consistency a continuously monitored metric.
-- **Result**: "Six months later, FTR rose from 86.3% to 93.1%, dimensional rejection rate dropped from 38% to 14%, and cross-factory kappa improved from 0.62 to 0.88. Investment included: SOP rebuild for 20 POMs (including video production), standardized tool procurement for 45 factories, and face-to-face training. The key takeaway is that many 'quality problems' are actually 'measurement problems' — you need to perform MSA first to distinguish between process variation and measurement variation."
+- **Result**: "Six months later, FTR rose from 86.3% to 93.1%, the share of rejections due to dimensions dropped from 38% to 14%, and cross-factory kappa improved from 0.62 to 0.88. Investment included: SOP rebuild for 20 POMs (including video production), standardized tool procurement for 45 factories, and face-to-face training. The key takeaway is that many 'quality problems' are actually 'measurement problems' — you need to perform MSA first to distinguish between process variation and measurement variation."

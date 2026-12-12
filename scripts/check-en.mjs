@@ -64,6 +64,15 @@ for (const c of cases) {
   const zhNotes = [...new Set(c.metrics.filter((m) => m.note).map((m) => m.metric))].sort();
   const enNotes = Object.keys(e.metricNotes || {}).sort();
   if (zhNotes.join() !== enNotes.join()) E(c.id, `metricNotes 与中文指标备注不对应：中文 [${zhNotes}] 英文 [${enNotes}]`);
+  for (const k of zhNotes) {
+    const rowsK = c.metrics.filter((m) => m.metric === k);
+    const v = (e.metricNotes || {})[k];
+    const distinct = new Set(rowsK.map((m) => m.note || '')).size;
+    if (Array.isArray(v)) {
+      if (v.length !== rowsK.length) E(c.id, `metricNotes.${k} 是数组，长度应等于该指标的行数 ${rowsK.length}`);
+      rowsK.forEach((m, i) => { if (!!m.note !== !!v[i]) E(c.id, `metricNotes.${k}[${i}] 与中文第 ${i + 1} 行备注有无不一致`); });
+    } else if (distinct > 1) E(c.id, `指标 ${k} 有多行且备注不同，英文 metricNotes.${k} 须按行写成数组`);
+  }
   if (c.ledger && (!e.ledger || (e.ledger.items || []).length !== c.ledger.items.length)) E(c.id, '英文损失台账缺失或条目数不一致');
   if ((c.disposition || []).length && (!e.disposition || e.disposition.length !== c.disposition.length)) E(c.id, '英文处置决策缺失或条目数不一致');
   // 5. 本案用到的注册表条目与分类都有英文

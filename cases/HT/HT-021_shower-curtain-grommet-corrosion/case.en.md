@@ -59,7 +59,7 @@ The hardware supplier ran short of brass strip and, to meet delivery, stamped lo
 
 ### D7: Standardization
 1. The trim specification states base metal and plating requirements for metal grommets, hooks and similar parts, with the incoming material verification method;
-2. For products with a "rustproof" claim, the basis of the claim (material and salt spray results) is filed with each production lot;
+2. Under FTC Act §5, which requires a reasonable basis before making an objective performance claim, products with a "rustproof" claim file the basis of the claim (material and salt spray results) with each production lot;
 3. The PFMEA adds "wrong grommet material" as a failure cause, controlled by incoming magnet and XRF checks.
 
 ### D8: Loss and recovery

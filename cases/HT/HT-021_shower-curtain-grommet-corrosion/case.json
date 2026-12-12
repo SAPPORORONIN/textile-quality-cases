@@ -24,7 +24,9 @@
   "standards": [
     "ASTM-B117"
   ],
-  "regulations": ["FTC-ACT-5"],
+  "regulations": [
+    "FTC-ACT-5"
+  ],
   "historicalRegulations": [],
   "market": "US",
   "provenance": "illustrative",
@@ -108,6 +110,6 @@
     "reviewedAt": null,
     "notes": "自动循环第 2 轮生成，已经独立审计（audits/AUDIT-20261105-loop02.md），待指定评审人按 GOV-01 评审"
   },
-  "version": "1.0.0",
-  "updatedAt": "2026-11-05"
+  "version": "1.0.1",
+  "updatedAt": "2026-12-12"
 }
