@@ -24,7 +24,7 @@
 
 ### D3: Containment and disposition
 1. **Hold**: The 7,440 yd of lot 3 not yet cut and the 15,000 yd of lot 4 were quarantined; cutting of this fabric was suspended; lot 5 was held at the mill pending retest.
-2. **Panels already cut (7,560 yd, enough for 4,200 pcs)**: Calendering must be done on full-width continuous fabric, so cut panels cannot be recalendered; adding a downproof inner liner inside the panels would change the product construction and weight, which the customer did not accept. The panels were scrapped, and the mill re-dyed and finished 7,560 yd from greige stock as replacement, taking about 3 weeks.
+2. **Panels already cut (7,560 yd, enough for 4,200 pcs)**: Calendering must be done on full-width continuous fabric, so cut panels cannot be recalendered; adding a downproof inner liner inside the panels would change the product construction and weight, which the customer did not accept. The panels were scrapped, and the mill dyed and finished 7,560 yd from greige stock as replacement, taking about 3 weeks.
 3. **The 22,440 yd not cut**: The fabric has no coating and can be recalendered. Recalendering was first trialed on 3 failing rolls (see D4 verification); once confirmed, all of it went back to the mill for recalendering, with every roll retested for air permeability and tear strength and released after passing.
 4. **Lot 5**: Produced after the thermocouple was replaced; every roll retested at 0.5-0.7 cc/s/cm² and released.
 5. **Delivery**: 4,200 pcs were about 4 weeks late; the customer agreed to split shipments, without switching to air freight.

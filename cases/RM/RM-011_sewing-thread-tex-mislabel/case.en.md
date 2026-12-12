@@ -75,6 +75,6 @@ When a seam is pulled, the thread carries most of the load; when the thread brea
 - **Task**: "I had to find the cause, define the affected scope and disposition, and stop trim specification errors from happening again."
 - **Action**:
   1. Linear density testing showed thread labeled Tex 40 was actually Tex 27; this traced back to two same-shade orders run consecutively at the thread mill with labels not cleared;
-  2. Thread lot and issue records pinned the scope to 9,600 pcs, all unpicked and resewn, with the wrong thread returned;
+  2. Thread lot and issue records pinned the scope to 9,600 pcs for unpicking and resewing, of which 144 were cut during unpicking and scrapped and 9,456 released, with the wrong thread returned;
   3. Incoming inspection added linear density and strength tests, and the mill now color-codes cone tubes by thread size.
-- **Result**: "After rework the back rise seam breaking force was back to 64 lbf, and no goods reached the customer. The cost was about $28,504 in rework, scrap and air freight, with 144 pcs scrapped; the thread mill bore most of it and the air freight was split equally."
+- **Result**: "Reworked lots sampled at 61–67 lbf back rise seam breaking force, and line 3 lots after switching back to correct thread averaged 64 lbf; no goods reached the customer. The cost was about $28,504 in rework, scrap and air freight, with 144 pcs scrapped; the thread mill bore most of it and the air freight was split equally."

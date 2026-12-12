@@ -102,10 +102,10 @@ After 12 months of implementation (compared with the prior 12 months, same organ
 
 > **Interviewer Question**: "How did you improve the closed-loop efficiency of quality issues?"
 
-- **Situation**: "We had about 200 8D cases per year with a median closure time of 67 days; 34% of issues recurred at the same supplier with the same failure mode; claim recovery rate was only 28%."
+- **Situation**: "We had about 180–220 8D cases per year with a median closure time of 67 days; 34% of issues recurred at the same supplier with the same failure mode; claim recovery rate was only 28%."
 - **Task**: "I was responsible for the quality system — my goal was to transform 8D from a 'going through the motions' exercise into a truly closed-loop management tool."
 - **Action**:
-  1. Defined SLA by three severity tiers (Critical 14 days, Major 30 days, Minor 60 days), with automated escalation — 3-day overdue notifies the manager, 7-day overdue triggers QA Manager intervention, 14-day overdue freezes new orders;
+  1. Defined SLA by three severity tiers (Critical 14 days, Major 30 days, Minor 60 days), with automated escalation — an overdue node notifies the owner and their manager, 3 days overdue brings in the QA Manager, 7 days overdue freezes new orders, and 14 days overdue triggers a VP review;
   2. Root cause reports must reach the physical and management levels; non-conforming reports rejected within 48 hours with specific feedback; quarterly online training using case library examples for 5-Why technique;
   3. Monthly Pareto to identify Top 5 repeat-issue combinations, escalated to SPC controls or on-site coaching PDCA initiatives, tracked at QBR.
 - **Result**: "Median closure time dropped to 23 days, repeat issue rate to 12%, and claim recovery rate rose from 28% to 61%. The most effective lever was the new-order freeze — triggered 12 times over the year, and 10 times it was resolved within 48 hours."
