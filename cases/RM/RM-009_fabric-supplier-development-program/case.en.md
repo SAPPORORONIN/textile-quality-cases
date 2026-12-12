@@ -50,11 +50,11 @@ Implemented in 3 phases, each approximately 3–4 months:
 
 **MSA Verification (reference: [MSA Playbook](doc:PB-MSA))**:
 
-| Metric | MSA Method | Acceptance Criteria |
-| :--- | :--- | :--- |
-| Fabric weight | Crossed Gage R&R (3 operators x 10 samples x 3 replicates) | %Study Var <= 30% (marginally acceptable; <= 10% is excellent, reference [MSA Playbook](doc:PB-MSA)) |
-| Color difference ΔE | Instrument vs. visual comparison + inter-instrument comparison | Inter-instrument ΔE deviation <= 0.15 |
-| Shrinkage | Gage R&R (3 operators x 10 samples x 2 replicates, nested design due to destructive testing) | %Study Var <= 30% (marginally acceptable) |
+| Metric | MSA Method | Acceptance Criteria | Measured at the 3 mills |
+| :--- | :--- | :--- | :--- |
+| Fabric weight | Crossed Gage R&R (3 operators x 10 samples x 3 replicates) | %Study Var <= 30% (marginally acceptable; <= 10% is excellent, reference [MSA Playbook](doc:PB-MSA)) | Mill A 18%, Mill B 14%, Mill C 21% |
+| Color difference ΔE | Instrument vs. visual comparison + inter-instrument comparison | Inter-instrument ΔE deviation <= 0.15 | 0.06–0.11 |
+| Shrinkage | Gage R&R (3 operators x 10 samples x 2 replicates, nested design due to destructive testing) | %Study Var <= 30% (marginally acceptable) | 24–28% |
 
 **Process Capability Baseline**:
 
@@ -104,6 +104,8 @@ The SQD program spanned approximately 10 months (Phase 1: 3 months, Phase 2: 3 m
 | Color difference Cpk (3-mill average) | 0.68 | 1.08 (Mill A: 1.12, Mill B: 1.05, Mill C: 1.06) | >= 1.00 |
 | Garment line stoppages due to fabric non-conformance | 8.5 per quarter | 1.2 per quarter | — |
 
+Post-improvement Cpk was calculated on 25 consecutive lots per mill after Phase 3, the same basis as the baseline. Shrinkage and visual defects were not part of this round of improvement and their results were not recorded, so the rise in incoming acceptance rate cannot be split by type of non-conformance.
+
 ---
 
 ## 5. Interview STAR Script
@@ -116,4 +118,4 @@ The SQD program spanned approximately 10 months (Phase 1: 3 months, Phase 2: 3 m
   1. Phase 1: Conducted MSA to verify mill measurement systems; collected 25+ lots of data to establish a Cpk baseline — all 3 mills had weight and color Cpk below 1.0;
   2. Phase 2: Deployed SPC control charts at each mill (I-MR for fabric weight, Xbar-R for color difference); trained operators and shift supervisors; established out-of-control response SOPs;
   3. Phase 3: Conducted root cause analysis and DOE optimization for metrics with Cpk < 1.0 — e.g., standardized stenter parameters to improve weight Cpk, optimized dyeing parameters to improve color Cpk.
-- **Result**: "After 10 months, incoming acceptance rate rose from 82% to 95%, weight Cpk from 0.83 to 1.28, and color difference Cpk from 0.68 to 1.08. Line stoppages dropped from 8.5 to 1.2 per quarter. Investment included: brand QA engineers training operators and shift supervisors at each mill (2 days per mill), assistance deploying control chart visual boards and calibrating gauges. The key was not just telling suppliers 'you're non-conforming,' but helping them build process control capability."
+- **Result**: "After 10 months, incoming acceptance rate rose from 82% to 95%, weight Cpk from 0.83 to 1.28, and color difference Cpk from 0.68 to 1.08. Line stoppages dropped from 8.5 to 1.2 per quarter. Investment included: brand QA engineers training operators and shift supervisors at each mill (2 days per mill), assistance deploying control chart visual boards and measurement system analysis (MSA). The key was not just telling suppliers 'you're non-conforming,' but helping them build process control capability."

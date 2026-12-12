@@ -5,7 +5,7 @@
 - **Colors**: deep olive green, deep charcoal
 - **Parties**: Material QA (lead), fabric team, dye house engineering, the brand's Asia color office
 - **Exposure**: 150 tonnes of bulk fabric, equal to about 270,000 fleece jackets (about 0.55 kg each including cutting loss), garment value about $5,250,000 (FOB, about $19.4 each)
-- **How it was caught**: after the first 8 dye lots (about 1.5 tonnes each, 12 tonnes in total) came off the finishing line, QA's first-lot release testing failed two items, with the other 138 tonnes of greige not yet dyed:
+- **How it was caught**: after the first 8 dye lots (about 1.5 tonnes each, 12 tonnes in total) came off the finishing line, QA's first-lot release testing found two kinds of problem, metamerism and thermal migration, plus a pilling failure, with the other 138 tonnes of greige not yet dyed:
   1. **Metamerism**: under D65 the visual assessment against the standard was grade 4.5 and the instrumental ΔE CMC(2:1) = 0.6; under store CWF lighting and warm home lighting (illuminant A) it turned visibly reddish brown, with ΔE up to **2.8** and a metamerism index MI (D65 → A) of **2.85** (customer requires ΔE ≤ 0.8 under the primary illuminant and MI ≤ 0.5);
   2. **Thermal migration**: wet crocking was grade 3.5 out of the dye machine but fell to **grade 1.5** after heat-setting; AATCC 61 2A staining on nylon and polyester adjacent fabrics was **grade 2.0**;
   3. In addition, ASTM D3512 pilling after 3 launderings was **grade 2.5** (requirement ≥ 3.5).

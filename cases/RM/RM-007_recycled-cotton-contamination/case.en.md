@@ -19,7 +19,7 @@ Stratified traceability was performed on the recycled cotton raw material and bl
 
 | Layer | Inspection Content | Result |
 | :--- | :--- | :--- |
-| Recycled cotton Lot A (sourced from dark-colored waste garments) | Foreign-colored fiber ratio, short fiber rate, contaminants | Foreign-colored fiber approximately 1.2% (target < 0.3%); short fiber rate 38% (virgin cotton approximately 15%); button fragments 3 pieces/kg |
+| Recycled cotton Lot A (sourced from dark-colored waste garments) | Foreign-colored fiber ratio, short fiber rate, contaminants | Foreign-colored fiber approximately 1.2% (target < 0.3%); short fiber rate 38% (virgin cotton control 14%); button fragments 3 pieces/kg |
 | Recycled cotton Lot B (sourced from white/light-colored waste garments) | Same as above | Foreign-colored fiber approximately 0.4%; short fiber rate 32%; fewer contaminants |
 | Virgin cotton control | Same as above | Foreign-colored fiber < 0.05%; short fiber rate 14%; no contaminants |
 | Blended yarn evenness | USTER evenness CVm% | Blended yarn 18.2% (all-virgin cotton yarn 12.5%, customer target <= 14%) |

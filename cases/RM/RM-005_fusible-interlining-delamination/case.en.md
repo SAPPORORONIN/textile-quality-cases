@@ -66,7 +66,7 @@ When bonding strength is insufficient, the differential swelling rates of the fa
 
 ### D6: Verification
 
-- After reverting to original specification interlining, samples were taken from the first and last pieces daily for 3 consecutive days; post-3-wash peel strength was **8.2–9.1 N/cm**, AATCC 124 durable press appearance was **3.5**.
+- After reverting to original specification interlining, samples were taken from the first and last pieces daily for 3 consecutive days; post-3-wash peel strength was **8.2–9.1 N/cm** (mean of 6 samples 8.5 N/cm), AATCC 124 durable press appearance was **3.5**.
 - Extended to 10 washes: peel strength 6.8–7.5 N/cm, still above the 6.0 N/cm requirement; no visible bubbling.
 - The remaining 64,800 pieces were produced under the new SOP, with QA sampling inspection and release per batch.
 
@@ -85,7 +85,7 @@ When bonding strength is insufficient, the differential swelling rates of the fa
 - **Situation**: "An 80,000-piece dress shirt order — wash verification of the first batch found front placket interlining bubbling and delamination, with peel strength of only 2.8 N/cm versus the customer requirement of >= 6.0."
 - **Task**: "I was responsible for trim QA: rapidly identifying the root cause, dispositioning the 15,200 already-fused cut pieces, and preventing recurrence in subsequent production."
 - **Action**:
-  1. Batch sampling revealed progressively worsening peel strength in later batches; traced back to the supplier switching adhesive web models (dot density reduced by approximately 20%), compounded by an approximately 8 degrees C fusing machine temperature sensor deviation;
+  1. Batch sampling revealed progressively worsening peel strength in later batches; traced back to the supplier switching adhesive web models (dot density from about 110 to about 75 dots/cm-squared, total coverage down by approximately 20%), compounded by an approximately 8 degrees C fusing machine temperature sensor deviation;
   2. 12,000 pieces were steam-stripped and re-fused with original specification interlining, with wash re-verification per batch; 3,200 pieces with irreversible thermal damage to the base fabric were downgraded to the outlet channel with care labels changed to dry clean;
   3. Published a Trim Change Notification and Re-Validation SOP requiring QA sign-off on any supplier change before production can proceed.
 - **Result**: "Peel strength recovered to 8.5 N/cm, durable press appearance to 3.5. The cost was approximately $76,520 in rework and downgrade losses plus approximately 10 days of delivery delay. Systemically, we closed the gap where only Purchasing knew about trim changes."

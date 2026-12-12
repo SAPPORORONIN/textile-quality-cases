@@ -1,5 +1,5 @@
 {
-  "version": "2.2.0",
+  "version": "2.3.0",
   "notes": "指标口径的唯一来源。案例 case.json 中的 metrics[].metric 必须引用本表 id。type=ordinal 的等级型指标禁止计算 Cpk。",
   "metrics": {
     "quality-return-rate": { "label": "质量原因退货率", "unit": "%", "type": "rate", "direction": "lower", "cpkAllowed": false, "definition": "经实物复核、归因于产品质量缺陷的退货件数 / 同期售出件数。不含尺码、偏好、页面信息、仓配原因。" },
@@ -12,6 +12,7 @@
     "misship-return-rate": { "label": "错发漏发退货率", "unit": "%", "type": "rate", "direction": "lower", "cpkAllowed": false, "definition": "错发、漏发造成的退货订单数 / 订单数。" },
     "attributable-return-share": { "label": "可归因退货占比", "unit": "%", "type": "rate", "direction": "higher", "cpkAllowed": false, "definition": "能追溯到明确原因码的退货 / 全部退货。" },
     "pre-production-interception-rate": { "label": "产前拦截率", "unit": "%", "type": "rate", "direction": "higher", "cpkAllowed": false, "definition": "产前阶段（产前会、DFQ、来料检验）发现并解决的问题数 / 量产前全部已知问题数。" },
+    "incoming-acceptance-rate": { "label": "来料合格率", "unit": "%", "type": "rate", "direction": "higher", "cpkAllowed": false, "definition": "品牌 IQC 对来料批次首次判定的合格批数 / 受检批数；不含供应商自检。" },
     "ftr-audited": { "label": "FTR（稽核口径）", "unit": "%", "type": "rate", "direction": "higher", "cpkAllowed": false, "definition": "以品牌 QA、第三方或飞行稽核首次终检结果计算的批次合格率；供应商自检结果不得计入。" },
     "ftr-self-reported": { "label": "FTR（自检口径）", "unit": "%", "type": "rate", "direction": "higher", "cpkAllowed": false, "definition": "供应商 DQA 自检报告的首次合格率，只作对照。" },
     "copq-gross": { "label": "故障成本 COPQ（追偿前）", "unit": "USD/年", "type": "currency", "direction": "lower", "cpkAllowed": false, "definition": "内部故障成本 + 外部故障成本，不扣除供应商追偿。" },

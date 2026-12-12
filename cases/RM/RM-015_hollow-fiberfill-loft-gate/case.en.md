@@ -39,7 +39,7 @@ Using the same spinning lot and the same silicone add-on, B changed only the rel
 
 ## 5. STAR
 
-- **Situation**: A new supplier's hollow polyester fill fiber was cheaper, but loft retention after cyclic compression plus laundering was only 72% against a customer requirement of 85%.
+- **Situation**: The current fiber supplier was near full capacity, so a second supplier was brought in, but its hollow polyester fill fiber had loft retention after cyclic compression plus laundering was only 72% against a customer requirement of 85%.
 - **Task**: Decide before comforter bulk whether this supplier could be introduced.
 - **Action**: An on-site audit found relaxation heat setting at only 130 °C; gradient trial lots at 130, 150 and 170 °C confirmed that crimp count, silicone content after washing and loft retention all rise with temperature.
 - **Result**: 3 trial lots at 170 °C averaged 91%, and the fiber passed the gate conditionally. The cost was a delay of about 5 weeks and a saving narrowed from about $0.12 to about $0.07 per kilogram.

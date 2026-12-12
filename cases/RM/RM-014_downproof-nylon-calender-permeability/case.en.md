@@ -26,8 +26,9 @@
 1. **Hold**: The 7,440 yd of lot 3 not yet cut and the 15,000 yd of lot 4 were quarantined; cutting of this fabric was suspended; lot 5 was held at the mill pending retest.
 2. **Panels already cut (7,560 yd, enough for 4,200 pcs)**: Calendering must be done on full-width continuous fabric, so cut panels cannot be recalendered; adding a downproof inner liner inside the panels would change the product construction and weight, which the customer did not accept. The panels were scrapped, and the mill dyed and finished 7,560 yd from greige stock as replacement, taking about 3 weeks.
 3. **The 22,440 yd not cut**: The fabric has no coating and can be recalendered. Recalendering was first trialed on 3 failing rolls (see D4 verification); once confirmed, all of it went back to the mill for recalendering, with every roll retested for air permeability and tear strength and released after passing.
-4. **Lot 5**: Produced after the thermocouple was replaced; every roll retested at 0.5-0.7 cc/s/cm² and released.
-5. **Delivery**: 4,200 pcs were about 4 weeks late; the customer agreed to split shipments, without switching to air freight.
+4. **Lots 1 and 2 (30,000 yd)**: Produced before the thermocouple failed; every roll retested at 0.5-0.8 cc/s/cm² and released.
+5. **Lot 5**: Produced after the thermocouple was replaced; every roll retested at 0.5-0.7 cc/s/cm² and released.
+6. **Delivery**: 4,200 pcs were about 4 weeks late; the customer agreed to split shipments, without switching to air freight.
 
 ### D4: Root cause analysis
 
@@ -61,7 +62,7 @@ The calender steel roll is heated by thermal oil, and temperature control runs o
 
 ### D8: Loss and recovery
 - Loss about **$34,201** (actual cost, fabric at purchase price): 7,560 yd of cut panels scrapped $24,192; cutting labor for 4,200 pcs $1,470; recalendering and roll-by-roll retesting of 22,440 yd $4,039; testing and tracing $2,600; transport both ways $1,900.
-- Responsibility: The mill lost control of its equipment and did not test lot by lot for the COA, so it bears panel scrap, recalendering, transport and replacement fabric; the garment factory broke the "no cutting before lab release" rule and bears cutting labor; testing and tracing are split equally.
+- Responsibility: The mill lost control of its equipment and did not test lot by lot for the COA, so it bears the panel scrap by supplying 7,560 yd of replacement fabric free of charge (greige from stock, dyed and finished), which is the $24,192 of fabric value in the ledger with no separate replacement cost, plus recalendering and transport; the garment factory broke the "no cutting before lab release" rule and bears cutting labor; testing and tracing are split equally.
 
 ---
 

@@ -79,6 +79,6 @@ A 2³ full factorial DOE (8 treatment combinations, 3 specimens per combination)
 - **Task**: "I was responsible for the intersection of fabric QA and sustainability compliance, tasked with restoring post-wash water repellency while keeping TOF below the AB1817 threshold (100 ppm now, 50 ppm from 2027)."
 - **Action**:
   1. Analyzed the C0 DWR degradation mechanism: the crosslinker was incompletely crosslinked at the original curing temperature, compounded by the softener occupying anchoring sites;
-  2. Ran a 2³ DOE screening curing temperature, time, and softener application sequence — optimal combination at 165°C/50 s with softener applied after DWR at reduced concentration;
+  2. Ran a 2³ DOE screening curing temperature, time, and softener application sequence — the optimum was 170°C/60 s with softener applied after DWR (85 points), but the hand was stiff and the color slightly yellow, so the confirmation run used 165°C/50 s with softener applied after DWR at 8 g/L (80 points);
   3. Added "medium heat tumble dry" recommendation to care labels, leveraging C0 DWR's dryer reactivation property.
 - **Result**: "Post-5-wash spray rating recovered to 80, TOF < 20 ppm — well below the regulatory threshold, hydrostatic head at 10,500 mm unaffected. All 60 metric tons of bulk fabric were produced under the new parameters; fabric development took approximately 5 additional weeks versus the original plan."

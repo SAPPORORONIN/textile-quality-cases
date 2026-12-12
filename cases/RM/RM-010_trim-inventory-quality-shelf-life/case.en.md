@@ -6,7 +6,7 @@
   2. **Elastic band aging**: Spandex elastic bands lose elastic recovery after prolonged storage, but the warehouse issues materials on a "first found, first used" basis rather than FIFO
   3. **Sewing thread strength degradation**: Some natural fiber sewing thread (cotton) loses strength in high-humidity environments
 - **Triggering Event**: A bulk order of dress shirts exhibited fusible interlining delamination (similar to [RM-005](case:RM-005)). Investigation revealed the interlining had been in storage for 14 months; peel strength had decreased from 8.2 N/cm at intake to 5.1 N/cm (below the brand's internal minimum specification of 6.0 N/cm). The factory's IQC tested and passed it at intake, but no retest was performed 14 months later when it went into production.
-- **Improvement Goal**: Establish a trim shelf-life management system to eliminate quality defects caused by trim aging
+- **Improvement Goal**: Establish a trim shelf-life management system to reduce production defects caused by trim aging
 
 ---
 
@@ -66,16 +66,16 @@ The correlation between storage duration and quality issues was highly apparent.
 ### 3.3 FIFO Implementation
 
 - **Intake labeling**: Each package of trims receives a label at intake, indicating supplier manufacturing date, intake date, and shelf-life expiration date
-- **Location management**: Same trim type arranged by intake date; earliest arrivals placed at the picking point
-- **System control**: Shelf-life information entered into WMS; the system automatically recommends the earliest-intake lot when issuing materials
+- **Location management**: Same trim type arranged by expiry date (counted from the production date); earliest-expiring lots placed at the picking point
+- **System control**: Shelf-life information entered into WMS; the system automatically recommends the earliest-expiring lot (by production date) when issuing materials
 - **Monthly inventory review**: Monthly review of inventory nearing expiration (remaining shelf life <= 30 days); flagged for priority consumption
 
 ### 3.4 Pre-Expiration Retesting
 
 | Condition | Action |
 | :--- | :--- |
-| Storage time reaches **80%** of shelf life | System auto-alert → prioritize for production consumption |
-| Storage time reaches **100%** of shelf life | **Suspend use** → sample and retest key specifications |
+| **80%** of shelf life reached, counted from the production date | System auto-alert → prioritize for production consumption |
+| **100%** of shelf life reached, counted from the production date | **Suspend use** → sample and retest key specifications |
 | Retest passes | Extend use (maximum extension = 30% of original shelf life), labeled "extended — retest passed" |
 | Retest fails | Scrap or return to supplier |
 
@@ -98,6 +98,8 @@ After 2 quarters of shelf-life management system implementation:
 | Expired trim inventory proportion | 22% | 3% | <= 5% |
 | Trim scrap cost | First quarter: $18,000 (clearing legacy expired inventory) | $2,500 per quarter average | — |
 
+The expired trim inventory proportion is by inventory value. Before improvement, about $264,000 of the roughly $1.2M trim inventory was expired; in the first quarter about $168,000 was retested and extended, about $42,000 returned to suppliers, about $36,000 prioritized for production, and $18,000 scrapped. After improvement, expired inventory was about 3%.
+
 **Note**: FTR is the all-category audit-basis rate (lots passing first final inspection / lots inspected), not trims alone; the improvement over the period is mainly attributed to fewer trim-aging problems. During the first quarter of implementation, $18,000 of legacy expired trims were cleared (primarily fusible interlining over 14 months old and elastic bands over 9 months old) — this was a one-time cost. Subsequently, through FIFO and early-consumption alerts, scrap costs decreased significantly.
 
 ---
@@ -109,7 +111,7 @@ After 2 quarters of shelf-life management system implementation:
 - **Situation**: "A batch of dress shirts had fusible interlining delamination. Tracing revealed the interlining had been in stock for 14 months, with peel strength dropping from 8.2 at intake to 5.1. Further analysis showed that 78% of interlining quality issues came from lots stored over 9 months — we had no concept of trim shelf life."
 - **Task**: "I was responsible for establishing a trim shelf-life management system."
 - **Action**:
-  1. Based on supplier recommendations and accelerated aging tests, established classification-based shelf-life standards for 8 categories of trims (fusible interlining 9 months, elastic band 6 months, etc.);
+  1. Established classification-based shelf-life standards for 9 categories of trims (sewing thread split into cotton/poly-cotton and polyester), based on each trim's supplier documents, accelerated aging or comparison tests, some as recommended values (fusible interlining 9 months, elastic band 6 months, etc.);
   2. Implemented storage condition controls (temperature <= 30°C, humidity <= 70% RH), FIFO location management + WMS system control;
   3. Automatic alert at 80% of shelf life for priority consumption; suspension of use at 100% with retesting; retest-pass allows 30% extension; retest-fail triggers scrapping.
 - **Result**: "Trim-related 8D cases dropped from 6.2 to 1.1 per quarter, expired inventory fell from 22% to 3%. A one-time $18K was spent clearing legacy expired stock in the first quarter, after which quarterly scrap dropped to $2.5K. This case made me realize that trim management is an easily overlooked but high-impact element of the quality system."
