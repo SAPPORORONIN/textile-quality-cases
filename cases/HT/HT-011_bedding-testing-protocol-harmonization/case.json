@@ -32,11 +32,11 @@
     "AATCC-20A",
     "AATCC-8",
     "AATCC-112",
-    "ASTM-D3512"
+    "ASTM-D3512",
+    "ASTM-D1230"
   ],
   "regulations": [
     "CFR-16-1632",
-    "CFR-16-1610",
     "CPSIA-101-LEAD",
     "FTC-303"
   ],
@@ -70,6 +70,6 @@
     "reviewedAt": null,
     "notes": "新建案例，待指定评审人签核"
   },
-  "version": "2.0.0",
-  "updatedAt": "2026-10-30"
+  "version": "2.1.0",
+  "updatedAt": "2026-12-12"
 }

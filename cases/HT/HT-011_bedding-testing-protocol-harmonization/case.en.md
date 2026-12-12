@@ -51,7 +51,7 @@ A testing matrix was established for each bedding sub-category, tiered by **requ
 | Test Item | Test Method | Source | First Shipment | Per Shipment | Annual | On Change |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
 | Fiber content | AATCC 20/20A | **R** (16 CFR 303) | ● | | | ● |
-| Flammability | 16 CFR 1610 | **R** | ● | | | ● |
+| Flammability | ASTM D1230 | **C** | ● | | | ● |
 | Formaldehyde | AATCC 112 | **C** | ● | | ● | |
 | Lead content (children's product line only) | CPSC-CH-E1001 | **R** (CPSIA) | ● | | ● | |
 | Shrinkage | AATCC 135 | **C** | ● | ● | | |
@@ -62,7 +62,7 @@ A testing matrix was established for each bedding sub-category, tiered by **requ
 | Pilling | ASTM D3512 | **I** | ● | | ● | |
 | pH | AATCC 81 | **I** | ● | | ● | |
 
-Similar matrices were created separately for comforters, pillows, mattress protectors, and bed skirts.
+Similar matrices were created separately for comforters, pillows, mattress protectors, and bed skirts. Sheets are not apparel textiles and fall outside the scope of the CPSC flammability standard for clothing textiles, so sheet flammability is marked C: a retail customer contract requirement, tested to ASTM D1230. Mattress protector flammability comes from 16 CFR 1632 and stays R.
 
 ### 3.2 Test Assignment Process Reform
 

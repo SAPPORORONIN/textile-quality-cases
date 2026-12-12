@@ -32,6 +32,7 @@
     "ASTM-D1424": { "org": "ASTM", "code": "D1424", "title": "撕破强力（Elmendorf）", "kind": "test-method", "status": "active", "verifiedAt": null },
     "ASTM-D1683": { "org": "ASTM", "code": "D1683", "title": "梭织服装接缝失效", "kind": "test-method", "status": "active", "notes": "不能直接用于判定针织弹性接缝", "verifiedAt": null },
     "ASTM-D4034": { "org": "ASTM", "code": "D4034", "title": "家具布接缝纱线滑移", "kind": "test-method", "status": "active", "verifiedAt": null },
+    "ASTM-D1230": { "org": "ASTM", "code": "D1230", "title": "服装纺织品燃烧性（45° 法）", "kind": "test-method", "status": "active", "notes": "零售客户常在家纺合同中引用；用于床单等非服装产品时是客户要求，不是联邦法规", "verifiedAt": "2026-12-12", "sourceUrl": "https://store.astm.org/standards/d1230" },
     "ASTM-D3512": { "org": "ASTM", "code": "D3512", "title": "起球（乱翻式）", "kind": "test-method", "status": "active", "verifiedAt": null },
     "ASTM-D4970": { "org": "ASTM", "code": "D4970", "title": "起球（马丁代尔）", "kind": "test-method", "status": "active", "verifiedAt": null },
     "ASTM-D3786": { "org": "ASTM", "code": "D3786", "title": "顶破强力（液压）", "kind": "test-method", "status": "active", "verifiedAt": null },
