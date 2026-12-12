@@ -62,7 +62,7 @@ Percale is known for a crisp, cool hand (compared with silky sateen), but the co
 - Handle-O-Meter softness score rose from 2.5 before improvement to 4.0 (5-point scale), above the 3.5 target
 - Small-lot consumer blind test (n=30): the share rating the improved fabric "soft" rose from 23% to 72%
 - After the product page update, "feels stiff" inquiries to customer service fell by about 40%
-- Strength side-effect check: after bio-polishing, fabric tear strength fell from 18.5 N to 16.8 N (about 9% lower), still above the ASTM D1424 bedding minimum of 8.0 N and within the safety margin; burst strength fell from 285 kPa to 262 kPa (about 8% lower), still meeting use requirements. The cellulase conditions (2–3% owf, 50°C, 40 min) are a mild treatment, so strength loss is controlled.
+- Strength side-effect check: after bio-polishing, fabric tear strength fell from 18.5 N to 16.8 N (about 9% lower), still above the customer sheet specification's tear strength minimum of 8.0 N (tested to ASTM D1424) and within the safety margin; burst strength (tested to ASTM D3786) fell from 285 kPa to 262 kPa (about 8% lower). The customer specification sets no burst limit; burst is an internal reference item, and the drop is within the 10% allowed for internal process changes. The cellulase conditions (2–3% owf, 50°C, 40 min) are a mild treatment, so strength loss is controlled.
 
 ### Act
 

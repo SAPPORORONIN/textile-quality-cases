@@ -45,7 +45,7 @@
       "before": 8500,
       "after": 6200,
       "target": 3000,
-      "note": "静水压 mm（AATCC 127），膜减薄后仍远超标准要求"
+      "note": "静水压 mm（AATCC 127，平面区、洗前），膜减薄后仍远超客户规格要求"
     }
   ],
   "ledger": null,
@@ -58,6 +58,6 @@
     "reviewedAt": null,
     "notes": "基于公开消费者评论数据的 CI 案例草稿，待审计"
   },
-  "version": "1.0.2",
+  "version": "1.1.0",
   "updatedAt": "2026-12-12"
 }

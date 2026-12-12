@@ -53,7 +53,7 @@ A testing matrix was established for each bedding sub-category, tiered by **requ
 | Fiber content | AATCC 20/20A | **R** (16 CFR 303) | ● | | | ● |
 | Flammability | ASTM D1230 | **C** | ● | | | ● |
 | Formaldehyde | AATCC 112 | **C** | ● | | ● | |
-| Lead content (children's product line only) | CPSC-CH-E1001 | **R** (CPSIA) | ● | | ● | |
+| Lead content (children's product line only, when there are prints, coatings or components) | CPSC-CH-E1002 (CPSC-CH-E1001 for metal components) | **R** (CPSIA) | ● | | ● | |
 | Shrinkage | AATCC 135 | **C** | ● | ● | | |
 | Colorfastness — laundering | AATCC 61 | **C** | ● | ● | | |
 | Colorfastness — crocking | AATCC 8 | **C** | ● | ● | | |
@@ -62,7 +62,7 @@ A testing matrix was established for each bedding sub-category, tiered by **requ
 | Pilling | ASTM D3512 | **I** | ● | | ● | |
 | pH | AATCC 81 | **I** | ● | | ● | |
 
-Similar matrices were created separately for comforters, pillows, mattress protectors, and bed skirts. Sheets are not apparel textiles and fall outside the scope of the CPSC flammability standard for clothing textiles, so sheet flammability is marked C: a retail customer contract requirement, tested to ASTM D1230. Mattress protector flammability comes from 16 CFR 1632 and stays R.
+Similar matrices were created separately for comforters, pillows, mattress protectors, and bed skirts. Sheets are not apparel textiles and fall outside the scope of the CPSC flammability standard for clothing textiles, so sheet flammability is marked C: a retail customer contract requirement, tested to ASTM D1230. Mattress protector flammability comes from 16 CFR 1632 and stays R. The lead item applies only to children's line styles with prints, coatings or components: under 16 CFR 1500.91(d)(7), textiles treated only with dyes are determined not to exceed the lead limits and are exempt from third-party lead testing; non-metal parts such as prints and coatings are tested to CPSC-CH-E1002, and metal components to CPSC-CH-E1001.
 
 ### 3.2 Test Assignment Process Reform
 

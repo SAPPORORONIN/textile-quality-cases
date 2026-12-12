@@ -56,7 +56,7 @@ The protector from before the improvement was taken apart and the noise sources 
 1. **Thin the TPU film**: from 0.025 mm to 0.018 mm, using a lower-hardness formulation (Shore A 82)
 2. **Add a sound-damping back layer**: laminate a thin brushed knit layer to the back of the TPU film (30 g/m2 polyester short pile) to stop direct friction between the film and the mattress surface
 3. **Add mechanical softening**: after lamination and setting, add a mechanical tumbling/crushing step to break up the film's stiff structure
-4. **Verify waterproofing does not degrade**: after thinning, the film must pass the AATCC 127 hydrostatic pressure test (target ≥ 3000 mm) to confirm waterproofing is not affected
+4. **Verify waterproofing does not degrade**: after thinning, the film must pass the AATCC 127 hydrostatic pressure test (customer specification: plain area, before laundering, ≥ 3000 mm) to confirm waterproofing is not affected
 
 ### Do
 
@@ -81,7 +81,7 @@ Responses: noise level in decibels (simulated turning-over scenario), hydrostati
 DOE results:
 - The best combination was 0.018 mm film + brushed backing + mechanical softening
 - The best combination measured 39 dB (close to the 35 dB of bedding with no film); the product before improvement measured 58 dB separately and was not part of the DOE design
-- Hydrostatic pressure (plain area, before laundering) fell from 8500 mm before improvement to 6200 mm, still far above the 3000 mm requirement
+- Hydrostatic pressure (plain area, before laundering) fell from 8500 mm before improvement to 6200 mm, still far above the 3000 mm customer specification
 - The brushed backing contributed most to damping (45% of main effects), followed by film thickness (30%, covering only the 0.020 → 0.018 mm range at the same hardness) and mechanical softening (25%)
 
 ### Act
@@ -105,9 +105,9 @@ Over a 12-week comparable observation (12 weeks after the improved product launc
 
 **Notes**:
 - The three improvements were optimized together through DOE, so the noise reduction is a combined effect. DOE analysis shows the brushed backing contributed most to damping
-- Thinning the film lowered hydrostatic pressure from 8500 mm to 6200 mm, but this is still far above the 3000 mm industry standard, leaving ample waterproofing margin
+- Thinning the film lowered hydrostatic pressure from 8500 mm to 6200 mm, but this is still far above the 3000 mm customer specification (plain area, before laundering; AATCC 127 is only a test method and sets no limit), leaving ample waterproofing margin
 - Cost: the brushed backing and mechanical softening step raised FOB by about $1.50–2.00 per piece (about 8–10%); noise complaints dropped sharply, and the case does not quantify the matching return benefit
-**Compliance note**: The TPU film thickness change (0.025 mm → 0.018 mm) is a change in product construction. Following the HT-005 precedent in this library and the requirements of 16 CFR 1632, the new construction must be retested for cigarette smoldering ignition as a prototype and the GCC updated. The improved lot has completed prototype testing: on all specimens, char length from the nearest point of the cigarette was ≤ 0.5 in (requirement ≤ 2 in), a pass.
+**Compliance note**: The TPU film thickness change (0.025 mm → 0.018 mm) is a change in product construction. Like HT-005, this pad has no filling layer, and we found no specific CPSC interpretation of whether it falls within the mattress pad definition in 16 CFR 1632.1. Following the HT-005 precedent and common industry practice, we treat it as covered: the new construction is retested for cigarette smoldering ignition as a prototype and the GCC updated. The improved lot has completed prototype testing under 16 CFR 1632.4/1632.5 (glass fiberboard substrate, 18 cigarettes per test surface, 9 bare and 9 between two sheets); char length from the nearest point of every cigarette was ≤ 0.5 in (requirement ≤ 2 in), a pass.
 
 ---
 
@@ -130,5 +130,5 @@ Over a 12-week comparable observation (12 weeks after the improved product launc
 - **Action**:
   1. Broke down the noise sources: TPU film too thick and too hard, no damping layer on the back of the film, and no softening after lamination;
   2. Used DOE to optimize the combination of three variables: thinning the film to 0.018 mm, adding a brushed knit backing layer, and adding a mechanical softening step;
-  3. Monitored hydrostatic pressure throughout to keep waterproofing above the 3000 mm standard.
-- **Result**: "After 12 weeks, the noise complaint rate fell from 3.1% to 0.6%, and noise from 58 dB to 39 dB. Hydrostatic pressure fell from 8500 to 6200 mm but stayed far above the 3000 mm standard. The biggest insight was that a thin brushed backing layer had the strongest damping effect, 45% of main effects in the DOE; the brushed backing and softening step raised FOB by about $1.50–2.00 per piece (about 8–10%)."
+  3. Monitored hydrostatic pressure throughout to keep waterproofing above the 3000 mm customer specification.
+- **Result**: "After 12 weeks, the noise complaint rate fell from 3.1% to 0.6%, and noise from 58 dB to 39 dB. Hydrostatic pressure fell from 8500 to 6200 mm but stayed far above the 3000 mm customer requirement. The biggest insight was that a thin brushed backing layer had the strongest damping effect, 45% of main effects in the DOE; the brushed backing and softening step raised FOB by about $1.50–2.00 per piece (about 8–10%)."

@@ -44,7 +44,7 @@ The correlation between storage duration and quality issues was highly apparent.
 | :--- | :--- | :--- | :--- |
 | **Fusible interlining** | **9 months** | Hot-melt adhesive crosslink aging, moisture absorption reduces bond strength | Supplier recommendation + accelerated aging test validation |
 | **Elastic band (spandex-containing)** | **6 months** | Spandex UV degradation, thermo-oxidative aging | Spandex supplier technical documentation |
-| **Sewing thread (cotton / poly-cotton)** | **12 months** | Cotton fiber strength loss from moisture absorption | ASTM D5035 comparative testing |
+| **Sewing thread (cotton / poly-cotton)** | **12 months** | Cotton fiber strength loss from moisture absorption | ASTM D204 single-strand breaking strength, comparing new and stored thread from the same lot |
 | **Sewing thread (polyester)** | **24 months** | Polyester is relatively stable | — |
 | **Metal zipper** | **6 months** | Surface oxidation, salt spray corrosion | Reference [RM-002](case:RM-002) |
 | **Resin zipper** | **18 months** | Relatively stable | — |

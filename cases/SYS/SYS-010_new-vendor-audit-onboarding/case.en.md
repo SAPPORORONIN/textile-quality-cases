@@ -26,7 +26,7 @@ Before scheduling an on-site audit, publicly available information and supplier 
 
 | Screening Item | Requirement | Elimination Criteria |
 | :--- | :--- | :--- |
-| Compliance certifications | CPSC registration (children's products), CTPAT or equivalent (import security), no CPSC recall history | Missing any required certification |
+| Compliance certifications | Children's products: able to support testing by a CPSC-accepted third-party lab and to provide the factory and lot records needed to issue a CPC (regulation: CPSIA certificate requirement, 16 CFR 1110); CTPAT or an equivalent supply chain security program (brand requirement; CTPAT is a voluntary CBP program); no CPSC recall history (brand requirement) | Missing any required item |
 | Social responsibility | Valid third-party social audit report (WRAP/BSCI/SA8000 or equivalent) | No valid report, or most recent audit has zero-tolerance findings |
 | Capacity match | Monthly capacity >= 120% of brand's estimated monthly demand (to provide buffer) | Insufficient capacity |
 | Category experience | Mass production experience with similar products (fabric, process, target market) in the past 3 years | No comparable experience whatsoever |

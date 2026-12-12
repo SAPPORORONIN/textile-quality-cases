@@ -8,7 +8,7 @@
   "disposition": null,
   "metricNotes": {
     "noise-complaint-rate": "Noise complaint rate (noise/rustling-related negative reviews / total reviews in the same period × 100%)",
-    "hydrostatic-mm": "Hydrostatic pressure, mm (AATCC 127); still far above the requirement after thinning the film"
+    "hydrostatic-mm": "Hydrostatic pressure, mm (AATCC 127, plain area, before laundering); still far above the customer specification after thinning the film"
   },
   "reviewNotes": "Draft CI case based on public consumer review data; pending audit"
 }

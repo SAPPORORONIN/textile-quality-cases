@@ -32,7 +32,9 @@
     "AATCC-112",
     "ASTM-D3512",
     "ASTM-D1230",
-    "AATCC-81"
+    "AATCC-81",
+    "CPSC-CH-E1002",
+    "CPSC-CH-E1001"
   ],
   "regulations": [
     "CFR-16-1632",
@@ -69,6 +71,6 @@
     "reviewedAt": null,
     "notes": "新建案例，待指定评审人签核"
   },
-  "version": "2.2.0",
+  "version": "2.3.0",
   "updatedAt": "2026-12-12"
 }
