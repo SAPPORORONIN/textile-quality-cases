@@ -27,7 +27,7 @@
   "disposition": [
     {
       "scope": "In stock",
-      "rationale": "Too little adhesive applied (dry add-on 580–650 g/m²); re-baking can only improve curing; finished goods are already bound, so adhesive cannot be reapplied"
+      "rationale": "Too little adhesive applied (dry add-on 580–650 g/m²); re-baking can only improve curing; finished goods are already bound, so adhesive cannot be reapplied; before downgrading, the cost-reduced construction was retested to 16 CFR 1630 and released only after passing"
     }
   ],
   "reviewNotes": "Migrated from v1; revised after two rounds of expert audit, awaiting assigned reviewers; revised on 2026-10-27 per audits/AUDIT-20261027-all.md of the Chinese edition (responses in that edition's audits/AUDIT-20261027-all-response.md); must be re-reviewed under GOV-01"

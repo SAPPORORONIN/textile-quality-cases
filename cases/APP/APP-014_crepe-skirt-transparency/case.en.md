@@ -16,13 +16,13 @@ The quality-related return rate is about **6.8%**, of which about 60% relates to
 
 Returns coded "quality issue" were sampled and colors cross-tabulated against complaint content:
 
-| Color | Returns mentioning see-through/thin | Share of returns for that color |
+| Color | Share of that color's quality returns mentioning see-through/thin | Quality returns as a share of all returns for that color |
 |------|------------------|---------------|
 | White/beige | 78% | 82% |
 | Navy/dark green | 61% | 54% |
 | Black | 48% | 43% |
 
-Dark colors usually block some light, but this fabric is clearly see-through even in dark colors, showing that the issue is not just how dark the color is but a lack of coverage in the fabric construction itself.
+The first column is a share of that color's quality returns; the second is a share of all of that color's returns (including size, preference and other reasons). Weighted by each color's number of quality returns, the first column comes to about 60% overall, consistent with the figure above. Dark colors usually block some light, but this fabric is clearly see-through even in dark colors, showing that the issue is not just how dark the color is but a lack of coverage in the fabric construction itself.
 
 Measured fabric parameters:
 

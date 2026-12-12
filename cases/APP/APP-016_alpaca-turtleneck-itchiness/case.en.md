@@ -10,13 +10,13 @@ A Lightweight Baby Alpaca Turtleneck has about 793 reviews with an overall ratin
 
 "Baby alpaca" in the industry usually means alpaca fiber with a diameter ≤23 microns, with a hand close to cashmere. The character of the complaints, however (immediate, localized, especially at the neck, and not something wearers get used to), points to a coarse tail in the fiber diameter distribution (>30 microns). These coarse fibers exceed the skin's prickle threshold (about 30 microns), and even when the mean diameter is in spec, a small share of coarse fibers is enough to cause clear discomfort.
 
-The skin of the neck is among the most sensitive on the body, and a turtleneck keeps the fabric in constant contact with it, amplifying the perceived prickle. Compared with the brand's crew-neck and V-neck styles, the turtleneck has a clearly higher share of itch complaints.
+The skin of the neck is among the most sensitive on the body, and a turtleneck keeps the fabric in constant contact with it, amplifying the perceived prickle. Compared with the crew-neck style in the same line, the turtleneck has a clearly higher share of itch complaints.
 
 The return rate for itch or hand reasons is about **2.9%**.
 
 ## 2. Data analysis
 
-The itch complaints were stratified:
+The itch complaints for the whole line were stratified. The line has a turtleneck and a crew-neck style made from the same yarn lots; the complaint pool is the itch complaints in both styles' reviews and customer service records, 21 in total: 17 for the turtleneck (the 16 reviews above plus 1 customer service record) and 4 for the crew neck. The turtleneck accounts for about 35% of the line's sales.
 
 | Dimension | Category | Share of complaints |
 |------|------|---------|
@@ -25,7 +25,7 @@ The itch complaints were stratified:
 | Color | Dark (black/dark brown) | 62% |
 | Color | Light (beige/gray) | 38% |
 
-The turtleneck's share of complaints is far above its share of SKU sales (about 35%), confirming neck contact as a key trigger. The higher share in dark colors may relate to dyeing: high-temperature dyeing may open up the fiber surface scales.
+The turtleneck's share of complaints (81%) is far above its share of sales (about 35%), confirming neck contact as a key trigger. The higher share in dark colors may relate to dyeing: high-temperature dyeing may open up the fiber surface scales.
 
 Three incoming lots were tested for fiber diameter (IWTO-47 / optical fiber diameter analyzer):
 

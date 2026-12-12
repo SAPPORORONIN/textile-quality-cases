@@ -20,7 +20,9 @@
     "PDCA",
     "DOE"
   ],
-  "standards": ["AATCC-224"],
+  "standards": [
+    "AATCC-224"
+  ],
   "regulations": [],
   "historicalRegulations": [],
   "market": "US",
@@ -50,6 +52,6 @@
     "reviewedAt": null,
     "notes": "基于公开消费者评论数据的 CI 案例草稿，待审计"
   },
-  "version": "1.0.0",
-  "updatedAt": "2026-11-04"
+  "version": "1.1.0",
+  "updatedAt": "2026-12-12"
 }

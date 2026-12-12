@@ -6,6 +6,8 @@
   "order": null,
   "ledger": null,
   "disposition": null,
-  "metricNotes": {},
+  "metricNotes": {
+    "quality-return-rate": "Seam-tear returns fell from about 1.3 to about 0.1 percentage points; other quality reasons fell from about 1.9 to about 1.0, at the same time as the care advice on the product page, and are not attributed"
+  },
   "reviewNotes": "Draft CI case based on public consumer review data; pending audit"
 }

@@ -47,7 +47,8 @@
     {
       "metric": "quality-return-rate",
       "before": 3.2,
-      "after": 1.1
+      "after": 1.1,
+      "note": "接缝撕裂相关由约 1.3 降到约 0.1 个百分点；其他质量原因由约 1.9 降到约 1.0 个百分点，与页面洗护建议同期，未单独归因"
     }
   ],
   "ledger": null,
@@ -60,6 +61,6 @@
     "reviewedAt": null,
     "notes": "基于公开消费者评论数据的 CI 案例草稿，待审计"
   },
-  "version": "1.0.0",
-  "updatedAt": "2026-11-04"
+  "version": "1.1.0",
+  "updatedAt": "2026-12-12"
 }
