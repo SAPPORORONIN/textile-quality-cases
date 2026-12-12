@@ -1,5 +1,5 @@
 {
-  "version": "2.1.0",
+  "version": "2.2.0",
   "notes": "检测方法与标准的唯一来源。status=withdrawn 或 kind=terminology 的条目不得作为案例的验收方法引用。verifiedAt 为空表示尚未逐条对照官方目录核实。",
   "standards": {
     "AATCC-8": { "org": "AATCC", "code": "TM8", "title": "耐摩擦色牢度（Crockmeter）", "kind": "test-method", "status": "active", "notes": "湿摩摩擦布含水率 65 ± 5% 是最敏感变量", "verifiedAt": null },
@@ -43,6 +43,8 @@
     "ASTM-D7142": { "org": "ASTM", "code": "D7142", "title": "爪环式按扣钉合牢度", "kind": "test-method", "status": "active", "verifiedAt": "2026-10-26", "sourceUrl": "https://store.astm.org/d7142-05r11.html" },
     "ASTM-D4846": { "org": "ASTM", "code": "D4846", "title": "按扣开合力", "kind": "test-method", "status": "active", "notes": "测开合力，不是钉合牢度", "verifiedAt": "2026-10-26", "sourceUrl": "https://store.astm.org/d4846-96r21.html" },
     "ASTM-D2061": { "org": "ASTM", "code": "D2061", "title": "拉链强力", "kind": "test-method", "status": "active", "verifiedAt": null },
+    "ASTM-D2594": { "org": "ASTM", "code": "D2594", "title": "低弹力针织物伸长性能", "kind": "test-method", "status": "active", "notes": "现行版 D2594/D2594M-21", "verifiedAt": "2026-12-12", "sourceUrl": "https://store.astm.org/d2594-04r12.html" },
+    "ASTM-D4156": { "org": "ASTM", "code": "D4156", "title": "女式及女童针织运动服面料性能规范", "kind": "specification", "status": "withdrawn", "withdrawnYear": 2023, "notes": "无替代；洗涤尺寸变化 3% max（5 次洗涤），缩率超过 3% 时按 D2594 扣除洗后伸长（7.2.2.2）；无约定时只作参考（5.3）；条款按 D4156-95 全文与 D4156-01 预览核对，2014 版正文未取得", "verifiedAt": "2026-12-12", "sourceUrl": "https://store.astm.org/d4156-14.html" },
     "ASTM-D3775": { "org": "ASTM", "code": "D3775", "title": "织物经纬密（支数计数）", "kind": "test-method", "status": "active", "notes": "股线计为一根", "verifiedAt": null },
     "ASTM-D1776": { "org": "ASTM", "code": "D1776", "title": "纺织品调湿与试验", "kind": "practice", "status": "active", "notes": "标准大气 21℃/65% RH，公差按现行版本", "verifiedAt": null },
     "ASTM-D2244": { "org": "ASTM", "code": "D2244", "title": "仪器色差计算", "kind": "practice", "status": "active", "verifiedAt": null },

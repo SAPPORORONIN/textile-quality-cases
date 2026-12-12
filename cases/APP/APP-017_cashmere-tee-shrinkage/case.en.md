@@ -17,7 +17,7 @@ The return rate for shrinkage is about **1.8%**.
 
 Returned and complained-about samples were tested per AATCC 150 (dimensional changes of garments after home laundering):
 
-| Test condition | Lengthwise shrinkage | Widthwise shrinkage | Industry threshold |
+| Test condition | Lengthwise shrinkage | Widthwise shrinkage | Internal target |
 |---------|---------|---------|---------|
 | Hand wash 30°C + dry flat (1 cycle) | -8.5% | -5.2% | ≥ -3.0% |
 | Hand wash 30°C + dry flat (3 cycles) | -11.2% | -7.8% | ≥ -5.0% |
@@ -27,7 +27,7 @@ Returned and complained-about samples were tested per AATCC 150 (dimensional cha
 
 Relaxation and felting shrinkage were separated using the stepwise method commonly used for wool knits: the relaxation treatment only soaks the fabric without agitation, so the fiber scales do not felt and what is measured is relaxation shrinkage (-7.7% lengthwise); 5 hand washes give -12.8% lengthwise in total, and the remaining -5.1% after subtracting relaxation shrinkage is recorded as felting. Relaxation shrinkage is about 60% of the 5-wash cumulative shrinkage (7.7 / 12.8).
 
-Even under the gentlest hand wash conditions, lengthwise shrinkage after a single wash reached **-8.5%**, far beyond the -3.0% industry acceptable range. This means a size L with a 70 cm body length shortens by about 6 cm after hand washing and fits close to an M or even an S, exactly matching what consumers described.
+Even under the gentlest hand wash conditions, lengthwise shrinkage after a single wash reached **-8.5%**, far beyond the -3.0% internal target. This means a size L with a 70 cm body length shortens by about 6 cm after hand washing and fits close to an M or even an S, exactly matching what consumers described.
 
 A 5-Why analysis comparing unwashed and washed samples:
 
@@ -66,11 +66,11 @@ A 5-Why analysis comparing unwashed and washed samples:
 
 **Verification result**: 10 weeks after the new-process lots launched, the shrinkage return rate fell from **1.8% to 0.5%**. Measured single hand wash lengthwise shrinkage is **-3.2%** (originally -8.5%), and cumulative felting shrinkage after 5 washes **-1.8%** (originally -5.1%), essentially meeting targets. The hand score is 4.5/5.0, and consumers have not perceived any loss of quality.
 
-**Open item**: single-wash shrinkage of -3.2% slightly exceeds the -3.0% target, and a fine adjustment to protease concentration or relaxation time will be considered; this level is already within the range consumers accept (body length shortens by about 2.2 cm, partly recovered by stretching through wear after the first wash).
+**Open item**: single-wash shrinkage of -3.2% is 0.2 percentage points beyond the -3.0% internal target, so it is judged close to target but not met. The -3.0% is the brand's internal target; its value follows the 3% max for dimensional change to laundering in ASTM D4156 (performance specification for women's and girls' knitted sportswear fabrics), but it is stricter: D4156 assesses after 5 launderings, and when shrinkage exceeds 3% it measures stretch after laundering per ASTM D2594 under a 2.2 N load, and the fabric conforms if shrinkage less stretch does not exceed 3% (7.2.2.2), because stretch in wear offsets part of the shrinkage of a knit. D4156 is an acceptance requirement only when purchaser and seller agree to it and otherwise a guide only (5.3), and it was withdrawn in 2023 with no replacement, so the case borrows only its calculation for knits and does not claim "meets ASTM D4156". Garments from the new process were retested this way: lengthwise cumulative shrinkage after 5 hand washes was -4.0% and lengthwise stretch after laundering 11.5%; shrinkage is below stretch, so the result is acceptable under the 7.2.2.2 calculation (body length shortens by about 2.2 cm, partly recovered by stretching through wear after the first wash). The -3.2% is therefore not treated as a defect that must be corrected: the care label "may shrink about 3%–4% at first hand wash" covers both the single-wash and 5-wash results and stays as it is; a fine adjustment to protease concentration or relaxation time will be weighed on cost.
 
 ## 5. STAR talking points
 
-- **Situation**: the brand's best-selling cashmere tee rated 4.78, but some consumers said a size L shrank to an S after hand washing per the label; single hand wash lengthwise shrinkage measured -8.5%, far beyond the -3.0% industry threshold.
+- **Situation**: the brand's best-selling cashmere tee rated 4.78, but some consumers said a size L shrank to an S after hand washing per the label; single hand wash lengthwise shrinkage measured -8.5%, far beyond the -3.0% internal target.
 - **Task**: bring shrinkage into an acceptable range while keeping the cashmere hand, so the "Hand Wash" care label is accurate.
 - **Action**: used 5-Why to break shrinkage into two mechanisms, relaxation shrinkage and felting; used DOE to compare combinations of three anti-felting treatments and two pre-shrink steps; chose protease anti-felting + overfeed relaxation pre-shrink, and revised the care label and product page guidance at the same time.
 - **Result**: single hand wash lengthwise shrinkage fell from -8.5% to -3.2%, cumulative felting shrinkage after 5 washes from -5.1% to -1.8%, and the shrinkage return rate from 1.8% to 0.5%, with the hand score held at 4.5/5.0. The cost was a production cycle about 2 days longer from the added protease treatment and 24-hour relaxation step, and an FOB increase of about 6–8%.
