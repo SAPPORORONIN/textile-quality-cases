@@ -10,36 +10,40 @@
     "basis": "actual cost",
     "items": [
       [
-        "3.6 tonnes severely banded fabric scrapped",
-        46800
+        "1.6 tonnes severely banded fabric scrapped (approx. $13/kg)",
+        20800
       ],
       [
-        "4.2 tonnes mildly banded fabric downgraded (~50% residual value deducted from FOB)",
-        27300
+        "2.2 tonnes mildly banded fabric downgraded (salvage loss at 50% of fabric cost)",
+        14300
       ],
       [
-        "3.6 tonnes replacement fabric (yarn + knitting + dyeing/finishing)",
-        50400
+        "3.8 tonnes replacement fabric (yarn + knitting + dyeing/finishing, incl. expedited yarn)",
+        53200
       ]
     ],
-    "allocation": "Knitting mill bears cost: warehouse management error caused yarn mixing; mill compensates scrap and replacement; downgrade loss shared 60:40 between brand and mill per contract"
+    "allocation": "Knitting mill bears scrap and replacement costs (warehouse management error caused yarn mixing); per contract the downgrade loss is split mill 60% / brand 40%; in total mill approx. $82,580, brand approx. $5,720"
   },
   "disposition": [
     {
-      "scope": "Dyed fabric",
-      "rationale": "Banding spacing < 5 cm, visual shade difference 3.5 grade; cutting layout cannot avoid bands; different spandex denier causes dye-uptake variation across zones, not correctable by additional finishing"
+      "scope": "Dyed fabric, Grade A",
+      "rationale": "No banding; stretch recovery 87–91%, area shrinkage 3.2–3.8%; knitted on machines running pure 30D yarn"
     },
     {
-      "scope": "Dyed fabric",
-      "rationale": "Banding spacing > 15 cm, visual shade difference 4.0 grade; cutting layout can partially avoid bands; redirected to dark-color base layers and sport tanks where banding is not visible on finished garments"
+      "scope": "Dyed fabric, Grade B",
+      "rationale": "Banding spacing > 15 cm, visual shade difference 4.0 grade; cutting layout can partially avoid bands; redirected to dark-color base layers and sport tanks, confirmed acceptable by the customer's color office on finished garments and settled at a discounted price"
     },
     {
-      "scope": "Dyed fabric",
-      "rationale": "Non-mixed batches; lightbox inspection under D65 and CWF shows no visible banding; stretch recovery and dimensional stability passed"
+      "scope": "Dyed fabric, Grade C",
+      "rationale": "Banding spacing < 5 cm, visual shade difference 3.5 grade, stretch recovery 68–73%; different spandex denier causes elasticity and dye-uptake variation that re-dyeing or extra finishing cannot remove"
+    },
+    {
+      "scope": "Unknitted yarn",
+      "rationale": "Linear density spot-checked cone by cone, confirmed pure 30D with no 20D mixed in, then knitted and dyed on the normal schedule"
     }
   ],
   "metricNotes": {
-    "elongation-retention": "Warp direction 50% fixed elongation, after 10 wash-dry cycles",
+    "elongation-retention": "Wale direction 50% fixed elongation, after 10 wash-dry cycles",
     "area-shrinkage": "AATCC 135 Procedure (1)(V)(Aiii), after 1 wash-dry cycle"
   },
   "reviewNotes": "New case, pending reviewer sign-off"

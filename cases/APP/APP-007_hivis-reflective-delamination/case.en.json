@@ -1,6 +1,6 @@
 {
   "title": "High-visibility flame-resistant workwear: reflective tape delamination and retroreflectivity loss after laundering",
-  "summary": "The reflective tape primer was incompatible with the flame-resistant finished fabric, and the heat-press platen edges ran too cool, so the tape delaminated after 25 industrial launderings. Primer and heat-press window changed; flame resistance and arc performance retested.",
+  "summary": "The reflective tape primer was incompatible with the flame-resistant finished fabric, and the heat-press platen edges ran too cool, so the tape delaminated after 25 industrial launderings. Primer and heat-press window changed; flame resistance and arc performance retested; under the risk-production agreement the garment factory absorbed the loss first and then recovered part from the tape supplier.",
   "headline": "Retroreflection after laundering 186 ⟴ 286 cd/lx/m²",
   "product": "High-visibility flame-resistant workwear",
   "order": {
@@ -18,7 +18,7 @@
         9000
       ]
     ],
-    "allocation": "Shared by the reflective tape supplier and the garment factory"
+    "allocation": "Under the written risk-production agreement the customer bears none of it, and the garment factory first absorbs the whole loss; the factory then recovers from the reflective tape supplier by root cause: the supplier's technical data stated that the original primer was suitable for flame-resistant finished fabric, and the main cause was exactly the primer's incompatibility with the flame-resistant finish, so the two agreed that the supplier bears half of the edge-stitching rework, about $4,500. The 1,100 scrapped pcs came from the decision lots of press head No. 2 with insufficient edge temperature and from the factory's own verification specimens, so the factory bears them. In total the garment factory bears about $32,000 (about 88%) and the reflective tape supplier about $4,500 (about 12%)"
   },
   "disposition": [
     {

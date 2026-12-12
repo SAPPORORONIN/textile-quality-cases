@@ -15,11 +15,11 @@ QA (lead), the fabric mill's technical department, the spinning mill, the beddin
 
 ### D2: Problem quantification
 
-| Item | Method | Customer requirement | Result |
+| Item | Method | Requirement/confirmed value | Result |
 | :--- | :--- | :--- | :--- |
 | Pilling | ASTM D3512, 30 min, after 5 washes per AATCC 135 | ≥ 3.5 | **2.0** (retained fabric lots 2.0-2.5) |
-| Polyester staple specification | Spinning mill raw material receiving records and fiber supplier certificates | Low-pill polyester (specified in fabric spec) | This season's yarn lots used regular polyester |
-| Yarn twist factor | Spinning process sheet and twist retest on retained yarn | Last season's confirmed value 3.6 | This season's yarn lots 3.3 |
+| Polyester staple specification | Spinning mill raw material receiving records and fiber supplier certificates | Development approval record: low-pill polyester (not a locked parameter in the fabric spec) | This season's yarn lots used regular polyester |
+| Yarn twist factor | Spinning process sheet and twist retest on retained yarn | Last season's spinning process value 3.6 (not in the fabric spec) | This season's yarn lots 3.3 |
 
 ### D3: Containment and disposition
 1. **Stop production**: The bedding factory stopped cutting; the fabric mill stopped printing and froze all fabric in process.
@@ -48,7 +48,7 @@ Both factors changed between the two groups, so this only shows the problem come
 **Single-factor spinning trial**: The spinning mill still had about 2 t of last season's low-pill polyester in stock, and spun a small lot from it at this season's twist factor of 3.3; the fabric mill wove and finished it with the bulk process, and 3 specimens tested per D3512 gave pilling grade 3.0. Compared with this season's bulk (regular polyester, 3.3), switching back only the fiber gained about 1 grade; compared with last season (low-pill polyester, 3.6), the lower twist factor cost about 0.5 grade. The fiber substitution is the main cause and the lower twist factor a contributing factor. With only one trial lot and 3 specimens, the magnitudes are estimates. Spinning, weaving and finishing the trial took about 3 weeks, in parallel with procuring the low-pill fiber.
 
 #### 4. System cause
-- The fabric specification stated only "50/50 polyester/cotton" and yarn count; low-pill polyester appeared only in development approval records and was not a locked parameter in the fabric specification or purchase contract;
+- The fabric specification stated only "50/50 polyester/cotton" and yarn count; low-pill polyester appeared only in the development approval record (a technical annex to the fabric supply contract) and was not a locked parameter in the fabric specification or purchase contract, so neither yarn receiving nor incoming inspection checked it;
 - The bedding factory's incoming inspection tested strength, shrinkage and colorfastness, but not pilling;
 - The spinning mill's raw material substitution triggered no retest by anyone.
 
@@ -69,7 +69,7 @@ Both factors changed between the two groups, so this only shows the problem come
 
 ### D8: Loss and recovery
 - Loss about **$269,169** (actual cost, goods at FOB): 18,000 packed sets de-labeled and downgraded about $163,800 (FOB less about 35% residual value); price difference on 162,500 m of fabric redeployed as pocketing about $69,469; late-delivery discount $29,400 (5% of FOB on 42,000 sets); testing, the spinning trial and re-inspection about $6,500.
-- Responsibility: The fabric supply contract prohibits changing fiber specifications without written consent, so the downgrade loss and fabric price difference were borne by the fabric mill (including spinning); the late-delivery discount and testing costs were split equally between the fabric mill and the bedding factory, because the bedding factory's incoming inspection did not test pilling.
+- Responsibility: The fabric mill's technical department signed the development approval record confirming low-pill polyester, and that record is a technical annex to the fabric supply contract; the contract prohibits changing the fiber specification confirmed in the annex without written consent. The spinning mill is the fabric mill's own chosen partner, and the fabric mill answers for its raw material changes, so the downgrade loss and fabric price difference were borne by the fabric mill (including spinning); the late-delivery discount and testing costs were split equally between the fabric mill and the bedding factory, because the bedding factory's incoming inspection did not test pilling. In total the fabric mill bears about $251,219 and the bedding factory about $17,950.
 
 ---
 
@@ -78,7 +78,7 @@ Both factors changed between the two groups, so this only shows the problem come
 - **Situation**: "60,000 poly-cotton sheet sets; the first 18,000 sets tested at pilling 2.0 before shipment, against a customer requirement of 3.5."
 - **Task**: "I had to find the cause of the pilling, decide what to do with packed goods and fabric in process, and get the remaining deliveries back on track."
 - **Action**:
-  1. The spinning records showed regular polyester had replaced the specified fiber and the twist factor had dropped from 3.6 to 3.3; a retained-sample trace and a single-factor spinning trial confirmed the fiber substitution as the main cause and twist as a contributing factor.
+  1. The spinning records showed regular polyester had replaced the fiber confirmed at development and the twist factor had dropped from 3.6 to 3.3; a retained-sample trace and a single-factor spinning trial confirmed the fiber substitution as the main cause and twist as a contributing factor.
   2. Disposition: the 18,000 packed sets were de-labeled and downgraded; 162,500 m of unprinted fabric was redeployed as pocketing; the remaining 42,000 sets were re-spun and rewoven.
   3. Low-pill polyester and twist factor were written into the fabric specification and contract, and pilling is now tested on every incoming fabric lot.
-- **Result**: "Fabric from the new yarn pilled at 3.5-4.0. The cost was a loss of about $269,169 and a delay of about 11 weeks, and the customer cancelled 18,000 sets; the fabric mill bore most of the loss, with the late-delivery discount and testing costs split equally between the fabric mill and the bedding factory."
+- **Result**: "Fabric from the new yarn pilled at 3.5-4.0. The cost was a loss of about $269,169 and a delay of about 11 weeks, and the customer cancelled 18,000 sets; the fabric mill bore most of the loss (about $251,219, based on the development approval record it signed, which is a contract annex), with the late-delivery discount and testing costs split equally between the fabric mill and the bedding factory."

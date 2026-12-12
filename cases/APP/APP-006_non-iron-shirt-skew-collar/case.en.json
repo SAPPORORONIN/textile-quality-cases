@@ -1,6 +1,6 @@
 {
   "title": "Non-iron shirts: twist, collar shrinkage and sleeve-length drift after laundering",
-  "summary": "Uncorrected skew, unstable compacting, and a collar interlining swapped to cut cost created a shrinkage mismatch. Inventory and WIP were dispositioned in tiers by test results, and trim substitutions were brought under ECN control.",
+  "summary": "Uncorrected skew, unstable compacting, and a collar interlining the garment factory swapped without approval to cut cost created a shrinkage mismatch. Inventory and WIP were dispositioned in tiers by test results, the loss was shared by root cause between the fabric mill and the garment factory, and trim substitutions were brought under ECN control.",
   "headline": "Garment twist after laundering 6.5 ⟴ 1.8 %",
   "product": "Non-iron shirt",
   "order": {
@@ -26,7 +26,7 @@
         78750
       ]
     ],
-    "allocation": "Shared by root cause between the fabric mill (skew, compacting) and the garment factory (interlining substitution)"
+    "allocation": "The fabric mill was nominated by the brand, so skew and compacting fall to the mill; the supply contract makes the garment factory bear the consequences of unapproved material substitution, so the interlining problem falls to the factory. The DC allowance of $52,000 and the interlining rework of $19,250 go to the factory; the downgrade of the 2,700 pcs with out-of-range skew, $47,250, goes to the mill; the return of $110,000 and the downgrade of finished pcs, $31,500, carry both defects and are split evenly. In total the mill bears about $118,000 (about 45%) and the factory about $142,000 (about 55%)"
   },
   "disposition": [
     {
@@ -35,7 +35,7 @@
     },
     {
       "scope": "Other DC lots",
-      "rationale": "Both twist and collar fail"
+      "rationale": "Both twist and collar fail; returned to the garment factory"
     },
     {
       "scope": "Factory, collars not yet attached, finishing lots with skew ≤ 3%",
@@ -47,11 +47,11 @@
     },
     {
       "scope": "Factory finished goods, failed sampling",
-      "rationale": "Twist, collar or sleeve length fails; downgraded"
+      "rationale": "Substitute interlining or skew out of range; twist, collar or sleeve length fails; downgraded"
     },
     {
       "scope": "Factory finished goods, passed sampling",
-      "rationale": "Twist, collar and sleeve length all pass"
+      "rationale": "Approved interlining, finishing lots with skew ≤ 3%; twist, collar and sleeve length all pass"
     }
   ],
   "reviewNotes": "Migrated from v1; revised after two rounds of expert audit, awaiting assigned reviewers; revised on 2026-10-27 per audits/AUDIT-20261027-all.md of the Chinese edition (responses in that edition's audits/AUDIT-20261027-all-response.md); must be re-reviewed under GOV-01"
