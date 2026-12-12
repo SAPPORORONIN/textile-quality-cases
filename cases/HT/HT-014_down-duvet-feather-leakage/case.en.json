@@ -1,14 +1,14 @@
 {
-  "title": "Down duvet insert with persistent down leakage: improving fabric downproofness and filling process",
-  "summary": "After launch, consumers reported that \"every morning the pillows and floor are covered in feathers\"; down leakage complaints were concentrated and strongly worded. Root causes were low down cluster content (a high share of small feathers and down fiber), fabric thread density at the bottom of the downproof spec, and quilting needle holes left unsealed. Raising the minimum down cluster content, tightening the fabric downproof test standard and adding a needle-hole sealing step to quilting cut the down leakage complaint rate sharply.",
+  "title": "Down duvet insert with persistent down leakage: improving fabric downproofness, raw material and quilting process",
+  "summary": "After launch, consumers reported that \"Feathers all over the room every morning\"; down leakage complaints were concentrated and strongly worded. Root causes were low down cluster content (a high share of small feathers and down fiber), fabric thread density at the bottom of the downproof spec, and quilting needle holes left unsealed. Raising the minimum down cluster content, tightening the fabric downproof test standard and adding a needle-hole sealing step to quilting cut the down leakage complaint rate sharply.",
   "headline": "Down leakage complaint rate 1.8 ⟴ 0.35 %",
   "product": "Down duvet insert",
   "order": null,
   "ledger": null,
   "disposition": null,
   "metricNotes": {
-    "down-leakage-complaint-rate": "Down leakage complaint rate (down-leakage-related negative reviews / total reviews in the same period × 100%)",
-    "downproof-air-permeability": "Fabric air permeability, cc/s/cm2 (IDFB standard); lower means better downproofness"
+    "down-leakage-complaint-rate": "Down leakage complaint rate (down-leakage-related negative reviews / total reviews in the same period × 100%); 12-week comparison windows: 74/4,110 before, 16/4,570 after",
+    "downproof-air-permeability": "Fabric air permeability, cc/s/cm2 (ASTM D737, 125 Pa pressure differential); lower means better downproofness"
   },
   "reviewNotes": "Draft CI case based on public consumer review data; pending audit"
 }

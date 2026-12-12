@@ -18,7 +18,7 @@
 
 ```mermaid
 flowchart TD
-    D1[D1: Home-textile quality task force] --> D2[D2: Quantify: about 60% tear strength loss]
+    D1[D1: Home-textile quality task force] --> D2[D2: Quantify: tear about 53% below spec / seam about 61%]
     D2 --> D3[D3: Stop cutting and shipping + disposition in tiers by finishing lot]
     D3 --> D4[D4: Root cause: excessive crosslinking + excess silicone + narrow seam allowance]
     D4 --> D5[D5: Rebuild finishing window + French seam / 516 safety stitch]

@@ -1,5 +1,5 @@
 {
-  "version": "2.1.1",
+  "version": "2.2.0",
   "notes": "指标口径的唯一来源。案例 case.json 中的 metrics[].metric 必须引用本表 id。type=ordinal 的等级型指标禁止计算 Cpk。",
   "metrics": {
     "quality-return-rate": { "label": "质量原因退货率", "unit": "%", "type": "rate", "direction": "lower", "cpkAllowed": false, "definition": "经实物复核、归因于产品质量缺陷的退货件数 / 同期售出件数。不含尺码、偏好、页面信息、仓配原因。" },
@@ -15,6 +15,7 @@
     "ftr-audited": { "label": "FTR（稽核口径）", "unit": "%", "type": "rate", "direction": "higher", "cpkAllowed": false, "definition": "以品牌 QA、第三方或飞行稽核首次终检结果计算的批次合格率；供应商自检结果不得计入。" },
     "ftr-self-reported": { "label": "FTR（自检口径）", "unit": "%", "type": "rate", "direction": "higher", "cpkAllowed": false, "definition": "供应商 DQA 自检报告的首次合格率，只作对照。" },
     "copq-gross": { "label": "故障成本 COPQ（追偿前）", "unit": "USD/年", "type": "currency", "direction": "lower", "cpkAllowed": false, "definition": "内部故障成本 + 外部故障成本，不扣除供应商追偿。" },
+    "lab-testing-cost": { "label": "第三方测试费用", "unit": "USD/年", "type": "currency", "direction": "lower", "cpkAllowed": false, "definition": "送第三方实验室的测试费用合计，不含内部 QA 人力与差旅。" },
     "qa-cost-net": { "label": "质量管理净成本", "unit": "USD/年", "type": "currency", "direction": "lower", "cpkAllowed": false, "definition": "检验、稽核、培训、平台运维等质量管理支出合计。" },
     "claim-recovery-rate": { "label": "索赔回收率", "unit": "%", "type": "rate", "direction": "higher", "cpkAllowed": false, "definition": "已回收金额 / 已确认供应商责任且到期的索赔金额；须同时报告争议中金额与账龄。" },
     "release-wait-days": { "label": "出货放行等待", "unit": "天", "type": "duration", "direction": "lower", "cpkAllowed": false, "definition": "货物完成包装到获得放行的平均天数。" },

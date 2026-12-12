@@ -55,10 +55,10 @@
       "note": "床品品类 FTR"
     },
     {
-      "metric": "qa-cost-net",
+      "metric": "lab-testing-cost",
       "before": 285000,
       "after": 234000,
-      "note": "年度第三方测试费用（床品品类）——仅含送检费，不含内部 QA 人力与差旅"
+      "note": "年度第三方测试费用（床品品类），仅含送检费，不含内部 QA 人力与差旅；改善后为实施期 3 个季度按季均年化"
     }
   ],
   "ledger": null,
@@ -71,6 +71,6 @@
     "reviewedAt": null,
     "notes": "新建案例，待指定评审人签核"
   },
-  "version": "2.3.0",
+  "version": "2.3.1",
   "updatedAt": "2026-12-12"
 }

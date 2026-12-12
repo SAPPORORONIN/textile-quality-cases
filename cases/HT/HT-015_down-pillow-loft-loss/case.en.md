@@ -8,7 +8,7 @@ A down pillow insert (white goose down fill, rated 700+ fill power) from a US DT
 - "This is the worst pillow I've ever bought"
 - "After only a week I have to keep fluffing it back up"
 
-Loft collapse was the largest complaint category in low-score reviews, seriously hurting repurchase and word of mouth. The insert is positioned mid-to-upper tier (retail $79–99), and consumers have high expectations for support and lasting loft.
+Loft collapse was the largest complaint category in low-score reviews, seriously hurting repurchase and word of mouth. The insert is positioned mid-to-upper tier (retail $129–159), and consumers have high expectations for support and lasting loft.
 
 **Loft complaint rate**: 2.6% (loft/collapse-related negative reviews / total reviews in the same period), high for the down pillow category.
 
@@ -72,7 +72,7 @@ Loft collapse was the largest complaint category in low-score reviews, seriously
 - Loft retention after 50 compression-recovery cycles rose from 52% to 78% (target 75%), meeting the target
 - Initial loft height rose from 14 cm to 18 cm
 - In the 30-day experience test, the "satisfied with loft" score rose from 2.8/5 to 4.3/5
-- The higher fill weight and down cluster content raised FOB by about $6–8 per piece (about 12–15%), which the mid-to-upper price positioning can absorb
+- The higher fill weight and down cluster content raised FOB from about $50–53 per piece by about $6–8 (about 12–15%), which the mid-to-upper price positioning can absorb
 
 ### Act
 

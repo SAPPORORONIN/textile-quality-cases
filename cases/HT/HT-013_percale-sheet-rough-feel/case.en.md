@@ -60,7 +60,7 @@ Percale is known for a crisp, cool hand (compared with silky sateen), but the co
 ### Check
 
 - Handle-O-Meter softness score rose from 2.5 before improvement to 4.0 (5-point scale), above the 3.5 target
-- Small-lot consumer blind test (n=30): the share rating the improved fabric "soft" rose from 23% to 72%
+- Small-lot consumer blind test (n=30): the improved fabric rated "soft" rose from 7/30 (23%) to 22/30 (73%)
 - After the product page update, "feels stiff" inquiries to customer service fell by about 40%
 - Strength side-effect check: after bio-polishing, fabric tear strength fell from 18.5 N to 16.8 N (about 9% lower), still above the customer sheet specification's tear strength minimum of 8.0 N (tested to ASTM D1424) and within the safety margin; burst strength (tested to ASTM D3786) fell from 285 kPa to 262 kPa (about 8% lower). The customer specification sets no burst limit; burst is an internal reference item, and the drop is within the 10% allowed for internal process changes. The cellulase conditions (2–3% owf, 50°C, 40 min) are a mild treatment, so strength loss is controlled.
 
@@ -85,7 +85,7 @@ Over a 16-week comparable observation (16 weeks before vs 16 weeks after, exclud
 | Share of touch keywords in 1–2 star reviews | 28% | 8% | < 15% |
 
 **Notes**:
-- The drop in touch complaints is attributed to both the process change (about 60%) and product page expectation management (about 40%); both were implemented at the same time and cannot be fully separated
+- The drop in touch complaints came from both the process change and product page expectation management; both were implemented at the same time without a control, so their separate contributions cannot be split
 - Crispness is part of percale's positioning; the goal is not to make percale feel like sateen but to eliminate the extreme "rough / scratchy" feedback
 
 ---
@@ -103,7 +103,7 @@ Over a 16-week comparable observation (16 weeks before vs 16 weeks after, exclud
 
 > **Interviewer question**: "How do you handle consumer complaints about a product's hand feel?"
 
-- **Situation**: "One of our best-selling organic cotton percale sheet sets rated 4.5+, but 'rough / scratchy' was the top complaint keyword in low-score reviews, with a touch complaint rate of 0.48%. Percale is a crisp fabric by nature, but the feedback went beyond the normal range."
+- **Situation**: "One of our best-selling organic cotton percale sheet sets rated 4.5+, but touch keywords made up 28% of 1–2 star reviews, with a touch complaint rate of 0.48%. Percale is a crisp fabric by nature, but the feedback went beyond the normal range."
 - **Task**: "I needed to separate 'crispness that is part of the product positioning' from 'roughness caused by an inadequate process', while also managing consumer expectations."
 - **Action**:
   1. Audited the supplier's pretreatment process and found incomplete desizing (size adheres more strongly to organic cotton, so the standard process was not enough) and no bio-polishing step;

@@ -92,15 +92,15 @@ Similar matrices were created separately for comforters, pillows, mattress prote
 
 ## 4. Verified Results
 
-Three quarters after testing matrix release + process reform implementation:
+Three quarters after testing matrix release + process reform implementation (before: the previous full year, 480 bedding POs; after: the 3-quarter rollout, 240 POs, fewer than the same period last year after SKU rationalization):
 
 | Metric | Before | After |
 | :--- | :---: | :---: |
 | FTR (bedding category, target ≥ 93%) | **88.7%** | **94.8%** |
-| Regulatory test omission rate | 18% | 0.4% (1 PO: the merchandiser created the draft before the lock went live and submitted it afterward; existing drafts were not covered by the lock, and an R item was deleted on the old draft during review. The system then reapplied the lock to all existing drafts) |
-| Customer test omission rate | 12% | 2.1% |
-| Unnecessary redundant testing rate | 35% | 8% |
-| Annual testing cost (bedding) | **$285,000** | **$234,000** (-18%) |
+| Regulatory test omission rate | 18% (86/480) | 0.4% (1/240 POs: the merchandiser created the draft before the lock went live and submitted it afterward; existing drafts were not covered by the lock, and an R item was deleted on the old draft during review. The system then reapplied the lock to all existing drafts) |
+| Customer test omission rate | 12% (58/480) | 2.1% (5/240) |
+| Unnecessary redundant testing rate | 35% (168/480) | 8% (19/240) |
+| Annual third-party testing cost (bedding) | **$285,000** (previous full year) | **$234,000** (-18%, annualized from the quarterly average over the 3-quarter rollout) |
 
 **Note**: The 18% reduction in testing costs primarily resulted from eliminating unnecessary redundant testing (e.g., no longer testing formaldehyde and flammability on every shipment). FTR and test omission rates improved over the same period, but the case does not record the number of reworked or delayed lots, so the contribution of fewer test omissions to FTR cannot be quantified.
 

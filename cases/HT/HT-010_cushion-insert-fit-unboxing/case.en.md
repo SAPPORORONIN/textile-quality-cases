@@ -42,5 +42,5 @@ Neither the pillow covers nor the inserts had obvious manufacturing defects, but
 
 - **Situation**: the throw pillows had no major defect, but the compression-packed unboxing experience drove returns.
 - **Task**: separate three factors: size, insert recovery and consumer expectation.
-- **Action**: verified changes in small steps across cover–insert sizing, packaging compression and page instructions together.
+- **Action**: adjusted cover–insert sizing, packaging compression and page instructions together, and verified recovery across different transit times.
 - **Result**: loft-related returns fell from 4.4% to 1.9%.

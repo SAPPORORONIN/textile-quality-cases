@@ -46,9 +46,9 @@ Down leakage complaints stood out among low-score reviews and led directly to re
 
 | Test method | Result before | Good industry level |
 | :--- | :---: | :---: |
-| Fabric air permeability (IDFB) | 1.8 cc/s/cm2 | ≤ 1.0 cc/s/cm2 |
-| Quilted product leakage count (rubbing method, 50 cycles) | 18 on average | ≤ 8 |
-| Measured down cluster content | 82–85% | ≥ 90% |
+| Fabric air permeability (ASTM D737, 125 Pa) | 1.8 cc/s/cm2 | ≤ 1.0 cc/s/cm2 |
+| Quilted product leakage count (EN 12132-1 rubbing method, 50 cycles) | 18 on average | ≤ 8 |
+| Measured down cluster content (IDFB Testing Regulations Part 3, composition) | 82–85% | ≥ 90% |
 
 ---
 
@@ -83,7 +83,7 @@ Down leakage complaints stood out among low-score reviews and led directly to re
 
 ## 4. Verified results
 
-Over a 12-week comparable observation (12 weeks after the improved product launched vs the same 12 weeks before):
+Over a 12-week comparable observation (12 weeks after the improved product launched vs the same 12 weeks before; down-leakage-related negative reviews / total reviews, 74/4,110 before and 16/4,570 after):
 
 | Metric | Before | After | Target |
 | :--- | :---: | :---: | :---: |
@@ -104,7 +104,7 @@ Over a 12-week comparable observation (12 weeks after the improved product launc
 1. Down duvet raw material purchasing adds lot-by-lot inspection of down cluster and down fiber content; nonconforming lots are rejected
 2. Fabric downproof testing becomes a mandatory incoming inspection item
 3. Post-quilting needle-hole heat sealing becomes a first-piece check on the production line
-4. Monitor down leakage keywords in consumer reviews monthly, with alert thresholds (> 0.8% yellow, > 1.5% red)
+4. Monitor down leakage keywords in consumer reviews monthly, with alert thresholds on down-leakage keyword reviews / total reviews that month (> 0.8% yellow, > 1.5% red)
 
 ---
 

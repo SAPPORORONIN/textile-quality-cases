@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "id": "HT-014",
   "legacyId": null,
-  "title": "羽绒被芯持续钻绒——面料防绒性与充绒工艺改善",
-  "summary": "羽绒被芯上市后消费者反馈'每天早上枕头和地板上都是羽毛'，钻绒投诉集中且情绪强烈。根因为绒子含量偏低（小羽毛和绒丝占比高）、面料经纬密度处于防绒规格下限、绗缝针孔未做热压密封。通过提升绒子含量下限、收紧面料防绒测试标准、绗缝工艺增加针孔密封步骤，钻绒投诉率大幅下降。",
+  "title": "羽绒被芯持续钻绒——面料防绒性、原料与绗缝工艺改善",
+  "summary": "羽绒被芯上市后消费者反馈'每天早上房间里到处都是羽毛'，钻绒投诉集中且情绪强烈。根因为绒子含量偏低（小羽毛和绒丝占比高）、面料经纬密度处于防绒规格下限、绗缝针孔未做热压密封。通过提升绒子含量下限、收紧面料防绒测试标准、绗缝工艺增加针孔密封步骤，钻绒投诉率大幅下降。",
   "author": "library-owner",
   "domain": "home-textile",
   "product": "羽绒被芯",
@@ -19,11 +19,12 @@
   ],
   "tools": [
     "PDCA",
-    "Fishbone",
-    "Pareto"
+    "Fishbone"
   ],
   "standards": [
-    "IDFB-TEST-RULES"
+    "IDFB-TEST-RULES",
+    "ASTM-D737",
+    "EN-12132-1"
   ],
   "regulations": [],
   "historicalRegulations": [],
@@ -37,14 +38,14 @@
       "after": 0.35,
       "target": 0.5,
       "headline": true,
-      "note": "钻绒投诉率（钻绒相关负面评论数 / 同期评论总数 × 100%）"
+      "note": "钻绒投诉率（钻绒相关负面评论数 / 同期评论总数 × 100%）；12 周对比窗口：改善前 74/4,110，改善后 16/4,570"
     },
     {
       "metric": "downproof-air-permeability",
       "before": 1.8,
       "after": 0.9,
       "target": 1.0,
-      "note": "面料透气量 cc/s/cm2（IDFB 标准），数值越低防绒性越好"
+      "note": "面料透气量 cc/s/cm2（ASTM D737，压差 125 Pa），数值越低防绒性越好"
     }
   ],
   "ledger": null,
@@ -57,6 +58,6 @@
     "reviewedAt": null,
     "notes": "基于公开消费者评论数据的 CI 案例草稿，待审计"
   },
-  "version": "1.0.1",
+  "version": "1.1.0",
   "updatedAt": "2026-12-12"
 }

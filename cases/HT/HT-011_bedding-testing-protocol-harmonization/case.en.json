@@ -5,7 +5,7 @@
   "product": "All bedding categories",
   "metricNotes": {
     "ftr-audited": "Bedding category FTR",
-    "qa-cost-net": "Annual third-party testing cost (bedding category) — lab fees only, excluding internal QA labor and travel"
+    "lab-testing-cost": "Annual third-party testing cost (bedding category), lab fees only, excluding internal QA labor and travel; after value annualized from the quarterly average over the 3-quarter rollout"
   },
   "reviewNotes": "New case, pending reviewer sign-off"
 }

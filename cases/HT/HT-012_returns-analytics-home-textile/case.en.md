@@ -1,6 +1,6 @@
 ## 1. Background
 
-- **Company Profile**: An American home textile e-commerce brand primarily selling bedding and bath products through third-party e-commerce platforms and its own DTC channels; annual sales approximately $35M, with about 500,000 returns per year
+- **Company Profile**: An American home textile e-commerce brand primarily selling bedding and bath products through third-party e-commerce platforms and its own DTC channels; annual sales approximately $35M (about 3.52 million units, most of them low-priced bath items such as towels and bath mats, averaging about $10), with about 500,000 returns per year
 - **Current State**: The home textile e-commerce return rate was **14.2%** (moderately high for the industry), but the QA team was virtually unable to extract useful quality signals from return data:
   1. **Overly coarse return reason labels**: Consumers had only 5 options when returning (doesn't fit, don't like it, quality issue, not as described, other), with **65%** selecting "other" or "don't like it" — QA could not determine whether the issue was a genuine quality problem or a consumer preference
   2. **Returned goods restocked or liquidated without inspection**: The warehouse sorted returns as "return → visual inspection → sellable/unsellable" with no quality-dimension return review
@@ -100,8 +100,8 @@ Six months after implementation of the return data governance system:
 | **Attributable return share** (reason traceable to a specific category, target 80%) | **35%** | **65%** (target not yet met) |
 | Quality-related return share | Unknown | **38%** (quality-related return rate approximately **3.7%**; of which shrinkage 15%, color discrepancy 9%, pilling 8%, other 6%) |
 | Time from return signal to QA response | > 3 weeks | <= 1 week (alert mechanism) |
-| 8D cases triggered by return data | 0 | 4.2 per quarter |
-| Return 8D corrective action verification rate | — | 85% |
+| 8D cases triggered by return data | 0 | 9 in 6 months (4.5 per quarter) |
+| Return 8D corrective action verification rate | — | 89% (8/9) |
 
 **Note**: The return rate reduction from 14.2% to 9.8% is not entirely attributable to quality improvement — the e-commerce operations team also improved product descriptions (reducing "not as described" returns) and sizing recommendations (reducing "doesn't fit" returns) during the same period. The transformation of quality-related returns from "unknown" to "38% and traceable to specific defect types" represents the core system capability built.
 
@@ -118,5 +118,5 @@ Six months after implementation of the return data governance system:
 - **Action**:
   1. Added a QA review step at the warehouse return stage — daily random inspection of 20% of returned goods, filling in secondary quality classifications with photographs;
   2. Established alert rules — yellow alert when a single SKU's return rate exceeds 2x baseline, red alert at 3x, with automatic QA notification;
-  3. Returns confirmed as quality issues trigger supplier 8D, linked to the supplier quality scorecard.
+  3. Returns confirmed as quality issues trigger supplier 8D and feed the supplier quality return ranking in the monthly report.
 - **Result**: "Six months later, return rate dropped from 14.2% to 9.8%, quality-related returns went from 'unknown' to a measurable 38%, and signal-to-QA response time shortened from 3 weeks to 1 week. Investment included: adding 2 QA reviewers at the warehouse, return quality system development, and training. The greatest value was: we finally knew why consumers were returning products."

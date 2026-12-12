@@ -77,7 +77,7 @@ graph TD
 1. **Anti-blocking**: 70 °C / 48 h, 5 kg load, no damage on separation, **grade 5**.
 2. **Laundering**: after 5 cycles of the customer program, no blistering or delamination, blackout **100%**.
 3. **NFPA 701 Method 1** (ISO/IEC 17025 lab): mean drip afterflame **0 s** (drips self-extinguish), mean weight loss **18%**; it still passed after the cleaning procedure specified in NFPA 701, supporting the statement "remains flame resistant after cleaning". The report is a test report, not an NFPA "certification".
-4. The 30,000 hotel panels were delivered with the new process and passed project acceptance; after the retail version launched, the verified return rate for all quality reasons was **0.8%**, of which coating-related returns were 0.5% (29,400 of the 50,000 retail panels were post-cured goods, and are included in the statistics).
+4. The 30,000 hotel panels were delivered with the new process and passed project acceptance; after the retail version launched, the verified return rate for all quality reasons was **0.8%**, of which coating-related returns were 0.5% (29,400 of the 50,000 retail panels were post-cured finished goods and the other 20,600 were made from post-cured fabric in stock with the new coating process; all 50,000 are included in the statistics).
 
 ### D7: Standardization
 1. Issued the "Weathering and Flame-Resistance Control Standard for Functional Coated Home Textiles" (SOP-QA-HT-035): curing temperature and time are controlled parameters;
