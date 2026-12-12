@@ -19,7 +19,7 @@
 | 风险等级 | 准入条件 | 对应抽检方案 |
 | :--- | :--- | :--- |
 | **Level 1（跳批）** | 连续 ≥ 15 批 Normal 合格，且 [SYS-003](case:SYS-003) 计分卡 Tier 1，无 Critical 缺陷 | Skip-Lot（Z1.4 不含跳批，本程序参考 ANSI/ASQ S1 自定）：每 5 批抽 1 批做 Normal/II 全套抽检，其余 4 批凭工厂 DQA 报告放行（须为 [SYS-001](case:SYS-001) 授权工厂） |
-| **Level 2（放宽）** | 连续 ≥ 10 批 Normal 合格，计分卡 Tier 1 或 Tier 2 | Reduced Inspection：按 Z1.4 Reduced 方案，样本量约为 Normal 的 40% |
+| **Level 2（放宽）** | 满足 Z1.4 正常转放宽的四个条件（见 2.2），且计分卡 Tier 1 或 Tier 2 | Reduced Inspection：按 Z1.4 Reduced 方案，样本量约为 Normal 的 40% |
 | **Level 3（正常）** | 默认等级，新工厂过渡期完成后的起始等级 | Normal Inspection：Z1.4 Normal/II，AQL 0/2.5/4.0 |
 | **Level 4（加严）** | 最近 5 批中有 2 批拒收，或出现 Critical 缺陷，或计分卡 Tier 4 | Tightened Inspection：按 Z1.4 Tightened 方案；加严期间累计 5 批拒收则暂停接单，触发 [SYS-003](case:SYS-003) 红线评审 |
 
@@ -33,12 +33,21 @@ stateDiagram-v2
     Normal --> Tightened: 5 批中 2 批拒收
     Tightened --> Normal: 连续 5 批合格
     Tightened --> 暂停接单: 加严期间累计 5 批拒收
-    Normal --> Reduced: 连续 10 批合格 + 计分卡 Tier 1/2
-    Reduced --> Normal: 1 批拒收
+    Normal --> Reduced: Z1.4 四个条件 + 计分卡 Tier 1/2
+    Reduced --> Normal: 1 批拒收等任一条件
     Normal --> SkipLot: 连续 15 批合格 + Tier 1 + DQA 授权
     SkipLot --> Normal: 抽中批次拒收
 ```
 
+- **正常转放宽**（Z1.4 的四个条件同时满足）：
+  1. 前 10 批都在正常检验下，且全部合格；
+  2. 这 10 批样本中的不合格品总数不超过 Z1.4 表 VIII 的界限数，界限数按 10 批样本总量和该缺陷等级的 AQL 查，Major 与 Minor 分别算；
+  3. 生产稳定；
+  4. 负责部门认为放宽可行并批准，本程序由品牌 QA 经理在质量数据平台上确认。
+
+  品牌另加计分卡 Tier 1 或 Tier 2。
+- **放宽转回正常**（Z1.4 的条件出现任一条即转回）：1 批拒收；某批不合格数超过放宽方案的 Ac 但没到 Re，该批接收，下一批起转回正常；生产不规律或中断；其他情况需要恢复正常检验。
+- **转放宽的计算示例（模拟数据）**：某针织 T 恤供应商的“针织上衣”轨道，批量在 3,201–10,000 件之间，Normal/II 字码 L、每批样本 200 件，Major AQL 2.5 为 Ac 10 / Re 11，Minor AQL 4.0 为 Ac 14 / Re 15。连续 10 批全部合格，样本合计 2,000 件，落在表 VIII 的 2,000–3,149 档，对应 Major 界限数 40、Minor 界限数 68。10 批 Major 合计 31 件（每批 2–5 件），Minor 合计 52 件（每批 4–7 件），都不超过界限数，没有 Critical；生产稳定、计分卡 Tier 2，QA 经理确认后从第 11 批起转 Reduced，每批样本 80 件，是 Normal 的 40%。如果这 10 批 Major 合计 42 件，即使每批都合格，也超过界限数 40，不能转放宽。
 - **切换的最小单元**: 按"供应商 × 品类"组合分别计数，同一供应商的衬衫与床品是两条独立的切换轨道。
 - **新工厂**: 首 5 批强制 Tightened（不论计分卡），连续 5 批合格后转 Normal，过渡期完成。与 [SYS-010](case:SYS-010) 的新供应商准入流程衔接。
 - **季节性品类**: 间隔超过 6 个月无出货的组合，复产首批回退一级（Skip-Lot → Reduced → Normal）。

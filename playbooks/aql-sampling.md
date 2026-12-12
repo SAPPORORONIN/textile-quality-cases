@@ -4,9 +4,9 @@ title: "纺织服装 AQL 抽检方案设计手册"
 docType: "playbook"
 owner: null
 status: "draft"
-version: "2.0.0"
+version: "2.0.1"
 reviewedAt: null
-updatedAt: "2026-10-30"
+updatedAt: "2026-12-12"
 ---
 # 纺织服装 AQL 抽检方案设计手册
 
@@ -69,9 +69,11 @@ Z1.4 的切换规则是风险分级动态抽检的基础，详见 [SYS-009](case
 Normal → Tightened: 连续 5 批中 2 批拒收
 Tightened → Normal: 连续 5 批合格
 Tightened → 暂停: 累计 5 批仍处于 Tightened（未能恢复 Normal）→ 暂停接单
-Normal → Reduced: 连续 10 批合格 + 生产稳定 + 批准
-Reduced → Normal: 1 批拒收、或生产不稳定、或其他条件
+Normal → Reduced: 前 10 批正常检验全部合格 + 10 批不合格品总数 ≤ 表 VIII 界限数 + 生产稳定 + 负责部门批准
+Reduced → Normal: 1 批拒收、或不合格数介于 Ac 和 Re 之间（该批接收）、或生产不规律、或其他条件
 ```
+
+**界限数怎么用**：把前 10 批的样本量加总，按总量所在档和该缺陷等级的 AQL 查表 VIII，Major 与 Minor 分别对照。例如每批样本 200 件、10 批合计 2,000 件，AQL 2.5 的界限数是 40、AQL 4.0 的是 68，10 批不合格品总数超过界限数，即使每批都合格也不能转放宽。计算示例见 [SYS-009](case:SYS-009)。
 
 **注意**：很多企业只用 Normal 方案而从不切换，这等于放弃了 Z1.4 最有价值的风险调节机制。[SYS-009](case:SYS-009) 展示了如何在实践中实施动态切换。
 

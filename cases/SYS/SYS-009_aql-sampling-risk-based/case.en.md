@@ -19,7 +19,7 @@ Based on rolling 12-month data, suppliers were classified into four tiers:
 | Risk Level | Qualification Criteria | Corresponding Inspection Plan |
 | :--- | :--- | :--- |
 | **Level 1 (Skip-Lot)** | >= 15 consecutive lots passed under Normal, [SYS-003](case:SYS-003) scorecard Tier 1, no Critical defects | Skip-Lot (Z1.4 has no skip-lot procedure; this one is company-defined with reference to ANSI/ASQ S1): 1 out of every 5 lots receives full Normal/II inspection; the other 4 are released based on the factory's DQA report (must be a [SYS-001](case:SYS-001) authorized factory) |
-| **Level 2 (Reduced)** | >= 10 consecutive lots passed under Normal, scorecard Tier 1 or Tier 2 | Reduced Inspection: per Z1.4 Reduced plan, sample size ~40% of Normal |
+| **Level 2 (Reduced)** | Meets the four Z1.4 conditions for switching from normal to reduced (see 2.2), and scorecard Tier 1 or Tier 2 | Reduced Inspection: per Z1.4 Reduced plan, sample size ~40% of Normal |
 | **Level 3 (Normal)** | Default level; starting level for new factories after completing the transition period | Normal Inspection: Z1.4 Normal/II, AQL 0/2.5/4.0 |
 | **Level 4 (Tightened)** | 2 out of the last 5 lots rejected, or a Critical defect occurred, or scorecard Tier 4 | Tightened Inspection: per Z1.4 Tightened plan; a cumulative 5 lots rejected while on Tightened triggers order suspension and a [SYS-003](case:SYS-003) red-line review |
 
@@ -33,12 +33,21 @@ stateDiagram-v2
     Normal --> Tightened: 2 out of 5 lots rejected
     Tightened --> Normal: 5 consecutive lots passed
     Tightened --> OrderSuspension: cumulative 5 lots rejected while on Tightened
-    Normal --> Reduced: 10 consecutive lots passed + scorecard Tier 1/2
-    Reduced --> Normal: 1 lot rejected
+    Normal --> Reduced: four Z1.4 conditions + scorecard Tier 1/2
+    Reduced --> Normal: any condition such as 1 lot rejected
     Normal --> SkipLot: 15 consecutive lots passed + Tier 1 + DQA authorized
     SkipLot --> Normal: Selected lot rejected
 ```
 
+- **Normal to reduced** (all four Z1.4 conditions met):
+  1. The preceding 10 lots were all on normal inspection and all were accepted;
+  2. The total number of nonconforming units in the samples from those 10 lots does not exceed the limit number in Z1.4 Table VIII, looked up by the total sample size of the 10 lots and the AQL of the defect class, with Major and Minor counted separately;
+  3. Production is at a steady rate;
+  4. The responsible authority considers reduced inspection desirable and approves it; in this program the brand QA manager confirms it on the quality data platform.
+
+  The brand adds scorecard Tier 1 or Tier 2.
+- **Reduced back to normal** (any one Z1.4 condition): 1 lot rejected; a lot whose nonconforming count exceeds the reduced plan's Ac but does not reach Re, which is accepted, with normal inspection resuming from the next lot; production becomes irregular or interrupted; other conditions warrant a return to normal inspection.
+- **Worked example for switching to reduced (simulated data)**: the "knit tops" track of a knit T-shirt supplier, lot size between 3,201 and 10,000 pcs, Normal/II code letter L, 200 pcs sampled per lot, Major AQL 2.5 at Ac 10 / Re 11 and Minor AQL 4.0 at Ac 14 / Re 15. Ten consecutive lots were all accepted, a total of 2,000 sample units, which falls in the 2,000–3,149 band of Table VIII, with a Major limit number of 40 and a Minor limit number of 68. The 10 lots had 31 Major nonconforming units in total (2–5 per lot) and 52 Minor (4–7 per lot), both within the limit numbers, with no Critical; production was steady and the scorecard was Tier 2, so after the QA manager confirmed, Reduced inspection started from lot 11 with 80 pcs sampled per lot, 40% of Normal. Had the 10 lots had 42 Major nonconforming units in total, they would exceed the limit number of 40 and could not switch to reduced, even with every lot accepted.
 - **Minimum switching unit**: Tracked per "supplier x product category" combination; shirts and bedding from the same supplier follow two independent switching tracks.
 - **New factories**: First 5 lots mandated as Tightened (regardless of scorecard); after 5 consecutive passes, transitions to Normal — transition period complete. Aligned with the [SYS-010](case:SYS-010) new supplier onboarding process.
 - **Seasonal categories**: Combinations with no shipments for over 6 months revert one level upon resumption (Skip-Lot → Reduced → Normal).
