@@ -118,4 +118,4 @@ Over a 12-week comparable observation (12 weeks after the improved product launc
   1. Mapped the leakage chain with a fishbone diagram and found three root causes: high down fiber content (small fibers easily penetrate fabric), fabric downproofness at the bottom of the spec, and unsealed quilting needle holes;
   2. Agreed with suppliers to tighten the down cluster standard (85% → 90%), upgrade fabric thread density (233TC → 280TC), and add needle-hole heat sealing after quilting;
   3. Verified in a small pilot before going to bulk.
-- **Result**: "After 12 weeks, the down leakage complaint rate fell from 1.8% to 0.35%, and fabric air permeability from 1.8 to 0.9 cc/s/cm2. FOB rose by about 5%, but the savings from fewer returns far outweighed the higher material cost."
+- **Result**: "After 12 weeks, the down leakage complaint rate fell from 1.8% to 0.35%, and fabric air permeability from 1.8 to 0.9 cc/s/cm2. FOB rose by about $8–12 per piece (about 4–6%), within an acceptable range; the case has no return cost data."

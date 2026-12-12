@@ -102,7 +102,7 @@ Three quarters after testing matrix release + process reform implementation:
 | Unnecessary redundant testing rate | 35% | 8% |
 | Annual testing cost (bedding) | **$285,000** | **$234,000** (-18%) |
 
-**Note**: The 18% reduction in testing costs primarily resulted from eliminating unnecessary redundant testing (e.g., no longer testing formaldehyde and flammability on every shipment). The FTR improvement is directly attributable to the elimination of regulatory test omissions, which prevented compliance-risk-driven rework and delays.
+**Note**: The 18% reduction in testing costs primarily resulted from eliminating unnecessary redundant testing (e.g., no longer testing formaldehyde and flammability on every shipment). The FTR improvement is directly attributable to the sharp reduction in regulatory test omissions (from 18% to 0.4%), which reduced compliance-risk-driven rework and delays.
 
 ---
 

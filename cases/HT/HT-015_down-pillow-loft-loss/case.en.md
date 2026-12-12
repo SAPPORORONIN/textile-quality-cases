@@ -120,4 +120,4 @@ Over a 12-week comparable observation (12 weeks after the new insert launched vs
   1. Broke it down into three root causes: fill weight at the bottom of the spec (a result of cost optimization), low down cluster content (poor loft recovery), and no chamber construction (fill migrates and settles freely);
   2. Raised fill weight by 24%, raised the down cluster standard from 80% to 90%, and added a 2-chamber internal construction (balancing support and softness);
   3. Verified with a 30-day internal small-lot experience test before going to bulk.
-- **Result**: "After 12 weeks, the loft complaint rate fell from 2.6% to 0.7%, and compression-recovery retention rose from 52% to 78%. FOB rose by about 13%, but the long-term value of fewer returns and a better rating far exceeded the cost increase."
+- **Result**: "After 12 weeks, the loft complaint rate fell from 2.6% to 0.7%, and compression-recovery retention rose from 52% to 78%. The cost was FOB up about $6–8 per piece (about 12–15%), absorbed by the mid-to-upper price positioning; the benefit shows in the complaint rate and experience score, and the case does not quantify return costs."

@@ -70,7 +70,7 @@ Percale is known for a crisp, cool hand (compared with silky sateen), but the co
 - One lot per quarter is sampled for Handle-O-Meter testing to confirm process stability
 - All percale products use the updated product description template
 
-**Cost note**: The process improvement (optimized desizing plus a new cellulase bio-polish) raises fabric processing cost by about $0.30–0.50/m (about 3–5%), but this is covered by fewer returns and a better brand rating.
+**Cost note**: The process improvement (optimized desizing plus a new cellulase bio-polish) raises fabric processing cost by about $0.30–0.50/m (about 3–5%); the case does not record any matching return or rating benefit.
 
 ---
 
@@ -109,4 +109,4 @@ Over a 16-week comparable observation (16 weeks before vs 16 weeks after, exclud
   1. Audited the supplier's pretreatment process and found incomplete desizing (size adheres more strongly to organic cotton, so the standard process was not enough) and no bio-polishing step;
   2. Tuned desizing parameters with the supplier and added a cellulase bio-polish, verified on a small lot before bulk;
   3. Added a break-in explanation for percale to the product page to set reasonable expectations.
-- **Result**: "After 16 weeks, the touch complaint rate fell from 0.48% to 0.12%. The process improvement (optimized desizing plus a new cellulase bio-polish) raised fabric processing cost by about $0.30–0.50/m (about 3–5%), but this was covered by fewer returns and a better brand rating. The key was not simply to 'make percale soft': its crispness is a selling point, but the extreme roughness from an inadequate process had to go, and consumers needed to know that this kind of fabric takes a few washes to reach its best hand."
+- **Result**: "After 16 weeks, the touch complaint rate fell from 0.48% to 0.12%. The process improvement (optimized desizing plus a new cellulase bio-polish) raised fabric processing cost by about $0.30–0.50/m (about 3–5%); the case does not record any matching return or rating benefit. The key was not simply to 'make percale soft': its crispness is a selling point, but the extreme roughness from an inadequate process had to go, and consumers needed to know that this kind of fabric takes a few washes to reach its best hand."
