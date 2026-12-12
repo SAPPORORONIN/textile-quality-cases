@@ -102,7 +102,7 @@ Three quarters after testing matrix release + process reform implementation (bef
 | Unnecessary redundant testing rate | 35% (168/480) | 8% (19/240) |
 | Annual third-party testing cost (bedding) | **$285,000** (previous full year) | **$234,000** (-18%, annualized from the quarterly average over the 3-quarter rollout) |
 
-**Note**: The 18% reduction in testing costs primarily resulted from eliminating unnecessary redundant testing (e.g., no longer testing formaldehyde and flammability on every shipment). FTR and test omission rates improved over the same period, but the case does not record the number of reworked or delayed lots, so the contribution of fewer test omissions to FTR cannot be quantified.
+**Note**: The 18% reduction in testing costs is annualized from the quarterly average. Part of it comes from eliminating unnecessary redundant testing (e.g., no longer testing formaldehyde and flammability on every shipment); SKU rationalization reduced the PO count over the same period, and the case does not break testing cost down per PO, so the contribution of each part cannot be determined. FTR and test omission rates improved over the same period, but the case does not record the number of reworked or delayed lots, so the contribution of fewer test omissions to FTR cannot be quantified.
 
 ---
 
@@ -116,4 +116,4 @@ Three quarters after testing matrix release + process reform implementation (bef
   1. Built a testing matrix for each bedding sub-category, tiered by regulatory / customer / industry sources, with clear first-shipment / per-shipment / annual / on-change testing frequencies;
   2. Reformed the test assignment process — the system auto-populates the category matrix, regulatory mandatory items cannot be removed, and QA reviews and confirms;
   3. Synced test method versions with the standards registry, with automatic blocking of withdrawn standards.
-- **Result**: "Regulatory test omissions dropped from 18% to 0.4%, redundant testing from 35% to 8%, and annual testing costs from $285K to $234K (-18%). Investment included: compiling testing matrices for 5 sub-categories and developing the system auto-population feature. The core shift was from 'people remembering what to test' to 'the system ensuring what gets tested.'"
+- **Result**: "Regulatory test omissions dropped from 18% to 0.4%, redundant testing from 35% to 8%, and annual testing costs from $285K to $234K (-18%, annualized from the quarterly average). Investment included: compiling testing matrices for 5 sub-categories and developing the system auto-population feature. The core shift was from 'people remembering what to test' to 'the system ensuring what gets tested.'"
