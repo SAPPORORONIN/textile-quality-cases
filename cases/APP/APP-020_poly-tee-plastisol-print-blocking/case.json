@@ -23,7 +23,8 @@
   ],
   "standards": [],
   "regulations": [
-    "FTC-303"
+    "FTC-303",
+    "FTC-423"
   ],
   "historicalRegulations": [],
   "market": "US",
@@ -83,7 +84,7 @@
       "quantity": 4650,
       "unit": "件",
       "decision": "downgrade",
-      "rationale": "印花表面亮痕与膜残留无法修复，塑溶胶印花不能剥除重印；去除品牌标识后折价售给折扣渠道，保留纤维成分、产地与洗涤标签（含 RN 号）"
+      "rationale": "印花表面亮痕与膜残留无法修复，塑溶胶印花不能剥除重印；去除品牌标识后折价售给折扣渠道，保留纤维成分、产地与洗涤标签（含 RN 号与 16 CFR 423 要求的护理说明）"
     },
     {
       "scope": "第二批（在途，到 DC 后全检，无痕）",
@@ -122,6 +123,6 @@
     "reviewedAt": null,
     "notes": "自动循环第 2 轮生成，已经独立审计（audits/AUDIT-20261105-loop02.md），待指定评审人按 GOV-01 评审"
   },
-  "version": "1.0.1",
+  "version": "1.0.2",
   "updatedAt": "2026-12-12"
 }
