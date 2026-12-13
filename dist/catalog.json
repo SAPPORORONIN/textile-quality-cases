@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "libraryVersion": "2.4.1",
-  "builtAt": "2026-12-13T12:02:29.619Z",
+  "builtAt": "2026-12-13T12:04:22.874Z",
   "taxonomy": {
     "version": "2.4.0",
     "domains": {
@@ -937,8 +937,9 @@
       "title": "家庭洗涤与干燥程序",
       "kind": "practice",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "ISO 6330:2021",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://www.iso.org/standard/75934.html"
     },
     "ISO-5077": {
       "org": "ISO",
@@ -946,8 +947,9 @@
       "title": "洗涤后尺寸变化测定",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "ISO 5077:2007",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://www.iso.org/standard/41877.html"
     },
     "ISO-105-E04": {
       "org": "ISO",
@@ -955,8 +957,9 @@
       "title": "耐汗渍色牢度（酸性与碱性）",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "ISO 105-E04:2013",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://www.iso.org/standard/57973.html"
     },
     "ISO-14184-1": {
       "org": "ISO",
@@ -964,8 +967,9 @@
       "title": "游离与水解甲醛（水萃取）",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "ISO 14184-1:2011",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://www.iso.org/standard/55524.html"
     },
     "EN-ISO-14362-1": {
       "org": "ISO",
@@ -973,8 +977,9 @@
       "title": "偶氮染料分解芳香胺",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "ISO 14362-1:2017",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://www.iso.org/standard/68330.html"
     },
     "ISO-17299": {
       "org": "ISO",
@@ -992,8 +997,9 @@
       "title": "检测与校准实验室能力通用要求",
       "kind": "lab-accreditation",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "ISO/IEC 17025:2017",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://committee.iso.org/sites/cascoregulators/home/conformity-assessment/techniques-and-schemes/after/casco-ca-ts-s-testing/casco-ca-ts-s-testing/content/content-col1/content-list-1/standards-assessment/standard-reference@/66912.html"
     },
     "IWTO-47": {
       "org": "IWTO",
@@ -8759,7 +8765,7 @@
       "retired": 0
     },
     "unverifiedRegulations": [],
-    "unverifiedStandards": 16,
+    "unverifiedStandards": 10,
     "totalStandards": 82,
     "totalRegulations": 22,
     "regulationOwnerAssigned": false
