@@ -5,6 +5,7 @@ import fs from 'node:fs';
 import vm from 'node:vm';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { QA_ID, MAP_FILE, parseQaBank, checkItemStructure, starQuestions } from './interview.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const win = {};
@@ -132,6 +133,24 @@ if (!ids.length) {
     const a = links(d.content), b = links(e.content);
     const diff = [...new Set([...Object.keys(a), ...Object.keys(b)])].filter((k) => (a[k] || 0) !== (b[k] || 0)).sort();
     if (diff.length) E(d.id, `中英文档链接不一致：${diff.map((k) => `${k} 中文 ${a[k] || 0} 处、英文 ${b[k] || 0} 处`).join('；')}`);
+  }
+  // 英文题库：题号、模块与中文一一对应，每题按英文固定结构写，对应案例与对照表一致
+  const zhQa = C.docs.find((d) => d.id === QA_ID);
+  const enQa = DOCS_EN[QA_ID];
+  if (zhQa && enQa && enQa.content) {
+    const a = parseQaBank(zhQa.content), b = parseQaBank(enQa.content);
+    const ia = a.items.map((x) => x.id).join(','), ib = b.items.map((x) => x.id).join(',');
+    if (ia !== ib) E(QA_ID, `英文题库题号与中文不一致：中文 ${ia}；英文 ${ib}`);
+    const ga = a.groups.map((g) => g.items.map((x) => x.id).join(',')).join(' | '), gb = b.groups.map((g) => g.items.map((x) => x.id).join(',')).join(' | ');
+    if (ga !== gb) E(QA_ID, `英文题库模块划分与中文不一致：中文 ${ga}；英文 ${gb}`);
+    const mp = path.join(root, MAP_FILE);
+    const byId = fs.existsSync(mp) ? new Map((JSON.parse(fs.readFileSync(mp, 'utf8')).entries || []).map((e) => [e.id, e.cases || []])) : new Map();
+    for (const it of b.items) checkItemStructure(it, 'en', byId.get(it.id)).forEach((m) => E(QA_ID, `英文 ${it.id}：${m}`));
+    // 对照表引用的讲稿问法在英文讲稿里也要存在（英文对照表按同一行号取问法）
+    for (const [qid, list] of byId) for (const [cid, qi] of list) {
+      const n = starQuestions((EN[cid] || {}).star).length;
+      if (qi > n) E(MAP_FILE, `${qid} 的案例 ${cid}：英文讲稿适用问题只有 ${n} 条，取不到第 ${qi} 条`);
+    }
   }
 }
 

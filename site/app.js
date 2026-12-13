@@ -263,7 +263,7 @@
     const eStar = EN[c.id] && EN[c.id].star;
     const meta = `<span class="badge accent">${c.id}</span> <span class="badge">${t('case.star')}</span> <span class="badge warn">${t('case.illustrative')}</span> <a class="badge" href="#case=${c.id}">← ${t('case.backToCase')}</a>`;
     const strip = (md) => md.replace(/^#\s+.+\n/, '');
-    openReader(meta, `${t('case.star')}：${B(c.title, EN[c.id] && EN[c.id].title)}`, (isEn() && !eStar ? `<p class="muted">${t('star.zhOnly')}</p>` : '') + body(strip(c.star), eStar ? strip(eStar) : undefined));
+    openReader(meta, `${t('case.star')}${isEn() ? ': ' : '：'}${B(c.title, EN[c.id] && EN[c.id].title)}`, (isEn() && !eStar ? `<p class="muted">${t('star.zhOnly')}</p>` : '') + body(strip(c.star), eStar ? strip(eStar) : undefined));
   }
   function openDoc(id) {
     const d = docById.get(id);
@@ -339,7 +339,7 @@
     sopsList: { types: ['sop'], groups: [['grp.sops.base', ['SOP-BASE-00', 'SOP-BASE-01', 'SOP-BASE-02', 'SOP-BASE-03', 'SOP-F04', 'SOP-F12', 'SOP-F13', 'SOP-F14', 'SOP-F16', 'SOP-F17', 'SOP-F18', 'SOP-F24']], ['grp.sops.proc', ['SOP-PPM', 'SOP-IQC', 'SOP-8D', 'SOP-RCL']], ['grp.sops.collab', ['SOP-DFQ', 'SOP-FABRIC', 'SOP-SOURCING', 'SOP-COMPLIANCE']]] },
     refList: { types: ['reference'], groups: [['grp.regs.guides', ['REF-US-REGS', 'REF-CPSIA', 'REF-TEST-MATRIX']]] },
     fwList: { types: ['framework'], groups: [['grp.frameworks', ['FW-QMM', 'FW-SQA', 'FW-COQ', 'FW-QDA']]], noTitle: true },
-    intList: { types: ['interview'], groups: [['grp.int.main', ['INT-QA-BANK', 'INT-STAR-INDEX', 'INT-CONFLICT']], ['grp.int.rule', ['GOV-08']]] },
+    intList: { types: ['interview'], groups: [['grp.int.main', ['INT-QA-BANK', 'INT-QUESTION-MAP', 'INT-STAR-INDEX', 'INT-CONFLICT']], ['grp.int.rule', ['GOV-08']]] },
     aboutList: { types: ['governance', 'template'], groups: [['grp.about.gov', null, 'governance'], ['grp.about.tpl', null, 'template']] },
   };
   const renderDocs = () => {

@@ -76,6 +76,20 @@ const consistency = [
 // 英文检查（check-en.mjs）：在整库副本里把英文文档的一个链接改成纯文本，应报中英链接不一致
 const enChecks = [
   ['中英文档链接不一致', (d) => { const p = path.join(d, 'site', 'docs-en.js'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace('[GOV-07](doc:GOV-07)', 'GOV-07')); }, '中英文档链接不一致'],
+  ['英文题库缺少固定结构', (d) => { const p = path.join(d, 'site', 'docs-en.js'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace('**Common follow-ups**', '**Follow-ups**')); }, '英文 Q1：缺少固定结构'],
+];
+
+// 面试题库与题目→案例对照表（validate.mjs）：依赖整套题库和讲稿，在整库副本里注入错误
+const editFile = (dir, rel, fn) => { const p = path.join(dir, rel); fs.writeFileSync(p, fn(fs.readFileSync(p, 'utf8'))); };
+const editMap = (dir, fn) => editFile(dir, 'registry/interview-map.json', (t) => { const m = JSON.parse(t); fn(m); return JSON.stringify(m); });
+const fullChecks = [
+  ['面试题缺少固定结构', (d) => editFile(d, 'interview/qa-bank.md', (t) => t.replace('**常见追问**', '**追问**')), 'Q1：缺少固定结构「常见追问」'],
+  ['题库题案例不足', (d) => editMap(d, (m) => { m.entries.find((e) => e.id === 'Q3').cases.splice(1); }), 'Q3 需要 2–3 个案例'],
+  ['本人经历题配了案例', (d) => editMap(d, (m) => { m.entries.find((e) => e.id === 'P1').cases.push(['HT-001', 1]); }), 'P1 是只给框架的本人经历题'],
+  ['讲稿问法行号超出范围', (d) => editMap(d, (m) => { m.entries.find((e) => e.id === 'Q1').cases[0][1] = 9; }), '超出范围'],
+  ['对照表题号与题库不一致', (d) => editMap(d, (m) => { m.entries.pop(); }), '题号与题库不一致'],
+  ['练习案例不是对照表第一个', (d) => editFile(d, 'interview/qa-bank.md', (t) => t.replace('（以 [APP-012](case:APP-012) 练习）', '（以 [SYS-001](case:SYS-001) 练习）')), 'Q1：2 分钟版的练习案例'],
+  ['对应案例与对照表不一致', (d) => editMap(d, (m) => { m.entries.find((e) => e.id === 'Q2').cases.reverse(); }), 'Q2：对应案例'],
 ];
 function fullCopy() {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'caselib-en-'));
@@ -92,6 +106,16 @@ for (const [name, mutate, expect] of enChecks) {
   const ok = r.status === 1 && out.includes(expect);
   console.log(`${ok ? 'PASS' : 'FAIL'}  ${name}`);
   if (!ok) { failed += 1; console.log(out.split('\n').filter((l) => l.startsWith('ERROR')).slice(0, 5).join('\n')); }
+  fs.rmSync(dir, { recursive: true, force: true });
+}
+for (const [name, mutate, expect] of fullChecks) {
+  const dir = fullCopy();
+  mutate(dir);
+  const r = run(dir);
+  const out = r.stdout + r.stderr;
+  const ok = r.status === 1 && out.includes(expect);
+  console.log(`${ok ? 'PASS' : 'FAIL'}  ${name}`);
+  if (!ok) { failed += 1; console.log(out.split('\n').filter((l) => l.includes('ERROR') || l.includes('错误')).slice(0, 5).join('\n')); }
   fs.rmSync(dir, { recursive: true, force: true });
 }
 for (const [name, mutate, expect] of consistency) {

@@ -1,9 +1,13 @@
 import { loadRegistries, loadCases, loadDocs, numberVariants, appearsIn, resolvePath, extractNumbers, PLACEHOLDER, LINK, DOC_TYPES } from './lib.mjs';
 import { pathToFileURL } from 'node:url';
+import fs from 'node:fs';
+import path from 'node:path';
+import { ROOT } from './lib.mjs';
+import { QA_ID, MAP_FILE, parseQaBank, starQuestions, checkMap, checkItemStructure } from './interview.mjs';
 
 const TODAY = new Date();
 const daysSince = (d) => (d ? Math.floor((TODAY - new Date(d)) / 86400000) : Infinity);
-const GENERATED_DOCS = ['INT-STAR-INDEX'];
+const GENERATED_DOCS = ['INT-STAR-INDEX', 'INT-QUESTION-MAP'];
 // STAR 讲稿 star.md 的必备章节（GOV-02 §3.7）；按出现顺序检查标题行
 const STAR_SECTIONS = ['适用问题', '30 秒版', '2 分钟版', 'Situation', 'Task', 'Action', 'Result', '追问', '易错', '复盘'];
 const STAR_MIN_FOLLOWUPS = 5;
@@ -189,6 +193,25 @@ export function validate() {
     if (!LINKED_TYPES.includes(d.docType) || GENERATED_DOCS.includes(d.id)) continue;
     if (!outDocs.get(d.id).size) E(d.path, '没有链接到任何其他文档：至少补一条相关文档链接');
     if (!inCount.get(d.id)) E(d.path, '没有任何其他文档链接到本文：在相关文档里补一条链接');
+  }
+
+  // ---------- 面试题库与题目→案例对照表 ----------
+  // 题库在时才检查：题号与 registry/interview-map.json 一一对应；题库题、行为题有 2–3 个带讲稿的案例，问法行号有效；每题按固定结构写；本人经历题只给框架
+  const qaDoc = docs.find((d) => d.id === QA_ID);
+  if (qaDoc) {
+    const mapPath = path.join(ROOT, MAP_FILE);
+    if (!fs.existsSync(mapPath)) E(qaDoc.path, `缺少 ${MAP_FILE}`);
+    else {
+      let imap = null;
+      try { imap = JSON.parse(fs.readFileSync(mapPath, 'utf8')); } catch (e) { E(MAP_FILE, `无法解析: ${e.message}`); }
+      if (imap) {
+        const qa = parseQaBank(qaDoc.content);
+        const caseQs = new Map(cases.filter((c) => c.facts && c.star).map((c) => [c.facts.id, { retired: c.facts.review?.status === 'retired', questions: starQuestions(c.star.content) }]));
+        checkMap(imap, qa.items, caseQs).forEach((m) => E(MAP_FILE, m));
+        const byId = new Map((imap.entries || []).map((e) => [e.id, e.cases || []]));
+        for (const it of qa.items) checkItemStructure(it, 'zh', byId.get(it.id)).forEach((m) => E(qaDoc.path, `${it.id}：${m}`));
+      }
+    }
   }
 
   // ---------- 引用 ----------

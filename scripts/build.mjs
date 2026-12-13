@@ -4,6 +4,9 @@ import { pathToFileURL } from 'node:url';
 import vm from 'node:vm';
 import { ROOT, loadRegistries, loadCases, loadDocs, headlineText, resolvePath, PLACEHOLDER } from './lib.mjs';
 import { validate } from './validate.mjs';
+import { MAP_ID, MAP_FILE, QA_ID, parseQaBank, starQuestions, buildMapDoc } from './interview.mjs';
+
+const readMap = () => (fs.existsSync(path.join(ROOT, MAP_FILE)) ? JSON.parse(fs.readFileSync(path.join(ROOT, MAP_FILE), 'utf8')) : null);
 
 // 由源文件生成目录对象。build 把它写入 dist/；check-dist 用它判断 dist/ 是否过期；snapshot 取其中的 health。
 export function buildCatalog() {
@@ -31,6 +34,15 @@ export function buildCatalog() {
     starLines.push('');
   }
   docs.push({ id: 'INT-STAR-INDEX', title: '案例 STAR 讲稿索引', docType: 'interview', status: 'generated', version: 'auto', path: '(generated)', content: starLines.join('\n') + '\n' });
+
+  // 生成的面试题目→案例对照表：题目取自题库，案例与问法取自对照表数据和各讲稿的“适用问题”表
+  const qaDoc = docs.find((d) => d.id === QA_ID);
+  const imap = readMap();
+  if (qaDoc && imap) {
+    const caseQs = new Map(cases.filter((c) => c.star).map((c) => [c.facts.id, { title: c.facts.title, questions: starQuestions(c.star.content) }]));
+    const m = buildMapDoc('zh', imap, parseQaBank(qaDoc.content), caseQs);
+    docs.push({ id: MAP_ID, title: m.title, docType: 'interview', status: 'generated', version: 'auto', path: '(generated)', content: m.content });
+  }
 
   const result = validate();
   const unverified = (obj) => Object.entries(obj).filter(([, v]) => !v.verifiedAt).map(([id]) => id);
@@ -94,7 +106,18 @@ export function buildDocsEnGen() {
     }
     lines.push('');
   }
-  return { 'INT-STAR-INDEX': { title: 'Case STAR Talking-Points Index', content: lines.join('\n') + '\n' } };
+  const out = { 'INT-STAR-INDEX': { title: 'Case STAR Talking-Points Index', content: lines.join('\n') + '\n' } };
+  // 英文对照表：题目取自英文题库（site/docs-en.js），问法取自各案例的 star.en.md
+  const dw = {};
+  vm.runInContext(fs.readFileSync(path.join(ROOT, 'site', 'docs-en.js'), 'utf8').replace(/^\uFEFF/, ''), vm.createContext({ window: dw }));
+  const qaEn = (dw.__DOCS_EN__ || {})[QA_ID];
+  const imap = readMap();
+  if (qaEn && imap) {
+    const caseQs = new Map(cases.filter((c) => c.starEn).map((c) => [c.facts.id, { title: (en[c.facts.id] || {}).title || c.facts.title, questions: starQuestions(c.starEn.content) }]));
+    const m = buildMapDoc('en', imap, parseQaBank(qaEn.content), caseQs);
+    out[MAP_ID] = m;
+  }
+  return out;
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {
@@ -106,6 +129,6 @@ if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   fs.writeFileSync(path.join(ROOT, 'dist', 'cases-en.js'), `window.__CASES_EN__ = ${JSON.stringify(casesEn)};\n`, 'utf8');
   console.log(`Built dist/cases-en.js (${Object.keys(casesEn).length} cases)`);
   fs.writeFileSync(path.join(ROOT, 'dist', 'docs-en-gen.js'), `window.__DOCS_EN_GEN__ = ${JSON.stringify(buildDocsEnGen())};\n`, 'utf8');
-  console.log('Built dist/docs-en-gen.js (INT-STAR-INDEX)');
+  console.log('Built dist/docs-en-gen.js (INT-STAR-INDEX, INT-QUESTION-MAP)');
   console.log(`Built dist/catalog (${catalog.cases.length} cases, ${catalog.docs.length} docs, ${catalog.health.errors.length} errors, ${catalog.health.warnings.length} warnings)`);
 }
