@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "libraryVersion": "2.4.1",
-  "builtAt": "2026-12-13T11:50:24.332Z",
+  "builtAt": "2026-12-13T12:02:29.619Z",
   "taxonomy": {
     "version": "2.4.0",
     "domains": {
@@ -792,8 +792,9 @@
       "kind": "test-method",
       "status": "active",
       "notes": "破洞 ≤ 1 in 扣 2 分，> 1 in 扣 4 分",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "D5430-26",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://store.astm.org/d5430-26.html"
     },
     "ASTM-B117": {
       "org": "ASTM",
@@ -811,8 +812,9 @@
       "title": "逆反射系数",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "E810-20(2025)",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://www.astm.org/get-involved/technical-committees/committee-e12/subcommittee-e12/jurisdiction-e1210"
     },
     "ASTM-E691": {
       "org": "ASTM",
@@ -820,8 +822,9 @@
       "title": "实验室间研究与精密度",
       "kind": "practice",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "E691-23",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://www.astm.org/jurisdiction-e1120"
     },
     "ASTM-F1816": {
       "org": "ASTM",
@@ -830,8 +833,9 @@
       "kind": "specification",
       "status": "active",
       "notes": "被 16 CFR 1120.3 引用",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "F1816-18(2024)",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://store.astm.org/products-services/standards-and-publications/standards/bos-standards.html?volume=15.11&year=2023&month=november"
     },
     "ASTM-F1506": {
       "org": "ASTM",
@@ -839,8 +843,9 @@
       "title": "电气作业阻燃防电弧服装性能规范",
       "kind": "specification",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "F1506-25",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://www.astm.org/get-involved/technical-committees/committee-f18/subcommittee-f18/jurisdiction-f1865"
     },
     "ASTM-F963": {
       "org": "ASTM",
@@ -849,8 +854,9 @@
       "kind": "specification",
       "status": "active",
       "notes": "玩具标准，不作为服装附件依据",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "F963-23",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://store.astm.org/products-services/standards-and-publications/standards/bos-standards.html?volume=15.11&year=2023&month=november"
     },
     "ANSI-ISEA-107": {
       "org": "ANSI/ISEA",
@@ -859,8 +865,9 @@
       "kind": "specification",
       "status": "active",
       "notes": "按合同指定版本",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "107-2026",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://safetyequipment.org/our-standards/"
     },
     "ANSI-ASQ-Z1.4": {
       "org": "ANSI/ASQ",
@@ -900,8 +907,9 @@
       "title": "软体家具阴燃",
       "kind": "specification",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "TB 117-2013",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://bhgs.dca.ca.gov/about_us/tb117_2013.pdf"
     },
     "IDFB-TEST-RULES": {
       "org": "IDFB",
@@ -8751,7 +8759,7 @@
       "retired": 0
     },
     "unverifiedRegulations": [],
-    "unverifiedStandards": 24,
+    "unverifiedStandards": 16,
     "totalStandards": 82,
     "totalRegulations": 22,
     "regulationOwnerAssigned": false
