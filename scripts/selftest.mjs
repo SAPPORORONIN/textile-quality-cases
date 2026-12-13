@@ -62,6 +62,7 @@ const cases = [
   ['标准缺少 edition 字段', (d) => editStd(d, (s) => { delete s['AATCC-61'].edition; }), '缺少字段 edition'],
   ['标准未核实却填了 edition', (d) => editStd(d, (s) => { s['AATCC-22'].edition = 'TM22-2017'; }), 'edition 只能在对照官方目录页核实后填写'],
   ['标准 edition 为空字符串', (d) => editStd(d, (s) => { s['AATCC-61'].edition = ' '; }), 'edition 须为非空字符串或 null'],
+  ['缺陷图谱出现分类表没有的失效模式', (d) => { const p = path.join(d, 'registry', 'defect-map.json'); const m = JSON.parse(fs.readFileSync(p, 'utf8')); m.entries.push({ id: 'made-up', kind: 'product', matrixRows: [] }); fs.writeFileSync(p, JSON.stringify(m)); }, 'made-up：不是分类表 failureModes 里的失效模式'],
   ['已批准文档修改晚于评审', (d) => addDoc(d, 'status: "approved"\nreviewedAt: "2026-01-01"\nupdatedAt: "2026-02-01"'), '文档修改晚于评审'],
 ];
 
@@ -83,19 +84,33 @@ const enChecks = [
   ['英文题库缺少固定结构', (d) => { const p = path.join(d, 'site', 'docs-en.js'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace('**Common follow-ups**', '**Follow-ups**')); }, '英文 Q1：缺少固定结构'],
   ['英文本人经历题示例缺少替换提示', (d) => { const p = path.join(d, 'site', 'docs-en.js'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace('**What to replace**', '**Replace**')); }, '英文 P1：示例答案缺少固定结构「What to replace」'],
   ['英文本人经历题示例缺少虚构说明', (d) => { const p = path.join(d, 'site', 'docs-en.js'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace('> Fictional example, not anyone', '> Not anyone')); }, '英文 P1：示例答案的第一行要以“Fictional example”说明是虚构的'],
+  ['英文检测矩阵少一行', (d) => { const p = path.join(d, 'site', 'docs-en.js'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace('| Non-chlorine bleach | AATCC 172 | Peroxide bleaches | Color change ≥ 4 |\\n', '')); }, '中英文检测矩阵的表格形状不一致'],
+  ['英文检测矩阵同一行编号不同', (d) => { const p = path.join(d, 'site', 'docs-en.js'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace('| Non-chlorine bleach | AATCC 172 |', '| Non-chlorine bleach | AATCC 173 |')); }, '（非氯漂 / Non-chlorine bleach）项目和方法里的编号不一致'],
   ['英文本人经历题示例出现案例中没有的数字', (d) => { const p = path.join(d, 'site', 'docs-en.js'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace('I led 8 QA engineers', 'I led 137 QA engineers')); }, '英文 P1：示例答案的数字在所引案例（APP-012）中找不到：137'],
 ];
 
 // dist/ 检查（check-dist.mjs）：index.html 的 dist/ 缓存键要按文件内容生成，在整库副本里注入错误
 const distChecks = [
   ['dist 缓存键过期', (d) => { const p = path.join(d, 'index.html'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace(/dist\/catalog\.js\?v=[0-9a-f]+/, 'dist/catalog.js?v=00000000')); }, 'catalog.js 应为 ?v='],
+  ['缺陷图谱的案例数改了没有重新构建', (d) => { const p = path.join(d, SAMPLE, 'case.json'); const f = JSON.parse(fs.readFileSync(p, 'utf8')); f.failureModes.push('noise'); fs.writeFileSync(p, JSON.stringify(f)); }, '、docs'],
   ['dist 缺少缓存键', (d) => { const p = path.join(d, 'index.html'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace(/dist\/docs-en-gen\.js\?v=[0-9a-f]+/, 'dist/docs-en-gen.js')); }, 'docs-en-gen.js 应为 ?v=']
 ];
 
 // 面试题库与题目→案例对照表（validate.mjs）：依赖整套题库和讲稿，在整库副本里注入错误
 const editFile = (dir, rel, fn) => { const p = path.join(dir, rel); fs.writeFileSync(p, fn(fs.readFileSync(p, 'utf8'))); };
 const editMap = (dir, fn) => editFile(dir, 'registry/interview-map.json', (t) => { const m = JSON.parse(t); fn(m); return JSON.stringify(m); });
+const editDm = (dir, fn) => editFile(dir, 'registry/defect-map.json', (t) => { const m = JSON.parse(t); fn(m); return JSON.stringify(m); });
+const dmEntry = (m, id) => m.entries.find((e) => e.id === id);
 const fullChecks = [
+  ['缺陷图谱漏了失效模式', (d) => editDm(d, (m) => { m.entries = m.entries.filter((e) => e.id !== 'noise'); }), 'noise：分类表里的失效模式在缺陷图谱里没有条目'],
+  ['缺陷图谱引用检测矩阵里没有的行', (d) => editDm(d, (m) => { dmEntry(m, 'pilling').matrixRows = ['起球（洗后）']; }), '检测矩阵里找不到第一列为“起球（洗后）”的行'],
+  ['检测矩阵改了项目名后缺陷图谱报错', (d) => editFile(d, 'references/testing-matrix.md', (t) => t.replace('| 吸水 |', '| 吸水性 |')), 'absorbency：检测矩阵里找不到第一列为“吸水”的行'],
+  ['缺陷图谱 kind 非法', (d) => editDm(d, (m) => { dmEntry(m, 'fit').kind = 'design'; }), 'fit：kind 应为'],
+  ['体系与过程问题挂了检测方法', (d) => editDm(d, (m) => { dmEntry(m, 'lab-measurement').matrixRows = ['颜色评定']; }), 'lab-measurement：体系与过程问题不挂检测方法'],
+  ['缺陷图谱说明缺英文', (d) => editDm(d, (m) => { delete dmEntry(m, 'print-durability').note.en; }), 'print-durability：note 须同时有中文 zh 和英文 en'],
+  ['缺少检测矩阵时报错', (d) => fs.rmSync(path.join(d, 'references', 'testing-matrix.md')), '缺少检测矩阵 REF-TEST-MATRIX，缺陷图谱 REF-DEFECT-MAP 无法生成'],
+  ['缺少英文检测矩阵时报错', (d) => editFile(d, 'site/docs-en.js', (t) => t.replace('"REF-TEST-MATRIX":', '"REF-TEST-MATRIX-OLD":')), '缺少英文检测矩阵 REF-TEST-MATRIX'],
+  ['缺陷图谱说明链接不存在的文档', (d) => editDm(d, (m) => { dmEntry(m, 'regulatory-children').note.zh += '见 [x](doc:REF-NOPE)。'; }), 'note 链接的文档不存在 doc:REF-NOPE'],
   ['面试题缺少固定结构', (d) => editFile(d, 'interview/qa-bank.md', (t) => t.replace('**常见追问**', '**追问**')), 'Q1：缺少固定结构「常见追问」'],
   ['题库题案例不足', (d) => editMap(d, (m) => { m.entries.find((e) => e.id === 'Q3').cases.splice(1); }), 'Q3 需要 2–3 个案例'],
   ['本人经历题配了案例', (d) => editMap(d, (m) => { m.entries.find((e) => e.id === 'P1').cases.push(['HT-001', 1]); }), 'P1 是本人经历题，不能配案例'],

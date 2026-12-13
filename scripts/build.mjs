@@ -6,6 +6,7 @@ import vm from 'node:vm';
 import { ROOT, loadRegistries, loadCases, loadDocs, headlineText, resolvePath, PLACEHOLDER } from './lib.mjs';
 import { validate } from './validate.mjs';
 import { MAP_ID, MAP_FILE, QA_ID, parseQaBank, starQuestions, buildMapDoc } from './interview.mjs';
+import { DM_ID, DM_FILE, MATRIX_ID, parseMatrix, buildDefectMapDoc } from './defect-map.mjs';
 
 // index.html 引用的 dist/ 脚本的缓存键（?v=）：按文件内容取 8 位哈希，catalog.js 不计构建时间 builtAt。
 // 内容不变键就不变，内容一变浏览器就取新文件。build 写入 index.html，check-dist 核对，不要手改。
@@ -15,6 +16,13 @@ export const distKeys = () => Object.fromEntries(DIST_SCRIPTS.map((f) => [f, dis
 export const stampIndex = (html, keys) => html.replace(/src="dist\/([\w.-]+\.js)(?:\?v=[^"]*)?"/g, (m, f) => (keys[f] ? `src="dist/${f}?v=${keys[f]}"` : m));
 
 const readMap = () => (fs.existsSync(path.join(ROOT, MAP_FILE)) ? JSON.parse(fs.readFileSync(path.join(ROOT, MAP_FILE), 'utf8')) : null);
+const readDefectMap = () => (fs.existsSync(path.join(ROOT, DM_FILE)) ? JSON.parse(fs.readFileSync(path.join(ROOT, DM_FILE), 'utf8')) : null);
+// 缺陷图谱的输入：案例的失效模式标签（标题取该语言），检测矩阵按中文第一列定位行，按同一位置取该语言的文字
+const defectMapInput = (reg, cases, titleOf, labels, zhMatrix, langMatrix) => ({
+  dmap: readDefectMap(), order: Object.keys(reg.taxonomy.failureModes), labels,
+  cases: cases.map((c) => ({ id: c.facts.id, title: titleOf(c), failureModes: c.facts.failureModes, retired: c.facts.review.status === 'retired' })),
+  zhTables: parseMatrix(zhMatrix), langTables: parseMatrix(langMatrix)
+});
 
 // 由源文件生成目录对象。build 把它写入 dist/；check-dist 用它判断 dist/ 是否过期；snapshot 取其中的 health。
 export function buildCatalog() {
@@ -50,6 +58,13 @@ export function buildCatalog() {
     const caseQs = new Map(cases.filter((c) => c.star).map((c) => [c.facts.id, { title: c.facts.title, questions: starQuestions(c.star.content) }]));
     const m = buildMapDoc('zh', imap, parseQaBank(qaDoc.content), caseQs);
     docs.push({ id: MAP_ID, title: m.title, docType: 'interview', status: 'generated', version: 'auto', path: '(generated)', content: m.content });
+  }
+
+  // 生成的缺陷图谱：失效模式按案例数排序，检测方法引用检测矩阵的行
+  const matrixDoc = docs.find((d) => d.id === MATRIX_ID);
+  if (matrixDoc && readDefectMap()) {
+    const m = buildDefectMapDoc('zh', defectMapInput(reg, cases, (c) => c.facts.title, reg.taxonomy.failureModes, matrixDoc.content, matrixDoc.content));
+    docs.push({ id: DM_ID, title: m.title, docType: 'reference', status: 'generated', version: 'auto', path: '(generated)', content: m.content });
   }
 
   const result = validate();
@@ -125,6 +140,12 @@ export function buildDocsEnGen() {
     const m = buildMapDoc('en', imap, parseQaBank(qaEn.content), caseQs);
     out[MAP_ID] = m;
   }
+  // 英文缺陷图谱：失效模式名称取 site/i18n.js，案例标题取英文条目，检测方法按同一位置取英文检测矩阵（site/docs-en.js）
+  const zhMatrix = loadDocs().find((d) => d.id === MATRIX_ID);
+  const enMatrix = (dw.__DOCS_EN__ || {})[MATRIX_ID];
+  if (zhMatrix && enMatrix && readDefectMap()) {
+    out[DM_ID] = buildDefectMapDoc('en', defectMapInput(reg, cases, (c) => (en[c.facts.id] || {}).title || c.facts.title, L('tx.failureModes'), zhMatrix.content, enMatrix.content));
+  }
   return out;
 }
 
@@ -137,7 +158,7 @@ if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   fs.writeFileSync(path.join(ROOT, 'dist', 'cases-en.js'), `window.__CASES_EN__ = ${JSON.stringify(casesEn)};\n`, 'utf8');
   console.log(`Built dist/cases-en.js (${Object.keys(casesEn).length} cases)`);
   fs.writeFileSync(path.join(ROOT, 'dist', 'docs-en-gen.js'), `window.__DOCS_EN_GEN__ = ${JSON.stringify(buildDocsEnGen())};\n`, 'utf8');
-  console.log('Built dist/docs-en-gen.js (INT-STAR-INDEX, INT-QUESTION-MAP)');
+  console.log('Built dist/docs-en-gen.js (INT-STAR-INDEX, INT-QUESTION-MAP, REF-DEFECT-MAP)');
   const indexPath = path.join(ROOT, 'index.html');
   const keys = distKeys();
   fs.writeFileSync(indexPath, stampIndex(fs.readFileSync(indexPath, 'utf8'), keys), 'utf8');

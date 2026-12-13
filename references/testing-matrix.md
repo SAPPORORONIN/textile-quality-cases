@@ -4,7 +4,7 @@ title: "美标 AATCC / ASTM / ISO 纺织品与家纺检测标准矩阵速查手�
 docType: "reference"
 owner: null
 status: "draft"
-version: "2.0.2"
+version: "2.0.3"
 reviewedAt: null
 updatedAt: "2026-12-13"
 note: "解释性文档。具体条款以 registry/regulations.json 与 registry/standards.json 为唯一来源，两者冲突时以注册表为准。"
@@ -112,3 +112,4 @@ note: "解释性文档。具体条款以 registry/regulations.json 与 registry/
 - 美国法规的适用范围、限值和例外：[REF-US-REGS](doc:REF-US-REGS)
 - 法规速查索引和测试频率建议：[REF-CPSIA](doc:REF-CPSIA)
 - 工厂送检与报告审核：[SOP-F16](doc:SOP-F16)
+- 按失效模式查案例和本表对应的检测项目：[缺陷图谱](doc:REF-DEFECT-MAP)

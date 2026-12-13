@@ -6,6 +6,7 @@ import vm from 'node:vm';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { QA_ID, MAP_FILE, parseQaBank, checkItemStructure, starQuestions } from './interview.mjs';
+import { MATRIX_ID, parseMatrix, checkMatrixParity } from './defect-map.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const win = {};
@@ -134,6 +135,9 @@ if (!ids.length) {
     const diff = [...new Set([...Object.keys(a), ...Object.keys(b)])].filter((k) => (a[k] || 0) !== (b[k] || 0)).sort();
     if (diff.length) E(d.id, `中英文档链接不一致：${diff.map((k) => `${k} 中文 ${a[k] || 0} 处、英文 ${b[k] || 0} 处`).join('；')}`);
   }
+  // 检测矩阵：中英文表格形状一致，英文缺陷图谱才能按位置取到同一行的英文
+  const zhMx = C.docs.find((d) => d.id === MATRIX_ID);
+  if (zhMx && DOCS_EN[MATRIX_ID]) checkMatrixParity(parseMatrix(zhMx.content), parseMatrix(DOCS_EN[MATRIX_ID].content)).forEach((m) => E(MATRIX_ID, m));
   // 英文题库：题号、模块与中文一一对应，每题按英文固定结构写，对应案例与对照表一致
   const zhQa = C.docs.find((d) => d.id === QA_ID);
   const enQa = DOCS_EN[QA_ID];

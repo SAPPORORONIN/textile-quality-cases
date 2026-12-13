@@ -38,7 +38,7 @@ npm run snapshot
 | `cases/<前缀>/<ID>_<slug>/` | `case.json`（事实与数字）+ `case.md`（叙述）+ `case.en.json`、`case.en.md`（英文译文）+ `star.md`、`star.en.md`（中英文 STAR 讲稿）+ 评审记录 | 是 |
 | `playbooks/` | 8D、FMEA、DMAIC、RCA、控制计划、SPC、MSA、AQL 模板 | 是 |
 | `sops/` | 跨部门 SOP（DFQ、IQC、召回、8D、面料风控等） | 是 |
-| `references/` | 法规指南（CPSIA/燃烧性等）、检测矩阵（解释性，与注册表冲突时以注册表为准） | 是 |
+| `references/` | 法规指南（CPSIA/燃烧性等）、检测矩阵（解释性，与注册表冲突时以注册表为准）；缺陷图谱 REF-DEFECT-MAP 由构建按 `registry/defect-map.json` 和案例标签生成 | 是 |
 | `frameworks/` | 质量架构论（成熟度模型、COQ、供应商架构、数据架构） | 是 |
 | `interview/` | 高频问答、冲突情景（STAR 索引由构建生成） | 是 |
 | `templates/` | 新案例模板、评审记录模板 | 是 |

@@ -2,12 +2,14 @@ import { loadRegistries, loadCases, loadDocs, numberVariants, appearsIn, resolve
 import { pathToFileURL } from 'node:url';
 import fs from 'node:fs';
 import path from 'node:path';
+import vm from 'node:vm';
 import { ROOT } from './lib.mjs';
 import { QA_ID, MAP_FILE, parseQaBank, starQuestions, checkMap, checkItemStructure } from './interview.mjs';
+import { DM_ID, DM_FILE, MATRIX_ID, parseMatrix, checkDefectMap } from './defect-map.mjs';
 
 const TODAY = new Date();
 const daysSince = (d) => (d ? Math.floor((TODAY - new Date(d)) / 86400000) : Infinity);
-const GENERATED_DOCS = ['INT-STAR-INDEX', 'INT-QUESTION-MAP'];
+const GENERATED_DOCS = ['INT-STAR-INDEX', 'INT-QUESTION-MAP', 'REF-DEFECT-MAP'];
 // STAR 讲稿 star.md 的必备章节（GOV-02 §3.7）；按出现顺序检查标题行
 const STAR_SECTIONS = ['适用问题', '30 秒版', '2 分钟版', 'Situation', 'Task', 'Action', 'Result', '追问', '易错', '复盘'];
 const STAR_MIN_FOLLOWUPS = 5;
@@ -217,6 +219,28 @@ export function validate() {
         const caseText = (id) => { const c = caseById.get(id); return c ? c.narrative + '\n' + JSON.stringify(c.facts) : null; };
         for (const it of qa.items) checkItemStructure(it, 'zh', byId.get(it.id), caseText).forEach((m) => E(qaDoc.path, `${it.id}：${m}`));
       }
+    }
+  }
+
+  // ---------- 缺陷图谱 ----------
+  // registry/defect-map.json：分类表里每个失效模式恰好一条，引用的检测矩阵行存在且唯一，说明中英文都有、链接有效。
+  // 案例数与排名由构建按 case.json 统计，check-dist 核对生成结果；没有加载检测矩阵时（如自测沙盒）不查矩阵行和链接。
+  const dmPath = path.join(ROOT, DM_FILE);
+  if (!fs.existsSync(dmPath)) E(DM_FILE, `缺少 ${DM_FILE}（缺陷图谱 ${DM_ID} 的数据）`);
+  else {
+    let dmap = null;
+    try { dmap = JSON.parse(fs.readFileSync(dmPath, 'utf8')); } catch (e) { E(DM_FILE, `无法解析: ${e.message}`); }
+    if (dmap) {
+      const mx = docs.find((d) => d.id === MATRIX_ID);
+      // 加载了参考文档却没有检测矩阵、或英文文档里没有检测矩阵时报错，避免缺陷图谱静默不生成（沙盒里没有参考文档时不查）
+      if (!mx && docs.some((d) => d.docType === 'reference')) E(DM_FILE, `缺少检测矩阵 ${MATRIX_ID}，缺陷图谱 ${DM_ID} 无法生成`);
+      if (mx) {
+        const enPath = path.join(ROOT, 'site', 'docs-en.js');
+        let enMx = null;
+        try { const w = {}; vm.runInNewContext(fs.readFileSync(enPath, 'utf8').replace(/^\uFEFF/, ''), { window: w }); enMx = (w.__DOCS_EN__ || {})[MATRIX_ID]; } catch { enMx = null; }
+        if (!enMx || !enMx.content) E(DM_FILE, `site/docs-en.js 里缺少英文检测矩阵 ${MATRIX_ID}，英文缺陷图谱 ${DM_ID} 无法生成`);
+      }
+      checkDefectMap(dmap, tx.failureModes, mx ? parseMatrix(mx.content) : null, mx ? docIds : null).forEach((m) => E(DM_FILE, m));
     }
   }
 

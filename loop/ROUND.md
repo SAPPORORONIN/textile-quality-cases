@@ -54,7 +54,7 @@
 - **法规**：不新增、不修改 `registry/regulations.json`；只引用已有条目。需要的法规不在注册表里，就换选题。
 - **标准**：优先用已有条目；确有必要可新增，`edition` 和 `verifiedAt` 必须为 `null`，`title` 只写你确定的正式名称，不确定的写进 `notes` 说明“名称待核实”；同时在 `site/registry-en.js` 补英文。
 - **指标**：确有必要可在 `registry/metrics.json` 新增，写清单位、类型、方向、是否允许 Cpk 与定义（定义要写测试方法与条件）；同时在 `site/registry-en.js` 补英文；新方向值要在 `site/i18n.js` 的 `reg.met.dir` 中补中英文名称。
-- **失效模式**：现有的都不合适才在 `registry/taxonomy.json` 新增，并在 `site/i18n.js` 的 `tx.failureModes` 中补中英文名称。
+- **失效模式**：现有的都不合适才在 `registry/taxonomy.json` 新增，并在 `site/i18n.js` 的 `tx.failureModes` 中补中英文名称；同时在 `registry/defect-map.json` 补一条（`kind` 写 `product` 或 `process`，`matrixRows` 只填检测矩阵里已有行的第一列文字，没有就留空，不新增检测方法），否则校验器报错。
 - 不修改任何已有的注册表条目、已有案例、治理文件、模板、SOP。
 
 ## 6. 机器检查
