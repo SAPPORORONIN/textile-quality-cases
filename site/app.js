@@ -305,7 +305,7 @@
   // Documents grouped by what readers use them for; any document not listed lands under "Other" in its tab.
   const DOC_GROUPS = {
     toolsList: { types: ['playbook'], groups: [['grp.tools.solve', ['PB-8D', 'PB-RCA', 'PB-DMAIC']], ['grp.tools.prevent', ['PB-FMEA', 'PB-QCP']], ['grp.tools.stats', ['PB-AQL', 'PB-MSA', 'PB-SPC', 'PB-DOE']]] },
-    sopsList: { types: ['sop'], groups: [['grp.sops.base', ['SOP-BASE-00', 'SOP-BASE-01', 'SOP-BASE-02', 'SOP-BASE-03', 'SOP-F04', 'SOP-F12', 'SOP-F14', 'SOP-F16']], ['grp.sops.proc', ['SOP-PPM', 'SOP-IQC', 'SOP-8D', 'SOP-RCL']], ['grp.sops.collab', ['SOP-DFQ', 'SOP-FABRIC', 'SOP-SOURCING', 'SOP-COMPLIANCE']]] },
+    sopsList: { types: ['sop'], groups: [['grp.sops.base', ['SOP-BASE-00', 'SOP-BASE-01', 'SOP-BASE-02', 'SOP-BASE-03', 'SOP-F04', 'SOP-F12', 'SOP-F13', 'SOP-F14', 'SOP-F16', 'SOP-F17', 'SOP-F24']], ['grp.sops.proc', ['SOP-PPM', 'SOP-IQC', 'SOP-8D', 'SOP-RCL']], ['grp.sops.collab', ['SOP-DFQ', 'SOP-FABRIC', 'SOP-SOURCING', 'SOP-COMPLIANCE']]] },
     refList: { types: ['reference'], groups: [['grp.regs.guides', ['REF-US-REGS', 'REF-CPSIA', 'REF-TEST-MATRIX']]] },
     fwList: { types: ['framework'], groups: [['grp.frameworks', ['FW-QMM', 'FW-SQA', 'FW-COQ', 'FW-QDA']]], noTitle: true },
     intList: { types: ['interview'], groups: [['grp.int.main', ['INT-QA-BANK', 'INT-STAR-INDEX', 'INT-CONFLICT']], ['grp.int.rule', ['GOV-08']]] },
@@ -336,14 +336,15 @@
     'SOP-8D': ['客户投诉与 8D', 'Complaints and 8D'], 'SOP-RCL': ['召回与市场纠正', 'Recall and corrective action'],
     'SOP-F04': ['化学品与限用物质', 'Chemicals and restricted substances'], 'SOP-F12': ['中期检验', 'Inline inspection'],
     'SOP-F14': ['尾查、终检与放行', 'Final inspection and release'], 'SOP-F16': ['送检与报告审核', 'Testing and report review'],
+    'SOP-F13': ['断针与利器管控', 'Needles and sharp tools'], 'SOP-F17': ['包装、标签与出货', 'Packing, labels and shipment'], 'SOP-F24': ['变更控制', 'Change control'],
     'PB-FMEA': ['FMEA', 'FMEA'], 'PB-QCP': ['控制计划', 'Control plan'], 'PB-DOE': ['DOE 实验设计', 'DOE'],
     'PB-AQL': ['AQL 抽检', 'AQL sampling'], 'PB-SPC': ['SPC 与 Cpk', 'SPC and Cpk'], 'PB-MSA': ['MSA 测量系统分析', 'MSA'],
     'PB-8D': ['8D', '8D'], 'PB-RCA': ['鱼骨图与 5-Why', 'Fishbone and 5-Why'], 'PB-DMAIC': ['DMAIC', 'DMAIC'],
   };
   const LIFECYCLE = [
-    ['development', ['SOP-SOURCING', 'SOP-DFQ', 'SOP-FABRIC', 'SOP-PPM'], ['PB-FMEA', 'PB-QCP', 'PB-DOE']],
-    ['production', ['SOP-IQC', 'SOP-F04', 'SOP-F12'], ['PB-QCP', 'PB-AQL', 'PB-SPC', 'PB-MSA']],
-    ['shipment', ['SOP-F14', 'SOP-F16', 'SOP-COMPLIANCE'], ['PB-AQL']],
+    ['development', ['SOP-SOURCING', 'SOP-DFQ', 'SOP-FABRIC', 'SOP-PPM', 'SOP-F24'], ['PB-FMEA', 'PB-QCP', 'PB-DOE']],
+    ['production', ['SOP-IQC', 'SOP-F04', 'SOP-F12', 'SOP-F13'], ['PB-QCP', 'PB-AQL', 'PB-SPC', 'PB-MSA']],
+    ['shipment', ['SOP-F14', 'SOP-F16', 'SOP-F17', 'SOP-COMPLIANCE'], ['PB-AQL']],
     ['post-market', ['SOP-8D', 'SOP-RCL'], ['PB-8D', 'PB-RCA', 'PB-DMAIC']],
   ];
   const chip = (id) => {

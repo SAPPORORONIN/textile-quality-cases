@@ -4,7 +4,7 @@ title: "优秀 OEM/ODM 工厂 SOP 基座：定位与使用说明"
 docType: "sop"
 owner: null
 status: "draft"
-version: "0.4.0"
+version: "0.5.0"
 reviewedAt: null
 updatedAt: "2026-12-13"
 ---
@@ -106,6 +106,6 @@ updatedAt: "2026-12-13"
 
 ## 六、 和后续工作的关系
 
-- 已在本基座上展开的工厂 SOP：[SOP-F04](doc:SOP-F04) 化学品与限用物质、[SOP-F12](doc:SOP-F12) 中期检验、[SOP-F14](doc:SOP-F14) 尾查与终检、[SOP-F16](doc:SOP-F16) 送检与报告审核；其余按 [SOP 目录](doc:SOP-BASE-02) 和 [映射结果](doc:SOP-BASE-03) 的优先级继续补；
+- 已在本基座上展开的工厂 SOP：[SOP-F04](doc:SOP-F04) 化学品与限用物质、[SOP-F12](doc:SOP-F12) 中期检验、[SOP-F13](doc:SOP-F13) 断针与利器管控、[SOP-F14](doc:SOP-F14) 尾查与终检、[SOP-F16](doc:SOP-F16) 送检与报告审核、[SOP-F17](doc:SOP-F17) 包装标签与出货、[SOP-F24](doc:SOP-F24) 变更控制；其余按 [SOP 目录](doc:SOP-BASE-02) 和 [映射结果](doc:SOP-BASE-03) 的优先级继续补；
 - 现有 8 份品牌视角 SOP 已分为品牌作业程序和跨部门协作指南两组，每份开头链接到对应的工厂 SOP；
 - 新写的 SOP 一律按 [统一 SOP 模板](doc:TPL-SOP) 写。
