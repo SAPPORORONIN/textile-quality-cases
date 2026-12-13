@@ -77,6 +77,7 @@ const consistency = [
 const enChecks = [
   ['中英文档链接不一致', (d) => { const p = path.join(d, 'site', 'docs-en.js'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace('[GOV-07](doc:GOV-07)', 'GOV-07')); }, '中英文档链接不一致'],
   ['英文题库缺少固定结构', (d) => { const p = path.join(d, 'site', 'docs-en.js'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace('**Common follow-ups**', '**Follow-ups**')); }, '英文 Q1：缺少固定结构'],
+  ['英文本人经历题示例缺少替换提示', (d) => { const p = path.join(d, 'site', 'docs-en.js'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace('**What to replace**', '**Replace**')); }, '英文 P1：示例答案缺少固定结构「What to replace」'],
 ];
 
 // 面试题库与题目→案例对照表（validate.mjs）：依赖整套题库和讲稿，在整库副本里注入错误
@@ -85,7 +86,11 @@ const editMap = (dir, fn) => editFile(dir, 'registry/interview-map.json', (t) =>
 const fullChecks = [
   ['面试题缺少固定结构', (d) => editFile(d, 'interview/qa-bank.md', (t) => t.replace('**常见追问**', '**追问**')), 'Q1：缺少固定结构「常见追问」'],
   ['题库题案例不足', (d) => editMap(d, (m) => { m.entries.find((e) => e.id === 'Q3').cases.splice(1); }), 'Q3 需要 2–3 个案例'],
-  ['本人经历题配了案例', (d) => editMap(d, (m) => { m.entries.find((e) => e.id === 'P1').cases.push(['HT-001', 1]); }), 'P1 是只给框架的本人经历题'],
+  ['本人经历题配了案例', (d) => editMap(d, (m) => { m.entries.find((e) => e.id === 'P1').cases.push(['HT-001', 1]); }), 'P1 是本人经历题，不能配案例'],
+  ['本人经历题框架部分链接案例', (d) => editFile(d, 'interview/qa-bank.md', (t) => t.replace('1. 团队规模和职责（一句话）；', '1. 团队规模和职责（一句话，见 [APP-012](case:APP-012)）；')), 'P1：本人经历题的答题框架部分不能链接案例'],
+  ['本人经历题示例缺少替换提示', (d) => editFile(d, 'interview/qa-bank.md', (t) => t.replace('**替换提示**', '**替换**')), 'P1：示例答案缺少固定结构「替换提示」'],
+  ['本人经历题示例没有标明示例', (d) => editFile(d, 'interview/qa-bank.md', (t) => t.replace('> “（示例）我带', '> “我带')), 'P1：示例答案的 30 秒版要以“（示例）”标明是示例'],
+  ['反问示例缺少示例提问', (d) => editFile(d, 'interview/qa-bank.md', (t) => t.replace('**示例提问**', '**提问**')), 'P5：示例答案缺少固定结构「示例提问」'],
   ['讲稿问法行号超出范围', (d) => editMap(d, (m) => { m.entries.find((e) => e.id === 'Q1').cases[0][1] = 9; }), '超出范围'],
   ['对照表题号与题库不一致', (d) => editMap(d, (m) => { m.entries.pop(); }), '题号与题库不一致'],
   ['练习案例不是对照表第一个', (d) => editFile(d, 'interview/qa-bank.md', (t) => t.replace('（以 [APP-012](case:APP-012) 练习）', '（以 [SYS-001](case:SYS-001) 练习）')), 'Q1：2 分钟版的练习案例'],

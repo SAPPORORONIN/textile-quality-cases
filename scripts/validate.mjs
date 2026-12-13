@@ -196,7 +196,7 @@ export function validate() {
   }
 
   // ---------- 面试题库与题目→案例对照表 ----------
-  // 题库在时才检查：题号与 registry/interview-map.json 一一对应；题库题、行为题有 2–3 个带讲稿的案例，问法行号有效；每题按固定结构写；本人经历题只给框架
+  // 题库在时才检查：题号与 registry/interview-map.json 一一对应；题库题、行为题有 2–3 个带讲稿的案例，问法行号有效；每题按固定结构写；本人经历题不配案例，框架部分不链接案例，示例答案按固定结构写
   const qaDoc = docs.find((d) => d.id === QA_ID);
   if (qaDoc) {
     const mapPath = path.join(ROOT, MAP_FILE);
