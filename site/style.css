@@ -321,6 +321,9 @@ details[open] > summary { border-bottom: 1px solid var(--border); margin-bottom:
   font-size: 14.5px;
 }
 .reader-body blockquote p { margin: 4px 0; }
+.reader-body blockquote ul, .reader-body blockquote ol { margin: 6px 0; }
+.reader-body li > ul, .reader-body li > ol { margin: 4px 0; }
+.reader-body li > blockquote { margin: 8px 0 6px; }
 .reader-body pre { background: var(--surface-2); padding: 12px 14px; border-radius: var(--radius-sm); overflow-x: auto; font-size: 13px; line-height: 1.6; border: 1px solid var(--border); }
 .reader-body pre code { background: none; border: 0; padding: 0; }
 .reader-body hr { border: 0; border-top: 1px solid var(--border); margin: 26px 0; }

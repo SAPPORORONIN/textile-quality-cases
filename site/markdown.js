@@ -13,17 +13,32 @@
       return `<a href="${esc(safe)}" target="_blank" rel="noopener">${label}</a>`;
     });
 
-  const toHtml = (markdown) => {
+  // opts.lineBreaks: every text line is its own paragraph (used inside blockquotes, where
+  // each line of a quoted answer is written as a separate sentence or point).
+  const toHtml = (markdown, opts = {}) => {
     const lines = String(markdown || '').replaceAll('\r\n', '\n').split('\n');
     const out = [];
-    let para = [], listType = null, table = null, inCode = false, code = [];
+    let para = [], table = null, inCode = false, code = [], quote = null;
+    // Open lists, outermost first: { type, indent, liOpen }. Deeper-indented items nest
+    // inside the open list item.
+    const lists = [];
     const flushPara = () => { if (para.length) { out.push(`<p>${inline(para.join(' '))}</p>`); para = []; } };
-    const closeList = () => { if (listType) out.push(`</${listType}>`); listType = null; };
+    const popList = () => { const l = lists.pop(); if (l.liOpen) out.push('</li>'); out.push(`</${l.type}>`); };
+    const closeList = () => { while (lists.length) popList(); };
     const flushTable = () => {
       if (!table) return;
       const [head, ...rows] = table;
       out.push(`<div class="table-wrap"><table><thead><tr>${head.map((c) => `<th>${inline(c.trim())}</th>`).join('')}</tr></thead><tbody>${rows.map((r) => `<tr>${r.map((c) => `<td>${inline(c.trim())}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`);
       table = null;
+    };
+    // A run of quoted lines ("> ...", indented or not) becomes one blockquote whose inner
+    // markdown is rendered recursively, so lists and nested lists inside it work.
+    // GitHub-style callout markers ("> [!NOTE]") are dropped, as before.
+    const flushQuote = () => {
+      if (!quote) return;
+      const inner = quote.lines.filter((l) => !/^\[!/.test(l.trim())).join('\n');
+      if (inner.trim()) out.push(`<blockquote>${toHtml(inner, { lineBreaks: true })}</blockquote>`);
+      quote = null;
     };
     for (const line of lines) {
       if (inCode) {
@@ -31,6 +46,19 @@
         else code.push(line);
         continue;
       }
+      const q = line.match(/^(\s*)>\s?(.*)$/);
+      if (q) {
+        if (!quote) {
+          flushPara(); flushTable();
+          // An indented quote right under an open list item belongs to that item.
+          const indent = q[1].length;
+          while (lists.length && !(indent > lists[lists.length - 1].indent && lists[lists.length - 1].liOpen)) popList();
+          quote = { lines: [] };
+        }
+        quote.lines.push(q[2]);
+        continue;
+      }
+      flushQuote();
       if (/^```/.test(line.trim())) { flushPara(); closeList(); flushTable(); inCode = true; continue; }
       if (/^\|.*\|$/.test(line.trim())) {
         flushPara(); closeList();
@@ -43,21 +71,31 @@
       const h = line.match(/^(#{1,6})\s+(.+)$/);
       if (h) { flushPara(); closeList(); const lv = Math.min(h[1].length + 1, 6); out.push(`<h${lv}>${inline(h[2])}</h${lv}>`); continue; }
       if (/^---+$/.test(line.trim())) { flushPara(); closeList(); out.push('<hr>'); continue; }
-      const q = line.match(/^>\s?(.*)$/);
-      if (q) { flushPara(); closeList(); if (!/^\[!/.test(q[1])) out.push(`<blockquote>${inline(q[1])}</blockquote>`); continue; }
-      const ul = line.match(/^\s*[-*+]\s+(.+)$/);
-      const ol = line.match(/^\s*\d+\.\s+(.+)$/);
-      if (ul || ol) {
+      const li = line.match(/^(\s*)([-*+]|\d+\.)\s+(.+)$/);
+      if (li) {
         flushPara();
-        const t = ul ? 'ul' : 'ol';
-        if (listType !== t) { closeList(); listType = t; out.push(`<${t}>`); }
-        out.push(`<li>${inline((ul || ol)[1].replace(/^\[( |x)\]\s*/, (m, x) => (x === 'x' ? '☑ ' : '☐ ')))}</li>`);
+        const indent = li[1].length;
+        const t = /^\d/.test(li[2]) ? 'ol' : 'ul';
+        while (lists.length && indent < lists[lists.length - 1].indent) popList();
+        let top = lists[lists.length - 1];
+        if (top && indent >= top.indent + 2 && top.liOpen) {
+          // Nested list inside the open item.
+          top = { type: t, indent, liOpen: false }; lists.push(top); out.push(`<${t}>`);
+        } else if (top && top.type !== t) {
+          popList(); top = null;
+        } else if (top && top.liOpen) {
+          out.push('</li>'); top.liOpen = false;
+        }
+        if (!top) { top = { type: t, indent, liOpen: false }; lists.push(top); out.push(`<${t}>`); }
+        out.push(`<li>${inline(li[3].replace(/^\[( |x)\]\s*/, (m, x) => (x === 'x' ? '☑ ' : '☐ ')))}`);
+        top.liOpen = true;
         continue;
       }
       if (!line.trim()) { flushPara(); closeList(); continue; }
       para.push(line.trim());
+      if (opts.lineBreaks) flushPara();
     }
-    flushPara(); closeList(); flushTable();
+    flushQuote(); flushPara(); closeList(); flushTable();
     if (inCode) out.push(`<pre><code>${esc(code.join('\n'))}</code></pre>`);
     return out.join('\n');
   };
