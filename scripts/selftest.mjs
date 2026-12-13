@@ -78,6 +78,14 @@ const enChecks = [
   ['中英文档链接不一致', (d) => { const p = path.join(d, 'site', 'docs-en.js'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace('[GOV-07](doc:GOV-07)', 'GOV-07')); }, '中英文档链接不一致'],
   ['英文题库缺少固定结构', (d) => { const p = path.join(d, 'site', 'docs-en.js'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace('**Common follow-ups**', '**Follow-ups**')); }, '英文 Q1：缺少固定结构'],
   ['英文本人经历题示例缺少替换提示', (d) => { const p = path.join(d, 'site', 'docs-en.js'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace('**What to replace**', '**Replace**')); }, '英文 P1：示例答案缺少固定结构「What to replace」'],
+  ['英文本人经历题示例缺少虚构说明', (d) => { const p = path.join(d, 'site', 'docs-en.js'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace('> Fictional example, not anyone', '> Not anyone')); }, '英文 P1：示例答案的第一行要以“Fictional example”说明是虚构的'],
+  ['英文本人经历题示例出现案例中没有的数字', (d) => { const p = path.join(d, 'site', 'docs-en.js'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace('I led 8 QA engineers', 'I led 137 QA engineers')); }, '英文 P1：示例答案的数字在所引案例（APP-012）中找不到：137'],
+];
+
+// dist/ 检查（check-dist.mjs）：index.html 的 dist/ 缓存键要按文件内容生成，在整库副本里注入错误
+const distChecks = [
+  ['dist 缓存键过期', (d) => { const p = path.join(d, 'index.html'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace(/dist\/catalog\.js\?v=[0-9a-f]+/, 'dist/catalog.js?v=00000000')); }, 'catalog.js 应为 ?v='],
+  ['dist 缺少缓存键', (d) => { const p = path.join(d, 'index.html'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace(/dist\/docs-en-gen\.js\?v=[0-9a-f]+/, 'dist/docs-en-gen.js')); }, 'docs-en-gen.js 应为 ?v=']
 ];
 
 // 面试题库与题目→案例对照表（validate.mjs）：依赖整套题库和讲稿，在整库副本里注入错误
@@ -90,6 +98,9 @@ const fullChecks = [
   ['本人经历题框架部分链接案例', (d) => editFile(d, 'interview/qa-bank.md', (t) => t.replace('1. 团队规模和职责（一句话）；', '1. 团队规模和职责（一句话，见 [APP-012](case:APP-012)）；')), 'P1：本人经历题的答题框架部分不能链接案例'],
   ['本人经历题示例缺少替换提示', (d) => editFile(d, 'interview/qa-bank.md', (t) => t.replace('**替换提示**', '**替换**')), 'P1：示例答案缺少固定结构「替换提示」'],
   ['本人经历题示例没有标明示例', (d) => editFile(d, 'interview/qa-bank.md', (t) => t.replace('> “（示例）我带', '> “我带')), 'P1：示例答案的 30 秒版要以“（示例）”标明是示例'],
+  ['本人经历题示例缺少虚构说明', (d) => editFile(d, 'interview/qa-bank.md', (t) => t.replace('> 虚构示例，不是任何人的真实经历；细节可在 [APP-012]', '> 不是任何人的真实经历；细节可在 [APP-012]')), 'P1：示例答案的第一行要以“虚构示例”说明是虚构的'],
+  ['本人经历题示例出现案例中没有的数字', (d) => editFile(d, 'interview/qa-bank.md', (t) => t.replace('我带 8 名 QA 工程师', '我带 137 名 QA 工程师')), 'P1：示例答案的数字在所引案例（APP-012）中找不到：137'],
+  ['本人经历题示例数字写进替换提示后不报', (d) => editFile(d, 'interview/qa-bank.md', (t) => t.replace('我带 8 名 QA 工程师', '我带 137 名 QA 工程师').replace('团队人数（8 名是示例数字）', '团队人数（137 名是示例数字）')), null],
   ['反问示例缺少示例提问', (d) => editFile(d, 'interview/qa-bank.md', (t) => t.replace('**示例提问**', '**提问**')), 'P5：示例答案缺少固定结构「示例提问」'],
   ['讲稿问法行号超出范围', (d) => editMap(d, (m) => { m.entries.find((e) => e.id === 'Q1').cases[0][1] = 9; }), '超出范围'],
   ['对照表题号与题库不一致', (d) => editMap(d, (m) => { m.entries.pop(); }), '题号与题库不一致'],
@@ -178,12 +189,22 @@ for (const [name, mutate, expect] of enChecks) {
   if (!ok) { failed += 1; console.log(out.split('\n').filter((l) => l.startsWith('ERROR')).slice(0, 5).join('\n')); }
   fs.rmSync(dir, { recursive: true, force: true });
 }
+for (const [name, mutate, expect] of distChecks) {
+  const dir = fullCopy();
+  mutate(dir);
+  const r = spawnSync(process.execPath, [path.join(dir, 'scripts', 'check-dist.mjs')], { cwd: dir, encoding: 'utf8' });
+  const out = r.stdout + r.stderr;
+  const ok = r.status === 1 && out.includes(expect);
+  console.log(`${ok ? 'PASS' : 'FAIL'}  ${name}`);
+  if (!ok) { failed += 1; console.log(out.split('\n').filter((l) => l.startsWith('ERROR')).slice(0, 5).join('\n')); }
+  fs.rmSync(dir, { recursive: true, force: true });
+}
 for (const [name, mutate, expect] of fullChecks) {
   const dir = fullCopy();
   mutate(dir);
   const r = run(dir);
   const out = r.stdout + r.stderr;
-  const ok = r.status === 1 && out.includes(expect);
+  const ok = expect === null ? r.status === 0 : r.status === 1 && out.includes(expect);
   console.log(`${ok ? 'PASS' : 'FAIL'}  ${name}`);
   if (!ok) { failed += 1; console.log(out.split('\n').filter((l) => l.includes('ERROR') || l.includes('错误')).slice(0, 5).join('\n')); }
   fs.rmSync(dir, { recursive: true, force: true });

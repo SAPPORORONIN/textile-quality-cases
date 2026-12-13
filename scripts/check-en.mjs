@@ -145,7 +145,9 @@ if (!ids.length) {
     if (ga !== gb) E(QA_ID, `英文题库模块划分与中文不一致：中文 ${ga}；英文 ${gb}`);
     const mp = path.join(root, MAP_FILE);
     const byId = fs.existsSync(mp) ? new Map((JSON.parse(fs.readFileSync(mp, 'utf8')).entries || []).map((e) => [e.id, e.cases || []])) : new Map();
-    for (const it of b.items) checkItemStructure(it, 'en', byId.get(it.id)).forEach((m) => E(QA_ID, `英文 ${it.id}：${m}`));
+    // 示例答案的数字：在所引案例的中英文叙述和结构化字段中核对
+    const caseText = (id) => { const c = C.cases.find((x) => x.id === id); return c ? JSON.stringify(c) + '\n' + ((EN[id] || {}).narrative || '') + '\n' + JSON.stringify(EN[id] || {}) : null; };
+    for (const it of b.items) checkItemStructure(it, 'en', byId.get(it.id), caseText).forEach((m) => E(QA_ID, `英文 ${it.id}：${m}`));
     // 对照表引用的讲稿问法在英文讲稿里也要存在（英文对照表按同一行号取问法）
     for (const [qid, list] of byId) for (const [cid, qi] of list) {
       const n = starQuestions((EN[cid] || {}).star).length;

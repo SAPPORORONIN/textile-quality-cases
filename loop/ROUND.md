@@ -48,7 +48,7 @@
 ## 4. 写英文版
 - 在每个新案例的目录下写两个文件：`case.en.json`（字段与现有案例一致：`title, summary, headline, product, order, ledger, disposition, metricNotes, reviewNotes`）与 `case.en.md`（英文叙述）。站点用的 `dist/cases-en.js` 由构建生成，不要手工修改。持续改进/门禁类的 `order`、`ledger`、`disposition` 为 `null`；事故类要逐项翻译台账与处置（条目数与中文相同）；
 - `case.en.md` 的章节、段落、列表、表格与 `case.md` **一一对应**，标题编号用 `## 1.` 而不是 `## 一、`；中文的每个数字都要在英文中出现（写阿拉伯数字，“万”换算成完整数字）；`headline` 的格式与现有条目一致（`<指标英文名> <前值> ⟴ <后值> <单位>`）；
-- 每次修改了 `site/registry-en.js` 或 `site/i18n.js`，把 `index.html` 中对应 `<script>` 的 `?v=` 数字加 1。
+- 每次修改了 `site/registry-en.js` 或 `site/i18n.js`，把 `index.html` 中对应 `<script>` 的 `?v=` 数字加 1。`index.html` 中 `dist/` 脚本的 `?v=` 由 `npm run build` 按文件内容生成，不要手改。
 
 ## 5. 注册表（尽量不动）
 - **法规**：不新增、不修改 `registry/regulations.json`；只引用已有条目。需要的法规不在注册表里，就换选题。

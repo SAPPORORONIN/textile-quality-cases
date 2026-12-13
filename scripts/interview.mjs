@@ -1,5 +1,6 @@
 // 面试层的共用解析：题库（INT-QA-BANK）的模块与题目、讲稿“适用问题”表、题目→案例对照表（INT-QUESTION-MAP）的生成与检查。
 // 不读文件：调用方传入文本与数据，供 build、validate、check-en 共用。
+import { extractNumbers } from './lib.mjs';
 
 export const QA_ID = 'INT-QA-BANK';
 export const MAP_ID = 'INT-QUESTION-MAP';
@@ -21,8 +22,8 @@ export const kindOf = (id) => (id.startsWith('P') ? 'own' : 'case');
 // 本人经历题在框架之后可以附一份标明“示例”的参考答案（虚构，细节借用示例案例）。
 // 有 30 秒版时按 30 秒版、2 分钟版、常见追问、替换提示、对应案例的顺序写；反问题没有故事，按示例提问、替换提示写。
 export const OWN_EXAMPLE = {
-  zh: { start: '**示例答案**', short: '**30 秒版（示例）**', long: '**2 分钟版（示例）**', followups: '**常见追问**', replace: '**替换提示**', cases: '**对应案例**', questions: '**示例提问**', tag: '（示例）' },
-  en: { start: '**Example answer**', short: '**30-second version (example)**', long: '**2-minute version (example)**', followups: '**Common follow-ups**', replace: '**What to replace**', cases: '**Matching cases**', questions: '**Example questions**', tag: '(Example)' }
+  zh: { start: '**示例答案**', note: '> 虚构示例', short: '**30 秒版（示例）**', long: '**2 分钟版（示例）**', followups: '**常见追问**', replace: '**替换提示**', cases: '**对应案例**', questions: '**示例提问**', tag: '（示例）', ownFigure: '示例数字' },
+  en: { start: '**Example answer**', note: '> Fictional example', short: '**30-second version (example)**', long: '**2-minute version (example)**', followups: '**Common follow-ups**', replace: '**What to replace**', cases: '**Matching cases**', questions: '**Example questions**', tag: '(Example)', ownFigure: 'example figure' }
 };
 
 function checkOwnExample(body, lang, frameEnd) {
@@ -34,6 +35,8 @@ function checkOwnExample(body, lang, frameEnd) {
   if (ex < 0) return probs;
   if (ex < frameEnd) probs.push('示例答案应放在答题框架之后');
   const tail = body.slice(ex);
+  const note = tail.split('\n').slice(1).find((l) => l.trim()) || '';
+  if (!note.startsWith(X.note)) probs.push(`示例答案的第一行要以“${X.note.slice(2)}”说明是虚构的（GOV-08）`);
   const seq = tail.includes(X.short) ? [X.short, X.long, X.followups, X.replace, X.cases] : [X.questions, X.replace];
   let pos = -1;
   const at = {};
@@ -56,6 +59,41 @@ function checkOwnExample(body, lang, frameEnd) {
     if (!tail.slice(at[X.replace], end).split('\n').some((l) => /^-\s/.test(l))) probs.push('替换提示至少要列一条');
   }
   if (at[X.cases] !== undefined && !/\]\(case:[A-Z]+-\d{3}\)/.test(tail.slice(at[X.cases]).split('\n')[0])) probs.push('示例答案的对应案例至少链接一个案例');
+  return probs;
+}
+
+// 示例答案的数字：有 30 秒版的示例答案，从“示例答案”到“替换提示”之前出现的数字，都要能在示例答案链接的案例里找到。
+// 口径同 STAR 讲稿“只引用本案已有数字”（validate checkStar）：按完整数字匹配，允许按显示精度舍入，10 以内的整数不查。
+// 案例里没有、示例自己加的数字，要在替换提示里写在含“示例数字”（英文 example figure）的那一条，这一条里的数字不再报。
+// 不查的部分：结构标记行（如“30 秒版”）、题号引用（Q10、B3）；英文 million、thousand 这类词不换算（数值在 10 以内的照例跳过）。
+// caseText(id) 返回该案例可核对的全部文本（叙述加结构化字段），案例不存在时返回 null。
+export function checkOwnExampleNumbers(body, lang, caseText) {
+  const X = OWN_EXAMPLE[lang];
+  const ex = body.indexOf(X.start);
+  if (ex < 0) return [];
+  const tail = body.slice(ex);
+  const r = tail.indexOf(X.replace);
+  if (!tail.includes(X.short) || r < 0) return [];
+  const cited = [...new Set([...tail.matchAll(/\]\(case:([A-Z]+-\d{3})\)/g)].map((m) => m[1]))];
+  if (!cited.length) return [];
+  const probs = [];
+  const known = [];
+  for (const id of cited) {
+    const t = caseText(id);
+    if (t == null) { probs.push(`示例答案引用的案例 ${id} 找不到，无法核对数字`); continue; }
+    known.push(...extractNumbers(t).map((x) => x.value));
+  }
+  const replace = tail.slice(r).split(X.cases)[0];
+  const lower = X.ownFigure.toLowerCase();
+  const declared = replace.split('\n').filter((l) => l.toLowerCase().includes(lower)).flatMap((l) => extractNumbers(l).map((x) => x.value));
+  const text = tail.slice(0, r).split('\n').filter((l) => !/^\*\*[^*]+\*\*\s*$/.test(l.trim())).join('\n').replace(/\b[QBP]\d{1,2}\b/g, ' ');
+  const missing = new Set();
+  for (const x of extractNumbers(text)) {
+    if (x.small) continue;
+    const ok = (v) => Math.abs(v - x.value) <= x.tol + 1e-9;
+    if (!known.some(ok) && !declared.some(ok)) missing.add(x.text);
+  }
+  if (missing.size) probs.push(`示例答案的数字在所引案例（${cited.join('、')}）中找不到：${[...missing].join('、')}；换成案例里的数字，或在替换提示里写明是“${X.ownFigure}”`);
   return probs;
 }
 
@@ -95,7 +133,8 @@ export function starQuestions(content) {
 }
 
 // 题目正文的结构检查；返回问题清单（字符串），中英文共用
-export function checkItemStructure(item, lang, mapCases) {
+// caseText 可选：传入时，本人经历题的示例答案还要核对数字（见 checkOwnExampleNumbers）
+export function checkItemStructure(item, lang, mapCases, caseText) {
   const probs = [];
   const kind = kindOf(item.id);
   const marks = MARKERS[lang][kind];
@@ -105,7 +144,7 @@ export function checkItemStructure(item, lang, mapCases) {
     if (i < 0) { probs.push(`缺少固定结构「${m.replaceAll('*', '')}」或顺序不对`); continue; }
     pos = i;
   }
-  if (kind === 'own') return probs.concat(checkOwnExample(item.body, lang, pos));
+  if (kind === 'own') return probs.concat(checkOwnExample(item.body, lang, pos), caseText ? checkOwnExampleNumbers(item.body, lang, caseText) : []);
   // 2 分钟版标题行里“以 X 练习”的案例必须是对照表的第一个案例
   const sm = item.body.indexOf(marks[1]);
   if (sm >= 0 && mapCases && mapCases.length) {

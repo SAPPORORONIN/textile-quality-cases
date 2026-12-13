@@ -1,10 +1,18 @@
 import fs from 'node:fs';
+import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import vm from 'node:vm';
 import { ROOT, loadRegistries, loadCases, loadDocs, headlineText, resolvePath, PLACEHOLDER } from './lib.mjs';
 import { validate } from './validate.mjs';
 import { MAP_ID, MAP_FILE, QA_ID, parseQaBank, starQuestions, buildMapDoc } from './interview.mjs';
+
+// index.html 引用的 dist/ 脚本的缓存键（?v=）：按文件内容取 8 位哈希，catalog.js 不计构建时间 builtAt。
+// 内容不变键就不变，内容一变浏览器就取新文件。build 写入 index.html，check-dist 核对，不要手改。
+export const DIST_SCRIPTS = ['catalog.js', 'cases-en.js', 'docs-en-gen.js'];
+export const distKey = (content) => createHash('sha256').update(String(content).replace(/"builtAt":"[^"]*"/, '"builtAt":null')).digest('hex').slice(0, 8);
+export const distKeys = () => Object.fromEntries(DIST_SCRIPTS.map((f) => [f, distKey(fs.readFileSync(path.join(ROOT, 'dist', f), 'utf8'))]));
+export const stampIndex = (html, keys) => html.replace(/src="dist\/([\w.-]+\.js)(?:\?v=[^"]*)?"/g, (m, f) => (keys[f] ? `src="dist/${f}?v=${keys[f]}"` : m));
 
 const readMap = () => (fs.existsSync(path.join(ROOT, MAP_FILE)) ? JSON.parse(fs.readFileSync(path.join(ROOT, MAP_FILE), 'utf8')) : null);
 
@@ -130,5 +138,9 @@ if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   console.log(`Built dist/cases-en.js (${Object.keys(casesEn).length} cases)`);
   fs.writeFileSync(path.join(ROOT, 'dist', 'docs-en-gen.js'), `window.__DOCS_EN_GEN__ = ${JSON.stringify(buildDocsEnGen())};\n`, 'utf8');
   console.log('Built dist/docs-en-gen.js (INT-STAR-INDEX, INT-QUESTION-MAP)');
+  const indexPath = path.join(ROOT, 'index.html');
+  const keys = distKeys();
+  fs.writeFileSync(indexPath, stampIndex(fs.readFileSync(indexPath, 'utf8'), keys), 'utf8');
+  console.log(`Stamped index.html cache keys (${DIST_SCRIPTS.map((f) => `${f}?v=${keys[f]}`).join(', ')})`);
   console.log(`Built dist/catalog (${catalog.cases.length} cases, ${catalog.docs.length} docs, ${catalog.health.errors.length} errors, ${catalog.health.warnings.length} warnings)`);
 }
