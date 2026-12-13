@@ -17,7 +17,7 @@
 | :--- | :--- |
 | **Man** | On-site QA personnel were too junior (entry-level QC) to lead risk discussions; key factory roles were absent |
 | **Method** | No standardized agenda or checklist; no tracking system for pre-production meeting conclusions |
-| **Material** | Fabric and trim confirmation was disconnected from pre-production meetings — fabric confirmation was completed on the PD side, and QA saw the physical materials for the first time at the PP meeting |
+| **Material** | Fabric and trim confirmation was disconnected from pre-production meetings — fabric confirmation was completed on the PD side, and QA saw the physical materials for the first time at the PPM |
 | **Machine** | QCP and pre-production meetings were two independent processes with no linkage |
 | **Environment** | Factories viewed pre-production meetings as "a formality imposed by the brand" and had low engagement |
 
@@ -41,7 +41,7 @@
 | Agenda Item | Inspection Content | Red Flag Rule (any trigger → hold cutting) |
 | :--- | :--- | :--- |
 | **Fabric confirmation** | Compare bulk fabric against approved sample (color, hand feel, GSM) | Delta-E (CMC 2:1, D65/10 degrees) > 1.0 or GSM deviation > 5% |
-| **Trim confirmation** | Physical verification of zippers, buttons, interlining, elastic bands, etc. | Any trim not received or non-conforming to approved sample |
+| **Trim confirmation** | Physical verification of zippers, buttons, interlining, elastic bands, etc. | Any trim not received or nonconforming to approved sample |
 | **Fabric-trim compatibility** | Interlining-to-fabric fusing trial results, zipper-to-fabric color matching | Peel strength < minimum value or shrinkage rate difference > 2% |
 | **Dimensions and fit** | Confirm latest Tech Pack version, verify grading table, fit pre-production sample | Key dimension deviation > 1 cm on pre-production sample |
 | **Special processes** | Confirm process parameters and trial samples for print / embroidery / wash | No trial sample or trial sample not approved |
@@ -68,7 +68,7 @@ Action items generated from pre-production meetings are entered into the quality
 
 Risk findings from pre-production meetings are directly written into the PO's QCP:
 - High-risk process points → corresponding inspection points in the QCP are tightened (from sampling to 100% inspection, or increased inspection frequency)
-- Fabric-trim compatibility risks → additional first-piece confirmation points added to QCP
+- Fabric-trim compatibility risks → additional first-article confirmation points added to QCP
 - Historical lessons → targeted inspection items added to QCP
 
 ---
@@ -96,8 +96,8 @@ Two quarters after standardized pre-production meeting implementation:
 - **Situation**: "Three POs in a single quarter were rejected due to issues that were 'known before production but not addressed.' Post-mortem revealed that pre-production meetings were perfunctory — no standard agenda, key roles absent, and no tracking system for identified issues."
 - **Task**: "I was responsible for transforming pre-production meetings from a formality into a critical gate for risk interception."
 - **Action**:
-  1. Developed a standardized PP meeting SOP: 9-item mandatory checklist + red flag hold rules (any red flag triggers a hold on cutting, with QA authorized to issue the hold);
+  1. Developed a standardized PPM SOP: 9-item mandatory checklist + red flag hold rules (any red flag triggers a hold on cutting, with QA authorized to issue the hold);
   2. Mandated required attendees from the factory side (quality manager, cutting/sewing/special process supervisors), and upgraded the brand-side lead to QA engineer;
   3. Entered action items into the system for tracking, with automatic reminders for open items 3 days before cutting;
-  4. Linked PP meeting risk findings directly to the QCP, with tightened inspection for high-risk points.
+  4. Linked PPM risk findings directly to the QCP, with tightened inspection for high-risk points.
 - **Result**: "Pre-production interception rate rose from 22% to 68%, FTR improved from 87.5% to 94.2%. Investment included: SOP development, quality system development for the action tracking module, and training rollout across 35 factories. The most critical change was that rejections due to 'known before production but not addressed' issues dropped from 3.2 per quarter to 0.4."

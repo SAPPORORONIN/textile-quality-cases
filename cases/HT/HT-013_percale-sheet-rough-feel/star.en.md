@@ -30,8 +30,8 @@ updatedAt: "2026-12-12"
 ### Action
 1. **Quantify the complaints**: a keyword Pareto of touch complaints gave rough 14 (41%), stiff 9 (26%), scratchy 7 (21%) and sandpaper 4 (12%). Descriptions like 'didn't improve after washing' suggested it wasn't just a fabric characteristic.
 2. **5-Why for root cause**: auditing the supplier's pretreatment, I found they used a standard desizing process, not optimized for organic cotton, where size adheres more strongly, so residual size stiffened the yarn. There was also no bio-polishing step, so the surface had a lot of hairiness. Residual size dissolves slowly in cold home washing and takes 5–8 hot washes to soften noticeably, which is why consumers felt 'washing doesn't change it'. The other root cause was in e-commerce operations: the page said 'crisp and cool' but didn't explain percale's break-in behavior.
-3. **Adjust desizing**: I tuned parameters with the fabric supplier: amylase concentration +30%, temperature raised from 60°C to 70°C, dwell time extended from 30 to 45 minutes, targeting residual size < 0.5%, verified first on a 500-meter small lot.
-4. **Add bio-polishing**: after dyeing and before heat setting, an acid cellulase treatment at 2–3% owf, 50°C, 40 min to remove surface hairiness. Softness was assessed on a Handle-O-Meter (an internal modified method referencing AATCC TM 202, converted to a 5-point scale), followed by an n=30 consumer blind test.
+3. **Adjust desizing**: I tuned parameters with the fabric supplier: amylase concentration +30%, temperature raised from 60 °C to 70 °C, dwell time extended from 30 to 45 minutes, targeting residual size < 0.5%, verified first on a 500-meter small lot.
+4. **Add bio-polishing**: after dyeing and before heat setting, an acid cellulase treatment at 2–3% owf, 50 °C, 40 min to remove surface hairiness. Softness was assessed on a Handle-O-Meter (an internal modified method referencing AATCC TM 202, converted to a 5-point scale), followed by an n=30 consumer blind test.
 5. **Recheck strength side effects**: enzyme treatment costs strength, so after polishing we retested tear strength and burst strength and confirmed there was still margin before going to bulk.
 6. **Manage expectations and lock it in**: the page added an explanation of percale's characteristics, saying a crisp feel on a new product is normal, it softens gradually over 3–5 washes, and to wash once before first use. The new process was written into the fabric purchase specification, which gained acceptance criteria for residual size and softness. Every bulk lot is tested on the Handle-O-Meter before leaving the mill, and lots below 3.5 aren't released. Touch keywords in reviews are monitored monthly with alert thresholds.
 
@@ -47,7 +47,7 @@ updatedAt: "2026-12-12"
 
 ### 2. "Cellulase lowers strength. How did you confirm it didn't hurt the product?"
 - Retested after polishing: tear strength fell from 18.5 N to 16.8 N, about 9% lower, still above the customer sheet specification's tear strength minimum of 8.0 N. Burst strength fell from 285 kPa to 262 kPa, about 8% lower; the customer has no limit, and it's within the 10% allowed for internal process changes.
-- The treatment conditions were 2–3% owf, 50°C, 40 min, which is a mild treatment, so strength loss is controlled.
+- The treatment conditions were 2–3% owf, 50 °C, 40 min, which is a mild treatment, so strength loss is controlled.
 
 ### 3. "The complaint rate went down. Was that the process or the page copy?"
 - The two measures were implemented at the same time with no control, the case doesn't split their contributions, and I don't give a ratio either.

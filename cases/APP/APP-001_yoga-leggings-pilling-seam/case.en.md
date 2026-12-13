@@ -74,7 +74,7 @@ flowchart TD
 - Result: mean first-crack elongation **145%**; breaking force rose from 18.5 lbf to **56.8 lbf** (about +207%); stretched to 2× original length (100% elongation) for 10 cycles per the customer method, with no thread breaks and no visible seam grin.
 
 ### D6: Verification
-- The first 3 production lots on the new process (about 75,000 pcs in total): pilling was ≥ grade 3.5 on every dye lot of fabric; every per-shift first-piece seam extension test on the floor passed.
+- The first 3 production lots on the new process (about 75,000 pcs in total): pilling was ≥ grade 3.5 on every dye lot of fabric; every per-shift first-article seam extension test on the floor passed.
 - **Process capability**: seam breaking force is continuous data. The measurement system %GRR was 9%, and after 60 subgroups Cpk = **1.45**. Pilling is ordinal data, so **only the pass rate and grade distribution are reported; no Cpk is calculated**.
 - **12 weeks of post-launch tracking**: the style's total return rate returned to **19.5%** (the brand's usual 19% for similar styles); the verified quality return rate fell to **0.9%**.
 

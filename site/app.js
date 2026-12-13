@@ -268,7 +268,7 @@
   function openDoc(id) {
     const d = docById.get(id);
     const strip = (md) => (md ? md.replace(/^#\s+.+\n/, '') : md);
-    openReader(`<span class="badge accent">${esc(d.id)}</span> <span class="badge">${esc(d.docType)}</span> <span class="badge ${d.status === 'approved' ? 'ok' : 'warn'}">${esc(d.status)}</span> <span class="muted">${esc(d.path)}</span>`, B(d.title, docTitleEn(d)), body(strip(d.content), strip(DOCS_EN[d.id] && DOCS_EN[d.id].content)) + docFooter(d));
+    openReader(`<span class="badge accent">${esc(d.id)}</span> <span class="badge">${esc(d.docType)}</span> <span class="badge ${d.status === 'approved' ? 'ok' : 'warn'}">${esc(tx('docStatuses', d.status))}</span> <span class="muted">${esc(d.path)}</span>`, B(d.title, docTitleEn(d)), body(strip(d.content), strip(DOCS_EN[d.id] && DOCS_EN[d.id].content)) + docFooter(d));
   }
 
   // ---------- Registries ----------
@@ -332,7 +332,7 @@
   };
   renderHealth();
 
-  const docCard = (d) => `<button class="card" data-doc="${esc(d.id)}"><div class="badges"><span class="badge accent">${esc(d.id)}</span><span class="badge ${d.status === 'approved' ? 'ok' : 'warn'}">${esc(d.status)}</span></div><h3>${B(d.title, docTitleEn(d))}</h3></button>`;
+  const docCard = (d) => `<button class="card" data-doc="${esc(d.id)}"><div class="badges"><span class="badge accent">${esc(d.id)}</span><span class="badge ${d.status === 'approved' ? 'ok' : 'warn'}">${esc(tx('docStatuses', d.status))}</span></div><h3>${B(d.title, docTitleEn(d))}</h3></button>`;
   // Documents grouped by what readers use them for; any document not listed lands under "Other" in its tab.
   const DOC_GROUPS = {
     toolsList: { types: ['playbook'], groups: [['grp.tools.solve', ['PB-8D', 'PB-RCA', 'PB-PARETO', 'PB-PDCA', 'PB-DMAIC']], ['grp.tools.prevent', ['PB-FMEA', 'PB-QCP']], ['grp.tools.stats', ['PB-AQL', 'PB-MSA', 'PB-SPC', 'PB-DOE']]] },

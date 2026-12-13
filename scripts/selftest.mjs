@@ -69,8 +69,8 @@ const consistency = [
   ['简版 STAR 出现正文没有的数字', (d) => editMd(d, (t) => t + '\n代价约 $8,765,432。\n'), '简版 STAR 中的数字'],
   ['台账金额在正文中找不到', (d) => editJson(d, (f) => { f.ledger.items[0][1] = 654321; f.ledger.totalUsd += 654321 - 643500; }), '台账金额在正文中找不到'],
   ['中英台账金额不同', (d) => editEnJson(d, (f) => { f.ledger.items[0][1] = 1; }), '中英台账第 1 项金额不同'],
-  ['简版 STAR 写承担却没有比例', (d) => { editJson(d, (f) => { f.ledger.allocation = '染厂 70%、品牌 30%'; }); editMd(d, (t) => t.replace('## 一、 案例背景', '## 一、 案例背景\n\n染厂 70%、品牌 30%。') + '\n损失由染厂承担。\n'); }, '没有写出台账的比例'],
-  ['正文引用未登记的 16 CFR', (d) => editMd(d, (t) => t.replace('## 一、 案例背景', '## 一、 案例背景\n\n参照 16 CFR 1632。')), '没有登记在 case.json 的 regulations 中'],
+  ['简版 STAR 写承担却没有比例', (d) => { editJson(d, (f) => { f.ledger.allocation = '染厂 70%、品牌 30%'; }); editMd(d, (t) => t.replace('## 一、案例背景', '## 一、案例背景\n\n染厂 70%、品牌 30%。') + '\n损失由染厂承担。\n'); }, '没有写出台账的比例'],
+  ['正文引用未登记的 16 CFR', (d) => editMd(d, (t) => t.replace('## 一、案例背景', '## 一、案例背景\n\n参照 16 CFR 1632。')), '没有登记在 case.json 的 regulations 中'],
 ];
 
 // 英文检查（check-en.mjs）：在整库副本里把英文文档的一个链接改成纯文本，应报中英链接不一致
@@ -91,6 +91,39 @@ const fullChecks = [
   ['练习案例不是对照表第一个', (d) => editFile(d, 'interview/qa-bank.md', (t) => t.replace('（以 [APP-012](case:APP-012) 练习）', '（以 [SYS-001](case:SYS-001) 练习）')), 'Q1：2 分钟版的练习案例'],
   ['对应案例与对照表不一致', (d) => editMap(d, (m) => { m.entries.find((e) => e.id === 'Q2').cases.reverse(); }), 'Q2：对应案例'],
 ];
+// 文风检查（check-style.mjs）：在沙盒里注入典型写法问题，确认每条规则都会报出；最后确认 --fix 后零错误
+const runS = (dir, ...a) => spawnSync(process.execPath, [path.join(dir, 'scripts', 'check-style.mjs'), ...a], { cwd: dir, encoding: 'utf8' });
+const editEnMd = (dir, fn) => { const p = path.join(dir, SAMPLE, 'case.en.md'); fs.writeFileSync(p, fn(fs.readFileSync(p, 'utf8'))); };
+const putDoc = (dir, { id = 'GOV-99', docType = 'governance', status = 'draft', title = 'x', body = '# x\n' }) => { fs.mkdirSync(path.join(dir, 'governance'), { recursive: true }); fs.writeFileSync(path.join(dir, 'governance', 'x.md'), `---\nid: "${id}"\ntitle: "${title}"\ndocType: "${docType}"\nstatus: "${status}"\nversion: "1.0.0"\n---\n${body}`); };
+const zh = (t) => (d) => editMd(d, (x) => x + `\n${t}\n`);
+const styleChecks = [
+  ['文风基线：样例案例零错误', () => {}, null],
+  ['中文用了半角冒号', zh('**原因**: 面料。'), '[zh-colon]'],
+  ['中文用了半角括号', zh('设计研发 (PDD) 协同。'), '[zh-paren]'],
+  ['中文用了直引号', zh('停留在"出了问题发 8D"的模式。'), '[zh-quote]'],
+  ['中文用了半角逗号', zh('面料起球,返工。'), '[zh-punct]'],
+  ['汉字与数字之间没有空格', zh('共3批。'), '[zh-space]'],
+  ['全角标点后多了空格', zh('## 九、 其他'), '[zh-space-punct]'],
+  ['中文弃用术语', zh('在 PP 会议上确认。'), '[zh-term]'],
+  ['百分号前有空格', zh('合格率 95 %。'), '[num-percent]'],
+  ['金额写成 USD', zh('损失 USD 5,000。'), '[num-money]'],
+  ['范围用了连字符', zh('约 3-5 天。'), '[num-range]'],
+  ['面积单位没有上标', zh('克重 180 g/m2。'), '[unit-superscript]'],
+  ['温度写成 ℃', zh('水温 40℃。'), '[unit-temp]'],
+  ['数字与单位之间没有空格', zh('膜厚 0.025mm。'), '[unit-space]'],
+  ['英文用了弯引号', (d) => editEnMd(d, (x) => x + '\nThe brand’s fabric.\n'), '[en-quote]'],
+  ['英文用了英式拼写', (d) => editEnMd(d, (x) => x + '\nThe colour changed.\n'), '[en-spelling]'],
+  ['英文弃用术语', (d) => editEnMd(d, (x) => x + '\nAt the PP meeting.\n'), '[en-term]'],
+  ['首件英文写成 first piece', (d) => editEnMd(d, (x) => x + '\nA first-piece check on each shift.\n'), '[en-term]'],
+  ['标题与一级标题不一致', (d) => putDoc(d, { body: '# y\n' }), '[title-h1]'],
+  ['文档 ID 前缀与类型不符', (d) => putDoc(d, { docType: 'playbook' }), '[id-prefix]'],
+  ['英寸符号只提醒、不当引号', zh('缝份由 1/4"加宽到 3/8"。'), 'WARN:zh-quote-inch'],
+  ['保留名单：标准原题不改拼写', (d) => editEnMd(d, (x) => x + '\nSee ISO 105-E04 Colour Fastness to Perspiration and the Colour Index.\n'), null],
+  ['牌号 18-8 不当范围', zh('扣件用 18-8 不锈钢。'), null],
+  ['标准编号年份不当范围', (d) => editEnMd(d, (x) => x + '\nMeets ANSI/ISEA 107-2020 and AS/NZS 4602.1-2011.\n'), null],
+  ['TeX 公式里的括号不检查', zh('损失 = $(\\text{实际空运费} - \\text{原定海运费}) \\times 比例$。'), null],
+  ['已批准文档还写着草稿', (d) => putDoc(d, { status: 'approved', body: '# x\n\n> 草稿，待评审。\n' }), '[status-banner]']
+];
 function fullCopy() {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'caselib-en-'));
   fs.cpSync(ROOT, dir, { recursive: true, filter: (src) => !/[\\/](\.git|node_modules)$/.test(src) });
@@ -98,6 +131,38 @@ function fullCopy() {
 }
 
 let failed = 0;
+for (const [name, mutate, expect] of styleChecks) {
+  const dir = sandbox();
+  mutate(dir);
+  const r = runS(dir);
+  const out = r.stdout + r.stderr;
+  const ok = expect === null ? r.status === 0 : expect.startsWith('WARN:') ? (r.status === 0 && out.includes(expect.slice(5))) : (r.status === 1 && out.includes(expect));
+  console.log(`${ok ? 'PASS' : 'FAIL'}  ${name}`);
+  if (!ok) { failed += 1; console.log(out.split('\n').filter((l) => l.startsWith('ERROR')).slice(0, 5).join('\n')); }
+  fs.rmSync(dir, { recursive: true, force: true });
+}
+{
+  // --fix 不改英寸符号和 TeX 公式
+  const dir = sandbox();
+  const line = '缝份由 1/4"加宽到 3/8"，损失 = $(\\text{空运费} - \\text{海运费}) \\times 比例$。';
+  editMd(dir, (x) => x + `\n${line}\n`);
+  runS(dir, '--fix');
+  const ok = fs.readFileSync(path.join(dir, SAMPLE, 'case.md'), 'utf8').includes(line);
+  console.log(`${ok ? 'PASS' : 'FAIL'}  自动修改不碰英寸符号和公式`);
+  if (!ok) failed += 1;
+  fs.rmSync(dir, { recursive: true, force: true });
+}
+{
+  // --fix：注入所有可自动修改的问题，修改后应零错误
+  const dir = sandbox();
+  for (const [, mutate, expect] of styleChecks) if (expect && !/title-h1|id-prefix|status-banner/.test(expect)) mutate(dir);
+  runS(dir, '--fix');
+  const r = runS(dir);
+  const ok = r.status === 0;
+  console.log(`${ok ? 'PASS' : 'FAIL'}  文风自动修改后零错误`);
+  if (!ok) { failed += 1; console.log((r.stdout + r.stderr).split('\n').filter((l) => l.startsWith('ERROR')).slice(0, 5).join('\n')); }
+  fs.rmSync(dir, { recursive: true, force: true });
+}
 for (const [name, mutate, expect] of enChecks) {
   const dir = fullCopy();
   mutate(dir);
@@ -123,7 +188,7 @@ for (const [name, mutate, expect] of consistency) {
   mutate(dir);
   const r = runC(dir);
   const out = r.stdout + r.stderr;
-  const ok = expect === null ? r.status === 0 : (r.status === 1 && out.includes(expect));
+  const ok = expect === null ? r.status === 0 : expect.startsWith('WARN:') ? (r.status === 0 && out.includes(expect.slice(5))) : (r.status === 1 && out.includes(expect));
   console.log(`${ok ? 'PASS' : 'FAIL'}  ${name}`);
   if (!ok) { failed += 1; console.log(out.split('\n').filter((l) => l.startsWith('ERROR')).slice(0, 5).join('\n')); }
   fs.rmSync(dir, { recursive: true, force: true });
@@ -133,7 +198,7 @@ for (const [name, mutate, expect] of cases) {
   mutate(dir);
   const r = run(dir);
   const out = r.stdout + r.stderr;
-  const ok = expect === null ? r.status === 0 : (r.status === 1 && out.includes(expect));
+  const ok = expect === null ? r.status === 0 : expect.startsWith('WARN:') ? (r.status === 0 && out.includes(expect.slice(5))) : (r.status === 1 && out.includes(expect));
   console.log(`${ok ? 'PASS' : 'FAIL'}  ${name}`);
   if (!ok) { failed += 1; console.log(out.split('\n').filter((l) => l.startsWith('ERROR')).slice(0, 5).join('\n')); }
   fs.rmSync(dir, { recursive: true, force: true });

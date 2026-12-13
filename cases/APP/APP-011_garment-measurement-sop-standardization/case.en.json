@@ -1,7 +1,7 @@
 {
   "title": "Garment measurement SOP standardization: improving cross-factory measurement consistency",
   "summary": "Different factories used different measurement methods, making size data for the same SKU incomparable. Standardized SOPs for 20 key measurement points (with photos, videos and gauge specs), verified by MSA, raising inter-factory measurement reproducibility from kappa 0.62 to 0.88.",
-  "headline": "FTR (audited basis) 86.3 ⟴ 93.1 %",
+  "headline": "FTR (audited basis) 86.3 ⟴ 93.1%",
   "product": "All apparel categories",
   "metricNotes": {
     "ftr-audited": "Weighted average across all categories; dimensional rejection share dropped from 38% to 14%",

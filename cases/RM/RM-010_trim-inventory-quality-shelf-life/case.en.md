@@ -30,7 +30,7 @@ The correlation between storage duration and quality issues was highly apparent.
 ### 2.2 Root Causes
 
 1. **No shelf-life concept**: Trims were treated as materials with "unlimited usable life." Unlike fabric, no one considered that trims could "expire."
-2. **Uncontrolled storage conditions**: The trim warehouse had no temperature or humidity control; summer temperatures reached 38°C with 85% RH — accelerating hot-melt adhesive aging and spandex degradation
+2. **Uncontrolled storage conditions**: The trim warehouse had no temperature or humidity control; summer temperatures reached 38 °C with 85% RH — accelerating hot-melt adhesive aging and spandex degradation
 3. **No FIFO enforcement**: Warehouse issued materials by convenience of access rather than intake date; newly arrived trims were stacked in front and used first, while older stock was pushed further back
 4. **No pre-expiration retesting**: Even when trims had been stored for extended periods, no retesting was performed before they went into production
 
@@ -58,7 +58,7 @@ The correlation between storage duration and quality issues was highly apparent.
 
 | Requirement | Standard | Measure |
 | :--- | :--- | :--- |
-| Temperature | <= 30°C | Install air conditioning or ventilation system |
+| Temperature | <= 30 °C | Install air conditioning or ventilation system |
 | Humidity | <= 70% RH | Dehumidifiers (in fusible interlining and elastic band zones) |
 | Light protection | Avoid direct sunlight | Blackout curtains / enclosed warehouse |
 | Temperature/humidity monitoring | Continuous recording | Digital temperature/humidity loggers, daily reports |
@@ -112,6 +112,6 @@ The expired trim inventory proportion is by inventory value. Before improvement,
 - **Task**: "I was responsible for establishing a trim shelf-life management system."
 - **Action**:
   1. Established classification-based shelf-life standards for 9 categories of trims (sewing thread split into cotton/poly-cotton and polyester), based on each trim's supplier documents, accelerated aging or comparison tests, some as recommended values (fusible interlining 9 months, elastic band 6 months, etc.);
-  2. Implemented storage condition controls (temperature <= 30°C, humidity <= 70% RH), FIFO location management + WMS system control;
+  2. Implemented storage condition controls (temperature <= 30 °C, humidity <= 70% RH), FIFO location management + WMS system control;
   3. Automatic alert at 80% of shelf life for priority consumption; suspension of use at 100% with retesting; retest-pass allows 30% extension; retest-fail triggers scrapping.
 - **Result**: "Trim-related 8D cases dropped from 6.2 to 1.1 per quarter, expired inventory fell from 22% to 3%. A one-time $18K was spent clearing legacy expired stock in the first quarter, after which quarterly scrap dropped to $2.5K. This case made me realize that trim management is an easily overlooked but high-impact element of the quality system."

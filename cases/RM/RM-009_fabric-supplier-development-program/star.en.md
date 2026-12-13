@@ -17,7 +17,7 @@ updatedAt: "2026-12-12"
 
 ## 2. 30-second version
 
-"3 strategic fabric mills made up 60% of our purchasing, and their weighted incoming acceptance rate was only 82%, nearly 1 in 5 lots non-conforming, with garment factories often stopping lines to wait for fabric. I ran a supplier quality development (SQD) program in 3 phases, measure, control and improve. First MSA, and a Cpk baseline from 25 or more lots, which showed weight and color Cpk below 1.0 at all 3 mills; then weight and color control charts in the mills, with training for operators and shift supervisors; and finally root cause analysis and DOE on the low-Cpk metrics. After about 10 months, incoming acceptance reached 95%, and line stoppages fell from an average of 8.5 per quarter to 1.2. The cost was a cycle of about 10 months, plus brand QA engineers' time training on site (2 days per mill), helping deploy visual boards and doing measurement system analysis (MSA); the case doesn't record the dollar amount of that investment."
+"3 strategic fabric mills made up 60% of our purchasing, and their weighted incoming acceptance rate was only 82%, nearly 1 in 5 lots nonconforming, with garment factories often stopping lines to wait for fabric. I ran a supplier quality development (SQD) program in 3 phases, measure, control and improve. First MSA, and a Cpk baseline from 25 or more lots, which showed weight and color Cpk below 1.0 at all 3 mills; then weight and color control charts in the mills, with training for operators and shift supervisors; and finally root cause analysis and DOE on the low-Cpk metrics. After about 10 months, incoming acceptance reached 95%, and line stoppages fell from an average of 8.5 per quarter to 1.2. The cost was a cycle of about 10 months, plus brand QA engineers' time training on site (2 days per mill), helping deploy visual boards and doing measurement system analysis (MSA); the case doesn't record the dollar amount of that investment."
 
 ## 3. 2-minute version
 
@@ -34,7 +34,7 @@ updatedAt: "2026-12-12"
 4. **Phase 3, improve (mill A as the example)**: the root cause on weight was inconsistent stenter speed and overfeed settings across shifts, so we standardized speed, temperature and overfeed in the SOP, locked the parameters with equipment access control, and verified 3 lots first; weight Cpk went from 0.72 to 1.35. That Cpk was calculated on 25 consecutive lots after Phase 3, the same basis as the baseline, not on the 3 lots. The root cause on color was lab dips on a 2 kg sample dyeing machine and bulk on a 500 kg overflow dyeing machine, where differences in liquor ratio and heating curve caused lot-to-lot variation, so we used DOE to optimize bulk liquor ratio, heating rate and hold time, and color Cpk went from 0.58 to 1.12."
 
 ### Result
-"The whole program took about 10 months, with the 3 phases taking 3, 3 and 4 months. The 3 strategic mills' weighted incoming acceptance rate rose from 82% to 95%, above the 93% target; the 3-mill average weight Cpk rose from 0.83 to 1.28, and color Cpk from 0.68 to 1.08, both past the 1.00 target; garment line stoppages from non-conforming fabric fell from an average of 8.5 per quarter to 1.2. On cost: this was a long project of about 10 months, and brand QA engineers had to train on site (2 days per mill), help the mills deploy control chart visual boards and do measurement system analysis (MSA). The case doesn't record what that investment came to in money; the stop-the-line-when-out-of-control rule also adds stoppages for investigation at the mills, which the case doesn't quantify either."
+"The whole program took about 10 months, with the 3 phases taking 3, 3 and 4 months. The 3 strategic mills' weighted incoming acceptance rate rose from 82% to 95%, above the 93% target; the 3-mill average weight Cpk rose from 0.83 to 1.28, and color Cpk from 0.68 to 1.08, both past the 1.00 target; garment line stoppages from nonconforming fabric fell from an average of 8.5 per quarter to 1.2. On cost: this was a long project of about 10 months, and brand QA engineers had to train on site (2 days per mill), help the mills deploy control chart visual boards and do measurement system analysis (MSA). The case doesn't record what that investment came to in money; the stop-the-line-when-out-of-control rule also adds stoppages for investigation at the mills, which the case doesn't quantify either."
 
 ## 4. Follow-up questions and answer points
 
@@ -44,7 +44,7 @@ updatedAt: "2026-12-12"
 - Be clear about the criteria: %Study Var ≤ 30% is only marginally acceptable, so don't say "the measurement system was excellent". Shrinkage GR&R measured 24–28%, close to the 30% ceiling, so only marginally acceptable.
 
 ### 2. "What does Cpk below 1.0 tell you? Isn't the process in control?"
-- Being in control and being capable are different things. Even in statistical control, Cpk < 1.0 means the process will keep producing non-conforming output.
+- Being in control and being capable are different things. Even in statistical control, Cpk < 1.0 means the process will keep producing nonconforming output.
 - So Phase 2's control charts address "is it stable", and Phase 3's parameter improvements address "is it good enough".
 
 ### 3. "How exactly did you fix lot-to-lot color variation?"
@@ -59,7 +59,7 @@ updatedAt: "2026-12-12"
 
 ### 5. "How much did this cost? Were the suppliers willing to cooperate?"
 - The investment was brand QA engineers' time on site (training, 2 days per mill), helping deploy control chart visual boards and doing measurement system analysis (MSA), plus a cycle of about 10 months. The case doesn't record an amount, so don't make up a number on the spot.
-- What got suppliers on board was that we weren't just telling them "you're non-conforming", we brought measurement, control charts and parameter optimization methods to help them build capability.
+- What got suppliers on board was that we weren't just telling them "you're nonconforming", we brought measurement, control charts and parameter optimization methods to help them build capability.
 
 ### 6. "Shrinkage was third on the list. How did you handle it?"
 - The root cause analysis says pre-shrinking speed, temperature and moisture weren't standardized, with different shifts using different settings; Phase 1 also did MSA on shrinkage.

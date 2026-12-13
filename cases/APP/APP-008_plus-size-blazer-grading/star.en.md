@@ -3,7 +3,7 @@ case: "APP-008"
 version: "1.0.1"
 updatedAt: "2026-12-12"
 ---
-# STAR Script: APP-008 Plus-size women’s blazer: distorted grading and restricted movement in wear testing, caught before production
+# STAR Script: APP-008 Plus-size women's blazer: distorted grading and restricted movement in wear testing, caught before production
 
 > Practice script. This is a sample case, and "I" in the script means the QA lead in the case. Use it to practice structure and follow-up answers, not to tell as your own experience ([GOV-08](doc:GOV-08)). Every number comes from [this case](case:APP-008).
 

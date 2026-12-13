@@ -17,7 +17,7 @@ updatedAt: "2026-12-12"
 
 ## 2. 30-second version
 
-"For a down-alternative comforter, we brought in a second hollow polyester fiber supplier, B, whose spec sheet matched current supplier A on denier, length and hollowness. By the customer's method of cyclic compression plus laundering, A's loft retention was 90%, and B's submitted lot only 72%, against a customer requirement of 85%. An on-site audit found B's relaxation heat setting ran at only 130 ℃, against A's 170 ℃. I had B run a gradient at 130, 150 and 170 ℃ from the same spinning lot, changing only the setting temperature, and all three measures rose with temperature. 3 trial lots at 170 ℃ averaged 91%, and the fiber passed the gate conditionally. The cost was B's introduction slipping about 5 weeks, and the saving narrowing from about $0.12 to about $0.07 per kilogram."
+"For a down-alternative comforter, we brought in a second hollow polyester fiber supplier, B, whose spec sheet matched current supplier A on denier, length and hollowness. By the customer's method of cyclic compression plus laundering, A's loft retention was 90%, and B's submitted lot only 72%, against a customer requirement of 85%. An on-site audit found B's relaxation heat setting ran at only 130 °C, against A's 170 °C. I had B run a gradient at 130, 150 and 170 °C from the same spinning lot, changing only the setting temperature, and all three measures rose with temperature. 3 trial lots at 170 °C averaged 91%, and the fiber passed the gate conditionally. The cost was B's introduction slipping about 5 weeks, and the saving narrowing from about $0.12 to about $0.07 per kilogram."
 
 ## 3. 2-minute version
 
@@ -28,11 +28,11 @@ updatedAt: "2026-12-12"
 "I had to decide before comforter bulk whether B could be introduced, and if so, find the process conditions that got it to 85% consistently and keep those conditions under control."
 
 ### Action
-1. **On-site audit to find the difference**: B's relaxation heat setting was at 130 ℃ against A's 170 ℃, which B did to save energy and raise line speed. Both suppliers apply silicone before heat setting and rely on the setting heat to crosslink it.
+1. **On-site audit to find the difference**: B's relaxation heat setting was at 130 °C against A's 170 °C, which B did to save energy and raise line speed. Both suppliers apply silicone before heat setting and rely on the setting heat to crosslink it.
 2. **Comparative measurements**: crimp count (referencing ASTM D3937, crimps within 25 mm, mean of 20 fibers) was 7.6 for A and 4.8 for B; B's silicone content was 0.32% before washing and 0.12% after 3 washes, against 0.27% after washing for A. That fits the mechanism: with too low a setting temperature, crimp doesn't fully form and set, and the silicone doesn't fully crosslink and washes off.
-3. **Single-factor gradient verification**: B used the same spinning lot and the same silicone add-on, changing only the setting temperature, with 3 test mini-comforters per group. 130 ℃: crimp 4.8, silicone after washing 0.12%, retention 72%, matching the submitted lot; 150 ℃: 6.4, 0.20%, 81%; 170 ℃: 7.4, 0.27%, 88%.
-4. **Check side effects**: fiber whiteness and single-fiber breaking force after setting at 170 ℃ were retested by B's outgoing methods, with breaking force also checked by a third-party lab designated by the customer, and showed no clear difference from the 130 ℃ sample.
-5. **Gate decision**: a conditional pass, the condition being setting at 170 ℃, written into a process sheet confirmed by both parties. 3 trial lots under this condition gave 89–92% retention, averaging 91%. B's first bulk lot has to pass a retest on arrival before it's used in comforter production, and until then production continues on A's fiber, covering about the first 2 comforter deliveries.
+3. **Single-factor gradient verification**: B used the same spinning lot and the same silicone add-on, changing only the setting temperature, with 3 test mini-comforters per group. 130 °C: crimp 4.8, silicone after washing 0.12%, retention 72%, matching the submitted lot; 150 °C: 6.4, 0.20%, 81%; 170 °C: 7.4, 0.27%, 88%.
+4. **Check side effects**: fiber whiteness and single-fiber breaking force after setting at 170 °C were retested by B's outgoing methods, with breaking force also checked by a third-party lab designated by the customer, and showed no clear difference from the 130 °C sample.
+5. **Gate decision**: a conditional pass, the condition being setting at 170 °C, written into a process sheet confirmed by both parties. 3 trial lots under this condition gave 89–92% retention, averaging 91%. B's first bulk lot has to pass a retest on arrival before it's used in comforter production, and until then production continues on A's fiber, covering about the first 2 comforter deliveries.
 6. **Lock it in**: the purchase spec adds crimp count ≥ 7.0 per 25 mm and silicone content after 3 washes ≥ 0.25% as incoming inspection items on every lot; because these two are only screens, B's fiber also gets a loft retention test on every 5th incoming lot (about 4 t per lot) and at least once a quarter. Introducing a new fill supplier now requires a cyclic compression plus laundering test, and setting temperature, silicone type and add-on are listed as key process parameters whose changes must be notified and retested."
 
 ### Result
@@ -47,7 +47,7 @@ updatedAt: "2026-12-12"
 
 ### 2. "Was it insufficient crimp or silicone washing off? Which was the main cause?"
 - This trial can't separate them. Raising the setting temperature affects crimp setting and silicone crosslinking at the same time, and the gradient trial can only establish the temperature window.
-- What I can say is that crimp count, silicone content after washing and loft retention rose together with temperature, and the 130 ℃ group matched the submitted lot.
+- What I can say is that crimp count, silicone content after washing and loft retention rose together with temperature, and the 130 °C group matched the submitted lot.
 - Don't force a main cause just to make the story sound good.
 
 ### 3. "Why not just drop B and keep using only A?"
@@ -55,23 +55,23 @@ updatedAt: "2026-12-12"
 - But until B's first bulk lot passes its retest, comforter production continues on A's fiber, covering about the first 2 deliveries, so that rushing the introduction doesn't carry risk into bulk.
 
 ### 4. "What side effects does a higher setting temperature have?"
-- On quality: whiteness and single-fiber breaking force showed no clear difference from the 130 ℃ sample, with breaking force checked by a third-party lab designated by the customer.
+- On quality: whiteness and single-fiber breaking force showed no clear difference from the 130 °C sample, with breaking force checked by a third-party lab designated by the customer.
 - On cost: B's energy use rises, and its price advantage narrows from about $0.12 to about $0.07 per kilogram. Bring this up yourself; don't just say "quality was fine".
 
 ### 5. "Incoming inspection only tests crimp count and silicone content. Can that stand in for loft retention?"
-- Not completely. The two limits were set by interpolating the gradient table (85% retention corresponds to a crimp count of about 7.0) and from the measured range of the 3 trial lots at 170 ℃, and they serve only as screens.
+- Not completely. The two limits were set by interpolating the gradient table (85% retention corresponds to a crimp count of about 7.0) and from the measured range of the 3 trial lots at 170 °C, and they serve only as screens.
 - Because the contributions of crimp and silicone can't be separated, periodic performance tests were added: B's fiber gets a loft retention test on every 5th incoming lot and at least once a quarter.
 
 ### 6. "Only 3 test mini-comforters per temperature. Is that enough to draw a conclusion?"
-- Enough to judge the trend and temperature window: the three temperatures were clearly apart, and 150 ℃ was still below 85%.
-- But it isn't used as the basis for releasing bulk: the gate condition is 3 trial lots at 170 ℃ meeting the requirement, and B's first bulk lot still has to pass a retest by the same method on arrival.
+- Enough to judge the trend and temperature window: the three temperatures were clearly apart, and 150 °C was still below 85%.
+- But it isn't used as the basis for releasing bulk: the gate condition is 3 trial lots at 170 °C meeting the requirement, and B's first bulk lot still has to pass a retest by the same method on arrival.
 
 ## 5. Common mistakes
 
 - **Calling the customer spec a legal requirement**: loft retention ≥ 85% and "a change of supplier counts as a new material" are both customer rules, not regulations.
 - **Forcing a main and secondary cause**: the case says explicitly that the contributions of crimp setting and silicone crosslinking can't be separated, and only the temperature window can be established. Don't say "crimp was the main cause and silicone secondary".
 - **Calling cost savings the main purpose of the introduction**: B was brought in mainly because A was close to full capacity, with cost a secondary consideration.
-- **Turning "conditional pass" into "passed outright"**: the conditions are setting at 170 ℃ written into the process sheet, plus the first bulk lot passing its retest.
+- **Turning "conditional pass" into "passed outright"**: the conditions are setting at 170 °C written into the process sheet, plus the first bulk lot passing its retest.
 - **Talking only about results, not the cost**: introduction about 5 weeks late and the saving narrowing from about $0.12 to about $0.07/kg. Bring all of these up yourself.
 
 ## 6. Debrief: if I did it again

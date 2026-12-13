@@ -43,7 +43,7 @@
       "after": 72,
       "target": 24,
       "headline": true,
-      "note": "ASTM B117（5% NaCl，35 ℃），已装在浴帘上的扣眼，客户定义失效为基材腐蚀（红锈或铜绿）；before 为钢扣眼批，after 为替换后的黄铜扣眼"
+      "note": "ASTM B117（5% NaCl，35 °C），已装在浴帘上的扣眼，客户定义失效为基材腐蚀（红锈或铜绿）；before 为钢扣眼批，after 为替换后的黄铜扣眼"
     }
   ],
   "ledger": {
@@ -111,6 +111,6 @@
     "reviewedAt": null,
     "notes": "自动循环第 2 轮生成，已经独立审计（audits/AUDIT-20261105-loop02.md），待指定评审人按 GOV-01 评审"
   },
-  "version": "1.1.2",
+  "version": "1.1.3",
   "updatedAt": "2026-12-13"
 }

@@ -3,7 +3,7 @@ case: "APP-002"
 version: "1.0.2"
 updatedAt: "2026-12-12"
 ---
-# STAR Script: APP-002 Children’s hoodies detained at port for hood drawstrings and lead in zipper-pull coating
+# STAR Script: APP-002 Children's hoodies detained at port for hood drawstrings and lead in zipper-pull coating
 
 > Practice script. This is a sample case, and "I" in the script means the QA and compliance lead in the case. Use it to practice structure and follow-up answers, not to tell as your own experience ([GOV-08](doc:GOV-08)). Every number comes from [this case](case:APP-002).
 

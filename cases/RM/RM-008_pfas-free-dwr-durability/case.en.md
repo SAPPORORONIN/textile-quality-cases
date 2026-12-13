@@ -29,7 +29,7 @@ The initial performance of C0 DWR was comparable to C6, but wash durability degr
 ### Analyze: Root Cause and Degradation Mechanism
 
 1. **Chemical Differences Between C6 and C0**: C6 DWR's perfluorocarbon chains self-assemble into a dense, low-surface-energy layer (~10–15 mN/m), and the carbon-fluorine bond is extremely strong, making it resistant to laundering abrasion and surfactants. C0 DWR is typically based on silicone, wax, or polyurethane modifications, with a surface energy of ~20–25 mN/m (higher than C6 but still well below water's 72 mN/m). Its molecular alignment is less ordered and less resistant to laundering abrasion.
-2. **Curing Parameter Mismatch**: C6 DWR has a wide curing window (150–170°C all acceptable); the finishing mill had carried over the C6 parameters of 150°C/30 s. However, the C0 DWR crosslinker (isocyanate-type) requires higher temperatures for complete crosslinking — the supplier recommended 165 +/- 5°C / 45 s. Insufficient curing temperature resulted in incomplete crosslinking, leading to poor anchoring of DWR molecules to the fiber surface, which were then easily washed off during laundering.
+2. **Curing Parameter Mismatch**: C6 DWR has a wide curing window (150–170 °C all acceptable); the finishing mill had carried over the C6 parameters of 150 °C/30 s. However, the C0 DWR crosslinker (isocyanate-type) requires higher temperatures for complete crosslinking — the supplier recommended 165 +/- 5 °C / 45 s. Insufficient curing temperature resulted in incomplete crosslinking, leading to poor anchoring of DWR molecules to the fiber surface, which were then easily washed off during laundering.
 3. **Softener Interference**: The amino-silicone softener used in post-finishing forms a film on the fiber surface, occupying the anchoring sites intended for DWR molecules. C6 molecules, with their rigid chain structure, can "penetrate" through the softener layer; C0 molecules have softer chains and higher polarity, making them more readily displaced by the softener.
 
 ### Improve: DOE Optimization
@@ -38,26 +38,26 @@ A 2³ full factorial DOE (8 treatment combinations, 3 specimens per combination)
 
 | Factor | Low Level | High Level |
 | :--- | :--- | :--- |
-| Curing Temperature | 150°C | 170°C |
+| Curing Temperature | 150 °C | 170 °C |
 | Curing Time | 30 s | 60 s |
 | Softener Application Sequence | Before DWR | After DWR |
 
 **DOE Results** (Response: spray rating after 5 washes):
 
 - Curing temperature had the greatest impact (main effect +25 points), followed by curing time (+10 points); softener sequence showed a significant interaction effect (temperature x softener sequence +8 points).
-- Optimal combination: 170°C / 60 s / softener applied after DWR → post-5-wash spray rating **85**.
-- However, at 170°C/60 s, the fabric hand feel was stiffer (softener applied after + high temperature made the coating denser), and the coating showed slight yellowing.
+- Optimal combination: 170 °C / 60 s / softener applied after DWR → post-5-wash spray rating **85**.
+- However, at 170 °C/60 s, the fabric hand feel was stiffer (softener applied after + high temperature made the coating denser), and the coating showed slight yellowing.
 
-**Confirmation Trial**: Temperature was reduced to 165°C/50 s, with softener applied after DWR at reduced concentration (15 g/L → 8 g/L) — post-5-wash spray rating **80**, with hand feel and color both within client acceptance.
+**Confirmation Trial**: Temperature was reduced to 165 °C/50 s, with softener applied after DWR at reduced concentration (15 g/L → 8 g/L) — post-5-wash spray rating **80**, with hand feel and color both within client acceptance.
 
-**Additional Finding**: When consumers use a household dryer on medium or higher heat (exhaust ~60–70°C), C0 DWR water repellency can be partially "reactivated" — the dryer heat causes DWR molecular chains to reorganize on the fiber surface. The post-5-wash rating of 80 already accounts for the drying step (AATCC 135 procedure includes low-temperature tumble drying). The client requested that care labels recommend "tumble dry, medium" (the 16 CFR 423 glossary defines Medium only as "set dryer at medium heat" with no temperature; the 87–111°F Warm range is a wash water temperature and cannot define drying), not high heat, to avoid heat damage to the PU coating; and that product hangtags state "tumble drying helps restore water repellency."
+**Additional Finding**: When consumers use a household dryer on medium or higher heat (exhaust ~60–70 °C), C0 DWR water repellency can be partially "reactivated" — the dryer heat causes DWR molecular chains to reorganize on the fiber surface. The post-5-wash rating of 80 already accounts for the drying step (AATCC 135 procedure includes low-temperature tumble drying). The client requested that care labels recommend "tumble dry, medium" (the 16 CFR 423 glossary defines Medium only as "set dryer at medium heat" with no temperature; the 87–111 °F Warm range is a wash water temperature and cannot define drying), not high heat, to avoid heat damage to the PU coating; and that product hangtags state "tumble drying helps restore water repellency."
 
 ### Control: Validation and Lock-Down
 
 1. **Bulk Production Validation**: 5 consecutive dye lots (~7.5 metric tons) of fabric were finished using the optimized parameters. Post-5-wash spray ratings ranged from **78–82** (mean **80**), meeting the client requirement of >= 70. Post-10-wash spray ratings were 70–75, still within specification.
 2. **Hydrostatic Head**: PU-coated side AATCC 127 post-5-wash results were **10,300–10,700 mm** (mean **10,500 mm**); the DWR change did not affect coating performance.
 3. **TOF Compliance**: Third-party laboratory testing via combustion ion chromatography (CIC) showed C0 DWR fabric TOF < 20 ppm (well below both the current CA AB1817 threshold of 100 ppm and the 50 ppm threshold from 2027); C6 DWR fabric showed TOF ~800–1,200 ppm as a control.
-4. **Process Card Lock-Down**: DWR concentration, curing temperature (165 +/- 3°C), curing time (50 +/- 5 s), softener concentration and application sequence were documented in the controlled process card; the finishing mill is not permitted to change these independently.
+4. **Process Card Lock-Down**: DWR concentration, curing temperature (165 +/- 3 °C), curing time (50 +/- 5 s), softener concentration and application sequence were documented in the controlled process card; the finishing mill is not permitted to change these independently.
 5. **Timeline**: mechanism analysis and DOE design took about 1 week; finishing the 8 DOE groups and washing each 5 times about 2 weeks; the confirmation trial about 1 week; bulk validation on 5 dye lots in parallel with third-party TOF testing about 1 week; fabric development ran about 5 weeks over plan.
 
 ---
@@ -79,6 +79,6 @@ A 2³ full factorial DOE (8 treatment combinations, 3 specimens per combination)
 - **Task**: "I was responsible for the intersection of fabric QA and sustainability compliance, tasked with restoring post-wash water repellency while keeping TOF below the AB1817 threshold (100 ppm now, 50 ppm from 2027)."
 - **Action**:
   1. Analyzed the C0 DWR degradation mechanism: the crosslinker was incompletely crosslinked at the original curing temperature, compounded by the softener occupying anchoring sites;
-  2. Ran a 2³ DOE screening curing temperature, time, and softener application sequence — the optimum was 170°C/60 s with softener applied after DWR (85 points), but the hand was stiff and the color slightly yellow, so the confirmation run used 165°C/50 s with softener applied after DWR at 8 g/L (80 points);
+  2. Ran a 2³ DOE screening curing temperature, time, and softener application sequence — the optimum was 170 °C/60 s with softener applied after DWR (85 points), but the hand was stiff and the color slightly yellow, so the confirmation run used 165 °C/50 s with softener applied after DWR at 8 g/L (80 points);
   3. Added "medium heat tumble dry" recommendation to care labels, leveraging C0 DWR's dryer reactivation property.
 - **Result**: "Post-5-wash spray rating recovered to 80, TOF < 20 ppm — well below the regulatory threshold, hydrostatic head at 10,500 mm unaffected. All 60 metric tons of bulk fabric were produced under the new parameters; fabric development took approximately 5 additional weeks versus the original plan."

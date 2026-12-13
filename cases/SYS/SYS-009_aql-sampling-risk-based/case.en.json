@@ -1,7 +1,7 @@
 {
   "title": "Risk-tiered dynamic sampling: from uniform AQL to skip-lot and tightened switching",
   "summary": "Uniform Normal/II/2.5 AQL across all suppliers led to over-inspection of good factories and under-detection at high-risk ones. Suppliers are tiered by quality history into four levels with dynamic tightened–normal–reduced–skip-lot switching; authorized factories see shorter release waits and brand inspection resources shift toward the high-risk end.",
-  "headline": "FTR (audited basis) 89.2 ⟴ 93.5 %",
+  "headline": "FTR (audited basis) 89.2 ⟴ 93.5%",
   "product": "All categories",
   "metricNotes": {
     "ftr-audited": "Weighted average across all suppliers",

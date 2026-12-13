@@ -4,7 +4,7 @@
 - **Customer**: Home private label of a large US retail chain.
 - **Order**: 60,000 sets, FOB $14, value $840,000. Fabric came from a vertically integrated weaving-dyeing-finishing mill, with yarn from its partner spinning mill.
 - **Source of the requirement**: The customer's fabric specification requires ASTM D3512 random tumble pilling (30 min, tested after 5 home launderings per AATCC 135) ≥ 3.5. This is a customer requirement, not a legal one.
-- **Detection**: The first 18,000 sets were packed and awaiting shipment when a third-party lab ran the pre-shipment test: pilling **2.0**, with all three components (flat sheet, fitted sheet, pillowcase) failing; the mill's retained fabric lots retested at 2.0-2.5. Fabric lots of the same style and specification last season had pilled at 3.5-4.0.
+- **Detection**: The first 18,000 sets were packed and awaiting shipment when a third-party lab ran the pre-shipment test: pilling **2.0**, with all three components (flat sheet, fitted sheet, pillowcase) failing; the mill's retained fabric lots retested at 2.0–2.5. Fabric lots of the same style and specification last season had pilled at 3.5–4.0.
 
 ---
 
@@ -17,15 +17,15 @@ QA (lead), the fabric mill's technical department, the spinning mill, the beddin
 
 | Item | Method | Requirement/confirmed value | Result |
 | :--- | :--- | :--- | :--- |
-| Pilling | ASTM D3512, 30 min, after 5 washes per AATCC 135 | ≥ 3.5 | **2.0** (retained fabric lots 2.0-2.5) |
+| Pilling | ASTM D3512, 30 min, after 5 washes per AATCC 135 | ≥ 3.5 | **2.0** (retained fabric lots 2.0–2.5) |
 | Polyester staple specification | Spinning mill raw material receiving records and fiber supplier certificates | Development approval record: low-pill polyester (not a locked parameter in the fabric spec) | This season's yarn lots used regular polyester |
 | Yarn twist factor | Spinning process sheet and twist retest on retained yarn | Last season's spinning process value 3.6 (not in the fabric spec) | This season's yarn lots 3.3 |
 
 ### D3: Containment and disposition
 1. **Stop production**: The bedding factory stopped cutting; the fabric mill stopped printing and froze all fabric in process.
-2. **18,000 packed sets (downgraded)**: Pilling comes from the fiber and yarn structure; finished products cannot be singed or sheared again, and an anti-pilling finish trialed on retained samples reached only 2.5-3.0, still short of 3.5. The customer rejected the goods. With the customer's written consent the brand labels were removed and the goods sold as unbranded product to an off-price channel, with residual value about 35% of FOB; after de-labeling, fiber content, country of origin and dealer identity were relabeled under the FTC Textile Fiber Products Identification rules (16 CFR 303).
+2. **18,000 packed sets (downgraded)**: Pilling comes from the fiber and yarn structure; finished products cannot be singed or sheared again, and an anti-pilling finish trialed on retained samples reached only 2.5–3.0, still short of 3.5. The customer rejected the goods. With the customer's written consent the brand labels were removed and the goods sold as unbranded product to an off-price channel, with residual value about 35% of FOB; after de-labeling, fiber content, country of origin and dealer identity were relabeled under the FTC Textile Fiber Products Identification rules (16 CFR 303).
 3. **162,500 m of bleached fabric awaiting printing (redeployed)**: The customer's print had not yet been applied. The mill redeployed it as pocketing fabric, which has no pilling requirement, sold under its actual content and specification, at a price difference of about 45% of the original $0.95/m.
-4. **Rest of the order**: The customer cancelled the 18,000 downgraded sets without replacement; the remaining 42,000 sets went back to low-pill polyester and the original twist factor and were re-spun, rewoven, bleached, printed and sewn. From detection, the low-pill polyester took about 4 weeks to arrive (in parallel with the spinning trial), spinning about 2 weeks, weaving about 3 weeks, bleaching and printing about 2 weeks, sewing and packing about 2 weeks; delivery came about 13 weeks after detection, about 11 weeks later than the original date, with a 5% late-delivery discount on FOB under the contract. The affected yarn had all been woven into fabric, so no yarn remained to be dispositioned.
+4. **Rest of the order**: The customer canceled the 18,000 downgraded sets without replacement; the remaining 42,000 sets went back to low-pill polyester and the original twist factor and were re-spun, rewoven, bleached, printed and sewn. From detection, the low-pill polyester took about 4 weeks to arrive (in parallel with the spinning trial), spinning about 2 weeks, weaving about 3 weeks, bleaching and printing about 2 weeks, sewing and packing about 2 weeks; delivery came about 13 weeks after detection, about 11 weeks later than the original date, with a 5% late-delivery discount on FOB under the contract. The affected yarn had all been woven into fabric, so no yarn remained to be dispositioned.
 
 ### D4: Root cause analysis
 
@@ -40,8 +40,8 @@ Low-pill polyester was in short supply at the spinning mill, with lead time exte
 
 | Yarn lot group | Fabric lots | Pilling |
 | :--- | :---: | :---: |
-| Last season: low-pill polyester, twist factor 3.6 | 9 lots | 3.5-4.0 |
-| This season: regular polyester, twist factor 3.3 | 7 lots | 2.0-2.5 |
+| Last season: low-pill polyester, twist factor 3.6 | 9 lots | 3.5–4.0 |
+| This season: regular polyester, twist factor 3.3 | 7 lots | 2.0–2.5 |
 
 Both factors changed between the two groups, so this only shows the problem comes from the yarn and cannot separate main and contributing causes.
 
@@ -59,7 +59,7 @@ Both factors changed between the two groups, so this only shows the problem come
 4. A raw material substitution notification clause was added to the supplier manual and written into the fabric supply contract.
 
 ### D6: Verification
-- The first 6 fabric lots from the new yarn pilled at 3.5-4.0, minimum **3.5**; finished-goods samples from the first 3 production lots were all 3.5 or better.
+- The first 6 fabric lots from the new yarn pilled at 3.5–4.0, minimum **3.5**; finished-goods samples from the first 3 production lots were all 3.5 or better.
 - Pilling is graded data, so only pass rate and grade distribution are reported; no Cpk is calculated.
 
 ### D7: Standardization
@@ -81,4 +81,4 @@ Both factors changed between the two groups, so this only shows the problem come
   1. The spinning records showed regular polyester had replaced the fiber confirmed at development and the twist factor had dropped from 3.6 to 3.3; a retained-sample trace and a single-factor spinning trial confirmed the fiber substitution as the main cause and twist as a contributing factor.
   2. Disposition: the 18,000 packed sets were de-labeled and downgraded; 162,500 m of unprinted fabric was redeployed as pocketing; the remaining 42,000 sets were re-spun and rewoven.
   3. Low-pill polyester and twist factor were written into the fabric specification and contract, and pilling is now tested on every incoming fabric lot.
-- **Result**: "Fabric from the new yarn pilled at 3.5-4.0. The cost was a loss of about $269,169 and a delay of about 11 weeks, and the customer cancelled 18,000 sets; the fabric mill bore most of the loss (about $251,219, based on the development approval record it signed, which is a contract annex), with the late-delivery discount and testing costs split equally between the fabric mill and the bedding factory."
+- **Result**: "Fabric from the new yarn pilled at 3.5–4.0. The cost was a loss of about $269,169 and a delay of about 11 weeks, and the customer canceled 18,000 sets; the fabric mill bore most of the loss (about $251,219, based on the development approval record it signed, which is a contract annex), with the late-delivery discount and testing costs split equally between the fabric mill and the bedding factory."

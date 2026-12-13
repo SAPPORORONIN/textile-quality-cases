@@ -27,7 +27,7 @@
   "disposition": [
     {
       "scope": "Fused cut panels",
-      "rationale": "Batches A and B/C plus the pieces in batch D without heat damage, bond peel strength 1.8-5.8 N/cm after 3 washes (requirement >= 6.0); stripped with steam and re-fused with correct spec interlining; 5 pcs per batch sampled, washed 3x, verified peel >= 6.0 N/cm with no visual bubbling before release"
+      "rationale": "Batches A and B/C plus the pieces in batch D without heat damage, bond peel strength 1.8–5.8 N/cm after 3 washes (requirement >= 6.0); stripped with steam and re-fused with correct spec interlining; 5 pcs per batch sampled, washed 3x, verified peel >= 6.0 N/cm with no visual bubbling before release"
     },
     {
       "scope": "Fused cut panels",
@@ -35,7 +35,7 @@
     },
     {
       "scope": "Remaining unfused panels and subsequent production",
-      "rationale": "Reverted to original spec interlining; after machine calibration, first-article peel strength 8.2-9.1 N/cm; 3-wash visual and peel test passed"
+      "rationale": "Reverted to original spec interlining; after machine calibration, first-article peel strength 8.2–9.1 N/cm; 3-wash visual and peel test passed"
     }
   ],
   "metricNotes": {

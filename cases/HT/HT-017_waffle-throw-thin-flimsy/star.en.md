@@ -29,11 +29,11 @@ updatedAt: "2026-12-12"
 
 ### Action
 1. **Quantify the complaints**: a keyword Pareto of thinness complaints gave too thin 18 (40%), flimsy 12 (27%), no weight 8 (18%) and thinner than before 7 (16%, totaling 101% after rounding). The complaints pointed squarely at a lack of heft.
-2. **5-Why back to the cost-down**: the previous cost optimization cut fabric GSM from 340 to 280 g/m2, an 18% reduction, and changed the yarn from 16S/2 two-ply to 21S single. The single yarn is fine and soft, so cell height was only 1.2 mm, against 2.0 mm on the old version. These changes went unnoticed back then because the cost optimization review only looked at GSM and tensile strength, not cell height or perceived heft.
+2. **5-Why back to the cost-down**: the previous cost optimization cut fabric GSM from 340 to 280 g/m², an 18% reduction, and changed the yarn from 16S/2 two-ply to 21S single. The single yarn is fine and soft, so cell height was only 1.2 mm, against 2.0 mm on the old version. These changes went unnoticed back then because the cost optimization review only looked at GSM and tensile strength, not cell height or perceived heft.
 3. **Comparison testing to locate the gap**: GSM to ASTM D3776 was 280 for the current version, 340 for the old version, 360 for competitor A and 320 for competitor B; perceived heft scores (n=20) were 2.1, 3.8, 4.2 and 3.5 respectively. The estimated root cause contributions were the GSM cut about 40%, shallow cells from single yarn about 35%, and the review missing hand and cell structure about 25%.
-4. **Restore the spec**: yarn back to 16S/2 two-ply; a weight target of 350 g/m2, slightly above the old 340, to offset weight loss after washing; and on the dobby looms, higher weft density and adjusted warp tension, targeting cell height ≥ 2.0 mm. A 500-meter small trial weave came first.
-5. **Verify**: the new version measured 348–355 g/m2 GSM, cell height 2.1 mm, GSM retention of 92% after 5 home launderings, about 320–327 g/m2 after washing, a perceived heft blind test score (n=30) of 4.0, and tear strength up from 12 N to 18 N.
-6. **Lock it in**: the new spec (16S/2 + 350 GSM + cell height ≥ 2.0 mm) went into the fabric purchase specification, and the 280 GSM spec was discontinued. GSM became a mandatory incoming inspection item, with anything below 340 g/m2 not released; cell height is sampled every lot, with anything below 2.0 mm not released. Any change affecting weight, yarn or weaving parameters must pass the spec change review gate, with a subjective hand blind test, cell structure measurement and post-wash stability test. 'Thin' keywords in reviews are monitored monthly with alert thresholds. The product page also added a 'thick waffle weave' description and a photo comparing actual thickness.
+4. **Restore the spec**: yarn back to 16S/2 two-ply; a weight target of 350 g/m², slightly above the old 340, to offset weight loss after washing; and on the dobby looms, higher weft density and adjusted warp tension, targeting cell height ≥ 2.0 mm. A 500-meter small trial weave came first.
+5. **Verify**: the new version measured 348–355 g/m² GSM, cell height 2.1 mm, GSM retention of 92% after 5 home launderings, about 320–327 g/m² after washing, a perceived heft blind test score (n=30) of 4.0, and tear strength up from 12 N to 18 N.
+6. **Lock it in**: the new spec (16S/2 + 350 GSM + cell height ≥ 2.0 mm) went into the fabric purchase specification, and the 280 GSM spec was discontinued. GSM became a mandatory incoming inspection item, with anything below 340 g/m² not released; cell height is sampled every lot, with anything below 2.0 mm not released. Any change affecting weight, yarn or weaving parameters must pass the spec change review gate, with a subjective hand blind test, cell structure measurement and post-wash stability test. 'Thin' keywords in reviews are monitored monthly with alert thresholds. The product page also added a 'thick waffle weave' description and a photo comparing actual thickness.
 
 ### Result
 "In the 16 weeks after the improved version launched, against the same 16 weeks before, the thinness complaint rate fell from 2.4% to 0.5%, better than the 0.8% target; GSM went from 280 to 350 against a ≥ 340 target; cell height from 1.2 to 2.1 mm against ≥ 2.0; and the perceived heft score from 2.1 to 4.0 against ≥ 3.5 (different panels and methods before and after, so it shows direction only). The cost needs saying too: restoring the yarn and weight raised FOB by about $5–7 per piece, about 16–22%, which effectively gave back the last round's savings, and the 280 GSM spec was discontinued. The case doesn't count return amounts, so the benefit can only be shown through the complaint rate and the score; it doesn't record how old-version stock sold before the improvement was handled, or the loss, either."
@@ -46,8 +46,8 @@ updatedAt: "2026-12-12"
 
 ### 2. "If the old version was 340, why not just go back to 340 instead of 350?"
 - 350 is slightly above the old 340 to offset weight loss after washing.
-- The verification supports that choice: GSM retention after 5 washes was 92%, about 320–327 g/m2, above the old version's about 306–313 g/m2 after 5 washes under the same conditions.
-- The incoming release line is 340 g/m2 and 350 is the production target, so the gap between them is the margin.
+- The verification supports that choice: GSM retention after 5 washes was 92%, about 320–327 g/m², above the old version's about 306–313 g/m² after 5 washes under the same conditions.
+- The incoming release line is 340 g/m² and 350 is the production target, so the gap between them is the margin.
 
 ### 3. "Isn't restoring GSM enough? Why manage cell height too?"
 - There were two root causes: the GSM cut (estimated about 40%) and shallow cells from single yarn (estimated about 35%). Restoring weight alone doesn't necessarily bring the 3D texture back.
@@ -72,7 +72,7 @@ updatedAt: "2026-12-12"
 
 ## 5. Common mistakes
 
-- **Calling 340 g/m2 a regulation or industry standard**: ASTM D3776 is the test method for fabric weight; 340 g/m2 and 2.0 mm are internal release lines written into the fabric purchase specification and incoming inspection, not legal requirements.
+- **Calling 340 g/m² a regulation or industry standard**: ASTM D3776 is the test method for fabric weight; 340 g/m² and 2.0 mm are internal release lines written into the fabric purchase specification and incoming inspection, not legal requirements.
 - **Talking only about restoring the spec, not the cost**: FOB up about $5–7 per piece (about 16–22%), which gave up the last round's savings. Bring it up yourself.
 - **Adding return figures yourself**: the case has no return amounts and doesn't record how old-version stock was handled or the loss, so don't make them up.
 - **Treating contributions as measured results**: 40%, 35% and 25% are estimates, not from a breakdown experiment.

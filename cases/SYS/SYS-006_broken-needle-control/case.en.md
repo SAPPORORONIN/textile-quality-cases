@@ -37,7 +37,7 @@ A needle broke on a lockstitch machine in the sewing room; the operator found tw
 
 1. Needle issue, return and scrap quantities are balanced daily;
 2. A machine cannot be unlocked until fragment reassembly is complete and the supervisor has signed;
-3. New styles with metal trims must have an approved foreign-object control route before the PP meeting;
+3. New styles with metal trims must have an approved foreign-object control route before the PPM;
 4. Passing needle detection only proves nothing was detected within the stated equipment capability and test conditions; it does not mean the product is free of all metal foreign objects.
 
 ## 6. STAR Talking Points

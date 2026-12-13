@@ -34,7 +34,7 @@
 
 1. Shells sewn with Nm 90 light ball point (SES) needles at 11 SPI, written into the process card; needles changed every shift and broken needles handled under the broken needle control procedure;
 2. Roll-pack compression extended from about 3 s to 8 s in two stages, letting air leave the bag through the vent;
-3. The roll-packing line runs a seam breaking force check on the first piece of every shift and records in-line bursts.
+3. The roll-packing line runs a seam breaking force check on the first article of every shift and records in-line bursts.
 
 **Side effects and cost**: The longer compression cuts roll-packing line output by about 6%; the customer confirmed the 11 SPI stitch appearance as acceptable, with no fiber leaking at the seam.
 

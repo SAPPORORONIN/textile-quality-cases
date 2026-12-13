@@ -74,7 +74,7 @@ flowchart TD
   - Pilling after 3 launderings **grade 3.5**;
   - Post-wash dimensions within specification.
 - For MI, both multi-illuminant visual records and instrumental data are kept; a single number is never used to claim "no color difference".
-- After QA issued the fabric release green card, the 138 tonnes were dyed and finished with the new recipe in lots, with first-piece release on every dye lot.
+- After QA issued the fabric release green card, the 138 tonnes were dyed and finished with the new recipe in lots, with first-article release on every dye lot.
 
 ### D7: Standardization
 1. Issued the "Dyeing, Finishing and Fastness Control SOP for Dark Recycled Polyester" (SOP-MAT-055): multi-illuminant lab dip assessment, reduction clearing end point, heat-set temperature and softener type are controlled items;

@@ -74,7 +74,7 @@ Not all categories carry the same risk. For the following high-risk categories, 
 
 Resource share is measured as brand inspection spend (in-house inspection, third-party inspection and unannounced audits): $1,850,000 before and $1,520,000 after.
 
-After the change, **74% of inspection resources were concentrated on Level 3 and Level 4** (previously only 42%). For Level 4 tightened factories, inspector density was reduced from an average of 1 inspector per 3 factories to 1 inspector focused on 1–2 factories, and inspection frequency changed from a single pre-shipment inspection to in-line inspection + pre-shipment final inspection.
+After the change, **74% of inspection resources were concentrated on Level 3 and Level 4** (previously only 42%). For Level 4 tightened factories, inspector density was reduced from an average of 1 inspector per 3 factories to 1 inspector focused on 1–2 factories, and inspection frequency changed from a single pre-shipment inspection to inline inspection + pre-shipment final inspection.
 
 ### 3.2 Data System Support
 
@@ -95,7 +95,7 @@ After 12 months of implementation (compared with the prior 12-month period, same
 | Level 4 → Level 3 transitions | — | 6 out of 15 | Transitioned to Normal after 5 consecutive Tightened passes; improvement is sustainable |
 | Level 4 order suspensions | — | 2 out of 15 | A cumulative 5 lots rejected while on Tightened triggered [SYS-003](case:SYS-003) red-line review |
 
-**Methodological Notes**: The FTR improvement cannot be attributed entirely to the inspection scheme change — tightened factories simultaneously received more on-site guidance and in-line inspections during the same period. The scheme adjustment and resource reallocation worked in combination. The slight FTR decline at Level 1/2 factories (96% → 95.2%, down 0.8 percentage points) requires continued monitoring: further declines may indicate that skip-lot frequency is too high and reversion rules need tightening.
+**Methodological Notes**: The FTR improvement cannot be attributed entirely to the inspection scheme change — tightened factories simultaneously received more on-site guidance and inline inspections during the same period. The scheme adjustment and resource reallocation worked in combination. The slight FTR decline at Level 1/2 factories (96% → 95.2%, down 0.8 percentage points) requires continued monitoring: further declines may indicate that skip-lot frequency is too high and reversion rules need tightening.
 
 ---
 
@@ -107,6 +107,6 @@ After 12 months of implementation (compared with the prior 12-month period, same
 - **Task**: "I led the redesign of the inspection system, with the goal of concentrating resources toward the high-risk end without lowering overall FTR."
 - **Action**:
   1. Classified suppliers into four tiers based on 12-month quality history and scorecard ratings, mapped to skip-lot (company-defined with reference to ANSI/ASQ S1) and to the Z1.4 reduced, normal and tightened plans; switching within Z1.4 strictly followed its switching rules;
-  2. Freed inspection resources from Level 1/2 and concentrated them on Level 3/4; increased in-line inspections at tightened factories;
+  2. Freed inspection resources from Level 1/2 and concentrated them on Level 3/4; increased inline inspections at tightened factories;
   3. System automatically calculates switching levels — inspectors cannot manually override; monthly review of switching trajectory anomalies.
 - **Result**: "Overall FTR improved from 89.2% to 93.5%, with shipment-weighted contributions of about 3.6 percentage points from Level 3 factories and about 1.2 from Level 4. Shipping wait time dropped from 3.2 days to 1.4 days. Inspection expenditure saved approximately $330,000. However, Level 1/2 FTR dipped by 0.8 percentage points — flagged for ongoing monitoring."

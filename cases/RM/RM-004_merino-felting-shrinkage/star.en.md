@@ -22,7 +22,7 @@ updatedAt: "2026-12-12"
 ## 3. 2-minute version
 
 ### Situation
-"This was an 18.5-micron merino wool knit fabric, with about 42 tonnes of bulk planned and not yet produced. We did laundering verification before the bulk order: ISO 6330 type A washer program 4G (a gentle 40℃ wash), dry flat, dimensional change measured per ISO 5077. After 3 cycles, area shrinkage reached 12.6%, the fabric got thicker and less elastic, and the hand went from soft and lofty to boardy. The customer spec requires area change within 5%, which is a customer requirement, not a legal limit."
+"This was an 18.5-micron merino wool knit fabric, with about 42 tonnes of bulk planned and not yet produced. We did laundering verification before the bulk order: ISO 6330 type A washer program 4G (a gentle 40 °C wash), dry flat, dimensional change measured per ISO 5077. After 3 cycles, area shrinkage reached 12.6%, the fabric got thicker and less elastic, and the hand went from soft and lofty to boardy. The customer spec requires area change within 5%, which is a customer requirement, not a legal limit."
 
 ### Task
 "I had to complete fabric approval while keeping the natural wool hand, and make sure the final care label matched what the product could really do."

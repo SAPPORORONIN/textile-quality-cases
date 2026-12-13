@@ -1,14 +1,14 @@
 ---
 id: "SOP-FABRIC"
-title: "QA 与面料原料部 (Raw Material) 协同：面料全生命周期风险前置拦截 SOP"
+title: "QA 与面料原料部（Raw Material）协同：面料全生命周期风险前置拦截 SOP"
 docType: "sop"
 owner: null
 status: "draft"
-version: "2.1.0"
+version: "2.1.1"
 reviewedAt: null
 updatedAt: "2026-12-13"
 ---
-# QA 与面料原料部 (Raw Material) 协同：面料全生命周期风险前置拦截 SOP
+# QA 与面料原料部（Raw Material）协同：面料全生命周期风险前置拦截 SOP
 
 > **Raw Material Quality Assurance SOP: Mill Qualification, 4-Point System, Shade Band & Fabric Release Green Card**
 
@@ -34,14 +34,14 @@ updatedAt: "2026-12-13"
 
 ---
 
-## 一、 面料质量在纺织服装中的关键地位
+## 一、面料质量在纺织服装中的关键地位
 
 “面料是服装与家纺的灵魂”：色差、缩率、起球、强力、牢度等高频质量问题大多源自面料。面料原因在本企业 8D 与退货根因中的实际占比，应由 QA 每季度统计，作为资源分配依据。
 面料部（Raw Material Department）关注新纤维开发、手感、成本与交期，而 **QA 的职责是建立严格的物化标准矩阵、色差控制边界以及量产前置拦截机制**，确保每一米进入成衣厂的面料都处于完全受控状态。
 
 ---
 
-## 二、 QA 与面料部协同管控四大核心支柱
+## 二、QA 与面料部协同管控四大核心支柱
 
 ```mermaid
 graph LR
@@ -50,15 +50,15 @@ graph LR
     P3 --> P4[4. 大货测试与绿卡放行<br>Testing & Green Card]
 ```
 
-### 1. 织染厂技术与质量能力评估 (Mill Technical Qualification)
+### 1. 织染厂技术与质量能力评估（Mill Technical Qualification）
 在面料供应商导入前，QA 联合面料部对织厂/染厂实施现场审核：
-- **设备能力**: 染色电脑自动打料滴定系统、连续轧染/溢流染色机台温控精度、定型机超喂与幅宽自动调节装置。
-- **实验室资质**: 是否具备经品牌或第三方认可的内建实验室（Lab Certification），是否配备标准对色灯箱（定期校准灯管计时器）、电子强力机、标准耐洗牢度机及恒温恒湿箱。
-- **环保与合规**: 按客户要求核查 OEKO-TEX Standard 100 证书（核对证书范围与产品级别）、ZDHC MRSL 化学品清单符合性与废水测试、bluesign 认证（如适用）、排污许可，以及 UFLPA 所需的纱线/纤维来源文件。
+- **设备能力**：染色电脑自动打料滴定系统、连续轧染/溢流染色机台温控精度、定型机超喂与幅宽自动调节装置。
+- **实验室资质**：是否具备经品牌或第三方认可的内建实验室（Lab Certification），是否配备标准对色灯箱（定期校准灯管计时器）、电子强力机、标准耐洗牢度机及恒温恒湿箱。
+- **环保与合规**：按客户要求核查 OEKO-TEX Standard 100 证书（核对证书范围与产品级别）、ZDHC MRSL 化学品清单符合性与废水测试、bluesign 认证（如适用）、排污许可，以及 UFLPA 所需的纱线/纤维来源文件。
 
 ---
 
-### 2. 颜色审批与大货缸差色差管理 (Color Approval & Shade Band System)
+### 2. 颜色审批与大货缸差色差管理（Color Approval & Shade Band System）
 
 ```
         Light (浅限) <------ Master Standard (标样) ------> Dark (深限)
@@ -67,34 +67,34 @@ graph LR
                            Yellowish / Bluish (色相容差边界)
 ```
 
-- **Lab Dip (打色小样) 审批**:
+- **Lab Dip（打色小样）审批**：
   - 按买手指定的主光源（通常 D65）及次光源（美国零售常用 CWF 或 LED 店铺光；TL84 多见于欧洲/亚洲零售；家居场景常加 Incandescent A）按 AATCC EP9 目视评定；
   - 仪器测色按 AATCC EP6：主光源 $\Delta E_{CMC(2:1)} \le 0.8$（或客户值），同色异谱指数 MI（D65 对次光源）按客户定义，常见 ≤ 0.5–0.8。全公司只保留一个 MI 判定值，写在客户颜色手册里，不要在不同文件中各写一个数。
-- **Bulk Shade Band (大货缸差样条) 建立**:
+- **Bulk Shade Band（大货缸差样条）建立**：
   - 大货多缸染色时，染厂必须收集各缸具有代表性的布样，制作 **Shade Band（包含 Light-Center-Dark 极限容差样卡）**。
   - QA 签字封存 Shade Band 并分发至成衣裁剪车间，**裁床严格按缸号（Dye Lot）分床分包裁剪，严禁混缸缝制导致成衣阴阳色或段差**。
 
 ---
 
-### 3. 美标四分制面料检验体系 (ASTM D5430 / 4-Point System)
+### 3. 美标四分制面料检验体系（ASTM D5430 / 4-Point System）
 
-#### (1) 扣分规则基准表 (Defect Penalty Points)
-| 疵点长度 / 范围 (Size of Defect) | 扣分 (Penalty Points) |
+####（1）扣分规则基准表（Defect Penalty Points）
+| 疵点长度 / 范围（Size of Defect） | 扣分（Penalty Points） |
 | :--- | :---: |
-| 疵点长度 $\le 3$ 英寸 (7.5 cm) | **1 分** |
-| 3 英寸 < 疵点长度 $\le 6$ 英寸 (15 cm) | **2 分** |
-| 6 英寸 < 疵点长度 $\le 9$ 英寸 (22.5 cm) | **3 分** |
-| 疵点长度 $> 9$ 英寸 (22.5 cm) | **4 分** |
+| 疵点长度 $\le 3$ 英寸（7.5 cm） | **1 分** |
+| 3 英寸 < 疵点长度 $\le 6$ 英寸（15 cm） | **2 分** |
+| 6 英寸 < 疵点长度 $\le 9$ 英寸（22.5 cm） | **3 分** |
+| 疵点长度 $> 9$ 英寸（22.5 cm） | **4 分** |
 | 破洞/开口 ≤ 1 英寸 | **2 分** |
 | 破洞/开口 > 1 英寸 | **4 分** |
 | 连续性或全门幅疵点（连续折痕、边中色差、纬斜超限） | **每码扣 4 分**（同时按客户规定判定是否整卷降级） |
 
 *注：在任何 1 延米/码内，最多累计扣分不得超过 4 分。*
 
-#### (2) 四分制百平方码得分计算公式 (Points per 100 sq yd)
+####（2）四分制百平方码得分计算公式（Points per 100 sq yd）
 $$\text{Points / 100 sq yd} = \frac{\text{总扣分数 (Total Penalty Points)} \times 36 \times 100}{\text{检验总长度 (Inspected Yards)} \times \text{面料门幅英寸 (Cuttable Width in Inches)}}$$
 
-#### (3) 判定合格允收标准 (Acceptance Criteria)
+####（3）判定合格允收标准（Acceptance Criteria）
 允收值没有统一的 ASTM 限值，由客户在合同中规定。美国零售商常见做法是同时设“单卷上限”和“批平均上限”，本库统一采用下列内部基准（客户要求更严时从严）：
 - **高端/奢侈品类**：批平均 ≤ 20 分/100 平方码，单卷 ≤ 28 分；
 - **常规成衣/家纺**：批平均 ≤ 28 分/100 平方码，单卷 ≤ 40 分；
@@ -103,7 +103,7 @@ $$\text{Points / 100 sq yd} = \frac{\text{总扣分数 (Total Penalty Points)} \
 
 ---
 
-### 4. 面料大货放行绿卡机制 (Fabric Release Green Card Protocol)
+### 4. 面料大货放行绿卡机制（Fabric Release Green Card Protocol）
 
 ```mermaid
 sequenceDiagram
@@ -128,7 +128,7 @@ sequenceDiagram
 
 ---
 
-## 三、 面料常见重大物化缺陷与 QA 根治方案库
+## 三、面料常见重大物化缺陷与 QA 根治方案库
 
 | 面料缺陷类型 | 对应检测标准 | 失效机理深度分析 | QA 前置根治措施 |
 | :--- | :--- | :--- | :--- |
@@ -139,11 +139,11 @@ sequenceDiagram
 
 ---
 
-## 四、 面试高频考点与应对策略
+## 四、面试高频考点与应对策略
 
-> **面试官提问**：“如果大货交期非常紧张，面料测试报告中‘耐日光色牢度 (Light Fastness)’或‘水洗缩水率’轻微超标（Fail），面料部和业务催着开裁，你作为 QA 负责人如何决策与把控？”
+> **面试官提问**：“如果大货交期非常紧张，面料测试报告中‘耐日光色牢度（Light Fastness）’或‘水洗缩水率’轻微超标（Fail），面料部和业务催着开裁，你作为 QA 负责人如何决策与把控？”
 
-### 卓越应答框架：
+### 应答框架：
 1. **分类研判风险属性（区分“法规安全红线”与“物理使用性能”）**：
    - **绝对红线不可退让**：若是涉及毒害物质（PFAS、铅、偶氮）或安全指标，**坚决零容忍，一票否决，绝不可让步开裁**。
 2. **基于风险量化评估（Risk Assessment Matrix）**：

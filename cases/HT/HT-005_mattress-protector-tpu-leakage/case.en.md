@@ -37,7 +37,7 @@ After a lot of knit-faced mattress protectors with a TPU waterproof membrane (or
 ## 5. Preventing recurrence
 
 1. Traceability from membrane roll number to finished-goods lot for every roll;
-2. First-piece seam verification after any line change, membrane change or heat-seal head maintenance;
+2. First-article seam verification after any line change, membrane change or heat-seal head maintenance;
 3. Waterproof release must include post-laundering seam and corner samples; plain-area samples alone are not accepted.
 
 ## 6. STAR Talking Points

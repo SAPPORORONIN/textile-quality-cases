@@ -1,8 +1,8 @@
 ## 1. Background and failure
 
-A lot of high-visibility flame-resistant workwear (order 52,000 pcs, FOB $25, goods value $1.3M; fabric is a flame-resistant finished cotton/nylon blend; the contract requires both ANSI/ISEA 107 and ASTM F1506 arc protection) underwent first-piece durability verification. After 25 industrial launderings, the edges of the reflective tape on the cuffs and pant legs lifted, and the coefficient of retroreflection measured under ASTM E810 conditions dropped from **420** new to **186 cd/lx/m²** after laundering, below the contract's requirement of **250 cd/lx/m²** after the specified number of launderings. That limit is a project specification; the final determination must also follow the ANSI/ISEA 107 edition, material class and exposure conditions specified in the purchase contract. Peeling concentrated in the stiffest areas of the resin-finished flame-resistant fabric.
+A lot of high-visibility flame-resistant workwear (order 52,000 pcs, FOB $25, goods value $1.3M; fabric is a flame-resistant finished cotton/nylon blend; the contract requires both ANSI/ISEA 107 and ASTM F1506 arc protection) underwent first-article durability verification. After 25 industrial launderings, the edges of the reflective tape on the cuffs and pant legs lifted, and the coefficient of retroreflection measured under ASTM E810 conditions dropped from **420** new to **186 cd/lx/m²** after laundering, below the contract's requirement of **250 cd/lx/m²** after the specified number of launderings. That limit is a project specification; the final determination must also follow the ANSI/ISEA 107 edition, material class and exposure conditions specified in the purchase contract. Peeling concentrated in the stiffest areas of the resin-finished flame-resistant fabric.
 
-> **Why 6,800 pcs had already been taped at first-piece verification**: 25-cycle industrial laundering verification takes about a week (about 4 cycles per day). To meet the contract delivery date, QA and the customer agreed in writing to "at-risk production": the heat-press operation ran in parallel with first-piece durability verification, with the factory bearing the rework and scrap risk if verification failed. In hindsight this arrangement let WIP exposure grow to 6,800 pcs; it is addressed in the recurrence-prevention measures.
+> **Why 6,800 pcs had already been taped at first-article verification**: 25-cycle industrial laundering verification takes about a week (about 4 cycles per day). To meet the contract delivery date, QA and the customer agreed in writing to "at-risk production": the heat-press operation ran in parallel with first-article durability verification, with the factory bearing the rework and scrap risk if verification failed. In hindsight this arrangement let WIP exposure grow to 6,800 pcs; it is addressed in the recurrence-prevention measures.
 
 ## 2. Containment and investigation
 
@@ -49,9 +49,9 @@ A lot of high-visibility flame-resistant workwear (order 52,000 pcs, FOB $25, go
 ## 5. Preventing recurrence
 
 1. Any reflective tape change is reviewed together with the primer, fabric finish and heat-press parameters;
-2. At-risk production must state a maximum quantity (for this product type, no more than one heat-press shift's output), and may not exceed it before first-piece durability verification is complete;
-3. First-piece and bulk release test both new-piece retroreflection and retention after the specified number of launderings;
-4. Actual platen temperature distribution is recorded on the first piece of every shift, not just copied from the machine setpoint;
+2. At-risk production must state a maximum quantity (for this product type, no more than one heat-press shift's output), and may not exceed it before first-article durability verification is complete;
+3. First-article and bulk release test both new-piece retroreflection and retention after the specified number of launderings;
+4. Actual platen temperature distribution is recorded on the first article of every shift, not just copied from the machine setpoint;
 5. Any change to reflective tape, primer or fabric finish is assessed for retroreflection, flame resistance and arc performance together.
 
 ## 6. STAR Talking Points

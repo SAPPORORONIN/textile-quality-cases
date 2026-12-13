@@ -7,7 +7,7 @@
   "ledger": null,
   "disposition": null,
   "metricNotes": {
-    "fabric-gsm": "ASTM D3776, tested after 24 h conditioning per ASTM D1776, 5 specimens per lot; average of lot means, before over 40 lots, after over 50 lots following the change; specification 142.5-157.5 g/m²"
+    "fabric-gsm": "ASTM D3776, tested after 24 h conditioning per ASTM D1776, 5 specimens per lot; average of lot means, before over 40 lots, after over 50 lots following the change; specification 142.5–157.5 g/m²"
   },
   "reviewNotes": "Generated in loop round 2 and independently audited (audits/AUDIT-20261105-loop02.md); pending review by an assigned reviewer per GOV-01"
 }

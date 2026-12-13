@@ -33,7 +33,7 @@ npm run snapshot
 ## 目录
 | 路径 | 内容 | 是否手工维护 |
 | :--- | :--- | :---: |
-| `governance/` | 治理文件 GOV-00 至 GOV-11 | 是 |
+| `governance/` | 治理文件 GOV-00 至 GOV-12 | 是 |
 | `registry/` | **唯一事实来源**：分类（taxonomy）、标准、法规、指标口径、编辑规则、`case.json` 字段清单 | 是 |
 | `cases/<前缀>/<ID>_<slug>/` | `case.json`（事实与数字）+ `case.md`（叙述）+ `case.en.json`、`case.en.md`（英文译文）+ `star.md`、`star.en.md`（中英文 STAR 讲稿）+ 评审记录 | 是 |
 | `playbooks/` | 8D、FMEA、DMAIC、RCA、控制计划、SPC、MSA、AQL 模板 | 是 |

@@ -1,7 +1,7 @@
 {
   "title": "Bedding test protocol harmonization: from fragmented testing to a category test matrix",
   "summary": "Bedding categories (sheets, duvets, pillows, mattress protectors, bed skirts) lacked a unified test protocol; different buyers specified tests by experience, leading to missed critical tests or duplicates. Built a category test matrix with regulatory/customer/industry tiers, reducing test omissions while cutting test costs by 18%.",
-  "headline": "FTR (audited basis) 88.7 ⟴ 94.8 %",
+  "headline": "FTR (audited basis) 88.7 ⟴ 94.8%",
   "product": "All bedding categories",
   "metricNotes": {
     "ftr-audited": "Bedding category FTR",

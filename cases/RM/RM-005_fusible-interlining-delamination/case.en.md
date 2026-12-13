@@ -15,7 +15,7 @@ flowchart TD
     D1[D1: Assemble trim and fusing process team] --> D2[D2: Quantify: peel 2.8 N/cm / DP rating 2.5]
     D2 --> D3[D3: Line stop + batch testing of fused cut pieces]
     D3 --> D4[D4: Root cause: adhesive web change + temperature deviation]
-    D4 --> D5[D5: Revert to original interlining spec + calibrate + first-piece verification]
+    D4 --> D5[D5: Revert to original interlining spec + calibrate + first-article verification]
     D5 --> D6[D6: Wash and peel strength verification]
     D6 --> D7[D7: Trim change control SOP]
 ```
@@ -33,7 +33,7 @@ flowchart TD
 2. **Batch testing of 15,200 fused cut pieces**:
    - Divided into 4 batches by fusing date (approximately 3,800 pieces each), with 20 pieces randomly sampled per batch for 3-wash peel strength testing.
    - Batch A (earliest): 4.5–5.8 N/cm, close to but below specification — this batch used tail stock of the old adhesive web interlining, with acceptable dot density, but fusing temperature was already running low;
-   - Batch B/C: 2.5–4.8 N/cm, non-conforming — new adhesive web compounded by temperature deviation;
+   - Batch B/C: 2.5–4.8 N/cm, nonconforming — new adhesive web compounded by temperature deviation;
    - Batch D (latest): 1.8–3.2 N/cm, worst — new adhesive web, temperature deviation, plus the operator increased conveyor speed by approximately 15% to meet delivery deadlines, shortening dwell time.
 3. **Disposition**:
    - **Batch B/C (approximately 7,600 pieces)**: Steam-loosened the interlining for removal, then re-fused with original specification interlining. After steam removal, each piece was inspected for fabric condition: pieces with no thermal damage to the base fabric and no residual adhesive hard spots were eligible for re-fusing. After re-fusing, 5 pieces per batch were sampled, washed 3 times, and tested for peel strength >= 6.0 N/cm with no visible bubbling before release.
@@ -61,7 +61,7 @@ When bonding strength is insufficient, the differential swelling rates of the fa
 
 1. **Trim**: Reverted to original specification interlining (110 dots/cm-squared polyamide adhesive web); the supplier provided written confirmation of adhesive web model and technical parameters; QA incoming inspection includes dot density verification (microscope count) on a sampling basis.
 2. **Equipment**: Replaced the fusing machine thermocouple, with post-calibration actual roller surface temperature at 155 +/- 2 degrees C; added to monthly calibration schedule.
-3. **Process**: Fusing parameters (temperature, pressure, speed/dwell time) documented on the process card; operators are not permitted to adjust speed independently; daily first-piece peel strength rapid test (3 points, >= 6.0 N/cm required to continue production).
+3. **Process**: Fusing parameters (temperature, pressure, speed/dwell time) documented on the process card; operators are not permitted to adjust speed independently; daily first-article peel strength rapid test (3 points, >= 6.0 N/cm required to continue production).
 4. **System**: Published the "Trim Change Notification and Re-Validation SOP": any raw material, process, or origin change by a supplier must be communicated in writing to the brand's QA, and production cannot proceed until QA signs off; the change notification template was incorporated as an appendix in the supplier manual.
 
 ### D6: Verification
@@ -72,7 +72,7 @@ When bonding strength is insufficient, the differential swelling rates of the fa
 
 ### D7: Standardization
 
-1. Fusing parameter first-piece verification added to daily QC checklist;
+1. Fusing parameter first-article verification added to daily QC checklist;
 2. "Trim Change Notification and Re-Validation SOP" incorporated as a scored item in supplier qualification audits;
 3. Care labels marked with "machine wash gentle, tumble dry low" per wash verification results (16 CFR 423).
 

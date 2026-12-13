@@ -4,7 +4,7 @@
 - **Customer**: The athletic private label of a large US retail chain. Order 60,000 pcs, FOB $6.8, value $408,000.
 - **Source of the requirements**:
   - Customer specification (not a legal requirement): packaged-aging anti-blocking ≥ grade 4. Customer method: print face against PE polybag film, 10 × 10 cm specimens, weighted to about 3.5 kPa, 24 h in a 50 °C oven, removed and cooled for 30 min, then peeled and rated against the customer's 5-grade photo scale (grade 5 no blocking, grade 1 print torn up on peeling);
-  - Ink maker's technical data (supplier guidance, not a customer or legal requirement): cure at an ink film temperature of 150-160 °C, curable reducer no more than 10%.
+  - Ink maker's technical data (supplier guidance, not a customer or legal requirement): cure at an ink film temperature of 150–160 °C, curable reducer no more than 10%.
 - **Detection**: The first shipment of 30,000 pcs went in two containers in summer and reached the US DC after about 5 weeks by sea and rail. DC receiving inspection found prints stuck to the polybags; after tearing the bags open, some print surfaces had glossy marks and plastic film residue, and a few letters had lifted edges. A second shipment of 18,000 pcs was in transit, and the factory held another 7,000 pcs printed and packed plus 5,000 pcs cut but not yet printed.
 
 ---
@@ -17,7 +17,7 @@
    | Print week | Packing practice that week | Pcs inspected | Stuck to bag | Marked after peeling |
    | :--- | :--- | :---: | :---: | :---: |
    | Week 1 | Left on a cooling rack after the dryer, then folded | 540 | 76 (14%) | 0 |
-   | Weeks 2-3 | Folded and bagged about 2 minutes after the dryer | 1,260 | 655 (52%) | 302 (24%) |
+   | Weeks 2–3 | Folded and bagged about 2 minutes after the dryer | 1,260 | 655 (52%) | 302 (24%) |
 
 2. Retained samples from the first shipment rated **grade 2** anti-blocking under the customer method (requirement ≥ grade 4).
 3. Print wash durability: after 5 washes per the care label, the print showed no cracking or loss, so the problem was not poor adhesion from under-curing.
@@ -42,13 +42,13 @@ Plastisol is a paste of PVC resin particles dispersed in plasticizer; heated to 
 - At the TOP sample review, the buyer commented that "the print is too stiff, we want it softer". The print shop raised the reducer to 20%, above the ink maker's recommended limit of 10%, without telling QA or retesting anti-blocking.
 
 #### 3. Why hot bagging
-From week 2 a second printing press was added, sharing one dryer tunnel with the first; to keep up output, the cooling rack after the dryer was removed and workers folded and bagged within about 2 minutes. An infrared thermometer on site showed print surfaces at 65-70 °C when bagged.
+From week 2 a second printing press was added, sharing one dryer tunnel with the first; to keep up output, the cooling rack after the dryer was removed and workers folded and bagged within about 2 minutes. An infrared thermometer on site showed print surfaces at 65–70 °C when bagged.
 
 #### 4. Verification
-- **Stratification**: In the D2 sampling table, week 1 and weeks 2-3 used the same formula (both 20%) and differed only in hot bagging: in the hot-bagging weeks the stuck rate rose from 14% to 52%, and marks appeared only in those weeks.
+- **Stratification**: In the D2 sampling table, week 1 and weeks 2–3 used the same formula (both 20%) and differed only in hot bagging: in the hot-bagging weeks the stuck rate rose from 14% to 52%, and marks appeared only in those weeks.
 - **Single-factor gradient (reducer)**: The same pail of ink was mixed at 8%, 14% and 20%, printed on the same press under the same dryer conditions, cooled to room temperature and tested by the customer method: grade 4, grade 3.5 and grade 3 respectively.
 - **Hot-bagging reproduction**: The 20% formula printed, not cooled and stacked and bagged directly at 65 °C, then aged by the customer method, rated grade 2, matching the first-shipment retained samples; the 8% formula bagged hot the same way rated grade 3.5.
-- **Under-curing ruled out**: Temperature strips and a thermocouple showed an ink film temperature of 156-160 °C, within the ink maker's recommended range; no cracking after 5 washes.
+- **Under-curing ruled out**: Temperature strips and a thermocouple showed an ink film temperature of 156–160 °C, within the ink maker's recommended range; no cracking after 5 washes.
 
 #### 5. System causes
 - The print formula (reducer ratio) was not a key parameter in the QCP, so changing it did not trigger retesting;

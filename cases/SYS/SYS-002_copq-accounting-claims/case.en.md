@@ -8,7 +8,7 @@ In many multinational apparel and home-textile companies, quality problems stay 
 
 ---
 
-## 2. Building the classic PAF financial model of COPQ for apparel and textiles
+## 2. Building the PAF financial model of COPQ for apparel and textiles
 
 ```mermaid
 graph TD

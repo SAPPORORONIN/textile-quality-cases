@@ -2,7 +2,7 @@
 
 - **Fabric**: 70D nylon taffeta with a one-side solvent-based (DMF system) two-component polyurethane (PU) coating (resin plus isocyanate crosslinker), used for rainwear and lightweight waterproof jackets, supplied in rolls to several garment factories.
 - **Customer**: The nominated fabric supply chain of US outdoor and mass-market apparel brands.
-- **Source of the requirements**: Customer fabric specification (not a legal requirement): blocking resistance by the customer roll-simulation method (5 cm × 5 cm specimens, coated face against back, 5 kg weight on top, about 20 kPa, 50 °C / 24 h, cooled at room temperature for 30 min after removal, then peeled slowly by hand at 180°), graded 1-5, where 5 means the layers fall apart with no marks, requirement ≥ 4; hydrostatic pressure per AATCC 127, ≥ 3,000 mm before washing.
+- **Source of the requirements**: Customer fabric specification (not a legal requirement): blocking resistance by the customer roll-simulation method (5 cm × 5 cm specimens, coated face against back, 5 kg weight on top, about 20 kPa, 50 °C / 24 h, cooled at room temperature for 30 min after removal, then peeled slowly by hand at 180°), graded 1–5, where 5 means the layers fall apart with no marks, requirement ≥ 4; hydrostatic pressure per AATCC 127, ≥ 3,000 mm before washing.
 - **Problem**: Over the last 3 months, two garment factories reported that on unrolling, the coated face stuck to the back of the adjacent layer, and once pulled apart the coating looked glossy or flaked; spreading slowed down and some cut panels were downgraded for appearance. Retesting 30 coating lots gave a median blocking grade of **2**, with only 11 lots ≥ 4; hydrostatic pressure passed on all lots.
 - **Failing lots already shipped**: Of the 19 failing lots, the 7 lots in the mill's warehouse and the unopened or partly used rolls at the garment factories were post-cured at standard temperature and released or exchanged after each roll retested at ≥ 4; portions that had already blocked on unrolling and looked glossy or flaked cannot be restored by post-curing, so the garment factories removed them at spreading, and about 1,900 cut panels already cut with appearance defects were scrapped and recut. Under the supply agreement the mill compensated about $14,500 for fabric and recutting labor.
 
@@ -22,11 +22,11 @@
    | 150 °C | 70% of recipe amount | 3 |
    | 150 °C | Recipe amount | 4.5 |
 
-   Insufficient temperature is the main cause and short crosslinker a contributing factor. A further length cured at 150 °C with the recipe amount was wound and stored at 45 °C and at 30 °C for 1 week; both graded 4-4.5, showing that with full crosslinking, winding and warehouse temperature are not the main cause, but they aggravate blocking when crosslinking is incomplete.
+   Insufficient temperature is the main cause and short crosslinker a contributing factor. A further length cured at 150 °C with the recipe amount was wound and stored at 45 °C and at 30 °C for 1 week; both graded 4–4.5, showing that with full crosslinking, winding and warehouse temperature are not the main cause, but they aggravate blocking when crosslinking is incomplete.
 
 ## 3. Improvement actions
 
-1. **Oven**: The exhaust damper opening was calibrated and locked, and added to the equipment checklist; because the coating is solvent-based, the calibrated opening also keeps the oven's online solvent monitor at ≤ 25% LEL and may not go below the minimum safe exhaust volume; fabric temperature in each zone is measured weekly with a traveling logger, and last-zone fabric temperature is tracked on a control chart (SPC), with the line stopped for checks outside 148-155 °C.
+1. **Oven**: The exhaust damper opening was calibrated and locked, and added to the equipment checklist; because the coating is solvent-based, the calibrated opening also keeps the oven's online solvent monitor at ≤ 25% LEL and may not go below the minimum safe exhaust volume; fabric temperature in each zone is measured weekly with a traveling logger, and last-zone fabric temperature is tracked on a control chart (SPC), with the line stopped for checks outside 148–155 °C.
 2. **Crosslinker**: Now dosed by a metering pump in proportion to resin flow, with a flow alarm; usage is reconciled every shift.
 3. **Winding**: A cooling cylinder was added so fabric temperature is ≤ 35 °C before winding.
 4. **Release**: Every coating lot is tested for blocking and released only at ≥ 4; failing lots are post-cured in the oven at standard temperature and retested.
@@ -36,7 +36,7 @@
 ## 4. Verification
 
 - Over 40 coating lots after the change (about 3 months): median blocking grade **4**, 37 lots ≥ 4 and 3 lots at 3.5. All 3 failing lots occurred on the day the metering pump's tubing was replaced; after post-curing they retested at 4 and were released.
-- Last-zone fabric temperature control chart: every measurement over 12 weeks was within 148-155 °C.
+- Last-zone fabric temperature control chart: every measurement over 12 weeks was within 148–155 °C.
 - Neither garment factory reported blocking on unrolling in the 2 months after the change.
 - Blocking is graded data, so only pass rate and grade distribution are reported; no Cpk is calculated.
 

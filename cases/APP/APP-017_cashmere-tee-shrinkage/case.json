@@ -67,6 +67,6 @@
     "reviewedAt": null,
     "notes": "基于公开消费者评论数据的 CI 案例草稿，待审计"
   },
-  "version": "1.3.2",
+  "version": "1.3.3",
   "updatedAt": "2026-12-13"
 }

@@ -17,7 +17,7 @@
 ## 3. Verification
 
 1. **Harmonized measurement**: Velvet is measured once in each of 4 directions, 0°/90°/180°/270°, and averaged, with the pile direction marked on the sample; the cotton sateen is folded to an opaque number of layers. After remeasurement the component-to-component color difference under D65 was 0.5. Side by side in the light booth under D65 the two pieces showed no obvious difference, and the purple cast appeared only under TL84 and A, showing it was not caused by gloss or pile texture.
-2. **Spectral comparison**: The two reflectance curves crossed 3 times between 450-600 nm, and above 600 nm the velvet's reflectance was clearly higher, consistent with the purple appearance.
+2. **Spectral comparison**: The two reflectance curves crossed 3 times between 450–600 nm, and above 600 nm the velvet's reflectance was clearly higher, consistent with the purple appearance.
 3. **Reformulation**: The dyehouse used color-matching software to optimize the velvet recipe for curve shape (not just D65 color difference), switched to a blue disperse dye with lower long-wavelength reflectance, and made 3 rounds of lab dips:
 
    | Velvet recipe | Component ΔE under D65 | MI (D65 → TL84) | MI (D65 → A) | Three-illuminant visual (observers out of 5 seeing an obvious difference) |
@@ -26,7 +26,7 @@
    | Round 1 | 0.6 | 1.4 | 1.2 | 3/5 |
    | Round 3 (adopted) | 0.4 | **0.7** | 0.6 | 0/5 |
 
-4. **Side-effect retest**: After the dye change, the velvet's colorfastness was retested to customer requirements: AATCC 16.3 xenon 20 AFU color change grade 4 (requirement ≥ 4); AATCC 61 2A color change 4-5, staining 4 (requirement ≥ 3.5), all meeting customer requirements. The new recipe's dye cost per meter is slightly higher.
+4. **Side-effect retest**: After the dye change, the velvet's colorfastness was retested to customer requirements: AATCC 16.3 xenon 20 AFU color change grade 4 (requirement ≥ 4); AATCC 61 2A color change 4–5, staining 4 (requirement ≥ 3.5), all meeting customer requirements. The new recipe's dye cost per meter is slightly higher.
 
 ## 4. Gate decision and standardization
 

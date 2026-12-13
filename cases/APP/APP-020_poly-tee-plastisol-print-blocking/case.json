@@ -42,7 +42,7 @@
       "after": 4,
       "target": 4,
       "headline": true,
-      "note": "客户包装老化抗粘连方法：印花面对 PE 包装袋膜，约 3.5 kPa，50 ℃ 24 h，冷却 30 min 后剥离评级；before 为首批留样，after 为纠正后大货"
+      "note": "客户包装老化抗粘连方法：印花面对 PE 包装袋膜，约 3.5 kPa，50 °C 24 h，冷却 30 min 后剥离评级；before 为首批留样，after 为纠正后大货"
     }
   ],
   "ledger": {
@@ -124,6 +124,6 @@
     "reviewedAt": null,
     "notes": "自动循环第 2 轮生成，已经独立审计（audits/AUDIT-20261105-loop02.md），待指定评审人按 GOV-01 评审"
   },
-  "version": "1.0.4",
+  "version": "1.0.5",
   "updatedAt": "2026-12-13"
 }

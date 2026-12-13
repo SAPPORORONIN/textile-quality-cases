@@ -61,7 +61,7 @@ Freezing new orders (Level 3) is the most effective lever — most suppliers sub
 ### 3.3 Root Cause Quality Enhancement
 
 - **Standardized 8D template**: Bilingual (Chinese/English) 8D template provided; 5-Why must reach the physical and management levels — "the operator didn't pay attention" is not acceptable as a stopping point;
-- **Root cause review**: QA engineer reviews the D4 report within 48 hours of receipt; non-conforming reports are rejected with specific feedback (e.g., "the third-layer Why lacks data support"), not a vague "please supplement";
+- **Root cause review**: QA engineer reviews the D4 report within 48 hours of receipt; nonconforming reports are rejected with specific feedback (e.g., "the third-layer Why lacks data support"), not a vague "please supplement";
 - **Supplier 8D capability training**: Quarterly online training (2 hours), using cases from the case library (e.g., [RM-001](case:RM-001), [APP-001](case:APP-001)) as teaching material to demonstrate proper root cause analysis and corrective action.
 
 ### 3.4 Repeat Issue Focused PDCA
@@ -106,6 +106,6 @@ After 12 months of implementation (compared with the prior 12 months, same organ
 - **Task**: "I was responsible for the quality system — my goal was to transform 8D from a 'going through the motions' exercise into a truly closed-loop management tool."
 - **Action**:
   1. Defined SLA by three severity tiers (Critical 14 days, Major 30 days, Minor 60 days), with automated escalation — an overdue node notifies the owner and their manager, 3 days overdue brings in the QA Manager, 7 days overdue freezes new orders, and 14 days overdue triggers a VP review;
-  2. Root cause reports must reach the physical and management levels; non-conforming reports rejected within 48 hours with specific feedback; quarterly online training using case library examples for 5-Why technique;
+  2. Root cause reports must reach the physical and management levels; nonconforming reports rejected within 48 hours with specific feedback; quarterly online training using case library examples for 5-Why technique;
   3. Monthly Pareto to identify Top 5 repeat-issue combinations, escalated to SPC controls or on-site coaching PDCA initiatives, tracked at QBR.
 - **Result**: "Median closure time dropped to 23 days, repeat issue rate to 12%, and claim recovery rate rose from 28% to 61%. The most effective lever was the new-order freeze — triggered 12 times over the year, and 10 times it was resolved within 48 hours."

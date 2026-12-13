@@ -10,7 +10,7 @@ A pair of 100% Washable Silk Drawstring Wide Leg Pants has about 1,550 reviews w
 
 The number of complaints is a small share of total reviews (about 0.8%), but seam tearing is a serious functional failure: pants splitting while being worn damages the brand's reputation. The "washable silk" positioning also leads consumers to expect heavier use than traditional silk, raising the real stress on the seams.
 
-The quality-related return rate is about **3.2%**, of which seam tearing accounts for about 40%.
+The quality return rate is about **3.2%**, of which seam tearing accounts for about 40%.
 
 ## 2. Data analysis
 
@@ -54,7 +54,7 @@ Key factors from the fishbone analysis:
   - Seam slippage fell from 9.2 mm to **4.8 mm** (target ≤6.0 mm; 6 mm is a common industry pass threshold), meeting the target;
   - Seam breaking force rose from 45 N to **88 N** (target ≥67 N, about 15 lbf, the brand's internal seam strength spec for woven bottoms), meeting the target;
   - Wear simulation: 2,000 Martindale abrasion cycles on the fabric area confirmed no surface damage, and 500 tensile cycles on the seam area confirmed no thread pull-out.
-- **Act**: write the revised sewing spec into this SKU's QCP (quality control plan), with first-piece confirmation before bulk.
+- **Act**: write the revised sewing spec into this SKU's QCP (quality control plan), with first-article confirmation before bulk.
 
 **Supporting measures:**
 

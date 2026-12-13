@@ -3,9 +3,9 @@
 - **Company**: Mid-sized U.S. apparel brand, annual shipments of ~8 million pieces, working with ~55 garment suppliers, onboarding 8–12 new suppliers annually to support category expansion and capacity diversification
 - **Pain Points**: New suppliers typically went from commercial engagement to first-order production in only 6–8 weeks, during which QA conducted just one on-site factory audit (2 days) focused primarily on equipment and certifications, with no structured quality capability assessment. As a result:
   1. New factories had a **first-quarter FTR (audit basis) of only 74%**, well below the 91% of established factories;
-  2. New factories' first-quarter **quality-related return rate was 3.1%**, more than 2.5x the 1.2% of established factories;
+  2. New factories' first-quarter **quality return rate was 3.1%**, more than 2.5x the 1.2% of established factories;
   3. Approximately 30% of new factories were placed in [SYS-003](case:SYS-003) scorecard Tier 3/4 within their first quarter, triggering quota freezes or exits and wasting upfront development investment.
-- **Improvement Goal**: Establish a phased new-supplier onboarding process with a scoring model to identify and close quality capability gaps before mass production; raise new-factory first-quarter FTR to >= 85% and cut the first-quarter quality-related return rate to <= 2.0%.
+- **Improvement Goal**: Establish a phased new-supplier onboarding process with a scoring model to identify and close quality capability gaps before mass production; raise new-factory first-quarter FTR to >= 85% and cut the first-quarter quality return rate to <= 2.0%.
 
 ---
 
@@ -39,7 +39,7 @@ A 3-day structured audit led by a Senior QA, covering six dimensions with weight
 | Dimension | Weight | Audit Scope |
 | :--- | :---: | :--- |
 | **Quality Management System** | 20% | Organizational structure, QC staffing ratio, SOP completeness, 8D process, corrective/preventive action records |
-| **Process Control** | 25% | Work instruction (WI) compliance rate at critical processes, in-line inspection frequency, first-piece approval, SPC or X-bar records |
+| **Process Control** | 25% | Work instruction (WI) compliance rate at critical processes, inline inspection frequency, first-article approval, SPC or X-bar records |
 | **Equipment & Metrology** | 15% | Key equipment maintenance plan and execution, needle detector multi-point calibration, gauge calibration certificate validity |
 | **Laboratory Capability** | 15% | In-house or external lab capability, coverage of routine fabric and garment testing, MSA records |
 | **Compliance & Traceability** | 15% | Content labeling process, Restricted Substance List (RSL) management, raw material lot traceability to yarn/fabric lot |
@@ -63,7 +63,7 @@ Red-line items (automatic disqualification regardless of total score):
 
 After passing the on-site audit, 1–2 trial orders are placed (3,000–5,000 pieces each) to validate mass-production capability:
 
-- **Process monitoring**: QA engineer on-site for key checkpoints during the trial (spreading/cutting, first-piece approval, in-line inspection, end-line inspection, packing);
+- **Process monitoring**: QA engineer on-site for key checkpoints during the trial (spreading/cutting, first-article approval, inline inspection, end-line inspection, packing);
 - **Acceptance criteria**: Same AQL plan and testing requirements as regular bulk production, but with mandatory Tightened Inspection per [SYS-009](case:SYS-009) new-factory rules;
 - **Data collection**: Trial order FTR, defect type Pareto, process capability, and on-time delivery rate serve as evidence-based data for the qualification assessment;
 - **Trial failure handling**: If any trial order has FTR < 75% or a Critical defect occurs, onboarding is suspended; a root cause analysis and corrective action plan are issued, with a 90-day deadline for a second trial; if the second trial also fails, the onboarding process is terminated.
@@ -85,7 +85,7 @@ Over 18 months of implementation, covering 16 factories onboarded through the ne
 | KPI | Before (Old-Process New Factories, First Quarter) | After (New-Process New Factories, First Quarter) |
 | :--- | :---: | :---: |
 | **FTR (audit basis)** | **74%** | **88%** |
-| **Quality-related return rate** | **3.1%** | **1.5%** |
+| **Quality return rate** | **3.1%** | **1.5%** |
 | First-quarter Tier 3/4 classification rate | 30% (4 out of 14) | 6% (1 out of 16) |
 | Onboarding-to-first-order cycle | 6–8 weeks | 14–18 weeks |
 | First-year supplier retention rate | 64% (9 out of 14 retained) | 88% (14 out of 16 retained) |
@@ -93,7 +93,7 @@ Over 18 months of implementation, covering 16 factories onboarded through the ne
 **Methodological Notes**:
 - FTR and return rate comparisons use first-quarter data from new factories; category mix and complexity were not perfectly identical between the two groups, but the sourcing team confirmed similar category distribution (basics 60%, moderate complexity 30%, high complexity 10%).
 - The onboarding cycle extended from 6–8 weeks to 14–18 weeks — this is an intentional front-loaded investment. Reduced first-quarter quality issues translated into significantly lower hidden costs from rework, replacement shipments, and 8D resolution. Using the [SYS-002](case:SYS-002) COPQ framework, new-process factories' first-quarter failure costs were estimated at approximately 40% of old-process factories'.
-- The quality-related return rate counts returns attributed to factory manufacturing defects after physical review / units shipped, excluding non-quality reasons such as size or style.
+- The quality return rate counts returns attributed to factory manufacturing defects after physical review / units shipped, excluding non-quality reasons such as size or style.
 - Mentorship program labor cost was approximately $2,500/factory/quarter (Senior QA time allocation): about $40,000 for the first quarter of all 16 factories, plus about $5,000 for 2 factories whose first-quarter FTR was 75–84% and whose mentorship was extended by 1 quarter, about $45,000 over the 18 months; over the same 18 months, the estimated first-quarter COPQ savings of the 16 factories were about $180,000 — a positive return on investment.
 
 ---

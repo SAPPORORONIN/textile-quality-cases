@@ -101,7 +101,7 @@ export function headlineText(facts, metrics) {
   if (!h) return '';
   const def = metrics[h.metric] || { label: h.metric, unit: '' };
   const fmt = (v, q) => (v === undefined || v === null ? '—' : `${q || ''}${v}`);
-  return `${def.label} ${fmt(h.before)} ➔ ${fmt(h.after, h.afterQualifier)}${def.unit ? ' ' + def.unit : ''}`;
+  return `${def.label} ${fmt(h.before)} ➔ ${fmt(h.after, h.afterQualifier)}${def.unit ? (def.unit === '%' ? '%' : ' ' + def.unit) : ''}`;
 }
 
 export function resolvePath(caseIndex, metrics, ref) {

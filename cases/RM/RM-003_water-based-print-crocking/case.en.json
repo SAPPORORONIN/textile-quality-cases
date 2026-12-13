@@ -35,7 +35,7 @@
     },
     {
       "scope": "Remaining unprinted",
-      "rationale": "Produced after first-piece release under the new process window (solids, measured print-surface temperature, residual water after flash drying)"
+      "rationale": "Produced after first-article release under the new process window (solids, measured print-surface temperature, residual water after flash drying)"
     }
   ],
   "reviewNotes": "Migrated from v1; revised after two rounds of expert audit, awaiting assigned reviewers; revised on 2026-10-27 per audits/AUDIT-20261027-all.md of the Chinese edition (responses in that edition's audits/AUDIT-20261027-all-response.md); must be re-reviewed under GOV-01"

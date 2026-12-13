@@ -52,7 +52,7 @@ updatedAt: "2026-12-13"
 ### 3. "The detector kept alarming on this style, and the factory had no choice but to bypass it. How did you solve that?"
 - The alarm came from the slider's steel, ferromagnetic locking spring, so the whole garment would always set off the detector; the problem wasn't broken equipment but that this kind of product had no alternative foreign-object control plan prepared in advance.
 - The preferred route is to specify non-ferrous trims in the tech pack, used with detectors that detect only ferromagnetic metal; where they can't be replaced, needle-detect cut parts or semi-finished goods before trims are attached, do local detection avoiding the trim area after trims are attached, and add manual foreign-object checks.
-- The prevention rules require new styles with metal trims to have an approved foreign-object control route before the PP meeting, with test card specifications approved per the customer procedure.
+- The prevention rules require new styles with metal trims to have an approved foreign-object control route before the PPM, with test card specifications approved per the customer procedure.
 
 ### 4. "On what basis did you not recall the 1,600 pcs already on shelves or sold? Isn't that too risky?"
 - It wasn't QA's decision alone; it was a joint assessment conclusion by the customer, Legal and QA, and it was recorded.
@@ -82,6 +82,6 @@ updatedAt: "2026-12-13"
 
 ## 6. Debrief: if I did it again
 
-- Styles with metal trims should have had an approved foreign-object control route before the PP meeting, rather than waiting for the detector to alarm and leaving the floor to bypass the equipment on the spot.
+- Styles with metal trims should have had an approved foreign-object control route before the PPM, rather than waiting for the detector to alarm and leaving the floor to bypass the equipment on the spot.
 - Broken-needle records should long ago have been required to give the fragment count and shape and compare against a complete needle; because they said only 'found', none of the earlier 5 breaks could prove the fragments were reassembled, which is what widened the trace to earlier lots of the style.
 - Needle issue, return and scrap quantities should be balanced daily, and machines and production bundles should have had scan timestamps much earlier; without timestamps this time, we could only narrow the scope from the needle issue log and bundle tickets.

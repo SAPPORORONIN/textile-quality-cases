@@ -98,7 +98,7 @@ Six months after implementation of the return data governance system:
 | Overall return rate (target ≤ 10%) | **14.2%** | **9.8%** |
 | "Other/Don't like it" share | 65% | 35% (warehouse review supplemented secondary classifications) |
 | **Attributable return share** (reason traceable to a specific category, target 80%) | **35%** | **65%** (target not yet met) |
-| Quality-related return share | Unknown | **38%** (quality-related return rate approximately **3.7%**; of which shrinkage 15%, color discrepancy 9%, pilling 8%, other 6%) |
+| Quality-related return share | Unknown | **38%** (quality return rate approximately **3.7%**; of which shrinkage 15%, color discrepancy 9%, pilling 8%, other 6%) |
 | Time from return signal to QA response | > 3 weeks | <= 1 week (alert mechanism) |
 | 8D cases triggered by return data | 0 | 9 in 6 months (4.5 per quarter) |
 | Return 8D corrective action verification rate | — | 89% (8/9) |

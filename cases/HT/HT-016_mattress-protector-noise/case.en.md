@@ -56,7 +56,7 @@ This table is the estimate from the teardown stage. The DOE results are in the C
 ### Plan
 
 1. **Thin the TPU film**: from 0.025 mm to 0.018 mm, using a lower-hardness formulation (Shore A 82)
-2. **Add a sound-damping back layer**: laminate a thin brushed knit layer to the back of the TPU film (30 g/m2 polyester short pile) to stop direct friction between the film and the mattress surface
+2. **Add a sound-damping back layer**: laminate a thin brushed knit layer to the back of the TPU film (30 g/m² polyester short pile) to stop direct friction between the film and the mattress surface
 3. **Add mechanical softening**: after lamination and setting, add a mechanical tumbling/crushing step to break up the film's stiff structure
 4. **Verify waterproofing does not degrade**: after thinning, the film must pass the AATCC 127 hydrostatic pressure test (customer specification: plain area, before laundering, ≥ 3000 mm) to confirm waterproofing is not affected
 
@@ -71,7 +71,7 @@ This table is the estimate from the teardown stage. The DOE results are in the C
 | Factor | Level 1 | Level 2 |
 | :--- | :--- | :--- |
 | Film thickness | 0.020 mm | 0.018 mm |
-| Back lamination | None | 30 g/m2 polyester short pile |
+| Back lamination | None | 30 g/m² polyester short pile |
 | Mechanical softening | None | Yes (tumbling 3 minutes) |
 
 Both film thickness levels used the new film formula (Shore A 82); the original film (0.025 mm / Shore A 88, no back lamination, no softening) was not in the DOE, and the before-improvement values below were measured on the original product separately.

@@ -8,7 +8,7 @@
   - Water repellency: AATCC 22 spray rating ≥ 80 (before washing);
   - Tear strength (ASTM D1424) ≥ 1.0 lbf in both warp and weft.
   - Customer rule: each fabric lot may be cut only after the garment factory's lab has tested and released it.
-- **Detection**: When lot 3 reached the garment factory, delivery was tight, and the factory cut shell panels for 4,200 jackets (7,560 yd of fabric) on the strength of the mill COA. 4 days later the lab results came out: lots 3 and 4 had lot mean air permeability of about **1.9** cc/s/cm², and downproofness was 28 fibers for lot 3 and 31 fibers for lot 4. Lots 1 and 2 were 0.6-0.7 cc/s/cm², with downproofness of 4-6 fibers. The panels had not yet been filled with down.
+- **Detection**: When lot 3 reached the garment factory, delivery was tight, and the factory cut shell panels for 4,200 jackets (7,560 yd of fabric) on the strength of the mill COA. 4 days later the lab results came out: lots 3 and 4 had lot mean air permeability of about **1.9** cc/s/cm², and downproofness was 28 fibers for lot 3 and 31 fibers for lot 4. Lots 1 and 2 were 0.6–0.7 cc/s/cm², with downproofness of 4–6 fibers. The panels had not yet been filled with down.
 
 ---
 
@@ -18,16 +18,16 @@
 
 | Item | Method | Requirement | Lots 1 and 2 | Lots 3 and 4 |
 | :--- | :--- | :--- | :---: | :---: |
-| Air permeability | ASTM D737, 125 Pa | ≤ 1.0 cc/s/cm² | 0.6-0.7 | Lot mean about 1.9 (single rolls 1.6-2.3) |
-| Downproofness | IDFB tumbling method, customer counting rule | ≤ 10 fibers | 4-6 fibers | 28 fibers (lot 3), 31 fibers (lot 4) |
+| Air permeability | ASTM D737, 125 Pa | ≤ 1.0 cc/s/cm² | 0.6–0.7 | Lot mean about 1.9 (single rolls 1.6–2.3) |
+| Downproofness | IDFB tumbling method, customer counting rule | ≤ 10 fibers | 4–6 fibers | 28 fibers (lot 3), 31 fibers (lot 4) |
 | Tear strength (warp/weft) | ASTM D1424 | ≥ 1.0 lbf | 1.6/1.5 lbf | 1.6/1.5 lbf |
 
 ### D3: Containment and disposition
 1. **Hold**: The 7,440 yd of lot 3 not yet cut and the 15,000 yd of lot 4 were quarantined; cutting of this fabric was suspended; lot 5 was held at the mill pending retest.
 2. **Panels already cut (7,560 yd, enough for 4,200 pcs)**: Calendering must be done on full-width continuous fabric, so cut panels cannot be recalendered; adding a downproof inner liner inside the panels would change the product construction and weight, which the customer did not accept. The panels were scrapped, and the mill dyed and finished 7,560 yd from greige stock as replacement, taking about 3 weeks.
 3. **The 22,440 yd not cut**: The fabric has no coating and can be recalendered. Recalendering was first trialed on 3 failing rolls (see D4 verification); once confirmed, all of it went back to the mill for recalendering, with every roll retested for air permeability and tear strength and released after passing.
-4. **Lots 1 and 2 (30,000 yd)**: Produced before the thermocouple failed; every roll retested at 0.5-0.8 cc/s/cm² and released.
-5. **Lot 5 (15,000 yd)**: Produced after the thermocouple was replaced; every roll retested at 0.5-0.7 cc/s/cm² and released. Lots 1, 2 and 5, 45,000 yd in total, were released.
+4. **Lots 1 and 2 (30,000 yd)**: Produced before the thermocouple failed; every roll retested at 0.5–0.8 cc/s/cm² and released.
+5. **Lot 5 (15,000 yd)**: Produced after the thermocouple was replaced; every roll retested at 0.5–0.7 cc/s/cm² and released. Lots 1, 2 and 5, 45,000 yd in total, were released.
 6. **Delivery**: 4,200 pcs were about 4 weeks late; the customer agreed to split shipments, without switching to air freight.
 
 ### D4: Root cause analysis
@@ -39,7 +39,7 @@ Hot calendering presses the fabric between a heated steel roll and a resilient r
 The calender steel roll is heated by thermal oil, and temperature control runs on a thermocouple at the thermal oil outlet. After the thermocouple sheath cracked it read high: the controller showed 185 °C while actual heating was insufficient. A contact thermometer measured the roll surface at **152 °C**. Equipment records show that lots 3 and 4 were both calendered between the thermocouple failure and its replacement.
 
 #### 3. Verification
-- **Stratification by production time**: Roll-by-roll air permeability matched to calendering time: rolls of lots 1 and 2, made before the thermocouple failed, were 0.5-0.8; rolls of lots 3 and 4, made during the failure, were 1.6-2.3; rolls of lot 5, made after replacement, were 0.5-0.7.
+- **Stratification by production time**: Roll-by-roll air permeability matched to calendering time: rolls of lots 1 and 2, made before the thermocouple failed, were 0.5–0.8; rolls of lots 3 and 4, made during the failure, were 1.6–2.3; rolls of lot 5, made after replacement, were 0.5–0.7.
 - **Recalendering trial**: 3 failing rolls were recalendered at a measured roll surface of 185 °C: air permeability 0.6, 0.7 and 0.6 cc/s/cm², downproofness 5 fibers; tear strength warp/weft fell from 1.6/1.5 lbf to 1.5/1.4 lbf, still above the requirement; luster slightly higher than the approved sample, within the customer's appearance standard; AATCC 22 spray rating was 90 both before and after recalendering.
 
 #### 4. System cause
@@ -52,8 +52,8 @@ The calender steel roll is heated by thermal oil, and temperature control runs o
 2. **Garment factory**: No cutting before lab release; fabric is not issued until the release result is entered in the cutting room system.
 
 ### D6: Verification
-- All 22,440 recalendered yards were retested roll by roll: lot mean air permeability **0.6** cc/s/cm², all ≤ 1.0; downproofness sampled at 4-7 fibers; tear strength all ≥ 1.0 lbf; spray rating sampled at 90 throughout.
-- The 7,560 yd of replacement fabric and the fabric lots of later orders all measured 0.5-0.8 cc/s/cm².
+- All 22,440 recalendered yards were retested roll by roll: lot mean air permeability **0.6** cc/s/cm², all ≤ 1.0; downproofness sampled at 4–7 fibers; tear strength all ≥ 1.0 lbf; spray rating sampled at 90 throughout.
+- The 7,560 yd of replacement fabric and the fabric lots of later orders all measured 0.5–0.8 cc/s/cm².
 
 ### D7: Standardization
 1. The downproof fabric specification lists calender roll surface temperature as a key parameter and requires lot-by-lot air permeability testing;
@@ -72,6 +72,6 @@ The calender steel roll is heated by thermal oil, and temperature control runs o
 - **Task**: "I had to find the cause, decide what to do with the panels and the uncut fabric, and stabilize later fabric lots."
 - **Action**:
   1. Stratifying by calendering time showed every failing roll was made while the thermocouple was faulty; the roll surface measured only 152 °C;
-  2. After a recalendering trial on 3 rolls brought air permeability back to 0.6-0.7, all 22,440 uncut yards were recalendered and the cut panels scrapped;
+  2. After a recalendering trial on 3 rolls brought air permeability back to 0.6–0.7, all 22,440 uncut yards were recalendered and the cut panels scrapped;
   3. The mill now tests air permeability lot by lot and measures roll surface temperature every shift, and the garment factory's cutting room is linked to lab release.
 - **Result**: "After recalendering the lot mean was 0.6, and since the panels had not been filled, no down was lost. The cost was about $34,201 in scrap, recalendering and transport, with 4,200 pcs about 4 weeks late; the mill bore most of it and the garment factory bore the cutting labor."

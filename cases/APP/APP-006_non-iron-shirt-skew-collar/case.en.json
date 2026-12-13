@@ -1,7 +1,7 @@
 {
   "title": "Non-iron shirts: twist, collar shrinkage and sleeve-length drift after laundering",
   "summary": "Uncorrected skew, unstable compacting, and a collar interlining the garment factory swapped without approval to cut cost created a shrinkage mismatch. Inventory and WIP were dispositioned in tiers by test results, the loss was shared by root cause between the fabric mill and the garment factory, and trim substitutions were brought under ECN control.",
-  "headline": "Garment twist after laundering 6.5 ⟴ 1.8 %",
+  "headline": "Garment twist after laundering 6.5 ⟴ 1.8%",
   "product": "Non-iron shirt",
   "order": {
     "unit": "pcs"

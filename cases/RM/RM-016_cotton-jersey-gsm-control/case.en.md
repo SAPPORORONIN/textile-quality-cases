@@ -2,16 +2,16 @@
 
 - **Fabric**: 100% combed cotton single jersey, Ne 30/1 ring-spun yarn, open-width finished, finished weight 150 g/m², used for basic T-shirts. Knitting and dyeing-finishing are at the same mill, about 50 t a month.
 - **Customer**: The basics private label of a large US retail chain; the T-shirts are sewn by a separate garment factory.
-- **Source of the requirements**: Customer fabric specification (not a legal requirement): weight 150 g/m² ± 5% (142.5-157.5 g/m²), ASTM D3776, tested after 24 h conditioning per ASTM D1776, 5 specimens per lot; dimensional change after 3 washes per AATCC 135 (normal cycle, 27 °C, tumble dry), ≥ -5% in both length and width.
-- **Problem**: Over 40 consecutive fabric lots at the garment factory's incoming inspection, the average of lot mean weights was **143 g/m²**, range 139-147, with 14 lots below the lower limit. T-shirts from light lots feel thin, though no return incident resulted. Handling of the failing lots:
-  - 13 lots at 140-142.4 g/m²: accepted under a written customer concession, with a 3% deduction from the mill under the contract;
+- **Source of the requirements**: Customer fabric specification (not a legal requirement): weight 150 g/m² ± 5% (142.5–157.5 g/m²), ASTM D3776, tested after 24 h conditioning per ASTM D1776, 5 specimens per lot; dimensional change after 3 washes per AATCC 135 (normal cycle, 27 °C, tumble dry), ≥ -5% in both length and width.
+- **Problem**: Over 40 consecutive fabric lots at the garment factory's incoming inspection, the average of lot mean weights was **143 g/m²**, range 139–147, with 14 lots below the lower limit. T-shirts from light lots feel thin, though no return incident resulted. Handling of the failing lots:
+  - 13 lots at 140–142.4 g/m²: accepted under a written customer concession, with a 3% deduction from the mill under the contract;
   - 1 lot at 139.4 g/m²: rejected and returned to the mill, which moved it to another customer's order with a lower weight specification, labeled at its actual weight.
 
 ## 2. Stratification and root cause
 
 1. **Stratification by stenter width**: Of the 40 lots, 26 were set at 72 in on the stenter, averaging 141.6 g/m²; 14 were set at 68 in, averaging 145.6 g/m². The garment factory's marker required a cuttable width of 70 in, so the mill stretched the width to 72 in to guarantee it, while this construction relaxes naturally to about 68 in at 150 g/m². Stretching leaves fewer loops per unit area, so weight drops, and it also leaves width shrinkage to appear in laundering.
-2. **Loop length**: A yarn length meter was used on each of the 24 circular knitting machines to measure yarn length per 100 needles and convert it to loop length: target 2.85 ± 0.03 mm, but 9 machines ran at 2.90-2.96 mm. The positive feed tape pulleys had been adjusted without rechecking, so loops were too long, the fabric knitted more open and weight was low.
-3. **Yarn count**: Incoming yarn sampled at Ne 30.2-30.8, about 0.7-2.7% on the fine side, lowering weight correspondingly by about 1-3%, a secondary factor.
+2. **Loop length**: A yarn length meter was used on each of the 24 circular knitting machines to measure yarn length per 100 needles and convert it to loop length: target 2.85 ± 0.03 mm, but 9 machines ran at 2.90–2.96 mm. The positive feed tape pulleys had been adjusted without rechecking, so loops were too long, the fabric knitted more open and weight was low.
+3. **Yarn count**: Incoming yarn sampled at Ne 30.2–30.8, about 0.7–2.7% on the fine side, lowering weight correspondingly by about 1–3%, a secondary factor.
 4. **System cause**: The mill set yarn length only at machine start-up and did not recheck it by shift; stenter width was set to meet the width requirement without being controlled together with weight; the weight and width requirements conflicted, and this had never been taken up jointly with the customer and the garment factory.
 
 ## 3. Verification (single-factor trials)
@@ -39,7 +39,7 @@
 
 ## 5. Verification
 
-- Over 50 consecutive fabric lots after the change (about 3 months), the average of lot mean weights was **151 g/m²**, range 147-155, and all 50 lots were within specification;
+- Over 50 consecutive fabric lots after the change (about 3 months), the average of lot mean weights was **151 g/m²**, range 147–155, and all 50 lots were within specification;
 - Width change after 3 washes improved from -3.6% to -4.9% before to -2.8% to -3.6%, further from the limit;
 - Before and after used the same mill, the same yarn supplier and the same lab, with the same test method and conditioning.
 

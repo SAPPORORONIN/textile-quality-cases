@@ -46,7 +46,7 @@ Down leakage complaints stood out among low-score reviews and led directly to re
 
 | Test method | Result before | Good industry level |
 | :--- | :---: | :---: |
-| Fabric air permeability (ASTM D737, 125 Pa) | 1.8 cc/s/cm2 | ≤ 1.0 cc/s/cm2 |
+| Fabric air permeability (ASTM D737, 125 Pa) | 1.8 cc/s/cm² | ≤ 1.0 cc/s/cm² |
 | Quilted product leakage count (EN 12132-1 rubbing method, 50 cycles) | 18 on average | ≤ 8 |
 | Measured down cluster content (IDFB Testing Regulations Part 3, composition) | 82–85% | ≥ 90% |
 
@@ -57,8 +57,8 @@ Down leakage complaints stood out among low-score reviews and led directly to re
 ### Plan
 
 1. **Tighten raw material standards**: raise the minimum down cluster content from 85% to 90%, set a down fiber cap of ≤ 5% (previously unlimited), and inspect every incoming lot
-2. **Upgrade the fabric spec**: raise fabric thread density from 233TC to 280TC and tighten the air permeability requirement from ≤ 2.0 to ≤ 1.0 cc/s/cm2
-3. **Improve the quilting process**: switch to a finer sewing needle (#9, needle hole diameter about 0.7 mm) and add a heat-sealing step after quilting (120°C, 2 s)
+2. **Upgrade the fabric spec**: raise fabric thread density from 233TC to 280TC and tighten the air permeability requirement from ≤ 2.0 to ≤ 1.0 cc/s/cm²
+3. **Improve the quilting process**: switch to a finer sewing needle (#9, needle hole diameter about 0.7 mm) and add a heat-sealing step after quilting (120 °C, 2 s)
 
 ### Do
 
@@ -68,7 +68,7 @@ Down leakage complaints stood out among low-score reviews and led directly to re
 
 ### Check
 
-- Measured fabric air permeability after improvement was 0.9 cc/s/cm2 (target ≤ 1.0), meeting the target
+- Measured fabric air permeability after improvement was 0.9 cc/s/cm² (target ≤ 1.0), meeting the target
 - Quilted product leakage count after improvement (rubbing method, 50 cycles) averaged 5 (18 before), a large improvement
 - Measured down cluster content after improvement was 91–93%, consistently in spec
 - In a 30-day internal small-lot use test, daily visible leakage went from "clearly visible" to "an occasional 1–2 fibers"
@@ -76,7 +76,7 @@ Down leakage complaints stood out among low-score reviews and led directly to re
 ### Act
 
 - The new raw material and fabric specs are written into the purchase specification as critical control points
-- The post-quilting heat-sealing step is written into the production SOP, with mandatory first-piece inspection
+- The post-quilting heat-sealing step is written into the production SOP, with mandatory first-article inspection
 - Bulk is sampled quarterly for leakage testing, keeping trend data
 
 ---
@@ -88,7 +88,7 @@ Over a 12-week comparable observation (12 weeks after the improved product launc
 | Metric | Before | After | Target |
 | :--- | :---: | :---: | :---: |
 | Down leakage complaint rate | **1.8%** | **0.35%** | 0.5% |
-| Fabric air permeability cc/s/cm2 | 1.8 | 0.9 | ≤ 1.0 |
+| Fabric air permeability cc/s/cm² | 1.8 | 0.9 | ≤ 1.0 |
 | Quilted product leakage count (50 rubbing cycles) | 18 | 5 | ≤ 8 |
 | Measured down cluster content | 82–85% | 91–93% | ≥ 90% |
 
@@ -103,7 +103,7 @@ Over a 12-week comparable observation (12 weeks after the improved product launc
 
 1. Down duvet raw material purchasing adds lot-by-lot inspection of down cluster and down fiber content; nonconforming lots are rejected
 2. Fabric downproof testing becomes a mandatory incoming inspection item
-3. Post-quilting needle-hole heat sealing becomes a first-piece check on the production line
+3. Post-quilting needle-hole heat sealing becomes a first-article check on the production line
 4. Monitor down leakage keywords in consumer reviews monthly, with alert thresholds on down-leakage keyword reviews / total reviews that month (> 0.8% yellow, > 1.5% red)
 
 ---
@@ -118,4 +118,4 @@ Over a 12-week comparable observation (12 weeks after the improved product launc
   1. Mapped the leakage chain with a fishbone diagram and found three root causes: high down fiber content (small fibers easily penetrate fabric), fabric downproofness at the bottom of the spec, and unsealed quilting needle holes;
   2. Agreed with suppliers to tighten the down cluster standard (85% → 90%), upgrade fabric thread density (233TC → 280TC), and add needle-hole heat sealing after quilting;
   3. Verified in a small pilot before going to bulk.
-- **Result**: "After 12 weeks, the down leakage complaint rate fell from 1.8% to 0.35%, and fabric air permeability from 1.8 to 0.9 cc/s/cm2. FOB rose by about $8–12 per piece (about 4–6%), within an acceptable range; the case has no return cost data."
+- **Result**: "After 12 weeks, the down leakage complaint rate fell from 1.8% to 0.35%, and fabric air permeability from 1.8 to 0.9 cc/s/cm². FOB rose by about $8–12 per piece (about 4–6%), within an acceptable range; the case has no return cost data."

@@ -5,7 +5,7 @@
   1. Incoming Quality Control (IQC) finds a problem → reject/return or 8D → supplier verbally promises improvement → the next lot may still have the same issue
   2. The brand QA team has no visibility into suppliers' process capability — they do not know what the dyeing Cpk is, nor the primary sources of fabric weight variation
   3. 8D root cause analyses frequently stop at "operator set the wrong parameters" or "raw material batch variation," lacking systematic process improvement
-- **Triggering Event**: When annual incoming fabric acceptance rates were compiled, the 3 strategic fabric mills with the highest purchase volumes (accounting for 60% of total procurement) had acceptance rates of 79%, 83%, and 84%, respectively — a weighted average of **82%**. This means nearly 1 in 5 fabric lots was non-conforming, causing garment factory line stoppages waiting for material, emergency material substitutions, and delivery delays.
+- **Triggering Event**: When annual incoming fabric acceptance rates were compiled, the 3 strategic fabric mills with the highest purchase volumes (accounting for 60% of total procurement) had acceptance rates of 79%, 83%, and 84%, respectively — a weighted average of **82%**. This means nearly 1 in 5 fabric lots was nonconforming, causing garment factory line stoppages waiting for material, emergency material substitutions, and delivery delays.
 - **Improvement Goal**: Introduce process control capability at the 3 strategic fabric mills and raise incoming acceptance rates to above 93%.
 
 ---
@@ -27,7 +27,7 @@
 | Surface Problem | Systemic Root Cause |
 | :--- | :--- |
 | Large color deviation | No SPC monitoring in the dyeing workshop; recipe adjustments rely on individual dyer experience; no systematic lab-dip-to-bulk color matching process |
-| Fabric weight deviation | No in-line monitoring during weaving and heat-setting; weight is checked only via offline sampling (twice per shift) — by the time a deviation is found, a large volume of non-conforming fabric has already been produced |
+| Fabric weight deviation | No in-line monitoring during weaving and heat-setting; weight is checked only via offline sampling (twice per shift) — by the time a deviation is found, a large volume of nonconforming fabric has already been produced |
 | Shrinkage out of spec | Pre-shrinking process parameters (speed, temperature, moisture) not standardized; different settings used by different shifts |
 
 Core issue: The fabric mills' quality management remains at "final inspection → release if pass / rework if fail," with no process control capability.
@@ -66,7 +66,7 @@ Data from 25+ lots was collected for fabric weight and color difference, and ini
 | Mill B | 0.91 | 0.82 |
 | Mill C | 0.85 | 0.65 |
 
-All 3 mills had weight and color Cpk values below 1.0, indicating insufficient process capability — even if the process is "in control," it will continue to produce non-conforming output.
+All 3 mills had weight and color Cpk values below 1.0, indicating insufficient process capability — even if the process is "in control," it will continue to produce nonconforming output.
 
 ### 3.3 Phase 2: SPC Deployment
 
@@ -118,4 +118,4 @@ Post-improvement Cpk was calculated on 25 consecutive lots per mill after Phase 
   1. Phase 1: Conducted MSA to verify mill measurement systems; collected 25+ lots of data to establish a Cpk baseline — all 3 mills had weight and color Cpk below 1.0;
   2. Phase 2: Deployed SPC control charts at each mill (I-MR for fabric weight, Xbar-R for color difference); trained operators and shift supervisors; established out-of-control response SOPs;
   3. Phase 3: Conducted root cause analysis and DOE optimization for metrics with Cpk < 1.0 — e.g., standardized stenter parameters to improve weight Cpk, optimized dyeing parameters to improve color Cpk.
-- **Result**: "After 10 months, incoming acceptance rate rose from 82% to 95%, weight Cpk from 0.83 to 1.28, and color difference Cpk from 0.68 to 1.08. Line stoppages dropped from 8.5 to 1.2 per quarter. Investment included: brand QA engineers training operators and shift supervisors at each mill (2 days per mill), assistance deploying control chart visual boards and measurement system analysis (MSA). The key was not just telling suppliers 'you're non-conforming,' but helping them build process control capability."
+- **Result**: "After 10 months, incoming acceptance rate rose from 82% to 95%, weight Cpk from 0.83 to 1.28, and color difference Cpk from 0.68 to 1.08. Line stoppages dropped from 8.5 to 1.2 per quarter. Investment included: brand QA engineers training operators and shift supervisors at each mill (2 days per mill), assistance deploying control chart visual boards and measurement system analysis (MSA). The key was not just telling suppliers 'you're nonconforming,' but helping them build process control capability."

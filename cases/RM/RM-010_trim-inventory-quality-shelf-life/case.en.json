@@ -1,7 +1,7 @@
 {
   "title": "Trim inventory quality management and shelf-life control system",
   "summary": "Trims (fusible interlining, elastic bands, sewing thread, etc.) degraded in long-term storage (bond strength loss, elastic aging, thread tenacity drop), but the brand had no trim shelf-life management. Established category-specific shelf-life standards, FIFO enforcement and pre-expiry retest protocols, substantially reducing bulk defects from trim aging (trim-related 8Ds down from 6.2/quarter to 1.1).",
-  "headline": "FTR (audited basis) 91.2 ⟴ 96.8 %",
+  "headline": "FTR (audited basis) 91.2 ⟴ 96.8%",
   "product": "All trims and accessories",
   "metricNotes": {
     "ftr-audited": "All-category FTR (audit basis); improvement mainly attributable to reduction in trim aging issues"

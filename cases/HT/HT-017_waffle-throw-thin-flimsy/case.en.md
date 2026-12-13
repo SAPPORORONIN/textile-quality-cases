@@ -30,7 +30,7 @@ Shares are rounded to whole numbers and total 101%.
 ### 2.2 5-Why analysis
 
 1. **Why do consumers find it too thin?** → The fabric weight is not enough to give the heft a "throw" should have
-2. **Why is the fabric weight not enough?** → In the previous cost optimization iteration, fabric GSM was cut from 340 g/m2 to 280 g/m2 (an 18% reduction)
+2. **Why is the fabric weight not enough?** → In the previous cost optimization iteration, fabric GSM was cut from 340 g/m² to 280 g/m² (an 18% reduction)
 3. **Why was the cut so large?** → The cost optimization also changed the yarn spec (from 16S/2 two-ply to 21S single yarn), lowering both yarn cost and weight
 4. **Why is the waffle texture weak?** → The 21S single yarn is fine and soft, so the raised waffle cells are too shallow (measured 1.2 mm vs 2.0 mm on the old version), and the texture dropped sharply
 5. **Why was the loss of texture overlooked?** → The cost optimization review only looked at GSM and tensile strength, and did not evaluate cell height or perceived heft
@@ -39,7 +39,7 @@ Shares are rounded to whole numbers and total 101%.
 
 | Root cause | Area | Contribution (estimated) |
 | :--- | :--- | :---: |
-| Fabric GSM cut by 18% (340 → 280 g/m2) | Raw material / cost optimization | 40% |
+| Fabric GSM cut by 18% (340 → 280 g/m²) | Raw material / cost optimization | 40% |
 | Yarn spec changed from two-ply to single, cells too shallow | Raw material / weaving | 35% |
 | Cost optimization review did not include subjective hand or cell structure | Design / process | 25% |
 
@@ -58,7 +58,7 @@ Shares are rounded to whole numbers and total 101%.
 
 ### Plan
 
-1. **Restore fabric weight**: from 280 g/m2 to 350 g/m2 (slightly above the old 340, to offset weight loss after washing)
+1. **Restore fabric weight**: from 280 g/m² to 350 g/m² (slightly above the old 340, to offset weight loss after washing)
 2. **Restore the yarn spec**: from 21S single yarn back to 16S/2 two-ply to give the waffle cells more structural support
 3. **Optimize weaving parameters**: raise the weft density and adjust warp tension on the dobby looms, targeting a cell height ≥ 2.0 mm
 4. **Set up a cost optimization review gate**: any future spec change must include a subjective hand blind test and a cell structure measurement
@@ -72,9 +72,9 @@ Shares are rounded to whole numbers and total 101%.
 
 ### Check
 
-- Measured GSM of the new fabric was 348–355 g/m2, in spec
+- Measured GSM of the new fabric was 348–355 g/m², in spec
 - Measured cell height was 2.1 mm (old version 2.0 mm), back to the old level
-- GSM retention after 5 washes was 92% (about 320–327 g/m2 after washing), above the old version's about 306–313 g/m2 after 5 washes under the same conditions (old retention 90–92%)
+- GSM retention after 5 washes was 92% (about 320–327 g/m² after washing), above the old version's about 306–313 g/m² after 5 washes under the same conditions (old retention 90–92%)
 - The perceived heft blind test score (n=30) was 4.0 (out of 5); the earlier 2.1 and the old version's 3.8 come from the n=20 comparison test in section 2.4, with a different panel and method, so before and after can only be compared for direction
 - Tear strength rose from 12 N before improvement to 18 N, improving durability as well
 
@@ -108,7 +108,7 @@ Over a 16-week comparable observation (16 weeks after the new version launched v
 
 ## 5. Standardization
 
-1. Waffle throw fabric GSM becomes a mandatory incoming inspection item; below 340 g/m2 is not released
+1. Waffle throw fabric GSM becomes a mandatory incoming inspection item; below 340 g/m² is not released
 2. Cell height is sampled on every lot; below 2.0 mm is not released
 3. Any fabric spec change (weight, yarn, weaving parameters) must pass the spec change review gate, including a subjective hand blind test, cell structure measurement and a post-wash stability test
 4. Monitor "thin" keywords in consumer reviews monthly, with alert thresholds

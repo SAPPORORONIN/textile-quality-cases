@@ -37,7 +37,7 @@ After the first lot of a 100% cotton non-iron shirt (order 58,000 pcs, FOB $25, 
 
 ## 5. Preventing recurrence
 
-1. Post-wash measurements and twist added to PP sample and bulk first-piece approval;
+1. Post-wash measurements and twist added to PP sample and bulk first-article approval;
 2. Process center values reconfirmed when finishing equipment changes shift, blanket or recipe;
 3. Substitution of interlinings and other trims must go through an ECN with a post-wash shrinkage matching test;
 4. Garment measurement reports record both pre-wash and post-wash data; a dry-state pass alone is not enough.

@@ -29,7 +29,7 @@ updatedAt: "2026-12-12"
 
 ### Action
 1. **First separate a color problem from a fabric problem**: we pulled the returns marked 'quality problem' and cross-analyzed them by color. Among each color's quality returns, the share mentioning see-through or thin was 78% for white/beige, 61% for navy/dark green and 48% for black. Dark colors were clearly see-through too, so the problem was the fabric construction, not just how dark the color was.
-2. **Measure the fabric**: weight was 68 g/m², while similar lined crepe skirts usually use 95-120 g/m². Construction was 68 x 52 ends and picks per inch, on the loose side. Opacity was about 58%, below the industry's acceptable threshold of about 75% for unlined bottoms. The root cause was low weight and too little fabric density, combined with a poor fit between the 'lightweight' positioning and an unlined design.
+2. **Measure the fabric**: weight was 68 g/m², while similar lined crepe skirts usually use 95–120 g/m². Construction was 68 x 52 ends and picks per inch, on the loose side. Opacity was about 58%, below the industry's acceptable threshold of about 75% for unlined bottoms. The root cause was low weight and too little fabric density, combined with a poor fit between the 'lightweight' positioning and an unlined design.
 3. **Run a 3-factor DOE**: weight at 80 / 90 / 100 g/m², warp density at 72 / 80 ends per inch, and weft density at 56 / 64 picks per inch, for 12 fabric samples in total. We tested opacity per AATCC 224 and ran a blind hand-feel rating with a 10-person panel (on a 5-point scale). The goal was opacity of at least 75% while keeping the crepe's hand and drape.
 4. **Choose on both measures**: 90 g/m² at 80 x 64 gave 78% opacity with a hand-feel score of 3.8. The 100 g/m² option gave 85% opacity, but hand feel dropped to 3.2, which moved away from the 'lightweight' positioning. So we chose 90 g/m² at 80 x 64.
 5. **Supporting measures**: the product page added a fabric thickness description and a 'we suggest wearing a slip with this lightweight style' note, and light colors got an extra 'may be somewhat see-through' note. Adding a lining to light colors became a long-term evaluation item, at an extra cost of about $1.20/pc."
@@ -75,5 +75,5 @@ updatedAt: "2026-12-12"
 ## 6. Debrief: if I did it again
 
 - The conflict between the "lightweight" positioning and an unlined design should have been caught with a coverage assessment in development, with opacity as a fabric release criterion for unlined bottoms, rather than found in reviews after launch.
-- Looking only at weight and hand feel isn't enough when choosing a fabric; construction has to be assessed too. Similar lined styles use 95-120 g/m², and that comparison could have been made at sampling.
+- Looking only at weight and hand feel isn't enough when choosing a fabric; construction has to be assessed too. Similar lined styles use 95–120 g/m², and that comparison could have been made at sampling.
 - If the page notes and the fabric upgrade had launched at different times, or been compared across channels, we could have measured each measure's effect separately.

@@ -3,8 +3,8 @@
 - **Product**: Men's hoodie in 60% cotton / 40% polyester loopback fleece, 280 GSM, with the back loops raised (napped) and sheared into fleece. About 240,000 pcs a year in 4 colors.
 - **Customer**: The basics private label of a large US retail chain.
 - **Source of the requirements**: Customer specification (not a legal requirement): lint loss in laundering ≤ 0.5%. Customer gravimetric method: 3 specimens of 50 × 50 cm per fabric lot, edges overlocked so that raveling edges are not counted; weighed after conditioning per ASTM D1776, washed and dried 3 times under AATCC 135 conditions (normal cycle, 27 °C, tumble dry medium), conditioned and weighed again, and the mass loss calculated. Fabric lots may be cut only after passing.
-- **Problem**: From Q2, 11 of 18 consecutive fabric lots failed, with an 18-lot mean of **0.9%**; lots in the previous year were generally 0.25-0.35%. Because this is a release test before cutting, no garments were affected, but the failing lots had to be dealt with:
-  - 9 lots went back to the mill for additional tumble de-linting, retested at 0.38-0.48%, and were cut after passing;
+- **Problem**: From Q2, 11 of 18 consecutive fabric lots failed, with an 18-lot mean of **0.9%**; lots in the previous year were generally 0.25–0.35%. Because this is a release test before cutting, no garments were affected, but the failing lots had to be dealt with:
+  - 9 lots went back to the mill for additional tumble de-linting, retested at 0.38–0.48%, and were cut after passing;
   - 2 lots (1.4% and 1.5%) were still about 0.6% after de-linting, were rejected at the mill's cost and moved to other uses without a lint requirement;
   - cutting of these lots was delayed by about 5 days on average.
 
@@ -14,10 +14,10 @@
 
    | Fabric lots | Raising | Tumble de-linting | Lint loss | Failing lots |
    | :--- | :--- | :--- | :---: | :---: |
-   | Lots 1-7 | Worn card clothing, 4 passes | Yes | 0.38-0.49%, mean 0.45% | 0/7 |
-   | Lots 8-18 | Worn card clothing, 4 passes | No (de-linter under repair for 5 weeks) | 0.9-1.5%, mean 1.18% | 11/11 |
+   | Lots 1–7 | Worn card clothing, 4 passes | Yes | 0.38–0.49%, mean 0.45% | 0/7 |
+   | Lots 8–18 | Worn card clothing, 4 passes | No (de-linter under repair for 5 weeks) | 0.9–1.5%, mean 1.18% | 11/11 |
 
-   Lots 1-7 passed, but were above the previous year's 0.25-0.35% and close to the limit; lots 8-18, which skipped de-linting, all failed.
+   Lots 1–7 passed, but were above the previous year's 0.25–0.35% and close to the limit; lots 8–18, which skipped de-linting, all failed.
 2. **Mechanism**:
    - Raising uses the steel wires on card-clothed rollers to hook and pull fibers out of the loops into a pile. When the card clothing wears, the wire points become blunt and hooked, so more fibers are broken instead of pulled out, leaving more short and broken fibers in the pile that shed in laundering. To keep the same pile hand, the mill increased raising from 3 passes to 4, producing still more broken fibers.
    - Tumble de-linting tumbles the fabric in hot air under suction, removing loosened short fibers beforehand. Skipping this step leaves those fibers in the fabric to shed in the consumer's first few washes.

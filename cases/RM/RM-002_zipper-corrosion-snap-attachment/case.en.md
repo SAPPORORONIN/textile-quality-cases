@@ -58,7 +58,7 @@ flowchart TD
 #### 2. Why did the snaps pull out?
 - **Setting**: the snap-setting machine's air pressure was only 0.35 MPa (the machine specification is 0.55–0.60 MPa), and the lower punch stroke had not been adjusted. Cross-sections showed the prongs of the prong ring were bent only about 45° and not fully curled (they should form a closed curl of close to 180°), so they slid straight out under load.
 - **Placket**: the placket was a single layer of 2.5-layer laminate with no reinforcement interlining, and the fabric at the prong holes could not carry the load.
-- **System**: the setting machines had no pressure monitoring; the first piece was checked only for appearance, with no holding-strength test.
+- **System**: the setting machines had no pressure monitoring; the first article was checked only for appearance, with no holding-strength test.
 
 #### 3. Why did trims go onto garments before release? (system root cause)
 - The salt spray report on the pulls and the garment snap test report came out about 10 days after bulk cutting started; the garment factory attached zippers and set snaps to meet delivery, and had finished 20,000 pcs by the time the reports arrived.
@@ -72,7 +72,7 @@ flowchart TD
 2. **Teeth**: brass teeth keep the original process, with an anti-tarnish passivation added and the tech pack noting "slight discoloration of teeth is acceptable".
 3. **Snap setting**:
    - An air-pressure sensor added to each setting machine, locking it automatically below 0.55 MPa;
-   - Matching dies fitted and the stroke adjusted per the snap supplier's specification, with a cross-section curl check on the first piece;
+   - Matching dies fitted and the stroke adjusted per the snap supplier's specification, with a cross-section curl check on the first article;
    - A reinforcement interlining added at the placket snap positions.
 4. **DFMEA**: hardware for sailing/outdoor products states the salt spray rating, material and plating system at the design stage.
 5. **RSL and Prop 65**: the new pulls changed the plating and top-finish system, so the first lots were retested to the customer RSL: pull lead 18 ppm, cadmium not detected; the brass teeth are low-lead brass, with the supplier's material certificate plus a spot test of 60 ppm lead. This style sells in California, where lead exposure from accessible metal parts is a common Prop 65 concern; assessed under the customer's Prop 65 program (lead in accessible metal parts ≤ 100 ppm, a customer requirement, not a legal limit), the new pulls and teeth are both within the limit and need no warning; any further plating or material change requires retesting.
@@ -83,9 +83,9 @@ flowchart TD
 - **Bulk**: 3 consecutive trim lots (pulls, snaps) were tested lot by lot at a third-party lab, and all passed. One season after launch (fall/winter, with promotions and channel mix similar to last season's comparable jackets), verified returns for all quality reasons were **0.9%** of units sold (comparable jackets last season 1.0%), of which zipper-jamming and snap-detachment returns were 0.3% (comparable jackets last season 0.4%); the 20,000 re-set pieces and new production were counted separately, with snap-detachment returns of 0.08% and 0.05% respectively. Corrosion in sailing use takes longer to show, so one season cannot prove long-term corrosion resistance, and return tracking was extended to 12 months.
 
 ### D7: Standardization
-1. Issued the "Weather-Resistant Metal Trims and Snap Setting SOP": pull plating system and thickness, salt spray rating, setting air pressure and dies, and first-piece cross-section checks are controlled items;
+1. Issued the "Weather-Resistant Metal Trims and Snap Setting SOP": pull plating system and thickness, salt spray rating, setting air pressure and dies, and first-article cross-section checks are controlled items;
 2. Incoming trims are sampled for salt spray (at least 3 pulls per lot) and plating thickness;
-3. The garment factory runs a D7142 holding-strength test on the first piece of every setting machine every shift.
+3. The garment factory runs a D7142 holding-strength test on the first article of every setting machine every shift.
 4. **Trim release interlock**: hardware trims (pulls, snaps) are issued to the line only after the salt spray, holding strength and RSL reports pass and QA issues the trim green card; when delivery is tight, only a written, approved at-risk quantity (no more than one shift's output) may go ahead.
 
 ---
