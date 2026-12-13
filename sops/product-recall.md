@@ -4,7 +4,7 @@ title: "产品召回与市场纠正行动标准作业程序"
 docType: "sop"
 owner: null
 status: "draft"
-version: "2.1.0"
+version: "2.1.1"
 reviewedAt: null
 updatedAt: "2026-12-13"
 ---
@@ -45,7 +45,7 @@ updatedAt: "2026-12-13"
 | 演练方案和复盘 | 电子，至少 3 年 | QA 总监 |
 
 ### 对应的工厂 SOP
-召回能做得快，靠的是工厂的追溯和通报。工厂那一侧见 [SOP-BASE-02](doc:SOP-BASE-02) 的 F-18 标识、追溯与批次管理、F-19 客诉、通报与纠正措施；出货记录见 [SOP-F14](doc:SOP-F14)。
+召回能做得快，靠的是工厂的追溯和通报。工厂那一侧见 [SOP-F18](doc:SOP-F18) 标识、追溯与批次管理，以及 [SOP-BASE-02](doc:SOP-BASE-02) 的 F-19 客诉、通报与纠正措施；出货记录见 [SOP-F14](doc:SOP-F14)。
 
 ---
 
