@@ -20,6 +20,7 @@ function sandbox() {
 }
 const run = (dir) => spawnSync(process.execPath, [path.join(dir, 'scripts', 'validate.mjs')], { cwd: dir, encoding: 'utf8' });
 const editJson = (dir, fn) => { const p = path.join(dir, SAMPLE, 'case.json'); const f = JSON.parse(fs.readFileSync(p, 'utf8')); fn(f); fs.writeFileSync(p, JSON.stringify(f)); };
+const editStd = (dir, fn) => { const p = path.join(dir, 'registry', 'standards.json'); const r = JSON.parse(fs.readFileSync(p, 'utf8')); fn(r.standards); fs.writeFileSync(p, JSON.stringify(r)); };
 const addDoc = (dir, front) => { fs.mkdirSync(path.join(dir, 'governance'), { recursive: true }); fs.writeFileSync(path.join(dir, 'governance', 'x.md'), `---\nid: "GOV-99"\ntitle: "x"\ndocType: "governance"\nversion: "1.0.0"\n${front}\n---\n# x\n`); };
 const editStar = (dir, fn) => { const p = path.join(dir, SAMPLE, 'star.md'); fs.writeFileSync(p, fn(fs.readFileSync(p, 'utf8'))); };
 const editMd = (dir, fn) => { const p = path.join(dir, SAMPLE, 'case.md'); fs.writeFileSync(p, fn(fs.readFileSync(p, 'utf8'))); };
@@ -58,6 +59,9 @@ const cases = [
   ['讲稿 case 与案例不一致', (d) => editStar(d, (t) => t.replace('case: "HT-001"', 'case: "HT-002"')), '讲稿的 case 与案例 ID 不一致'],
   ['讲稿中的绝对化措辞', (d) => editStar(d, (t) => t + '\n上市后零投诉。\n'), '禁用表述'],
   ['文档状态非法', (d) => addDoc(d, 'status: "final"'), 'status 非法 final'],
+  ['标准缺少 edition 字段', (d) => editStd(d, (s) => { delete s['AATCC-61'].edition; }), '缺少字段 edition'],
+  ['标准未核实却填了 edition', (d) => editStd(d, (s) => { s['AATCC-22'].edition = 'TM22-2017'; }), 'edition 只能在对照官方目录页核实后填写'],
+  ['标准 edition 为空字符串', (d) => editStd(d, (s) => { s['AATCC-61'].edition = ' '; }), 'edition 须为非空字符串或 null'],
   ['已批准文档修改晚于评审', (d) => addDoc(d, 'status: "approved"\nreviewedAt: "2026-01-01"\nupdatedAt: "2026-02-01"'), '文档修改晚于评审'],
 ];
 

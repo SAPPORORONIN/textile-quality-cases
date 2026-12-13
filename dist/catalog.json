@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "libraryVersion": "2.4.1",
-  "builtAt": "2026-12-13T06:40:16.682Z",
+  "builtAt": "2026-12-13T08:17:11.787Z",
   "taxonomy": {
     "version": "2.4.0",
     "domains": {
@@ -229,6 +229,7 @@
       "kind": "test-method",
       "status": "active",
       "notes": "湿摩摩擦布含水率 65 ± 5% 是最敏感变量",
+      "edition": null,
       "verifiedAt": null
     },
     "AATCC-20": {
@@ -237,6 +238,7 @@
       "title": "纤维定性分析",
       "kind": "test-method",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "AATCC-20A": {
@@ -245,6 +247,7 @@
       "title": "纤维定量分析",
       "kind": "test-method",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "AATCC-15": {
@@ -254,6 +257,7 @@
       "kind": "test-method",
       "status": "active",
       "notes": "碱性汗液请用 ISO 105-E04",
+      "edition": null,
       "verifiedAt": "2026-10-26",
       "sourceUrl": "https://members.aatcc.org/store/tm15/482/"
     },
@@ -263,6 +267,7 @@
       "title": "拒水性（喷淋法）",
       "kind": "test-method",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "AATCC-16.3": {
@@ -271,6 +276,7 @@
       "title": "耐光色牢度（氙弧）",
       "kind": "test-method",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "AATCC-61": {
@@ -279,6 +285,7 @@
       "title": "耐洗色牢度（加速）",
       "kind": "test-method",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "AATCC-79": {
@@ -287,6 +294,7 @@
       "title": "纺织品吸水性（滴水法）",
       "kind": "test-method",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "AATCC-81": {
@@ -295,6 +303,7 @@
       "title": "水萃取 pH",
       "kind": "test-method",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "AATCC-107": {
@@ -303,6 +312,7 @@
       "title": "耐水色牢度",
       "kind": "test-method",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "AATCC-112": {
@@ -312,6 +322,7 @@
       "kind": "test-method",
       "status": "active",
       "notes": "结果不能与 ISO 14184-1 直接比较",
+      "edition": null,
       "verifiedAt": null
     },
     "AATCC-124": {
@@ -320,6 +331,7 @@
       "title": "洗后平整度外观",
       "kind": "test-method",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "AATCC-127": {
@@ -328,7 +340,9 @@
       "title": "抗渗水性（静水压）",
       "kind": "test-method",
       "status": "active",
-      "verifiedAt": null
+      "edition": "TM127-2017(2018)e",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://members.aatcc.org/store/tm127/535/"
     },
     "AATCC-135": {
       "org": "AATCC",
@@ -336,6 +350,7 @@
       "title": "织物家庭洗涤尺寸变化",
       "kind": "test-method",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "AATCC-150": {
@@ -344,6 +359,7 @@
       "title": "成衣家庭洗涤尺寸变化",
       "kind": "test-method",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "AATCC-162": {
@@ -352,6 +368,7 @@
       "title": "耐泳池氯水色牢度",
       "kind": "test-method",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "AATCC-165": {
@@ -360,6 +377,7 @@
       "title": "地毯耐摩擦色牢度",
       "kind": "test-method",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "AATCC-172": {
@@ -368,6 +386,7 @@
       "title": "耐非氯漂色牢度",
       "kind": "test-method",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "AATCC-173": {
@@ -376,6 +395,7 @@
       "title": "仪器色差计算（CMC 与 CIE）",
       "kind": "test-method",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "AATCC-179": {
@@ -384,6 +404,7 @@
       "title": "洗后纬斜与扭斜",
       "kind": "test-method",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "AATCC-TM202": {
@@ -393,6 +414,7 @@
       "kind": "test-method",
       "status": "active",
       "notes": "输出为仪器相对手感值 RHV，非等级评分。案例中引用的 5 分制为内部改良方法，须注明与原标准的差异",
+      "edition": null,
       "verifiedAt": null
     },
     "AATCC-EP1": {
@@ -402,6 +424,7 @@
       "kind": "practice",
       "status": "active",
       "notes": "用于色牢度变色评级，不用于缸差评定",
+      "edition": null,
       "verifiedAt": null
     },
     "AATCC-EP2": {
@@ -410,6 +433,7 @@
       "title": "沾色灰卡",
       "kind": "practice",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "AATCC-EP6": {
@@ -418,7 +442,9 @@
       "title": "仪器测色",
       "kind": "practice",
       "status": "active",
-      "verifiedAt": null
+      "edition": "EP6-2021",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://members.aatcc.org/store/ep6/463/"
     },
     "AATCC-EP9": {
       "org": "AATCC",
@@ -426,6 +452,7 @@
       "title": "目视色差评定",
       "kind": "practice",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "ASTM-D434": {
@@ -436,6 +463,7 @@
       "status": "withdrawn",
       "withdrawnYear": 2004,
       "notes": "无直接替代；服装用 D1683，家具布用 D4034",
+      "edition": null,
       "verifiedAt": "2026-10-26",
       "sourceUrl": "https://store.astm.org/d0434-95.html"
     },
@@ -446,6 +474,7 @@
       "kind": "terminology",
       "status": "active",
       "notes": "术语标准，不是防钻绒方法",
+      "edition": null,
       "verifiedAt": null
     },
     "ASTM-D1424": {
@@ -454,7 +483,9 @@
       "title": "撕破强力（Elmendorf）",
       "kind": "test-method",
       "status": "active",
-      "verifiedAt": null
+      "edition": "D1424-25",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://store.astm.org/d1424-25.html"
     },
     "ASTM-D1683": {
       "org": "ASTM",
@@ -463,6 +494,7 @@
       "kind": "test-method",
       "status": "active",
       "notes": "不能直接用于判定针织弹性接缝",
+      "edition": null,
       "verifiedAt": null
     },
     "ASTM-D4034": {
@@ -471,6 +503,7 @@
       "title": "家具布接缝纱线滑移",
       "kind": "test-method",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "ASTM-D1230": {
@@ -480,6 +513,7 @@
       "kind": "test-method",
       "status": "active",
       "notes": "零售客户常在家纺合同中引用；用于床单等非服装产品时是客户要求，不是联邦法规",
+      "edition": null,
       "verifiedAt": "2026-12-12",
       "sourceUrl": "https://store.astm.org/standards/d1230"
     },
@@ -489,7 +523,9 @@
       "title": "起球（乱翻式）",
       "kind": "test-method",
       "status": "active",
-      "verifiedAt": null
+      "edition": "D3512/D3512M-22(2026)",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://store.astm.org/d3512_d3512m-22r26.html"
     },
     "ASTM-D4970": {
       "org": "ASTM",
@@ -497,6 +533,7 @@
       "title": "起球（马丁代尔）",
       "kind": "test-method",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "ASTM-D3786": {
@@ -505,6 +542,7 @@
       "title": "顶破强力（液压）",
       "kind": "test-method",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "ASTM-D3787": {
@@ -513,6 +551,7 @@
       "title": "顶破强力（钢球）",
       "kind": "test-method",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "ASTM-D5034": {
@@ -521,6 +560,7 @@
       "title": "拉伸断裂强力（抓样）",
       "kind": "test-method",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "ASTM-D5035": {
@@ -529,6 +569,7 @@
       "title": "纺织品断裂强力与伸长率（条样法）",
       "kind": "test-method",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "ASTM-D1335": {
@@ -538,6 +579,7 @@
       "kind": "test-method",
       "status": "active",
       "notes": "住宅地毯常见底线：割绒 3.0 lbf、圈绒 6.25 lbf",
+      "edition": null,
       "verifiedAt": "2026-10-26",
       "sourceUrl": "https://www.hud.gov/sites/dfiles/OCHCO/documents/1346.pdf"
     },
@@ -547,6 +589,7 @@
       "title": "爪环式按扣钉合牢度",
       "kind": "test-method",
       "status": "active",
+      "edition": null,
       "verifiedAt": "2026-10-26",
       "sourceUrl": "https://store.astm.org/d7142-05r11.html"
     },
@@ -557,6 +600,7 @@
       "kind": "test-method",
       "status": "active",
       "notes": "测开合力，不是钉合牢度",
+      "edition": null,
       "verifiedAt": "2026-10-26",
       "sourceUrl": "https://store.astm.org/d4846-96r21.html"
     },
@@ -566,6 +610,7 @@
       "title": "拉链强力",
       "kind": "test-method",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "ASTM-D2594": {
@@ -575,6 +620,7 @@
       "kind": "test-method",
       "status": "active",
       "notes": "现行版 D2594/D2594M-21",
+      "edition": null,
       "verifiedAt": "2026-12-12",
       "sourceUrl": "https://store.astm.org/d2594-04r12.html"
     },
@@ -586,6 +632,7 @@
       "status": "withdrawn",
       "withdrawnYear": 2023,
       "notes": "无替代；洗涤尺寸变化 3% max（5 次洗涤），缩率超过 3% 时按 D2594 扣除洗后伸长（7.2.2.2）；无约定时只作参考（5.3）；条款按 D4156-95 全文与 D4156-01 预览核对，2014 版正文未取得",
+      "edition": null,
       "verifiedAt": "2026-12-12",
       "sourceUrl": "https://store.astm.org/d4156-14.html"
     },
@@ -596,6 +643,7 @@
       "kind": "test-method",
       "status": "active",
       "notes": "股线计为一根",
+      "edition": null,
       "verifiedAt": null
     },
     "ASTM-D1776": {
@@ -605,6 +653,7 @@
       "kind": "practice",
       "status": "active",
       "notes": "标准大气 21 °C/65% RH，公差按现行版本",
+      "edition": null,
       "verifiedAt": null
     },
     "ASTM-D2244": {
@@ -613,6 +662,7 @@
       "title": "仪器色差计算",
       "kind": "practice",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "ASTM-D3938": {
@@ -621,6 +671,7 @@
       "title": "确定与确认护理指令的指南",
       "kind": "guide",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "ASTM-D3776": {
@@ -629,7 +680,9 @@
       "title": "织物单位面积质量（克重）",
       "kind": "test-method",
       "status": "active",
-      "verifiedAt": null
+      "edition": "D3776/D3776M-20(2025)",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://store.astm.org/d3776_d3776m-20r25.html"
     },
     "ASTM-D204": {
       "org": "ASTM",
@@ -638,6 +691,7 @@
       "kind": "test-method",
       "status": "active",
       "notes": "Standard Test Methods for Sewing Threads；本库用于缝纫线线密度与单纱断裂强力。现行版本与条款号待核实",
+      "edition": null,
       "verifiedAt": null
     },
     "ASTM-D737": {
@@ -647,6 +701,7 @@
       "kind": "test-method",
       "status": "active",
       "notes": "Standard Test Method for Air Permeability of Textile Fabrics；标准条件为压差 125 Pa、测试面积 38 cm²，标准允许另选压差或面积，此时须注明。现行版本与条款号待核实",
+      "edition": null,
       "verifiedAt": null
     },
     "ASTM-D3937": {
@@ -656,6 +711,7 @@
       "kind": "test-method",
       "status": "active",
       "notes": "名称待核实（英文名称暂记为 Crimp Frequency of Manufactured Staple Fibers）；本库用于填充纤维卷曲数。现行版本与条款号待核实",
+      "edition": null,
       "verifiedAt": null
     },
     "ASTM-D7842": {
@@ -664,6 +720,7 @@
       "title": "纽扣附着强力测试",
       "kind": "test-method",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "ASTM-D5585": {
@@ -673,6 +730,7 @@
       "kind": "specification",
       "status": "active",
       "notes": "用于放码和量度标准化参考，不是强制标准",
+      "edition": null,
       "verifiedAt": null
     },
     "ASTM-D5430": {
@@ -682,6 +740,7 @@
       "kind": "test-method",
       "status": "active",
       "notes": "破洞 ≤ 1 in 扣 2 分，> 1 in 扣 4 分",
+      "edition": null,
       "verifiedAt": null
     },
     "ASTM-B117": {
@@ -690,6 +749,7 @@
       "title": "中性盐雾",
       "kind": "practice",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "ASTM-E810": {
@@ -698,6 +758,7 @@
       "title": "逆反射系数",
       "kind": "test-method",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "ASTM-E691": {
@@ -706,6 +767,7 @@
       "title": "实验室间研究与精密度",
       "kind": "practice",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "ASTM-F1816": {
@@ -715,6 +777,7 @@
       "kind": "specification",
       "status": "active",
       "notes": "被 16 CFR 1120.3 引用",
+      "edition": null,
       "verifiedAt": null
     },
     "ASTM-F1506": {
@@ -723,6 +786,7 @@
       "title": "电气作业阻燃防电弧服装性能规范",
       "kind": "specification",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "ASTM-F963": {
@@ -732,6 +796,7 @@
       "kind": "specification",
       "status": "active",
       "notes": "玩具标准，不作为服装附件依据",
+      "edition": null,
       "verifiedAt": null
     },
     "ANSI-ISEA-107": {
@@ -741,6 +806,7 @@
       "kind": "specification",
       "status": "active",
       "notes": "按合同指定版本",
+      "edition": null,
       "verifiedAt": null
     },
     "ANSI-ASQ-Z1.4": {
@@ -750,6 +816,7 @@
       "kind": "sampling",
       "status": "active",
       "notes": "只有正常、加严、放宽三种方案及其切换规则，不含跳批（Skip-Lot）",
+      "edition": null,
       "verifiedAt": "2026-12-12",
       "sourceUrl": "https://asq.org/quality-resources/z14-z19"
     },
@@ -760,6 +827,7 @@
       "kind": "sampling",
       "status": "active",
       "notes": "通用的计数跳批抽样程序，设计上与 Z1.4 的逐批方案配合使用；资格条件与抽检频率按标准选用，企业自定的参数要写明",
+      "edition": null,
       "verifiedAt": "2026-12-12",
       "sourceUrl": "https://standards.globalspec.com/std/1533572/asq-ansi-s1"
     },
@@ -770,6 +838,7 @@
       "kind": "test-method",
       "status": "active",
       "notes": "Method 1 ≤ 700 g/m²，乙烯基涂层遮光衬布与使用该衬布的衬里窗帘须用 Method 2；是否强制取决于 AHJ",
+      "edition": null,
       "verifiedAt": "2026-10-26",
       "sourceUrl": "https://standards.globalspec.com/std/14580583/701"
     },
@@ -779,6 +848,7 @@
       "title": "软体家具阴燃",
       "kind": "specification",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "IDFB-TEST-RULES": {
@@ -787,8 +857,10 @@
       "title": "羽绒羽毛测试规则（成分、蓬松度、浊度、耗氧量、气味、残脂、防钻绒）",
       "kind": "test-method",
       "status": "active",
-      "notes": "行业/客户要求，不是联邦法定限值；引用时注明具体部分与版本",
-      "verifiedAt": null
+      "notes": "行业/客户要求，不是联邦法定限值；引用时注明具体部分与版本。官方资源页只列名称和最新版本，文本需向 IDFB 索取，标题括号内的测试项目未逐项对照原文",
+      "edition": "2023-06",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://idfb.net/trade-resources"
     },
     "EN-12132-1": {
       "org": "CEN",
@@ -796,6 +868,7 @@
       "title": "羽绒防钻性（摩擦法）",
       "kind": "test-method",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "ISO-6330": {
@@ -804,6 +877,7 @@
       "title": "家庭洗涤与干燥程序",
       "kind": "practice",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "ISO-5077": {
@@ -812,6 +886,7 @@
       "title": "洗涤后尺寸变化测定",
       "kind": "test-method",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "ISO-105-E04": {
@@ -820,6 +895,7 @@
       "title": "耐汗渍色牢度（酸性与碱性）",
       "kind": "test-method",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "ISO-14184-1": {
@@ -828,6 +904,7 @@
       "title": "游离与水解甲醛（水萃取）",
       "kind": "test-method",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "EN-ISO-14362-1": {
@@ -836,6 +913,7 @@
       "title": "偶氮染料分解芳香胺",
       "kind": "test-method",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "ISO-17299": {
@@ -845,6 +923,7 @@
       "kind": "test-method",
       "status": "active",
       "notes": "仪器法，不是感官嗅辨评级",
+      "edition": null,
       "verifiedAt": null
     },
     "ISO-IEC-17025": {
@@ -853,6 +932,7 @@
       "title": "检测与校准实验室能力通用要求",
       "kind": "lab-accreditation",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "IWTO-47": {
@@ -862,6 +942,7 @@
       "kind": "test-method",
       "status": "active",
       "notes": "International Wool Textile Organisation 标准，用于毛纤维和特种动物纤维的直径分布测量",
+      "edition": null,
       "verifiedAt": null
     },
     "AATCC-224": {
@@ -871,6 +952,7 @@
       "kind": "test-method",
       "status": "active",
       "notes": "Determining Fabric Opacity，分光光度计法测量面料不透光率百分比",
+      "edition": null,
       "verifiedAt": null
     },
     "WOOLMARK-TM31": {
@@ -879,6 +961,7 @@
       "title": "羊毛制品机洗尺寸变化",
       "kind": "test-method",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "CPSC-CH-E1001": {
@@ -887,6 +970,7 @@
       "title": "儿童金属产品总铅",
       "kind": "test-method",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "CPSC-CH-E1002": {
@@ -895,6 +979,7 @@
       "title": "儿童非金属产品总铅",
       "kind": "test-method",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "CPSC-CH-E1003": {
@@ -903,6 +988,7 @@
       "title": "油漆与表面涂层总铅",
       "kind": "test-method",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     },
     "CPSC-CH-C1001": {
@@ -911,6 +997,7 @@
       "title": "邻苯二甲酸酯",
       "kind": "test-method",
       "status": "active",
+      "edition": null,
       "verifiedAt": null
     }
   },
@@ -7917,11 +8004,11 @@
       "docType": "governance",
       "owner": null,
       "status": "approved",
-      "version": "2.0.0",
-      "reviewedAt": "2026-10-26",
-      "updatedAt": "2026-10-26",
+      "version": "2.1.0",
+      "reviewedAt": "2026-12-13",
+      "updatedAt": "2026-12-13",
       "path": "governance/GOV-04_source-and-evidence-policy.md",
-      "content": "# 来源与证据政策\n\n## 1. 来源层级（从高到低）\n| 层级 | 来源 | 用途 |\n| :---: | :--- | :--- |\n| 1 | 法规原文：eCFR、Federal Register、州法原文 | 法规条款的最终依据 |\n| 2 | 监管机构官方指南与 FAQ：CPSC、FTC、CBP、OEHHA | 适用范围与执法口径 |\n| 3 | 标准组织目录与标准文本：AATCC、ASTM、ISO、NFPA、IDFB | 方法名称、状态（现行/撤销）、方法要点 |\n| 4 | 认可实验室技术通报、行业协会资料 | 实务解读，需交叉核对 1–3 |\n| 5 | 媒体、博客、供应商宣传 | 只作线索，不得作为唯一依据 |\n\n## 2. 注册表条目要求\n- `sources` 至少 1 条层级 1–3 的链接；\n- `verifiedAt`：核实人对照来源确认内容的日期；未核实填 `null`，**不得猜测**；\n- 法规条目超过 180 天未核实，校验器发出警告；被案例引用的法规条目未核实，在评审时必须先核实；\n- 已废止的法规（如原 16 CFR 253 羽绒指南）保留条目并标 `status: rescinded`，只能放在案例的 `historicalRegulations` 中。\n\n## 3. 案例中的事实\n| 事实类型 | 证据要求 |\n| :--- | :--- |\n| 法规/标准事实 | 引用注册表 ID；叙述与注册表不一致时以注册表为准并修正叙述 |\n| 材料/工艺机理 | 符合教科书或技术文献的一般认知；有争议的机理写明“推测”并给出验证试验 |\n| 数字（示例案例） | 量级须与行业常见水平一致（如住宅割绒地毯簇绒拔出力底线约 3 lbf、服装电商总退货率 15–30%）；评审人对明显不合理的量级有否决权 |\n| 数字（真实案例） | 必须有内部证据（测试报告、财务凭证）存档，路径写入评审记录，不放入公开库 |\n\n## 4. 引用格式\n- 注册表：`sources` 存 URL；\n- 叙述中：写法规编号或标准编号即可（如“16 CFR 1632”“ASTM D7142”），由注册表承载来源链接。\n\n## 5. 不确定时怎么写\n写“需按现行版本核实”“以客户手册为准”，而不是给出看似精确但未经核实的数值。\n"
+      "content": "# 来源与证据政策\n\n## 1. 来源层级（从高到低）\n| 层级 | 来源 | 用途 |\n| :---: | :--- | :--- |\n| 1 | 法规原文：eCFR、Federal Register、州法原文 | 法规条款的最终依据 |\n| 2 | 监管机构官方指南与 FAQ：CPSC、FTC、CBP、OEHHA | 适用范围与执法口径 |\n| 3 | 标准组织目录与标准文本：AATCC、ASTM、ISO、NFPA、IDFB | 方法名称、状态（现行/撤销）、现行版本、方法要点 |\n| 4 | 认可实验室技术通报、行业协会资料 | 实务解读，需交叉核对 1–3 |\n| 5 | 媒体、博客、供应商宣传 | 只作线索，不得作为唯一依据 |\n\n## 2. 注册表条目要求\n- 来源链接：法规条目用 `sources`（链接列表），至少 1 条层级 1–3 的链接；标准条目用 `sourceUrl`（一个链接），指向发布机构官方目录中该标准的页面；\n- `verifiedAt`：核实人对照来源确认内容的日期；未核实填 `null`，**不得猜测**。标准条目对照官方目录页核实的是名称、状态和现行版本，`verifiedAt` 不代表 `notes` 中的方法要点已逐条对照标准文本；\n- `edition`（标准条目）：现行版本，照录发布机构官方目录页上的编号（如 `D1424-25`、`TM127-2017(2018)e`），没有编号的文件写版本年月（如 `2023-06`）；只在核实时填写，未核实或目录页查不到填 `null`，**不得猜测**；\n- 官方页面打不开或无法确认时，不用转载、缓存或镜像代替，条目保持未核实；\n- 法规条目超过 180 天未核实，校验器发出警告；被案例引用的法规条目未核实，在评审时必须先核实；\n- 已废止的法规（如原 16 CFR 253 羽绒指南）保留条目并标 `status: rescinded`，只能放在案例的 `historicalRegulations` 中。\n\n## 3. 案例中的事实\n| 事实类型 | 证据要求 |\n| :--- | :--- |\n| 法规/标准事实 | 引用注册表 ID；叙述与注册表不一致时以注册表为准并修正叙述 |\n| 材料/工艺机理 | 符合教科书或技术文献的一般认知；有争议的机理写明“推测”并给出验证试验 |\n| 数字（示例案例） | 量级须与行业常见水平一致（如住宅割绒地毯簇绒拔出力底线约 3 lbf、服装电商总退货率 15–30%）；评审人对明显不合理的量级有否决权 |\n| 数字（真实案例） | 必须有内部证据（测试报告、财务凭证）存档，路径写入评审记录，不放入公开库 |\n\n## 4. 引用格式\n- 注册表：法规的 `sources`、标准的 `sourceUrl` 存 URL，标准的现行版本存在 `edition`；\n- 叙述中：写法规编号或标准编号即可（如“16 CFR 1632”“ASTM D7142”），由注册表承载来源链接。\n\n## 5. 不确定时怎么写\n写“需按现行版本核实”“以客户手册为准”，而不是给出看似精确但未经核实的数值。\n"
     },
     {
       "id": "GOV-05",
@@ -7977,11 +8064,11 @@
       "docType": "governance",
       "owner": null,
       "status": "approved",
-      "version": "2.2.0",
-      "reviewedAt": "2026-11-11",
-      "updatedAt": "2026-11-11",
+      "version": "2.3.0",
+      "reviewedAt": "2026-12-13",
+      "updatedAt": "2026-12-13",
       "path": "governance/GOV-09_taxonomy-and-registries.md",
-      "content": "# 分类体系与注册表维护\n\n## 1. 注册表一览\n| 文件 | 内容 | 维护人 | 校验器如何使用 |\n| :--- | :--- | :--- | :--- |\n| `registry/taxonomy.json` | 领域、阶段、案例类型、失效模式、专业、工具、处置决策、来源属性、评审状态、ID 前缀、台账口径、注册表与文档的状态值 | 库主 | 案例字段必须取自这里的枚举值 |\n| `registry/standards.json` | 检测方法与标准：机构、编号、状态、类型、核实日期 | 注册表维护人 | 撤销或术语类标准被当作方法引用时报错 |\n| `registry/regulations.json` | 法规：辖区、机构、条款、要点、状态、来源、核实日期 | 注册表维护人（合规） | 已废止法规只能作为历史引用；未核实/过期给警告 |\n| `registry/metrics.json` | 指标定义：单位、类型、方向、是否允许 Cpk | 库主 | 指标 ID 必须存在；等级型指标禁止 Cpk |\n| `registry/editorial-rules.json` | 禁用表述、品牌名单、数字检查级别 | 库主 | 叙述扫描 |\n| `registry/case-schema.json` | `case.json` 的字段清单 | 库主 | 缺少必备字段或出现清单之外的字段时报错 |\n\n## 2. 分类维度\n一个案例同时有以下标签，用于检索与统计：\n- **领域** `domain`：服装 / 家纺 / 原料与辅料 / 体系与供应链；\n- **阶段** `stage`：问题被发现的环节（产前/开发、产中、出货/到港、售后），不是根因发生的环节；\n- **类型** `caseType`：质量事故、产前门禁、持续改进、体系建设；\n- **失效模式** `failureModes`（可多选）；\n- **专业** `disciplines`（可多选）；\n- **工具** `tools`（可多选）。\n\n## 3. 新增枚举值\n1. 先确认现有值不能覆盖；\n2. 在 taxonomy 中新增，写清中文名与定义；\n3. 在 CHANGELOG 记录；\n4. 同一概念不允许出现两个 ID（如 `seam-burst` 与 `seam-failure`）。\n\n## 4. 注册表条目新增与核实\n- 新增标准/法规时至少填写：编号、标题、类型/状态、来源链接；`verifiedAt` 只有在对照来源核实后才填写；\n- 每季度复盘时导出“未核实 / 即将过期”清单（站点“治理健康度”页面直接显示），由维护人逐条处理。\n\n## 5. 品牌名单的匹配方式\n- `brandWatchlist.names` 只扫描案例（`scope: cases`），区分大小写，按整词匹配：名称前后紧接英文字母时不算命中，紧接汉字、数字或标点仍算命中。例如“Target门店”会报错，“Targeting”不会。\n- 部分零售商名称同时是普通英文单词（如 Target、Gap）。本版正文用中文书写，这类单词很少以英文出现，所以只用 `names` 整词匹配；需要表达其普通含义时（如“目标值”“差距”）用中文。\n- 英文版正文为英文，另设 `brandWatchlist.patterns`，只在零售语境下匹配（如“Target stores”“Gap Inc.”），避免把指标表中的“Target”等普通用法误报。本版目前没有 `patterns` 字段。\n"
+      "content": "# 分类体系与注册表维护\n\n## 1. 注册表一览\n| 文件 | 内容 | 维护人 | 校验器如何使用 |\n| :--- | :--- | :--- | :--- |\n| `registry/taxonomy.json` | 领域、阶段、案例类型、失效模式、专业、工具、处置决策、来源属性、评审状态、ID 前缀、台账口径、注册表与文档的状态值 | 库主 | 案例字段必须取自这里的枚举值 |\n| `registry/standards.json` | 检测方法与标准：机构、编号、状态、类型、现行版本、来源链接、核实日期 | 注册表维护人 | 撤销或术语类标准被当作方法引用时报错；缺少 `edition` 字段、或未核实就填写 `edition` 时报错 |\n| `registry/regulations.json` | 法规：辖区、机构、条款、要点、状态、来源、核实日期 | 注册表维护人（合规） | 已废止法规只能作为历史引用；未核实/过期给警告 |\n| `registry/metrics.json` | 指标定义：单位、类型、方向、是否允许 Cpk | 库主 | 指标 ID 必须存在；等级型指标禁止 Cpk |\n| `registry/editorial-rules.json` | 禁用表述、品牌名单、数字检查级别 | 库主 | 叙述扫描 |\n| `registry/case-schema.json` | `case.json` 的字段清单 | 库主 | 缺少必备字段或出现清单之外的字段时报错 |\n\n## 2. 分类维度\n一个案例同时有以下标签，用于检索与统计：\n- **领域** `domain`：服装 / 家纺 / 原料与辅料 / 体系与供应链；\n- **阶段** `stage`：问题被发现的环节（产前/开发、产中、出货/到港、售后），不是根因发生的环节；\n- **类型** `caseType`：质量事故、产前门禁、持续改进、体系建设；\n- **失效模式** `failureModes`（可多选）；\n- **专业** `disciplines`（可多选）；\n- **工具** `tools`（可多选）。\n\n## 3. 新增枚举值\n1. 先确认现有值不能覆盖；\n2. 在 taxonomy 中新增，写清中文名与定义；\n3. 在 CHANGELOG 记录；\n4. 同一概念不允许出现两个 ID（如 `seam-burst` 与 `seam-failure`）。\n\n## 4. 注册表条目新增与核实\n- 新增标准/法规时至少填写：编号、标题、类型/状态、来源链接；`verifiedAt` 只有在对照来源核实后才填写；\n- 标准条目都有 `edition` 字段：核实时照录官方目录页上的现行版本编号，并把 `sourceUrl` 指向该页；未核实或查不到填 `null`（写法见 [GOV-04](doc:GOV-04) §2）；\n- 每季度复盘时导出“未核实 / 即将过期”清单（站点“治理健康度”页面直接显示），由维护人逐条处理。\n\n## 5. 品牌名单的匹配方式\n- `brandWatchlist.names` 只扫描案例（`scope: cases`），区分大小写，按整词匹配：名称前后紧接英文字母时不算命中，紧接汉字、数字或标点仍算命中。例如“Target门店”会报错，“Targeting”不会。\n- 部分零售商名称同时是普通英文单词（如 Target、Gap）。本版正文用中文书写，这类单词很少以英文出现，所以只用 `names` 整词匹配；需要表达其普通含义时（如“目标值”“差距”）用中文。\n- 英文版正文为英文，另设 `brandWatchlist.patterns`，只在零售语境下匹配（如“Target stores”“Gap Inc.”），避免把指标表中的“Target”等普通用法误报。本版目前没有 `patterns` 字段。\n"
     },
     {
       "id": "GOV-10",
@@ -8603,7 +8690,7 @@
       "retired": 0
     },
     "unverifiedRegulations": [],
-    "unverifiedStandards": 70,
+    "unverifiedStandards": 64,
     "totalStandards": 81,
     "totalRegulations": 22,
     "regulationOwnerAssigned": false
