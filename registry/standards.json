@@ -1,5 +1,5 @@
 {
-  "version": "2.10.0",
+  "version": "2.11.0",
   "notes": "检测方法与标准的唯一来源。status=withdrawn 或 kind=terminology 的条目不得作为案例的验收方法引用。verifiedAt 为空表示尚未逐条对照官方目录核实。edition 是现行版本，照录发布机构官方目录页上的编号，只在核实时填写，未核实或查不到为 null。",
   "standards": {
     "AATCC-8": { "org": "AATCC", "code": "TM8", "title": "耐摩擦色牢度（Crockmeter）", "kind": "test-method", "status": "active", "notes": "湿摩摩擦布含水率 65 ± 5% 是最敏感变量", "edition": "TM8-2016e(2022)e", "verifiedAt": "2026-12-13", "sourceUrl": "https://members.aatcc.org/store/tm8/481/" },
@@ -80,9 +80,9 @@
     "IWTO-47": { "org": "IWTO", "code": "47", "title": "纤维直径测量（光学投影显微镜法）", "kind": "test-method", "status": "active", "notes": "International Wool Textile Organisation 标准，用于毛纤维和特种动物纤维的直径分布测量", "edition": null, "verifiedAt": null },
     "AATCC-224": { "org": "AATCC", "code": "224", "title": "纺织品不透光率测定", "kind": "test-method", "status": "active", "notes": "Determining Fabric Opacity，分光光度计法测量面料不透光率百分比", "edition": null, "verifiedAt": null },
     "WOOLMARK-TM31": { "org": "The Woolmark Company", "code": "TM31", "title": "羊毛制品机洗尺寸变化", "kind": "test-method", "status": "active", "edition": null, "verifiedAt": null },
-    "CPSC-CH-E1001": { "org": "CPSC", "code": "CPSC-CH-E1001", "title": "儿童金属产品总铅", "kind": "test-method", "status": "active", "edition": null, "verifiedAt": null },
-    "CPSC-CH-E1002": { "org": "CPSC", "code": "CPSC-CH-E1002", "title": "儿童非金属产品总铅", "kind": "test-method", "status": "active", "edition": null, "verifiedAt": null },
-    "CPSC-CH-E1003": { "org": "CPSC", "code": "CPSC-CH-E1003", "title": "油漆与表面涂层总铅", "kind": "test-method", "status": "active", "edition": null, "verifiedAt": null },
-    "CPSC-CH-C1001": { "org": "CPSC", "code": "CPSC-CH-C1001-09.4", "title": "邻苯二甲酸酯", "kind": "test-method", "status": "active", "edition": null, "verifiedAt": null }
+    "CPSC-CH-E1001": { "org": "CPSC", "code": "CPSC-CH-E1001", "title": "儿童金属产品总铅", "kind": "test-method", "status": "active", "edition": "CPSC-CH-E1001-08.3", "verifiedAt": "2026-12-13", "sourceUrl": "https://www.cpsc.gov/s3fs-public/pdfs/blk_pdf_CPSC-CH-E1001-08_3.pdf" },
+    "CPSC-CH-E1002": { "org": "CPSC", "code": "CPSC-CH-E1002", "title": "儿童非金属产品总铅", "kind": "test-method", "status": "active", "edition": "CPSC-CH-E1002-08.3", "verifiedAt": "2026-12-13", "sourceUrl": "https://www.cpsc.gov/s3fs-public/pdfs/blk_media_CPSC-CH-E1002-08_3.pdf" },
+    "CPSC-CH-E1003": { "org": "CPSC", "code": "CPSC-CH-E1003", "title": "油漆与表面涂层总铅", "kind": "test-method", "status": "active", "edition": "CPSC-CH-E1003-09.1", "verifiedAt": "2026-12-13", "sourceUrl": "https://www.cpsc.gov/s3fs-public/pdfs/blk_pdf_CPSC-CH-E1003-09_1.pdf" },
+    "CPSC-CH-C1001": { "org": "CPSC", "code": "CPSC-CH-C1001-09.4", "title": "邻苯二甲酸酯", "kind": "test-method", "status": "active", "edition": "CPSC-CH-C1001-09.4", "verifiedAt": "2026-12-13", "sourceUrl": "https://www.cpsc.gov/s3fs-public/CPSC-CH-C1001-09.4_Standard_Operating_Procedure_for_Determination_of_phthalates.pdf?Uaxl4IlPOM6FkTpgas9fFKWLRsOCue0t." }
   }
 }

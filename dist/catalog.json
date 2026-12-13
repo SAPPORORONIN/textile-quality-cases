@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "libraryVersion": "2.4.1",
-  "builtAt": "2026-12-13T12:04:22.874Z",
+  "builtAt": "2026-12-13T12:06:12.243Z",
   "taxonomy": {
     "version": "2.4.0",
     "domains": {
@@ -1036,8 +1036,9 @@
       "title": "儿童金属产品总铅",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "CPSC-CH-E1001-08.3",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://www.cpsc.gov/s3fs-public/pdfs/blk_pdf_CPSC-CH-E1001-08_3.pdf"
     },
     "CPSC-CH-E1002": {
       "org": "CPSC",
@@ -1045,8 +1046,9 @@
       "title": "儿童非金属产品总铅",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "CPSC-CH-E1002-08.3",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://www.cpsc.gov/s3fs-public/pdfs/blk_media_CPSC-CH-E1002-08_3.pdf"
     },
     "CPSC-CH-E1003": {
       "org": "CPSC",
@@ -1054,8 +1056,9 @@
       "title": "油漆与表面涂层总铅",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "CPSC-CH-E1003-09.1",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://www.cpsc.gov/s3fs-public/pdfs/blk_pdf_CPSC-CH-E1003-09_1.pdf"
     },
     "CPSC-CH-C1001": {
       "org": "CPSC",
@@ -1063,8 +1066,9 @@
       "title": "邻苯二甲酸酯",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "CPSC-CH-C1001-09.4",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://www.cpsc.gov/s3fs-public/CPSC-CH-C1001-09.4_Standard_Operating_Procedure_for_Determination_of_phthalates.pdf?Uaxl4IlPOM6FkTpgas9fFKWLRsOCue0t."
     }
   },
   "regulations": {
@@ -8765,7 +8769,7 @@
       "retired": 0
     },
     "unverifiedRegulations": [],
-    "unverifiedStandards": 10,
+    "unverifiedStandards": 6,
     "totalStandards": 82,
     "totalRegulations": 22,
     "regulationOwnerAssigned": false
