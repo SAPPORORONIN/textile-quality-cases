@@ -1,7 +1,7 @@
 ---
 case: "HT-019"
-version: "1.0.0"
-updatedAt: "2026-12-12"
+version: "1.0.1"
+updatedAt: "2026-12-13"
 ---
 # STAR Script: HT-019 Cotton sateen duvet cover and polyester velvet cushion cover: metamerism within a set, caught pre-production
 
@@ -22,7 +22,7 @@ updatedAt: "2026-12-12"
 ## 3. 2-minute version
 
 ### Situation
-"The product was a dusty-blue coordinated bedding set: a 100% cotton sateen duvet cover and pillowcases, reactive dyed, with 2 polyester velvet decorative cushion covers, disperse dyed, sold in one package on one page, a program of about 30,000 sets. The customer required each component to be measured instrumentally per AATCC EP6 and calculated per AATCC 173 CMC(2:1), ≤ 1.0 against the standard under D65/10°; metamerism index MI ≤ 1.0 between the set's components (D65 → TL84); and AATCC EP9 visual assessment with no obvious color difference under D65, TL84 and A. These are all customer requirements. In development the two pieces were submitted separately: the duvet cover was ΔE 0.6 against the standard and the velvet 0.8, each passing. At the pre-production meeting, customer QA looked at the two side by side for the first time, the velvet looked clearly purple, and the retested component-to-component MI was 2.6, with D65 → A MI of 2.1. Bulk dyeing hadn't started yet."
+"The product was a dusty-blue coordinated bedding set: a 100% cotton sateen duvet cover and pillowcases, reactive dyed, with 2 polyester velvet decorative cushion covers, disperse dyed, sold in one package on one page, a program of about 30,000 sets. The customer required each component to be measured instrumentally per AATCC EP6 and calculated with CMC(2:1) per AATCC EP14, ≤ 1.0 against the standard under D65/10°; metamerism index MI ≤ 1.0 between the set's components (D65 → TL84); and AATCC EP9 visual assessment with no obvious color difference under D65, TL84 and A. These are all customer requirements. In development the two pieces were submitted separately: the duvet cover was ΔE 0.6 against the standard and the velvet 0.8, each passing. At the pre-production meeting, customer QA looked at the two side by side for the first time, the velvet looked clearly purple, and the retested component-to-component MI was 2.6, with D65 → A MI of 2.1. Bulk dyeing hadn't started yet."
 
 ### Task
 "I had to resolve the metamerism between the set's components to within the customer requirement before bulk dyeing, confirm the reformulation wouldn't create colorfastness problems, and add component-to-component comparison to the lab-dip approval rules."
@@ -72,7 +72,7 @@ updatedAt: "2026-12-12"
 
 ## 5. Common mistakes
 
-- **Calling MI ≤ 1.0 and ΔE ≤ 1.0 regulations or industry standards**: these are all customer requirements; AATCC EP6, EP9 and 173 are test and assessment methods, and this case involves no legal requirements.
+- **Calling MI ≤ 1.0 and ΔE ≤ 1.0 regulations or industry standards**: these are all customer requirements; AATCC EP6, EP9 and EP14 are test and assessment methods, and this case involves no legal requirements.
 - **Describing metamerism as "the color changes under different lights"**: the samples' reflectance doesn't change with the light source; what changes is the tristimulus values under different sources.
 - **Treating the measurement direction error as the root cause**: the roughly 0.3 ΔE direction error is measurement interference; the root cause is the two dye sets' differently shaped spectra, the velvet using a blue dye with high long-wavelength reflectance, plus the process gap of approving each piece only against the standard.
 - **Mixing up the two MI numbers**: 2.6 is D65 → TL84 and 2.1 is D65 → A; the adopted recipe gives 0.7 and 0.6 respectively.

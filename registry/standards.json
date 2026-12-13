@@ -1,5 +1,5 @@
 {
-  "version": "2.5.0",
+  "version": "2.6.0",
   "notes": "检测方法与标准的唯一来源。status=withdrawn 或 kind=terminology 的条目不得作为案例的验收方法引用。verifiedAt 为空表示尚未逐条对照官方目录核实。edition 是现行版本，照录发布机构官方目录页上的编号，只在核实时填写，未核实或查不到为 null。",
   "standards": {
     "AATCC-8": { "org": "AATCC", "code": "TM8", "title": "耐摩擦色牢度（Crockmeter）", "kind": "test-method", "status": "active", "notes": "湿摩摩擦布含水率 65 ± 5% 是最敏感变量", "edition": "TM8-2016e(2022)e", "verifiedAt": "2026-12-13", "sourceUrl": "https://members.aatcc.org/store/tm8/481/" },
@@ -20,13 +20,14 @@
     "AATCC-162": { "org": "AATCC", "code": "TM162", "title": "耐泳池氯水色牢度", "kind": "test-method", "status": "active", "edition": null, "verifiedAt": null },
     "AATCC-165": { "org": "AATCC", "code": "TM165", "title": "地毯耐摩擦色牢度", "kind": "test-method", "status": "active", "edition": null, "verifiedAt": null },
     "AATCC-172": { "org": "AATCC", "code": "TM172", "title": "耐非氯漂色牢度", "kind": "test-method", "status": "active", "edition": null, "verifiedAt": null },
-    "AATCC-173": { "org": "AATCC", "code": "TM173", "title": "仪器色差计算（CMC 与 CIE）", "kind": "test-method", "status": "active", "notes": "AATCC 2022-01-04 发布的官方说明写明 TM173 已撤销，由 EP14（Evaluation Procedure for Small Color Differences）取代。本库引用它的案例和 SOP 将在专门一批中改引并更新本条目，在此之前状态暂不改", "edition": null, "verifiedAt": null },
+    "AATCC-173": { "org": "AATCC", "code": "TM173", "title": "可接受性小色差计算", "kind": "test-method", "status": "withdrawn", "withdrawnYear": 2022, "notes": "AATCC 2022-01-04 官方说明（2022 年版方法手册）写明 TM173 已撤销，由 AATCC EP14 取代；撤销年份按该说明的发布日期记。官方现行方法清单已没有 TM173，也就没有它的目录页，所以来源链接用这份撤销说明。本库原引用处已改引 AATCC-EP14", "edition": null, "verifiedAt": "2026-12-13", "sourceUrl": "https://www.aatcc.org/news-read/insights/2022-manual-of-international-test-methods-and-procedures" },
     "AATCC-179": { "org": "AATCC", "code": "TM179", "title": "洗后纬斜与扭斜", "kind": "test-method", "status": "active", "edition": null, "verifiedAt": null },
     "AATCC-TM202": { "org": "AATCC", "code": "TM202", "title": "纺织品相对手感值（仪器法）", "kind": "test-method", "status": "active", "notes": "输出为仪器相对手感值 RHV，非等级评分。案例中引用的 5 分制为内部改良方法，须注明与原标准的差异", "edition": null, "verifiedAt": null },
     "AATCC-EP1": { "org": "AATCC", "code": "EP1", "title": "变色灰卡", "kind": "practice", "status": "active", "notes": "用于色牢度变色评级，不用于缸差评定", "edition": null, "verifiedAt": null },
     "AATCC-EP2": { "org": "AATCC", "code": "EP2", "title": "沾色灰卡", "kind": "practice", "status": "active", "edition": null, "verifiedAt": null },
     "AATCC-EP6": { "org": "AATCC", "code": "EP6", "title": "仪器测色", "kind": "practice", "status": "active", "edition": "EP6-2021", "verifiedAt": "2026-12-13", "sourceUrl": "https://members.aatcc.org/store/ep6/463/" },
     "AATCC-EP9": { "org": "AATCC", "code": "EP9", "title": "目视色差评定", "kind": "practice", "status": "active", "edition": "EP9-2025", "verifiedAt": "2026-12-13", "sourceUrl": "https://members.aatcc.org/store/ep9/466/" },
+    "AATCC-EP14": { "org": "AATCC", "code": "EP14", "title": "小色差评定", "kind": "practice", "status": "active", "notes": "取代已撤销的 TM173。官方目录页摘要（第 1.1 条）：CIEDE2000 和 CMC(l:c) 都是椭球色差公式，都可用于纺织品颜色评定；现有数据显示 CIEDE2000 与目视评定的一致性略好，因此推荐为仪器评定的首选公式；可接受范围按参照样的颜色和规定的容差计算。摘要没有写 l:c 的取值和容差数值，未对照标准正文", "edition": "EP14-2021e2", "verifiedAt": "2026-12-13", "sourceUrl": "https://members.aatcc.org/store/ep14/3481/" },
     "ASTM-D434": { "org": "ASTM", "code": "D434", "title": "标准接缝下纱线滑移（梭织）", "kind": "test-method", "status": "withdrawn", "withdrawnYear": 2004, "notes": "无直接替代；服装用 D1683，家具布用 D4034", "edition": null, "verifiedAt": "2026-10-26", "sourceUrl": "https://store.astm.org/d0434-95.html" },
     "ASTM-D4850": { "org": "ASTM", "code": "D4850", "title": "织物与试验方法术语", "kind": "terminology", "status": "active", "notes": "术语标准，不是防钻绒方法", "edition": null, "verifiedAt": null },
     "ASTM-D1424": { "org": "ASTM", "code": "D1424", "title": "撕破强力（Elmendorf）", "kind": "test-method", "status": "active", "edition": "D1424-25", "verifiedAt": "2026-12-13", "sourceUrl": "https://store.astm.org/d1424-25.html" },

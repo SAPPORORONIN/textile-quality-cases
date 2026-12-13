@@ -6,7 +6,7 @@
   - Fabric colorfastness to laundering: AATCC 61 2A (49 °C, 45 min, 50 steel balls), multifiber staining ≥ grade 3.5 (AATCC EP2 Gray Scale);
   - Color-block garment laundering: garment washed 5 times per AATCC 150 using the care label procedure (cold machine wash, tumble dry low), white panel staining ≥ grade 4;
   - Colorfastness to light: AATCC 16.3 xenon arc at 20 AFU, color change ≥ grade 4;
-  - Color difference: against the approved standard, CMC(2:1) ΔE ≤ 1.0 (AATCC 173); dimensional change after 3 washes per AATCC 135, ≥ -5% in both length and width.
+  - Color difference: against the approved standard, CMC(2:1) ΔE ≤ 1.0 (calculated per AATCC EP14, which replaces the withdrawn AATCC 173); dimensional change after 3 washes per AATCC 135, ≥ -5% in both length and width.
 - **Risk**: The first bulk dye lot of the navy (about 6,000 m) was tested at the gate before cutting, and AATCC 61 2A cotton staining was only **grade 2.5**; 3 pre-production samples made from this lot, after 5 washes, showed a clearly bluish white yoke, staining grade 3. Bulk cutting had not started.
 
 ## 2. Root cause analysis

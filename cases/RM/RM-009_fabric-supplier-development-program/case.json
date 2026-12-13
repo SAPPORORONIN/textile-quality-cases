@@ -26,7 +26,7 @@
   ],
   "standards": [
     "ASTM-D3776",
-    "AATCC-173"
+    "AATCC-EP14"
   ],
   "regulations": [],
   "historicalRegulations": [],
@@ -53,6 +53,6 @@
     "reviewedAt": null,
     "notes": "新建案例，待指定评审人签核"
   },
-  "version": "2.1.2",
+  "version": "2.2.0",
   "updatedAt": "2026-12-13"
 }

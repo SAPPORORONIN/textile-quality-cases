@@ -1,5 +1,15 @@
 # 变更日志
 
+## 未发布（AATCC 173 撤销：登记 EP14，改案例和 SOP 引用）
+- **AATCC-173 改为已撤销**（registry/standards.json 2.6.0）：`status` 改为 `withdrawn`，`withdrawnYear` 2022（按 AATCC 2022-01-04 官方说明“2022 Manual of International Test Methods and Procedures”的发布日期记；该说明写明 TM173 已撤销，由 AATCC EP14 取代，EP14 的编号是 EP14-2021）。`sourceUrl` 指向这份官方说明，`verifiedAt` 2026-12-13，`edition` 保持 `null`（撤销的方法没有现行版本）。中文名按官方名称 Calculation of Small Color Differences for Acceptability 改为“可接受性小色差计算”，英文名同步；说明改写为已撤销和替代关系。记录方式与第 2 批的 ASTM-D434、ASTM-D4156 相同。
+- **新登记 AATCC-EP14 小色差评定**：在 AATCC 官方现行方法清单（共 156 项）中找到 EP14，打开其官方目录页实时读到 “AATCC EP14-2021e2, Evaluation Procedure for Small Color Differences”，`edition` EP14-2021e2，`sourceUrl` 为该页，`verifiedAt` 2026-12-13。说明照目录页摘要（第 1.1 条）写：CIEDE2000 和 CMC(l:c) 都可用，现有数据显示 CIEDE2000 与目视评定的一致性略好，推荐为仪器评定的首选公式；可接受范围按参照样颜色和规定容差计算。摘要没有写 l:c 取值和容差数值，未对照标准正文，不猜。
+- **案例改引 EP14**（中英文同步）：HT-019 1.1.0、APP-021 1.1.0、RM-009 2.2.0 的 `standards` 由 AATCC-173 改为 AATCC-EP14。HT-019 的案例和讲稿、APP-021 的案例中“按 AATCC 173 计算 CMC(2:1)”改为“按 AATCC EP14 计算”，并注明 EP14 取代已撤销的 173；HT-019 另注明 EP14 允许 CIEDE2000 和 CMC 两种公式，本案客户指定 CMC(2:1)。案例里的数字、容差和结论都没有改。RM-009 的叙述没有写方法编号，只改 `standards`。
+- **SOP 改引 EP14**（中英文同步）：SOP-F21 0.2.0 第 4 节引用文件改为按 AATCC EP14 计算色差，写明 EP14 推荐 CIEDE2000 为首选公式、也允许 CMC(l:c)，用哪个公式和容差由品牌规定，变更记录加一行；SOP-IQC 2.3.0 来料测试表“色差”一行的方法由 AATCC 173 改为 AATCC EP14。
+- **未改**：审计报告（audits/）是历史记录，其中的 AATCC 173 不改；自测里借用 AATCC-173 的一项会在沙盒里自行设置字段，不受影响；检测矩阵本来没有引用 173，未改；GOV-09 未改。
+- **数量**：标准共 82 项，未核实的由 45 项减为 44 项；有 `edition` 的由 34 项增为 35 项。
+- **复核后修改**（JAX 2026-12-13 要求改建议再上线）：① HT-019 中英文讲稿版本改为 1.0.1、日期 2026-12-13。② SOP-F21 第 4 节“用哪个公式和容差由品牌规定”移到 EP14 的括号外，不再读成 EP14 的规定（中英文）。③ AATCC-173 说明补一句：官方现行方法清单已没有 TM173，也就没有目录页，所以来源链接用撤销说明（中英文）。撤销年份保留 2022。
+- **站点**：缓存键 registry-en.js v=9、docs-en.js v=21。
+
 ## 未发布（标准核实第 3 批：再核实 10 项，查 AATCC 173 是否撤销，补 D1335 圈绒出处）
 - **核实 10 项**（registry/standards.json 2.5.0）：按被案例 case.json 引用的次数排序（次数相同按非案例文档提及的次数），在未核实的条目中往下取 10 项，逐项在发布机构官方目录页实时读到名称、状态和现行版本：AATCC-79（TM79-2025）、ASTM-D737（D737-18(2023)）、ASTM-D204（D204-02(2021)）、ASTM-D5585（D5585-21）、AATCC-16.3（TM16.3-2020）、AATCC-81（TM81-2022）、AATCC-124（TM124-2018）、ASTM-D3775（D3775-17(2023)）、ASTM-D2244（D2244-25）、ASTM-B117（B117-26a）。10 项 `sourceUrl` 改为该官方页、`verifiedAt` 2026-12-13，都是现行，没有撤销，不影响案例。ASTM 以官网检索结果中标为 Active 的版本为准；AATCC 以官方现行方法清单 www.aatcc.org/testing/standards 和该页“只使用和引用最新版本”的说明为准，版本号照录商店页。
 - **说明调整**：ASTM-D737、ASTM-D204 的说明由“现行版本与条款号待核实”改为“条款号待核实”（现行版本已填入 `edition`）。ASTM-D5585 英文名改为官方名称 Standard Tables of Body Measurements for Adult Female Misses Figure Type, Size Range 00–20。中英文同步。
