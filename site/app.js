@@ -336,7 +336,7 @@
   // Documents grouped by what readers use them for; any document not listed lands under "Other" in its tab.
   const DOC_GROUPS = {
     toolsList: { types: ['playbook'], groups: [['grp.tools.solve', ['PB-8D', 'PB-RCA', 'PB-PARETO', 'PB-PDCA', 'PB-DMAIC']], ['grp.tools.prevent', ['PB-FMEA', 'PB-QCP']], ['grp.tools.stats', ['PB-AQL', 'PB-MSA', 'PB-SPC', 'PB-DOE']]] },
-    sopsList: { types: ['sop'], groups: [['grp.sops.base', ['SOP-BASE-00', 'SOP-BASE-01', 'SOP-BASE-02', 'SOP-BASE-03', 'SOP-F04', 'SOP-F12', 'SOP-F13', 'SOP-F14', 'SOP-F16', 'SOP-F17', 'SOP-F18', 'SOP-F24']], ['grp.sops.proc', ['SOP-PPM', 'SOP-IQC', 'SOP-8D', 'SOP-RCL']], ['grp.sops.collab', ['SOP-DFQ', 'SOP-FABRIC', 'SOP-SOURCING', 'SOP-COMPLIANCE']]] },
+    sopsList: { types: ['sop'], groups: [['grp.sops.base', ['SOP-BASE-00', 'SOP-BASE-01', 'SOP-BASE-02', 'SOP-BASE-03', 'SOP-F04', 'SOP-F06', 'SOP-F11', 'SOP-F12', 'SOP-F13', 'SOP-F14', 'SOP-F15', 'SOP-F16', 'SOP-F17', 'SOP-F18', 'SOP-F21', 'SOP-F24']], ['grp.sops.proc', ['SOP-PPM', 'SOP-IQC', 'SOP-8D', 'SOP-RCL']], ['grp.sops.collab', ['SOP-DFQ', 'SOP-FABRIC', 'SOP-SOURCING', 'SOP-COMPLIANCE']]] },
     refList: { types: ['reference'], groups: [['grp.regs.guides', ['REF-US-REGS', 'REF-CPSIA', 'REF-TEST-MATRIX']]] },
     fwList: { types: ['framework'], groups: [['grp.frameworks', ['FW-QMM', 'FW-SQA', 'FW-COQ', 'FW-QDA']]], noTitle: true },
     intList: { types: ['interview'], groups: [['grp.int.main', ['INT-QA-BANK', 'INT-QUESTION-MAP', 'INT-STAR-INDEX', 'INT-CONFLICT']], ['grp.int.rule', ['GOV-08']]] },
@@ -368,14 +368,15 @@
     'SOP-F04': ['化学品与限用物质', 'Chemicals and restricted substances'], 'SOP-F12': ['中期检验', 'Inline inspection'],
     'SOP-F14': ['尾查、终检与放行', 'Final inspection and release'], 'SOP-F16': ['送检与报告审核', 'Testing and report review'],
     'SOP-F13': ['断针与利器管控', 'Needles and sharp tools'], 'SOP-F17': ['包装、标签与出货', 'Packing, labels and shipment'], 'SOP-F24': ['变更控制', 'Change control'], 'SOP-F18': ['标识与追溯', 'Identification and traceability'],
+    'SOP-F06': ['订单与合同评审', 'Order and contract review'], 'SOP-F11': ['裁剪控制', 'Cutting control'], 'SOP-F15': ['不合格品与返工', 'Nonconforming product and rework'], 'SOP-F21': ['颜色管理', 'Color management'],
     'PB-FMEA': ['FMEA', 'FMEA'], 'PB-QCP': ['控制计划', 'Control plan'], 'PB-DOE': ['DOE 实验设计', 'DOE'],
     'PB-AQL': ['AQL 抽检', 'AQL sampling'], 'PB-SPC': ['SPC 与 Cpk', 'SPC and Cpk'], 'PB-MSA': ['MSA 测量系统分析', 'MSA'],
     'PB-8D': ['8D', '8D'], 'PB-RCA': ['鱼骨图与 5-Why', 'Fishbone and 5-Why'], 'PB-DMAIC': ['DMAIC', 'DMAIC'],
     'PB-PARETO': ['帕累托分析', 'Pareto analysis'], 'PB-PDCA': ['PDCA', 'PDCA'],
   };
   const LIFECYCLE = [
-    ['development', ['SOP-SOURCING', 'SOP-DFQ', 'SOP-FABRIC', 'SOP-PPM', 'SOP-F24'], ['PB-FMEA', 'PB-QCP', 'PB-DOE']],
-    ['production', ['SOP-IQC', 'SOP-F04', 'SOP-F12', 'SOP-F13'], ['PB-QCP', 'PB-AQL', 'PB-SPC', 'PB-MSA']],
+    ['development', ['SOP-SOURCING', 'SOP-F06', 'SOP-DFQ', 'SOP-FABRIC', 'SOP-F21', 'SOP-PPM', 'SOP-F24'], ['PB-FMEA', 'PB-QCP', 'PB-DOE']],
+    ['production', ['SOP-IQC', 'SOP-F04', 'SOP-F11', 'SOP-F12', 'SOP-F13', 'SOP-F15'], ['PB-QCP', 'PB-AQL', 'PB-SPC', 'PB-MSA']],
     ['shipment', ['SOP-F14', 'SOP-F16', 'SOP-F17', 'SOP-COMPLIANCE'], ['PB-AQL']],
     ['post-market', ['SOP-8D', 'SOP-RCL', 'SOP-F18'], ['PB-8D', 'PB-RCA', 'PB-PARETO', 'PB-PDCA', 'PB-DMAIC']],
   ];

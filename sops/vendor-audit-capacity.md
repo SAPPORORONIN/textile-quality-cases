@@ -4,7 +4,7 @@ title: "QA 与采购供应链（Sourcing）协同：工厂技术验厂、供应�
 docType: "sop"
 owner: null
 status: "draft"
-version: "2.2.1"
+version: "2.2.2"
 reviewedAt: null
 updatedAt: "2026-12-13"
 ---
@@ -30,7 +30,7 @@ updatedAt: "2026-12-13"
 | 产能和订单平衡 | C | A、R | — | I | C |
 
 ### 对应的工厂 SOP
-验厂打分可以直接用 [SOP-BASE-00](doc:SOP-BASE-00) 的评分规则和 [SOP-BASE-02](doc:SOP-BASE-02) 的控制点表；首次评估必查的控制点见 SOP-BASE-00 第三节。工厂接单评审见 F-06 订单与合同评审。
+验厂打分可以直接用 [SOP-BASE-00](doc:SOP-BASE-00) 的评分规则和 [SOP-BASE-02](doc:SOP-BASE-02) 的控制点表；首次评估必查的控制点见 SOP-BASE-00 第三节。工厂接单评审见 [SOP-F06](doc:SOP-F06) 订单与合同评审。
 
 ---
 

@@ -4,7 +4,7 @@ title: "QA 与面料原料部（Raw Material）协同：面料全生命周期风
 docType: "sop"
 owner: null
 status: "draft"
-version: "2.1.1"
+version: "2.1.2"
 reviewedAt: null
 updatedAt: "2026-12-13"
 ---
@@ -30,7 +30,7 @@ updatedAt: "2026-12-13"
 | 不合格面料处置 | A | R | R | C | C | C |
 
 ### 对应的工厂 SOP
-面料厂和成品工厂各自要做什么，见 [SOP-BASE-02](doc:SOP-BASE-02) 的 F-05 面辅料厂与外发厂管理、F-10 面辅料来料检验与放行、F-21 颜色管理；测试报告审核见 [SOP-F16](doc:SOP-F16)。
+面料厂和成品工厂各自要做什么，见 [SOP-BASE-02](doc:SOP-BASE-02) 的 F-05 面辅料厂与外发厂管理、F-10 面辅料来料检验与放行；颜色管理见 [SOP-F21](doc:SOP-F21)；测试报告审核见 [SOP-F16](doc:SOP-F16)。
 
 ---
 

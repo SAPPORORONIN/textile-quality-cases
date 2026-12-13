@@ -4,7 +4,7 @@ title: "工厂 SOP 基座：现有 8 份 SOP 映射与归位建议"
 docType: "sop"
 owner: null
 status: "draft"
-version: "0.6.1"
+version: "0.7.0"
 reviewedAt: null
 updatedAt: "2026-12-13"
 ---
@@ -19,7 +19,7 @@ updatedAt: "2026-12-13"
 - 本库现有 8 份 SOP 都站在**品牌 QA** 的位置，没有一份是纯工厂视角。
 - 4 份“作业程序”（产前会、来料检验、客诉 8D、召回）和基座有直接对应，但都只覆盖对应工厂 SOP 的一部分。
 - 4 份“QA 与 X 协同”是品牌内部的跨部门协作指南，不是工厂 SOP，建议单独成组，作为“品牌怎么用基座”的一层。
-- 24 份工厂 SOP 中：**已展开成完整 SOP 8 份**（F-04、F-12、F-13、F-14、F-16、F-17、F-18、F-24，2026-12-13），**部分覆盖 7 份，缺失 9 份**。
+- 24 份工厂 SOP 中：**已展开成完整 SOP 12 份**（F-04、F-06、F-11、F-12、F-13、F-14、F-15、F-16、F-17、F-18、F-21、F-24，2026-12-13），**部分覆盖 6 份，缺失 6 份**。
 
 ## 二、逐份映射（现有 → 基座）
 
@@ -30,7 +30,7 @@ updatedAt: "2026-12-13"
 | [SOP-8D](doc:SOP-8D) 客户投诉与 8D | 品牌视角 | F-19；F-20 | 部分覆盖 | 品牌如何接投诉、要求供应商 8D；工厂内部如何围堵、改 SOP 未写 |
 | [SOP-RCL](doc:SOP-RCL) 召回与市场纠正 | 品牌视角 | F-18 | 部分覆盖 | 召回是品牌的事，工厂这一侧是追溯和模拟追溯，已展开为 [SOP-F18](doc:SOP-F18) |
 | [SOP-DFQ](doc:SOP-DFQ) QA 与设计研发协同 | 品牌内部协作 | F-07；F-08；F-24 | 部分覆盖（品牌侧） | 设计门禁的结论是工厂打样和风险评估的输入；设计变更的批准对应 F-24 |
-| [SOP-FABRIC](doc:SOP-FABRIC) QA 与面料部协同 | 品牌内部协作 | F-05；F-10；F-21 | 部分覆盖（品牌侧） | 织染厂评估对应 F-05，绿卡放行对应 F-10，色差与缸差对应 F-21 |
+| [SOP-FABRIC](doc:SOP-FABRIC) QA 与面料部协同 | 品牌内部协作 | F-05；F-10；F-21 | 部分覆盖（品牌侧） | 织染厂评估对应 F-05，绿卡放行对应 F-10，色差与缸差对应 F-21，已展开为 [SOP-F21](doc:SOP-F21) |
 | [SOP-SOURCING](doc:SOP-SOURCING) QA 与采购协同 | 品牌内部协作 | 全部 F 系列（作为评估清单） | 不对应单份 SOP | 验厂 100 分制和计分卡，正是品牌用基座评估工厂的入口 |
 | [SOP-COMPLIANCE](doc:SOP-COMPLIANCE) QA 与法务合规协同 | 品牌内部协作 | F-16；F-17；F-04 | 部分覆盖（品牌侧） | 证书、进关、扣留是品牌的事；工厂侧是测试证据和标签 |
 
@@ -45,18 +45,18 @@ updatedAt: "2026-12-13"
 | F-03 检测设备校准与测量系统 | 缺失 | [PB-MSA](doc:PB-MSA) |
 | F-04 化学品与法规符合性管理 | 已展开 | [SOP-F04](doc:SOP-F04) |
 | F-05 面辅料厂与外发厂管理 | 部分覆盖 | SOP-FABRIC（织染厂评估） |
-| F-06 订单与合同评审 | 缺失 | SOP-SOURCING（产能） |
+| F-06 订单与合同评审 | 已展开 | [SOP-F06](doc:SOP-F06)，品牌侧产能评估见 SOP-SOURCING |
 | F-07 开发打样与样品批核 | 部分覆盖 | SOP-DFQ |
-| F-21 颜色管理 | 部分覆盖 | SOP-FABRIC（色差与缸差） |
+| F-21 颜色管理 | 已展开 | [SOP-F21](doc:SOP-F21)，品牌侧色差与缸差见 SOP-FABRIC |
 | F-08 生产流程图、风险评估与控制计划 | 部分覆盖 | SOP-DFQ、[PB-FMEA](doc:PB-FMEA)、[PB-QCP](doc:PB-QCP) |
 | F-09 产前评审与试产 | 部分覆盖 | SOP-PPM |
 | F-24 变更控制 | 已展开 | [SOP-F24](doc:SOP-F24) |
 | F-10 面辅料来料检验与放行 | 部分覆盖 | SOP-IQC、SOP-FABRIC |
-| F-11 裁剪控制 | 缺失 | 无 |
+| F-11 裁剪控制 | 已展开 | [SOP-F11](doc:SOP-F11) |
 | F-12 缝制过程控制与中期检验 | 已展开 | [SOP-F12](doc:SOP-F12) |
 | F-13 断针、利器与金属异物管控 | 已展开 | [SOP-F13](doc:SOP-F13) |
 | F-14 尾查、工厂终检与出货放行 | 已展开 | [SOP-F14](doc:SOP-F14) |
-| F-15 不合格品控制与返工 | 缺失 | SOP-IQC 第四节（仅来料） |
+| F-15 不合格品控制与返工 | 已展开 | [SOP-F15](doc:SOP-F15)，来料不合格的品牌侧处置见 SOP-IQC 第四节 |
 | F-16 产品测试与送检 | 已展开 | [SOP-F16](doc:SOP-F16) |
 | F-17 包装、标签与出货 | 已展开 | [SOP-F17](doc:SOP-F17)，法规见 [REF-US-REGS](doc:REF-US-REGS) |
 | F-18 标识、追溯与批次管理 | 已展开 | [SOP-F18](doc:SOP-F18)，品牌侧召回见 [SOP-RCL](doc:SOP-RCL) |
@@ -69,7 +69,7 @@ updatedAt: "2026-12-13"
 
 2026-12-13 起，站点“流程 SOP”页分成三组：
 
-1. **工厂 SOP 基座**：本基座四份文件，以及按目录展开的 F 系列工厂 SOP（目前有 [SOP-F04](doc:SOP-F04)、[SOP-F12](doc:SOP-F12)、[SOP-F13](doc:SOP-F13)、[SOP-F14](doc:SOP-F14)、[SOP-F16](doc:SOP-F16)、[SOP-F17](doc:SOP-F17)、[SOP-F18](doc:SOP-F18)、[SOP-F24](doc:SOP-F24)）；
+1. **工厂 SOP 基座**：本基座四份文件，以及按目录展开的 F 系列工厂 SOP（目前有 [SOP-F04](doc:SOP-F04)、[SOP-F06](doc:SOP-F06)、[SOP-F11](doc:SOP-F11)、[SOP-F12](doc:SOP-F12)、[SOP-F13](doc:SOP-F13)、[SOP-F14](doc:SOP-F14)、[SOP-F15](doc:SOP-F15)、[SOP-F16](doc:SOP-F16)、[SOP-F17](doc:SOP-F17)、[SOP-F18](doc:SOP-F18)、[SOP-F21](doc:SOP-F21)、[SOP-F24](doc:SOP-F24)）；
 2. **品牌作业程序**：SOP-PPM、SOP-IQC、SOP-8D、SOP-RCL，每份开头加了职责表、输入输出、记录和对应的工厂 SOP；
 3. **跨部门协作指南**：SOP-DFQ、SOP-FABRIC、SOP-SOURCING、SOP-COMPLIANCE，每份开头加了职责表和对应的工厂 SOP。
 
@@ -79,5 +79,5 @@ updatedAt: "2026-12-13"
 
 1. **F-14 尾查、工厂终检与出货放行**、**F-12 缝制过程控制与中期检验**：已展开（[SOP-F14](doc:SOP-F14)、[SOP-F12](doc:SOP-F12)）；
 2. **F-13 断针与金属异物**、**F-17 包装标签与出货**、**F-24 变更控制**：涉及安全和合规，已展开（[SOP-F13](doc:SOP-F13)、[SOP-F17](doc:SOP-F17)、[SOP-F24](doc:SOP-F24)）；F-16 和 F-04 也已展开为 [SOP-F16](doc:SOP-F16)、[SOP-F04](doc:SOP-F04)；召回依赖的 F-18 追溯已展开为 [SOP-F18](doc:SOP-F18)；
-3. **F-11 裁剪**、**F-21 颜色管理**、**F-15 不合格品**、**F-06 合同评审**；
+3. **F-11 裁剪**、**F-21 颜色管理**、**F-15 不合格品**、**F-06 合同评审**：已展开（[SOP-F11](doc:SOP-F11)、[SOP-F21](doc:SOP-F21)、[SOP-F15](doc:SOP-F15)、[SOP-F06](doc:SOP-F06)）；
 4. 体系与现场类 **F-01、F-02、F-03、F-20、F-22、F-23**：评估工厂时常用，但面试和案例里出现得少，可以放后。
