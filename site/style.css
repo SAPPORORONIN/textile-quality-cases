@@ -136,20 +136,26 @@ button { font: inherit; color: inherit; }
 .subtabs button:hover { background: color-mix(in srgb, var(--surface) 60%, transparent); }
 .subtabs button.active { background: var(--surface); box-shadow: var(--shadow-1); }
 
-/* Language buttons */
-.lang-group { display: flex; gap: 6px; flex-shrink: 0; }
+/* Language buttons: a quiet utility control, not a call to action */
+.lang-group {
+  display: inline-flex; align-items: center; gap: 2px; flex-shrink: 0;
+  padding: 2px; border: 1px solid var(--border); border-radius: 9px;
+}
 .lang-btn {
   display: inline-flex; align-items: center; justify-content: center;
-  min-height: 34px; padding: 5px 12px;
-  background: var(--surface); color: var(--text-2);
-  border: 1px solid var(--border-strong); border-radius: var(--radius-sm);
-  cursor: pointer; font-size: 13px; font-weight: 600; letter-spacing: .02em; white-space: nowrap;
+  min-height: 28px; padding: 3px 9px;
+  background: none; color: var(--muted);
+  border: 1px solid transparent; border-radius: 7px;
+  cursor: pointer; font-size: 12.5px; font-weight: 500; letter-spacing: .03em; white-space: nowrap;
   transition: background-color .15s ease, border-color .15s ease, color .15s ease;
 }
-.lang-btn:hover { background: var(--surface-2); border-color: var(--accent); color: var(--accent); }
-.bi-btn { color: var(--muted); }
-.bi-btn.active { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
-.bi-btn.active:hover { background: var(--accent-hover); border-color: var(--accent-hover); color: var(--accent-ink); }
+.lang-btn:hover { background: var(--surface-2); color: var(--text); }
+.bi-btn.active { background: var(--surface-2); color: var(--text-2); font-weight: 600; }
+.bi-btn.active:hover { background: var(--surface-3); color: var(--text); }
+/* In the reader the buttons sit beside the close button, so they share its outline */
+.reader-actions .lang-btn { min-height: 34px; height: 34px; padding: 0 11px; border-color: var(--border); }
+.reader-actions .lang-btn:hover { border-color: var(--border-strong); }
+.reader-actions .bi-btn.active { border-color: var(--border-strong); }
 
 /* ---------- Notice: a quiet note with an ochre rule, inside the page column ---------- */
 .notice {
@@ -385,7 +391,7 @@ details[open] > summary { border-bottom: 1px solid var(--border); margin-bottom:
   .tabs::-webkit-scrollbar { display: none; }
   .tabs button { padding: 8px 10px; min-height: 40px; font-size: 14px; white-space: nowrap; flex-shrink: 0; }
   .tabs button.active::after { left: 10px; right: 10px; bottom: 3px; }
-  .lang-btn { min-height: 36px; padding: 4px 10px; font-size: 12.5px; }
+  .lang-btn { min-height: 34px; padding: 4px 9px; font-size: 12.5px; }
 
   .notice { margin-top: 12px; padding: 0 14px 0 26px; font-size: 12.5px; }
   .notice::before { left: 14px; }
