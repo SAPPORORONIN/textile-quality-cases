@@ -1,5 +1,14 @@
 # 变更日志
 
+## 未发布（标准核实第 3 批：再核实 10 项，查 AATCC 173 是否撤销，补 D1335 圈绒出处）
+- **核实 10 项**（registry/standards.json 2.5.0）：按被案例 case.json 引用的次数排序（次数相同按非案例文档提及的次数），在未核实的条目中往下取 10 项，逐项在发布机构官方目录页实时读到名称、状态和现行版本：AATCC-79（TM79-2025）、ASTM-D737（D737-18(2023)）、ASTM-D204（D204-02(2021)）、ASTM-D5585（D5585-21）、AATCC-16.3（TM16.3-2020）、AATCC-81（TM81-2022）、AATCC-124（TM124-2018）、ASTM-D3775（D3775-17(2023)）、ASTM-D2244（D2244-25）、ASTM-B117（B117-26a）。10 项 `sourceUrl` 改为该官方页、`verifiedAt` 2026-12-13，都是现行，没有撤销，不影响案例。ASTM 以官网检索结果中标为 Active 的版本为准；AATCC 以官方现行方法清单 www.aatcc.org/testing/standards 和该页“只使用和引用最新版本”的说明为准，版本号照录商店页。
+- **说明调整**：ASTM-D737、ASTM-D204 的说明由“现行版本与条款号待核实”改为“条款号待核实”（现行版本已填入 `edition`）。ASTM-D5585 英文名改为官方名称 Standard Tables of Body Measurements for Adult Female Misses Figure Type, Size Range 00–20。中英文同步。
+- **ASTM-D1335 圈绒 6.25 lbf 找到出处**：在 HUD 官方网站实时读到材料批文 MR 1324d（Issue Date 2025-03-26，Review Date 2028-03-26，取代 2021-10-28 版，针对一款 PTT 簇绒地毯），表 1 写 Tuft Bind (lbf) 最低值 3.0（割绒）、6.25（圈绒），方法 ASTM D1335。说明改为：两个数值都不是 D1335 本身的要求，而是 HUD 针对具体地毯产品的批文中的最低值，并附 MR 1346 与 MR 1324d 两份官方链接（中英文）。检测矩阵第 56 行“（如 HUD 要求）”与此一致，未改。
+- **AATCC-173 已撤销，本批暂不改注册表**：AATCC 官方现行方法清单查不到 173；AATCC 官网 2022-01-04 发布的“2022 Manual of International Test Methods and Procedures”说明（实时读取）写明 TM173 已撤销，由 EP14（Evaluation Procedure for Small Color Differences，EP14-2021）取代。第 2 批记录的“无法确认替代关系”据此更正。按校验规则，案例引用已撤销的标准会报错，而本批不改案例，所以 AATCC-173 条目的 `status` 暂保持 active（`edition`、`verifiedAt` 为 `null`），只在说明里写明官方已撤销、由 EP14 取代、将在专门一批中处理（中英文；复核后补，避免网站显示为现行而无提示），留待专门一批处理：登记并核实 EP14、把 AATCC-173 标为撤销，同时改引用它的案例 HT-019、APP-021、RM-009，以及 SOP-F21、来料检验 SOP 等处的文字。EP14 是否仍用 CMC(2:1) 需读其官方页后再定，不猜。
+- **复核后修改**（JAX 2026-12-13 要求改建议再上线）：① AATCC-173 加中英文说明，写明官方已撤销、由 EP14 取代，将在专门一批中处理，避免网站显示为现行而无提示。② ASTM-D3775 英文名按官方改为 End (Warp) and Pick (Filling) Count of Woven Fabrics。③ AATCC-81 英文名按官方改为 pH of the Water-Extract from Wet Processed Textiles。④ ASTM-D1335 说明开头由“住宅地毯常见底线”改为“HUD 产品批文中的最低值”（依据只有两份单个产品的批文），英文同步。
+- **数量**：未核实的标准由 55 项减为 45 项（共 81 项）；有 `edition` 的由 24 项增为 34 项。
+- **站点**：缓存键 registry-en.js v=8。
+
 ## 未发布（标准核实第 2 批：重读退回的 4 项，再核实 6 项，补 8 项旧条目的现行版本）
 - **核实 10 项**（registry/standards.json 2.4.0）：第 1 批退回的 AATCC-135（TM135-2025）、AATCC-8（TM8-2016e(2022)e）、AATCC-61（TM61-2013e(2020)e2）、ASTM-D1683（D1683/D1683M-22）这次在官方目录页实时读到；另按被案例 case.json 引用的次数排序（次数相同按非案例文档提及的次数）往下核实 AATCC-150（TM150-2025）、AATCC-112（TM112-2020）、AATCC-22（TM22-2024）、AATCC-EP9（EP9-2025）、ASTM-D1776（D1776/D1776M-20(2024)）、ASTM-D3786（D3786/D3786M-18(2023)）。10 项 `sourceUrl` 改为该官方页、`verifiedAt` 2026-12-13，都是现行，没有撤销，不影响案例。ASTM 以官网检索结果中标为 Active 的版本为准；AATCC 以官方现行方法清单 www.aatcc.org/testing/standards 和该页“只使用和引用最新版本”的说明为准。
 - **ASTM-D1683 名称**：官方现行名称是 Failure in Sewn Seams of Woven Fabrics（不限服装），中文名由“梭织服装接缝失效”改为“梭织物接缝失效”，英文同步。案例和检测矩阵正文中引用 D1683 的文字不变。

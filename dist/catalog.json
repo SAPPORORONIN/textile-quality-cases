@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "libraryVersion": "2.4.1",
-  "builtAt": "2026-12-13T09:06:24.774Z",
+  "builtAt": "2026-12-13T09:25:31.771Z",
   "taxonomy": {
     "version": "2.4.0",
     "domains": {
@@ -278,8 +278,9 @@
       "title": "耐光色牢度（氙弧）",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "TM16.3-2020",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://members.aatcc.org/store/tm16-3/959/"
     },
     "AATCC-61": {
       "org": "AATCC",
@@ -297,8 +298,9 @@
       "title": "纺织品吸水性（滴水法）",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "TM79-2025",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://members.aatcc.org/store/tm79/499/"
     },
     "AATCC-81": {
       "org": "AATCC",
@@ -306,8 +308,9 @@
       "title": "水萃取 pH",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "TM81-2022",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://members.aatcc.org/store/tm81/500/"
     },
     "AATCC-107": {
       "org": "AATCC",
@@ -335,8 +338,9 @@
       "title": "洗后平整度外观",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "TM124-2018",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://members.aatcc.org/store/tm124/533/"
     },
     "AATCC-127": {
       "org": "AATCC",
@@ -401,6 +405,7 @@
       "title": "仪器色差计算（CMC 与 CIE）",
       "kind": "test-method",
       "status": "active",
+      "notes": "AATCC 2022-01-04 发布的官方说明写明 TM173 已撤销，由 EP14（Evaluation Procedure for Small Color Differences）取代。本库引用它的案例和 SOP 将在专门一批中改引并更新本条目，在此之前状态暂不改",
       "edition": null,
       "verifiedAt": null
     },
@@ -587,7 +592,7 @@
       "title": "簇绒拔出力",
       "kind": "test-method",
       "status": "active",
-      "notes": "住宅地毯常见底线：割绒 3.0 lbf、圈绒 6.25 lbf，都不是 D1335 本身的要求。割绒 3.0 lbf 见 HUD 材料批文 MR 1346（2023-08-04，针对一款割绒地毯）：https://www.hud.gov/sites/dfiles/OCHCO/documents/1346.pdf ；圈绒 6.25 lbf 未在 HUD 官方文件中找到出处，待核实",
+      "notes": "HUD 产品批文中的最低值：割绒 3.0 lbf、圈绒 6.25 lbf，都不是 D1335 本身的要求，出自 HUD 针对具体地毯产品的材料批文（Materials Release）。割绒 3.0 lbf 见 MR 1346（2023-08-04，针对一款割绒地毯）：https://www.hud.gov/sites/dfiles/OCHCO/documents/1346.pdf ；割绒 3.0 lbf 和圈绒 6.25 lbf 同见 MR 1324d（2025-03-26，针对一款 PTT 簇绒地毯）：https://www.hud.gov/sites/dfiles/OCHCO/documents/1324d.pdf",
       "edition": "D1335-21(2026)",
       "verifiedAt": "2026-12-13",
       "sourceUrl": "https://store.astm.org/d1335-21r26.html"
@@ -651,8 +656,9 @@
       "kind": "test-method",
       "status": "active",
       "notes": "股线计为一根",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "D3775-17(2023)",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://store.astm.org/d3775-17r23.html"
     },
     "ASTM-D1776": {
       "org": "ASTM",
@@ -671,8 +677,9 @@
       "title": "仪器色差计算",
       "kind": "practice",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "D2244-25",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://store.astm.org/d2244-25.html"
     },
     "ASTM-D3938": {
       "org": "ASTM",
@@ -699,9 +706,10 @@
       "title": "缝纫线试验方法",
       "kind": "test-method",
       "status": "active",
-      "notes": "Standard Test Methods for Sewing Threads；本库用于缝纫线线密度与单纱断裂强力。现行版本与条款号待核实",
-      "edition": null,
-      "verifiedAt": null
+      "notes": "Standard Test Methods for Sewing Threads；本库用于缝纫线线密度与单纱断裂强力。条款号待核实",
+      "edition": "D204-02(2021)",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://store.astm.org/d0204-02r21.html"
     },
     "ASTM-D737": {
       "org": "ASTM",
@@ -709,9 +717,10 @@
       "title": "纺织品透气性",
       "kind": "test-method",
       "status": "active",
-      "notes": "Standard Test Method for Air Permeability of Textile Fabrics；标准条件为压差 125 Pa、测试面积 38 cm²，标准允许另选压差或面积，此时须注明。现行版本与条款号待核实",
-      "edition": null,
-      "verifiedAt": null
+      "notes": "Standard Test Method for Air Permeability of Textile Fabrics；标准条件为压差 125 Pa、测试面积 38 cm²，标准允许另选压差或面积，此时须注明。条款号待核实",
+      "edition": "D737-18(2023)",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://store.astm.org/d0737-18r23.html"
     },
     "ASTM-D3937": {
       "org": "ASTM",
@@ -739,8 +748,9 @@
       "kind": "specification",
       "status": "active",
       "notes": "用于放码和量度标准化参考，不是强制标准",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "D5585-21",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://store.astm.org/d5585-21.html"
     },
     "ASTM-D5430": {
       "org": "ASTM",
@@ -758,8 +768,9 @@
       "title": "中性盐雾",
       "kind": "practice",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "B117-26a",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://store.astm.org/b0117-26a.html"
     },
     "ASTM-E810": {
       "org": "ASTM",
@@ -8707,7 +8718,7 @@
       "retired": 0
     },
     "unverifiedRegulations": [],
-    "unverifiedStandards": 55,
+    "unverifiedStandards": 45,
     "totalStandards": 81,
     "totalRegulations": 22,
     "regulationOwnerAssigned": false
