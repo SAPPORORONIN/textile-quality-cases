@@ -1,7 +1,7 @@
 ---
 case: "SYS-006"
-version: "1.0.2"
-updatedAt: "2026-12-12"
+version: "1.0.3"
+updatedAt: "2026-12-13"
 ---
 # STAR Script: SYS-006 Tracing broken needle fragments and the needle-detection blind spot for styles with metal trims
 
@@ -32,7 +32,7 @@ updatedAt: "2026-12-12"
 2. **Narrow the scope with existing paper records**: there were no scan timestamps yet, and the operator only remembered 'the needle broke in the afternoon', so the initial isolation was the whole line's afternoon output of 1,260 pcs. The needle issue log showed this machine drew a new needle at 13:40, so the break must have happened a few minutes earlier; the operator's bundle tickets showed 380 pcs in bundles that passed through this machine after 13:30.
 3. **Split re-inspection**: of the 380 pcs, 140 didn't have zippers yet and got whole-piece needle detection, which found the tip in 1 of them, completing the reassembly; the 240 with zippers were re-inspected with 'local needle detection avoiding the trim area + manual check'. The other 880 pcs hadn't passed this machine during the break period, but they hadn't been through the detector either, so they were released only after re-inspection under the plan for earlier goods of the style.
 4. **Trace earlier goods of the style**: checked against bundle tickets and shipping records, 7,340 pcs were produced while the detector was bypassed, excluding this event's 1,260. 3,140 finished pcs at the factory were unpacked, with the zipper area checked on site by a third-party service provider's X-ray foreign-object inspection and other areas by local needle detection; 2,600 pcs at the US DC not yet on shelves were quarantined there and re-inspected by a third party with the same plan; the 1,600 pcs already on shelves or sold couldn't be re-inspected piece by piece, so they went to a joint assessment by the customer, Legal and QA.
-5. **Change the procedure and the equipment checks**: we issued a broken-needle line-stop procedure that fully records machine lock, fragment reassembly, supervisor check, the affected time window and product quarantine; set up scan timestamps on machines and production bundles; and moved the needle detectors to nine-point, three-direction sensitivity checks before, during and after each shift, with test card specifications approved per the customer procedure.
+5. **Change the procedure and the equipment checks**: we issued a broken-needle line-stop procedure that fully records machine lock, fragment reassembly, supervisor check, the affected time window and product quarantine; set up scan timestamps on machines and production bundles; and moved the needle detectors to multi-point, multi-direction sensitivity checks before, during and after each shift, with test card specifications approved per the customer procedure.
 6. **A control route for styles with metal trims**: the tech pack preferably specifies non-ferrous trims, such as sliders without steel springs and brass or aluminum hardware, used with detectors that detect only ferromagnetic metal; where they can't be replaced, a combination of 'needle detection of cut parts or semi-finished goods before trims are attached + local needle detection after trims are attached, avoiding the trim area + manual foreign-object checks'."
 
 ### Result

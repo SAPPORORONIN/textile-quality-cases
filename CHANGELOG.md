@@ -1,5 +1,8 @@
 # 变更日志
 
+## 未发布（检针核查说法统一）
+- **检针核查统一为“多点”**：SYS-006 2.2.2（正文与讲稿 1.0.3）的“九点、三方向”改为“多点、多方向”，“九点灵敏度核查”改为“多点灵敏度核查”；SYS-001 2.1.3、SYS-010 2.3.1 的“检针机 9 点校验”改为“检针机多点校验”。意思不变，英文同步，与 SOP-SOURCING、PB-QCP、PB-RCA 的写法一致。JAX 于 2026-12-13 同意一起改。
+
 ## 未发布（中查、尾查等工厂 SOP 与流程 SOP 分组）
 - **按基座展开 4 份工厂 SOP**：新增 sops/f12-inline-inspection.md（SOP-F12 缝制过程控制与中期检验）、f14-final-inspection.md（SOP-F14 尾查、工厂终检与出货放行）、f16-testing-report-review.md（SOP-F16 产品送检与测试报告审核）、f04-chemical-management.md（SOP-F04 化学品与限用物质管理）。按统一 SOP 模板写，包括职责、输入、流程步骤、关键控制点（与基座控制点表一致）、异常处理、记录、指标和品牌 QA 评估要点；中英文同步。
 - **现有 8 份 SOP 归位**：SOP-PPM、SOP-IQC、SOP-8D、SOP-RCL 归为“品牌作业程序”，开头加职责表（R、A、C、I）、输入输出、记录和对应的工厂 SOP；SOP-DFQ、SOP-FABRIC、SOP-SOURCING、SOP-COMPLIANCE 归为“跨部门协作指南”，开头加职责表和对应的工厂 SOP。原有正文和面试部分未改。中英文同步。

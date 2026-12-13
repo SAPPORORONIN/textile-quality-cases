@@ -40,7 +40,7 @@ A 3-day structured audit led by a Senior QA, covering six dimensions with weight
 | :--- | :---: | :--- |
 | **Quality Management System** | 20% | Organizational structure, QC staffing ratio, SOP completeness, 8D process, corrective/preventive action records |
 | **Process Control** | 25% | Work instruction (WI) compliance rate at critical processes, in-line inspection frequency, first-piece approval, SPC or X-bar records |
-| **Equipment & Metrology** | 15% | Key equipment maintenance plan and execution, needle detector 9-point calibration, gauge calibration certificate validity |
+| **Equipment & Metrology** | 15% | Key equipment maintenance plan and execution, needle detector multi-point calibration, gauge calibration certificate validity |
 | **Laboratory Capability** | 15% | In-house or external lab capability, coverage of routine fabric and garment testing, MSA records |
 | **Compliance & Traceability** | 15% | Content labeling process, Restricted Substance List (RSL) management, raw material lot traceability to yarn/fabric lot |
 | **Continuous Improvement** | 10% | Return/complaint analysis, improvement project records, management review frequency |

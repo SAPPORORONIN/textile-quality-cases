@@ -29,7 +29,7 @@ graph TD
 - **Initial screening**: candidates must be full-time QC team leaders chosen within the factory, with at least 3 years of floor inspection experience and a clean record;
 - **Standardized intensive training (40 hours theory + 40 hours practical)**:
   - ANSI/ASQ Z1.4 sampling statistics and AQL defect classification (Critical, Major, Minor);
-  - AATCC / ASTM floor quick-test practices, nine-point needle detector checks and error-proofing;
+  - AATCC / ASTM floor quick-test practices, multi-point needle detector checks and error-proofing;
   - A real-defect blind box test: 100 blind samples (containing 120 known defects and 30 defect-free pieces), requiring **a Major-defect miss rate ≤ 5%, no missed Critical defects, and Cohen's kappa ≥ 0.80 between the candidate's defect classification and the answer key**; retested every year;
 - **Authorization**: those who pass receive a "DQA brand authorization stamp and certificate" with a unique ID, granting only internal authority within the brand's contracts and procedures to sign a release certificate for final shipment; it is not a government or legal license.
 
