@@ -9,20 +9,22 @@
   <title>纺织质量案例库 / Textile Quality Case Library</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%233b6164'/%3E%3Cpath d='M9 11h14M9 16h14M9 21h9' stroke='%23fbfaf7' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
   <script>(function () { try { var t = new URLSearchParams(location.search).get('theme'); if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t); } catch (e) {} })();</script>
-  <link rel="stylesheet" href="site/style.css?v=9">
+  <link rel="stylesheet" href="site/style.css?v=10">
 </head>
 <body>
   <header class="topbar">
-    <div class="brand">
+    <a class="brand" href="#tab=home">
       <strong data-i18n="brand">纺织服装家纺质量案例库</strong>
       <span class="muted" id="buildInfo"></span>
-    </div>
+    </a>
     <div class="topbar-right">
       <nav class="tabs" id="tabs" role="tablist">
-        <button data-tab="cases" class="active" data-i18n="tab.cases">案例</button>
-        <button data-tab="registry" data-i18n="tab.registry">注册表</button>
-        <button data-tab="governance" data-i18n="tab.governance">治理与健康度</button>
-        <button data-tab="playbooks" data-i18n="tab.playbooks">模板与 SOP</button>
+        <button data-tab="home" class="active" data-i18n="tab.home">首页</button>
+        <button data-tab="cases" data-i18n="tab.cases">案例</button>
+        <button data-tab="tools" data-i18n="tab.tools">方法工具</button>
+        <button data-tab="sops" data-i18n="tab.sops">流程 SOP</button>
+        <button data-tab="regs" data-i18n="tab.regs">法规与标准</button>
+        <button data-tab="frameworks" data-i18n="tab.frameworks">管理框架</button>
         <button data-tab="interview" data-i18n="tab.interview">面试</button>
       </nav>
       <div class="lang-group">
@@ -35,7 +37,11 @@
   <div class="notice" data-i18n="notice">全部案例为<strong>示例案例</strong>：情景与数字用于教学，量级参考行业常见水平，不对应真实企业或事件；法规与标准条目为工作参考，不构成法律意见。</div>
 
   <main>
-    <section id="tab-cases" class="tab">
+    <section id="tab-home" class="tab">
+      <div id="home"></div>
+    </section>
+
+    <section id="tab-cases" class="tab" hidden>
       <div class="filters">
         <input id="q" type="search" data-i18n-placeholder="search.placeholder" placeholder="搜索标题、摘要、标准、失效模式…" aria-label="搜索">
         <select id="fDomain" aria-label="领域"></select>
@@ -48,7 +54,20 @@
       <div class="grid" id="caseGrid"></div>
     </section>
 
-    <section id="tab-registry" class="tab" hidden>
+    <section id="tab-tools" class="tab" hidden>
+      <p class="tab-intro" data-i18n="intro.tools"></p>
+      <div id="toolsList"></div>
+    </section>
+
+    <section id="tab-sops" class="tab" hidden>
+      <p class="tab-intro" data-i18n="intro.sops"></p>
+      <div id="sopsList"></div>
+    </section>
+
+    <section id="tab-regs" class="tab" hidden>
+      <p class="tab-intro" data-i18n="intro.regs"></p>
+      <div id="refList"></div>
+      <h2 class="group-title" data-i18n="grp.regs.registry">注册表</h2>
       <div class="subtabs">
         <button data-reg="standards" class="active" data-i18n="reg.standards">标准与方法</button>
         <button data-reg="regulations" data-i18n="reg.regulations">法规</button>
@@ -58,20 +77,24 @@
       <div id="regBody"></div>
     </section>
 
-    <section id="tab-governance" class="tab" hidden>
-      <div id="health"></div>
-      <h2 data-i18n="gov.title">治理文件</h2>
-      <div class="doclist" id="govList"></div>
-    </section>
-
-    <section id="tab-playbooks" class="tab" hidden>
-      <div class="doclist" id="pbList"></div>
+    <section id="tab-frameworks" class="tab" hidden>
+      <p class="tab-intro" data-i18n="intro.frameworks"></p>
+      <div id="fwList"></div>
     </section>
 
     <section id="tab-interview" class="tab" hidden>
-      <div class="doclist" id="intList"></div>
+      <p class="tab-intro" data-i18n="intro.interview"></p>
+      <div id="intList"></div>
+    </section>
+
+    <section id="tab-about" class="tab" hidden>
+      <p class="tab-intro" data-i18n="intro.about"></p>
+      <div id="health"></div>
+      <div id="aboutList"></div>
     </section>
   </main>
+
+  <footer class="sitefoot"><a href="#tab=about" data-i18n="foot.about">关于本库：治理文件、评审模板与健康度</a></footer>
 
   <div id="reader" class="reader" hidden role="dialog" aria-modal="true" aria-labelledby="readerTitle">
     <div class="reader-panel">
@@ -95,7 +118,7 @@
   <script src="dist/cases-en.js"></script>
   <script src="site/registry-en.js?v=4"></script>
   <script src="site/docs-en.js?v=6"></script>
-  <script src="site/i18n.js?v=3"></script>
-  <script src="site/app.js?v=4"></script>
+  <script src="site/i18n.js?v=4"></script>
+  <script src="site/app.js?v=5"></script>
 </body>
 </html>

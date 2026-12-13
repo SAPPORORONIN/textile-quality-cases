@@ -68,6 +68,7 @@
     renderRegistry();
     renderHealth();
     renderDocs();
+    renderHome();
     if (!$('reader').hidden) { const top = $('readerBody').scrollTop; route(); $('readerBody').scrollTop = top; }
   };
   document.querySelectorAll('[data-action="lang"]').forEach((b) => b.addEventListener('click', () => { setLang(getLang() === 'zh' ? 'en' : 'zh'); rerenderAll(); }));
@@ -78,20 +79,47 @@
   }));
 
   // ---------- Tabs and routing ----------
+  // Top-level tabs follow what readers use them for; old tab names in saved links still work.
+  const TABS = ['home', 'cases', 'tools', 'sops', 'regs', 'frameworks', 'interview', 'about'];
+  const TAB_ALIAS = { registry: 'regs', governance: 'about', playbooks: 'tools' };
+  let currentTab = null;
   const showTab = (name) => {
-    document.querySelectorAll('#tabs button').forEach((b) => b.classList.toggle('active', b.dataset.tab === name));
+    document.querySelectorAll('#tabs button').forEach((b) => {
+      const on = b.dataset.tab === name;
+      b.classList.toggle('active', on); b.setAttribute('aria-selected', String(on));
+      if (on) try { b.scrollIntoView({ block: 'nearest', inline: 'nearest' }); } catch {}
+    });
     document.querySelectorAll('.tab').forEach((s) => { s.hidden = s.id !== `tab-${name}`; });
+    if (currentTab && currentTab !== name) window.scrollTo(0, 0);
+    currentTab = name;
   };
   $('tabs').addEventListener('click', (e) => { const b = e.target.closest('button[data-tab]'); if (b) location.hash = `tab=${b.dataset.tab}`; });
 
+  // "#tab=cases&stage=production" style hashes; a bare "#case=APP-001" still works.
+  const parseHash = () => {
+    const o = {};
+    decodeURIComponent(location.hash.slice(1)).split('&').forEach((part) => { const i = part.indexOf('='); if (i > 0) o[part.slice(0, i)] = part.slice(i + 1); });
+    return o;
+  };
+  const CASE_FILTERS = { domain: 'fDomain', stage: 'fStage', type: 'fType', failure: 'fFailure', review: 'fReview' };
   const route = () => {
-    const h = decodeURIComponent(location.hash.slice(1));
-    const [k, v] = h.split('=');
-    if (k === 'case' && caseById.has(v)) return openCase(v);
-    if (k === 'doc' && docById.has(v)) return openDoc(v);
-    if (k === 'star' && caseById.has(v) && caseById.get(v).star) return openStar(v);
+    const p = parseHash();
+    if (p.case && caseById.has(p.case)) return openCase(p.case);
+    if (p.doc && docById.has(p.doc)) return openDoc(p.doc);
+    if (p.star && caseById.has(p.star) && caseById.get(p.star).star) return openStar(p.star);
     closeReader(false);
-    showTab(k === 'tab' && v ? v : 'cases');
+    let tab = TAB_ALIAS[p.tab] || p.tab;
+    if (!TABS.includes(tab)) tab = 'home';
+    if (tab === 'cases' && Object.keys(CASE_FILTERS).some((k) => k in p)) {
+      $('q').value = '';
+      Object.entries(CASE_FILTERS).forEach(([k, id]) => { $(id).value = p[k] || ''; });
+      renderCases();
+    }
+    if (tab === 'regs' && ['standards', 'regulations', 'metrics'].includes(p.reg)) {
+      regView = p.reg; document.querySelectorAll('[data-reg]').forEach((x) => x.classList.toggle('active', x.dataset.reg === regView)); renderRegistry();
+    }
+    lastTab = tab;
+    showTab(tab);
   };
   window.addEventListener('hashchange', route);
 
@@ -136,7 +164,7 @@
   $('caseGrid').addEventListener('click', (e) => { const b = e.target.closest('[data-case]'); if (b) location.hash = `case=${b.dataset.case}`; });
 
   // ---------- Reader ----------
-  let lastTab = 'cases';
+  let lastTab = 'home';
   const openReader = (meta, titleHtml, html) => {
     $('readerMeta').innerHTML = meta; $('readerTitle').innerHTML = titleHtml; $('readerBody').innerHTML = html;
     $('reader').classList.toggle('bi-wide', bi && html.includes('class="bi"'));
@@ -211,7 +239,6 @@
     const strip = (md) => (md ? md.replace(/^#\s+.+\n/, '') : md);
     openReader(`<span class="badge accent">${esc(d.id)}</span> <span class="badge">${esc(d.docType)}</span> <span class="badge ${d.status === 'approved' ? 'ok' : 'warn'}">${esc(d.status)}</span> <span class="muted">${esc(d.path)}</span>`, B(d.title, docTitleEn(d)), body(strip(d.content), strip(DOCS_EN[d.id] && DOCS_EN[d.id].content)));
   }
-  document.querySelectorAll('#tabs button[data-tab]').forEach((b) => b.addEventListener('click', () => { lastTab = b.dataset.tab; }));
 
   // ---------- Registries ----------
   let regView = 'standards';
@@ -275,14 +302,105 @@
   renderHealth();
 
   const docCard = (d) => `<button class="card" data-doc="${esc(d.id)}"><div class="badges"><span class="badge accent">${esc(d.id)}</span><span class="badge ${d.status === 'approved' ? 'ok' : 'warn'}">${esc(d.status)}</span></div><h3>${B(d.title, docTitleEn(d))}</h3></button>`;
-  const byType = (...types) => C.docs.filter((d) => types.includes(d.docType)).sort((a, b) => a.id.localeCompare(b.id));
+  // Documents grouped by what readers use them for; any document not listed lands under "Other" in its tab.
+  const DOC_GROUPS = {
+    toolsList: { types: ['playbook'], groups: [['grp.tools.solve', ['PB-8D', 'PB-RCA', 'PB-DMAIC']], ['grp.tools.prevent', ['PB-FMEA', 'PB-QCP']], ['grp.tools.stats', ['PB-AQL', 'PB-MSA', 'PB-SPC', 'PB-DOE']]] },
+    sopsList: { types: ['sop'], groups: [['grp.sops.proc', ['SOP-PPM', 'SOP-IQC', 'SOP-8D', 'SOP-RCL']], ['grp.sops.collab', ['SOP-DFQ', 'SOP-FABRIC', 'SOP-SOURCING', 'SOP-COMPLIANCE']]] },
+    refList: { types: ['reference'], groups: [['grp.regs.guides', ['REF-US-REGS', 'REF-CPSIA', 'REF-TEST-MATRIX']]] },
+    fwList: { types: ['framework'], groups: [['grp.frameworks', ['FW-QMM', 'FW-SQA', 'FW-COQ', 'FW-QDA']]], noTitle: true },
+    intList: { types: ['interview'], groups: [['grp.int.main', ['INT-QA-BANK', 'INT-STAR-INDEX', 'INT-CONFLICT']], ['grp.int.rule', ['GOV-08']]] },
+    aboutList: { types: ['governance', 'template'], groups: [['grp.about.gov', null, 'governance'], ['grp.about.tpl', null, 'template']] },
+  };
   const renderDocs = () => {
-    $('govList').innerHTML = byType('governance').map(docCard).join('');
-    $('pbList').innerHTML = byType('playbook', 'sop', 'reference', 'framework', 'template').map(docCard).join('');
-    $('intList').innerHTML = byType('interview').map(docCard).join('');
+    Object.entries(DOC_GROUPS).forEach(([el, cfg]) => {
+      const placed = new Set();
+      const blocks = cfg.groups.map(([key, ids, type]) => {
+        const docs = ids ? ids.filter((id) => docById.has(id)).map((id) => docById.get(id))
+          : C.docs.filter((d) => d.docType === type).sort((a, b) => a.id.localeCompare(b.id));
+        docs.forEach((d) => placed.add(d.id));
+        return [key, docs];
+      });
+      const rest = C.docs.filter((d) => cfg.types.includes(d.docType) && !placed.has(d.id)).sort((a, b) => a.id.localeCompare(b.id));
+      if (rest.length) blocks.push(['grp.other', rest]);
+      $(el).innerHTML = blocks.filter(([, docs]) => docs.length).map(([key, docs]) =>
+        `${cfg.noTitle && blocks.length === 1 ? '' : `<h2 class="group-title">${esc(t(key))}</h2>`}<div class="doclist">${docs.map(docCard).join('')}</div>`).join('');
+    });
   };
   renderDocs();
-  document.querySelectorAll('.doclist').forEach((el) => el.addEventListener('click', (e) => { const b = e.target.closest('[data-doc]'); if (b) location.hash = `doc=${b.dataset.doc}`; }));
+
+  // ---------- Home: two reading paths and the product lifecycle map ----------
+  const SHORT = {
+    'SOP-DFQ': ['设计质量前置 DFQ', 'Design for quality (DFQ)'], 'SOP-SOURCING': ['验厂与供应商准入', 'Factory audit and supplier approval'],
+    'SOP-FABRIC': ['面料风险前置拦截', 'Fabric risk control'], 'SOP-PPM': ['产前会', 'Pre-production meeting'],
+    'SOP-IQC': ['面辅料来料检验', 'Incoming inspection'], 'SOP-COMPLIANCE': ['合规与进关', 'Compliance and customs'],
+    'SOP-8D': ['客户投诉与 8D', 'Complaints and 8D'], 'SOP-RCL': ['召回与市场纠正', 'Recall and corrective action'],
+    'PB-FMEA': ['FMEA', 'FMEA'], 'PB-QCP': ['控制计划', 'Control plan'], 'PB-DOE': ['DOE 实验设计', 'DOE'],
+    'PB-AQL': ['AQL 抽检', 'AQL sampling'], 'PB-SPC': ['SPC 与 Cpk', 'SPC and Cpk'], 'PB-MSA': ['MSA 测量系统分析', 'MSA'],
+    'PB-8D': ['8D', '8D'], 'PB-RCA': ['鱼骨图与 5-Why', 'Fishbone and 5-Why'], 'PB-DMAIC': ['DMAIC', 'DMAIC'],
+  };
+  const LIFECYCLE = [
+    ['development', ['SOP-SOURCING', 'SOP-DFQ', 'SOP-FABRIC', 'SOP-PPM'], ['PB-FMEA', 'PB-QCP', 'PB-DOE']],
+    ['production', ['SOP-IQC'], ['PB-QCP', 'PB-AQL', 'PB-SPC', 'PB-MSA']],
+    ['shipment', ['SOP-COMPLIANCE'], ['PB-AQL']],
+    ['post-market', ['SOP-8D', 'SOP-RCL'], ['PB-8D', 'PB-RCA', 'PB-DMAIC']],
+  ];
+  const chip = (id) => {
+    if (!docById.has(id)) return '';
+    const [zh, en] = SHORT[id] || [docById.get(id).title, docTitleEn(docById.get(id))];
+    return `<a class="chip" href="#doc=${esc(id)}">${B(zh, en)}</a>`;
+  };
+  const step = (href, key, arg) => {
+    const [title, desc] = t(key);
+    return `<li><a href="${href}"><b>${esc(title)}</b><span>${esc(typeof desc === 'function' ? desc(arg) : desc)}</span></a></li>`;
+  };
+  const renderHome = () => {
+    const nStar = C.cases.filter((c) => c.star).length;
+    const nType = (ty) => C.docs.filter((d) => d.docType === ty).length;
+    const stat = (href, n, key) => `<a class="hstat" href="${href}"><b>${n}</b><span>${esc(t(key))}</span></a>`;
+    const stageCount = (st) => C.cases.filter((c) => c.stage === st).length;
+    $('home').innerHTML = `
+      <div class="home-hero">
+        <h1>${esc(t('home.title'))}</h1>
+        <p class="lead">${esc(t('home.lead'))}</p>
+        <div class="home-stats">
+          ${stat('#tab=cases', C.cases.length, 'home.stat.cases')}
+          ${stat('#doc=INT-STAR-INDEX', nStar, 'home.stat.star')}
+          ${stat('#tab=tools', nType('playbook'), 'home.stat.tools')}
+          ${stat('#tab=sops', nType('sop'), 'home.stat.sops')}
+          ${stat('#tab=regs&reg=standards', Object.keys(C.standards).length, 'home.stat.std')}
+          ${stat('#tab=regs&reg=regulations', Object.keys(C.regulations).length, 'home.stat.reg')}
+        </div>
+      </div>
+      <div class="routes">
+        <section class="route-card">
+          <h2>${esc(t('home.route.int'))}</h2>
+          <p class="muted">${esc(t('home.route.int.desc'))}</p>
+          <ol class="route-steps numbered">
+            ${step('#tab=frameworks', 'home.int.1')}${step('#doc=INT-QA-BANK', 'home.int.2')}${step('#doc=INT-STAR-INDEX', 'home.int.3', nStar)}${step('#doc=INT-CONFLICT', 'home.int.4')}${step('#doc=GOV-08', 'home.int.5')}
+          </ol>
+        </section>
+        <section class="route-card">
+          <h2>${esc(t('home.route.daily'))}</h2>
+          <p class="muted">${esc(t('home.route.daily.desc'))}</p>
+          <ul class="route-steps">
+            ${step('#tab=tools', 'home.daily.1')}${step('#tab=sops', 'home.daily.2')}${step('#tab=regs', 'home.daily.3')}${step('#tab=cases', 'home.daily.4')}
+          </ul>
+        </section>
+      </div>
+      <h2 class="group-title">${esc(t('home.map.title'))}</h2>
+      <p class="tab-intro">${esc(t('home.map.desc'))}</p>
+      <ol class="lifecycle">
+        ${LIFECYCLE.map(([st, sops, tools], i) => `
+          <li class="stage">
+            <div class="stage-head"><span class="stage-no">${i + 1}</span><h3>${txB('stages', st)}</h3></div>
+            <div class="stage-row"><span class="stage-label">${esc(t('home.map.sops'))}</span><div class="chips">${sops.map(chip).join('')}</div></div>
+            <div class="stage-row"><span class="stage-label">${esc(t('home.map.tools'))}</span><div class="chips">${tools.map(chip).join('')}</div></div>
+            <a class="stage-cases" href="#tab=cases&stage=${esc(st)}">${esc(t('home.map.cases', stageCount(st)))}</a>
+          </li>`).join('')}
+      </ol>`;
+  };
+  renderHome();
+  document.querySelector('main').addEventListener('click', (e) => { const b = e.target.closest('button[data-doc]'); if (b) location.hash = `doc=${b.dataset.doc}`; });
 
   renderCases(); renderRegistry(); route();
 
