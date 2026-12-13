@@ -1,5 +1,10 @@
 # 变更日志
 
+## 未发布（标准核实第 4 批（JAX）：核实 10 项 AATCC）
+- **核实 10 项**（registry/standards.json 2.7.0）：按注册表顺序取未核实的前 10 项，逐项在 AATCC 官方商店目录页实时读到名称、状态和现行版本：AATCC-20（TM20-2021）、AATCC-20A（TM20A-2025）、AATCC-107（TM107-2022e）、AATCC-162（TM162-2011e2）、AATCC-165（TM165-1999e10(2021)e2）、AATCC-172（TM172-2010e(2016)e2）、AATCC-179（TM179-2025）、AATCC-TM202（TM202-2012(2020)，官方页写作 TM202-2012 (2020)）、AATCC-EP1（EP1-2025）、AATCC-EP2（EP2-2025，官方页写作 EP2- 2025）。10 项 `sourceUrl` 指向各自官方目录页、`verifiedAt` 2026-12-13，都是现行，没有撤销，不影响案例。
+- **数量**：未核实的标准由 44 项减为 34 项（共 82 项）；有 `edition` 的由 35 项增为 45 项。
+- **站点**：缓存键 registry-en.js v=10。
+
 ## 未发布（AATCC 173 撤销：登记 EP14，改案例和 SOP 引用）
 - **AATCC-173 改为已撤销**（registry/standards.json 2.6.0）：`status` 改为 `withdrawn`，`withdrawnYear` 2022（按 AATCC 2022-01-04 官方说明“2022 Manual of International Test Methods and Procedures”的发布日期记；该说明写明 TM173 已撤销，由 AATCC EP14 取代，EP14 的编号是 EP14-2021）。`sourceUrl` 指向这份官方说明，`verifiedAt` 2026-12-13，`edition` 保持 `null`（撤销的方法没有现行版本）。中文名按官方名称 Calculation of Small Color Differences for Acceptability 改为“可接受性小色差计算”，英文名同步；说明改写为已撤销和替代关系。记录方式与第 2 批的 ASTM-D434、ASTM-D4156 相同。
 - **新登记 AATCC-EP14 小色差评定**：在 AATCC 官方现行方法清单（共 156 项）中找到 EP14，打开其官方目录页实时读到 “AATCC EP14-2021e2, Evaluation Procedure for Small Color Differences”，`edition` EP14-2021e2，`sourceUrl` 为该页，`verifiedAt` 2026-12-13。说明照目录页摘要（第 1.1 条）写：CIEDE2000 和 CMC(l:c) 都可用，现有数据显示 CIEDE2000 与目视评定的一致性略好，推荐为仪器评定的首选公式；可接受范围按参照样颜色和规定容差计算。摘要没有写 l:c 取值和容差数值，未对照标准正文，不猜。

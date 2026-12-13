@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "libraryVersion": "2.4.1",
-  "builtAt": "2026-12-13T09:47:32.065Z",
+  "builtAt": "2026-12-13T11:42:16.738Z",
   "taxonomy": {
     "version": "2.4.0",
     "domains": {
@@ -239,8 +239,9 @@
       "title": "纤维定性分析",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "TM20-2021",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://members.aatcc.org/store/tm20/485/"
     },
     "AATCC-20A": {
       "org": "AATCC",
@@ -248,8 +249,9 @@
       "title": "纤维定量分析",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "TM20A-2025",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://members.aatcc.org/store/tm20a/486/"
     },
     "AATCC-15": {
       "org": "AATCC",
@@ -318,8 +320,9 @@
       "title": "耐水色牢度",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "TM107-2022e",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://members.aatcc.org/store/tm107/519/"
     },
     "AATCC-112": {
       "org": "AATCC",
@@ -378,8 +381,9 @@
       "title": "耐泳池氯水色牢度",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "TM162-2011e2",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://members.aatcc.org/store/tm162/562/"
     },
     "AATCC-165": {
       "org": "AATCC",
@@ -387,8 +391,9 @@
       "title": "地毯耐摩擦色牢度",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "TM165-1999e10(2021)e2",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://members.aatcc.org/store/tm165/565/"
     },
     "AATCC-172": {
       "org": "AATCC",
@@ -396,8 +401,9 @@
       "title": "耐非氯漂色牢度",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "TM172-2010e(2016)e2",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://members.aatcc.org/store/tm172/571/"
     },
     "AATCC-173": {
       "org": "AATCC",
@@ -417,8 +423,9 @@
       "title": "洗后纬斜与扭斜",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "TM179-2025",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://members.aatcc.org/store/tm179/577/"
     },
     "AATCC-TM202": {
       "org": "AATCC",
@@ -427,8 +434,9 @@
       "kind": "test-method",
       "status": "active",
       "notes": "输出为仪器相对手感值 RHV，非等级评分。案例中引用的 5 分制为内部改良方法，须注明与原标准的差异",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "TM202-2012(2020)",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://members.aatcc.org/store/tm202/956/"
     },
     "AATCC-EP1": {
       "org": "AATCC",
@@ -437,8 +445,9 @@
       "kind": "practice",
       "status": "active",
       "notes": "用于色牢度变色评级，不用于缸差评定",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "EP1-2025",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://members.aatcc.org/store/ep001/459/"
     },
     "AATCC-EP2": {
       "org": "AATCC",
@@ -446,8 +455,9 @@
       "title": "沾色灰卡",
       "kind": "practice",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "EP2-2025",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://members.aatcc.org/store/ep002/460/"
     },
     "AATCC-EP6": {
       "org": "AATCC",
@@ -8731,7 +8741,7 @@
       "retired": 0
     },
     "unverifiedRegulations": [],
-    "unverifiedStandards": 44,
+    "unverifiedStandards": 34,
     "totalStandards": 82,
     "totalRegulations": 22,
     "regulationOwnerAssigned": false
