@@ -4,13 +4,33 @@ title: "QA 与面料原料部 (Raw Material) 协同：面料全生命周期风�
 docType: "sop"
 owner: null
 status: "draft"
-version: "2.0.0"
+version: "2.1.0"
 reviewedAt: null
-updatedAt: "2026-10-26"
+updatedAt: "2026-12-13"
 ---
 # QA 与面料原料部 (Raw Material) 协同：面料全生命周期风险前置拦截 SOP
 
 > **Raw Material Quality Assurance SOP: Mill Qualification, 4-Point System, Shade Band & Fabric Release Green Card**
+
+---
+
+## 速览：职责与对应的工厂 SOP
+
+### 职责表
+
+表中 R 为负责做，A 为批准并对结果负责，C 为事前征求意见，I 为事后告知。四个环节见第二节。
+
+| 活动 | 品牌面料 QA | 面料部 | 织染厂 | 认可实验室 | 成衣或成品工厂 | 采购 |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 织染厂技术与质量评估 | R | A | C | — | — | C |
+| 色样批核和色差带 | A | R | R | C | I | — |
+| 四分制验布 | A | I | R | — | C（复验） | — |
+| 大货测试 | A | I | R（送样） | R | I | — |
+| 绿卡放行 | A、R | C | I | I | I | I |
+| 不合格面料处置 | A | R | R | C | C | C |
+
+### 对应的工厂 SOP
+面料厂和成品工厂各自要做什么，见 [SOP-BASE-02](doc:SOP-BASE-02) 的 F-05 面辅料厂与外发厂管理、F-10 面辅料来料检验与放行、F-21 颜色管理；测试报告审核见 [SOP-F16](doc:SOP-F16)。
 
 ---
 

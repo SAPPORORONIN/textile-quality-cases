@@ -1,5 +1,13 @@
 # 变更日志
 
+## 未发布（中查、尾查等工厂 SOP 与流程 SOP 分组）
+- **按基座展开 4 份工厂 SOP**：新增 sops/f12-inline-inspection.md（SOP-F12 缝制过程控制与中期检验）、f14-final-inspection.md（SOP-F14 尾查、工厂终检与出货放行）、f16-testing-report-review.md（SOP-F16 产品送检与测试报告审核）、f04-chemical-management.md（SOP-F04 化学品与限用物质管理）。按统一 SOP 模板写，包括职责、输入、流程步骤、关键控制点（与基座控制点表一致）、异常处理、记录、指标和品牌 QA 评估要点；中英文同步。
+- **现有 8 份 SOP 归位**：SOP-PPM、SOP-IQC、SOP-8D、SOP-RCL 归为“品牌作业程序”，开头加职责表（R、A、C、I）、输入输出、记录和对应的工厂 SOP；SOP-DFQ、SOP-FABRIC、SOP-SOURCING、SOP-COMPLIANCE 归为“跨部门协作指南”，开头加职责表和对应的工厂 SOP。原有正文和面试部分未改。中英文同步。
+- **基座更新**：SOP-BASE-02 的 F-04、F-12、F-14、F-16 链接到完整 SOP；SOP-BASE-03 映射更新为已展开 4 份、部分覆盖 8 份、缺失 12 份；SOP-BASE-00 后续工作一节同步。
+- **基座英文版**：SOP-BASE-00 至 SOP-BASE-03 和 TPL-SOP 补完整英文（site/docs-en.js），评分档位译为 Model、Basic、Gap、N/A，红线项标 [Red line]；全站文档现都有英文。
+- **复核后措辞调整**：基座目录 F-01.2、F-05.1、F-13.1、F-16.4、F-23.5 和 SOP-F04、SOP-F16 的更新步骤中英文换了说法，意思不变；SOP-F12 日不良统计表和品牌意见跟踪表保存期改为按 F-01；SOP-SOURCING、PB-QCP 2.0.1、PB-RCA 2.0.1 的检针测试改写为“多点”。
+- **站点**：流程 SOP 页分为工厂 SOP 基座、品牌作业程序、跨部门协作指南三组，页首说明同步；首页“日常查用”加“评估或辅导一家工厂”入口，生命周期地图的产中和出货阶段加入新 SOP。缓存键 i18n.js v=6、app.js v=7、docs-en.js v=7。JAX 于 2026-12-13 要求以基座为地基补中查尾查 SOP 并给 SOP 归类。
+
 ## 未发布（工厂 SOP 基座 0.3，草稿）
 - **工厂 SOP 基座（草稿）**：新增 sops/factory-base-overview.md（SOP-BASE-00 定位、评分与出处）、factory-base-process-map.md（SOP-BASE-01 全流程地图 S0–S10，标出服装与家纺差异）、factory-base-catalog.md（SOP-BASE-02 工厂 SOP 目录 F-01 至 F-24，按流程排列，每份写目的、范围、输入输出、责任角色、记录、依据和控制点表）、factory-base-mapping.md（SOP-BASE-03 与现有 SOP 的对应：部分覆盖 9 份、缺失 15 份）和 templates/sop-template.md（TPL-SOP 统一 SOP 模板）。基座从工厂视角写，同时作为品牌 QA 对模范工厂的期望值。控制点表每项写最低要求、模范水平和怎么查，评估分模范、达标、未达标、不适用四档；15 个【红线】项未达最低要求即判不通过；另列首次评估必查的控制点、五种取证方式、常用交叉核对和三条贯穿原则 P-1 至 P-3。依据 ISO 9001:2015、ISO 2859-1 / ANSI/ASQ Z1.4、ASTM D5430、AATCC / ASTM / ISO 测试方法、ISO/IEC 17025、ZDHC MRSL、AFIRM RSL 和美国相关法规，不代表任何真实工厂或品牌的做法。流程 SOP 页加“工厂 SOP 基座（草稿）”分组。现有 SOP 正文未改；基座正文暂只有中文。缓存键 i18n.js v=5、app.js v=6。JAX 于 2026-12-13 同意上线。
 

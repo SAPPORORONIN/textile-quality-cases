@@ -305,7 +305,7 @@
   // Documents grouped by what readers use them for; any document not listed lands under "Other" in its tab.
   const DOC_GROUPS = {
     toolsList: { types: ['playbook'], groups: [['grp.tools.solve', ['PB-8D', 'PB-RCA', 'PB-DMAIC']], ['grp.tools.prevent', ['PB-FMEA', 'PB-QCP']], ['grp.tools.stats', ['PB-AQL', 'PB-MSA', 'PB-SPC', 'PB-DOE']]] },
-    sopsList: { types: ['sop'], groups: [['grp.sops.base', ['SOP-BASE-00', 'SOP-BASE-01', 'SOP-BASE-02', 'SOP-BASE-03']], ['grp.sops.proc', ['SOP-PPM', 'SOP-IQC', 'SOP-8D', 'SOP-RCL']], ['grp.sops.collab', ['SOP-DFQ', 'SOP-FABRIC', 'SOP-SOURCING', 'SOP-COMPLIANCE']]] },
+    sopsList: { types: ['sop'], groups: [['grp.sops.base', ['SOP-BASE-00', 'SOP-BASE-01', 'SOP-BASE-02', 'SOP-BASE-03', 'SOP-F04', 'SOP-F12', 'SOP-F14', 'SOP-F16']], ['grp.sops.proc', ['SOP-PPM', 'SOP-IQC', 'SOP-8D', 'SOP-RCL']], ['grp.sops.collab', ['SOP-DFQ', 'SOP-FABRIC', 'SOP-SOURCING', 'SOP-COMPLIANCE']]] },
     refList: { types: ['reference'], groups: [['grp.regs.guides', ['REF-US-REGS', 'REF-CPSIA', 'REF-TEST-MATRIX']]] },
     fwList: { types: ['framework'], groups: [['grp.frameworks', ['FW-QMM', 'FW-SQA', 'FW-COQ', 'FW-QDA']]], noTitle: true },
     intList: { types: ['interview'], groups: [['grp.int.main', ['INT-QA-BANK', 'INT-STAR-INDEX', 'INT-CONFLICT']], ['grp.int.rule', ['GOV-08']]] },
@@ -334,14 +334,16 @@
     'SOP-FABRIC': ['面料风险前置拦截', 'Fabric risk control'], 'SOP-PPM': ['产前会', 'Pre-production meeting'],
     'SOP-IQC': ['面辅料来料检验', 'Incoming inspection'], 'SOP-COMPLIANCE': ['合规与进关', 'Compliance and customs'],
     'SOP-8D': ['客户投诉与 8D', 'Complaints and 8D'], 'SOP-RCL': ['召回与市场纠正', 'Recall and corrective action'],
+    'SOP-F04': ['化学品与限用物质', 'Chemicals and restricted substances'], 'SOP-F12': ['中期检验', 'Inline inspection'],
+    'SOP-F14': ['尾查、终检与放行', 'Final inspection and release'], 'SOP-F16': ['送检与报告审核', 'Testing and report review'],
     'PB-FMEA': ['FMEA', 'FMEA'], 'PB-QCP': ['控制计划', 'Control plan'], 'PB-DOE': ['DOE 实验设计', 'DOE'],
     'PB-AQL': ['AQL 抽检', 'AQL sampling'], 'PB-SPC': ['SPC 与 Cpk', 'SPC and Cpk'], 'PB-MSA': ['MSA 测量系统分析', 'MSA'],
     'PB-8D': ['8D', '8D'], 'PB-RCA': ['鱼骨图与 5-Why', 'Fishbone and 5-Why'], 'PB-DMAIC': ['DMAIC', 'DMAIC'],
   };
   const LIFECYCLE = [
     ['development', ['SOP-SOURCING', 'SOP-DFQ', 'SOP-FABRIC', 'SOP-PPM'], ['PB-FMEA', 'PB-QCP', 'PB-DOE']],
-    ['production', ['SOP-IQC'], ['PB-QCP', 'PB-AQL', 'PB-SPC', 'PB-MSA']],
-    ['shipment', ['SOP-COMPLIANCE'], ['PB-AQL']],
+    ['production', ['SOP-IQC', 'SOP-F04', 'SOP-F12'], ['PB-QCP', 'PB-AQL', 'PB-SPC', 'PB-MSA']],
+    ['shipment', ['SOP-F14', 'SOP-F16', 'SOP-COMPLIANCE'], ['PB-AQL']],
     ['post-market', ['SOP-8D', 'SOP-RCL'], ['PB-8D', 'PB-RCA', 'PB-DMAIC']],
   ];
   const chip = (id) => {
@@ -383,7 +385,7 @@
           <h2>${esc(t('home.route.daily'))}</h2>
           <p class="muted">${esc(t('home.route.daily.desc'))}</p>
           <ul class="route-steps">
-            ${step('#tab=tools', 'home.daily.1')}${step('#tab=sops', 'home.daily.2')}${step('#tab=regs', 'home.daily.3')}${step('#tab=cases', 'home.daily.4')}
+            ${step('#tab=tools', 'home.daily.1')}${step('#tab=sops', 'home.daily.2')}${step('#doc=SOP-BASE-00', 'home.daily.base')}${step('#tab=regs', 'home.daily.3')}${step('#tab=cases', 'home.daily.4')}
           </ul>
         </section>
       </div>

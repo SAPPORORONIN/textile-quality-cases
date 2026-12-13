@@ -4,15 +4,35 @@ title: "QA 与法务合规 (Compliance) 协同：美国市场进关、安全法�
 docType: "sop"
 owner: null
 status: "draft"
-version: "2.1.1"
+version: "2.2.0"
 reviewedAt: null
-updatedAt: "2026-11-11"
+updatedAt: "2026-12-13"
 ---
 # QA 与法务合规 (Compliance) 协同：美国市场进关、安全法规与召回防御 SOP
 
 > **US Regulatory Compliance & Recall Defense SOP: CPSC, CPSIA, Prop 65, FTC, UFLPA & Certificate Protocols (CPC/GCC)**
 
 > 法规条款与数值以 [美国法规指南](doc:REF-US-REGS) 为单一来源；本 SOP 只规定 QA 与合规的分工和动作。
+
+---
+
+## 速览：职责与对应的工厂 SOP
+
+### 职责表
+
+表中 R 为负责做，A 为批准并对结果负责，C 为事前征求意见，I 为事后告知。
+
+| 活动 | 品牌 QA | 法务合规 | 产品开发与技术设计 | 工厂 | 认可实验室 | 报关行 |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 法规与产品匹配（适用哪些法规和测试） | R | A | C | I | C | — |
+| 送检与报告核对 | A | I | I | R（送样） | R | — |
+| 签发证书、维护证书数据 | R | A | — | C | — | I |
+| 电子申报证书数据 | C | A | — | — | — | R |
+| 口岸扣留或市场问题响应 | R | A | C | R（冻结在产和在库货） | C | C |
+| 法规更新和内部培训 | C | A、R | I | I | — | — |
+
+### 对应的工厂 SOP
+工厂那一侧见 [SOP-F16](doc:SOP-F16) 送检与测试报告审核、[SOP-F04](doc:SOP-F04) 化学品与限用物质管理，以及 [SOP-BASE-02](doc:SOP-BASE-02) 的 F-17 包装、标签与出货。
 
 ---
 

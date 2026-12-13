@@ -4,13 +4,33 @@ title: "QA 与产品设计研发 (PDD) 协同：设计阶段质量前置风控 (
 docType: "sop"
 owner: null
 status: "draft"
-version: "2.0.0"
+version: "2.1.0"
 reviewedAt: null
-updatedAt: "2026-10-26"
+updatedAt: "2026-12-13"
 ---
 # QA 与产品设计研发 (PDD) 协同：设计阶段质量前置风控 (DFQ) 标准作业程序
 
 > **Design for Quality (DFQ) SOP: Early QA Engagement in Product Design & Development**
+
+---
+
+## 速览：职责与对应的工厂 SOP
+
+### 职责表
+
+表中 R 为负责做，A 为批准并对结果负责，C 为事前征求意见，I 为事后告知。门禁的具体内容见第二节。
+
+| 活动 | 品牌 QA | 设计师 | 版师与技术设计 | 产品开发 | 实验室 | 采购 | 工厂 |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 门禁 1：概念草图的结构安全和撞色风险 | R | A | C | C | — | — | — |
+| 门禁 2：初版样的面辅料匹配和接缝设计 | R | C | R | A | C | — | C |
+| 门禁 3：试身样和销售样的全套测试 | A | I | C | R | R | — | I |
+| 门禁 4：技术包冻结（公差、针迹、辅料规格） | C | I | A、R | C | — | — | C |
+| 门禁 5：产前样封样和产前会 | A | I | C | C | — | R | R |
+| 驳回或放行结论 | A | C | C | R | I | I | I |
+
+### 对应的工厂 SOP
+设计阶段定下的要求，到工厂要落到打样、批核和控制计划上，见 [SOP-BASE-02](doc:SOP-BASE-02) 的 F-07 开发打样与样品批核、F-08 控制计划、F-24 变更控制；产前会见 [SOP-PPM](doc:SOP-PPM)。
 
 ---
 
