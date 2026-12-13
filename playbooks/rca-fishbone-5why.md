@@ -4,7 +4,7 @@ title: "纺织品 / 服装 / 家纺 6M 鱼骨图与 5-Why 根因分析工具箱"
 docType: "playbook"
 owner: null
 status: "draft"
-version: "2.0.1"
+version: "2.0.2"
 reviewedAt: null
 updatedAt: "2026-12-13"
 ---
@@ -90,3 +90,12 @@ updatedAt: "2026-12-13"
 3. **第三层：系统与流程治理层 (Systemic & Management Failure)**
    - 挖掘出标准缺失、ECN变更失控、DFQ早期介入不足或供应商分级管控盲区。
    *（能够答到第三层，是质量总监与高级经理区别于普通QC的核心分水岭！）*
+
+---
+
+## 相关文档
+
+- 先选要分析的问题：[帕累托分析](doc:PB-PARETO)
+- 在 8D 里的位置（D4）：[8D](doc:PB-8D)
+- 根因因子需要量化时：[DOE](doc:PB-DOE)
+- 改善措施的试行和固化：[PDCA](doc:PB-PDCA)

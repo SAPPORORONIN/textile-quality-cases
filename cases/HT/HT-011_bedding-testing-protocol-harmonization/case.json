@@ -18,7 +18,6 @@
     "lab"
   ],
   "tools": [
-    "PDCA",
     "Pareto"
   ],
   "standards": [
@@ -71,6 +70,6 @@
     "reviewedAt": null,
     "notes": "新建案例，待指定评审人签核"
   },
-  "version": "2.3.2",
-  "updatedAt": "2026-12-12"
+  "version": "2.3.3",
+  "updatedAt": "2026-12-13"
 }

@@ -4,9 +4,9 @@ title: "跨部门博弈与冲突化解实战案例录 (Cross-Functional Quality 
 docType: "interview"
 owner: null
 status: "draft"
-version: "2.0.0"
+version: "2.0.1"
 reviewedAt: null
-updatedAt: "2026-10-26"
+updatedAt: "2026-12-13"
 ---
 # 跨部门博弈与冲突化解实战案例录 (Cross-Functional Quality Conflicts)
 
@@ -135,3 +135,12 @@ flowchart TD
 18.8 万件按规格生产，1.2 万件按书面特采出货；整体延误 3 天，没有空运；上市后尺寸原因退货与同类款持平。
 
 > 要点：纸样放量不是“修好了”，只是让步手段；必须让客户知情并书面同意。
+
+---
+
+## 相关文档
+
+- 场景 1（终检拒收）：[尾查、终检与放行](doc:SOP-F14)、[AQL 抽检](doc:PB-AQL)
+- 场景 2（私换辅料供应商）：[变更控制](doc:SOP-F24)
+- 场景 3（撞色与易移色面料）：[设计质量前置](doc:SOP-DFQ)
+- 场景 4（缩率超标要求特采）：[面料风险前置拦截](doc:SOP-FABRIC)

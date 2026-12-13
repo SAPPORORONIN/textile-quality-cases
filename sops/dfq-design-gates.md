@@ -4,7 +4,7 @@ title: "QA 与产品设计研发 (PDD) 协同：设计阶段质量前置风控 (
 docType: "sop"
 owner: null
 status: "draft"
-version: "2.1.0"
+version: "2.1.1"
 reviewedAt: null
 updatedAt: "2026-12-13"
 ---
@@ -59,7 +59,7 @@ graph TD
 | **Gate 1: 概念草图阶段** | Designer + QA | 1. 结构安全审核（童装是否含危险拉绳/硬质锐利装饰）；<br>2. 撞色拼接色牢度移色风险初判；<br>3. 复杂异形拼接的可缝制性评估。 | 《设计阶段质量风险评估表 (RAM)》 | 违背美线强制法规（如 2T–12 码风帽/颈部拉绳违反 16 CFR 1120.3、按紧身款豁免设计的儿童睡衣不满足 16 CFR 1615/1616 尺寸表）。 |
 | **Gate 2: 初版样衣阶段 (Proto)** | Pattern Maker + QA + PDD | 1. 面料组织与缝线受力匹配；<br>2. 超薄/高弹织物的缝份止口宽度设计（防止接缝滑移）；<br>3. 关键辅料（拉链、按扣、魔术贴）强度与厚度匹配。 | 《初版样衣工艺评审报告 (Proto DFM)》 | 缝纫破洞 (Needle Cutting) 无法通过换针解决；洗后严重变形扭曲 >8%。 |
 | **Gate 3: 试身与销售样 (Fit/SMS)** | Fit Model + QA + 3rd Party Lab | 1. 送检第三方实验室做全套物化性能测试；<br>2. 穿着拉伸受力测试（四针六线爆线测试、摩擦起毛球评估）；<br>3. 水洗保养标签指引（Care Label Recommendations）。 | 《实验室全套合规测试报告》、《水洗唛法规判定书》 | AATCC/ASTM 关键物化测试 Fail（如牢度 <3级、甲醛/pH超标、撕破强力过低）。 |
-| **Gate 4: 技术包冻结 (Tech Pack)** | Tech Designer + QA Lead | 1. 尺寸公差表（Grading & Tolerance）合理性审核；<br>2. 明确针迹类型 (Stitch Type) 与针密度 (SPI)；<br>3. 辅料规格与环保限值 (RSL) 固化。 | 《受控版技术规格书 (Approved Tech Pack)》与《DFMEA 分析表》 | 尺寸公差过于苛刻且脱离面料缩水物理特性；辅料技术参数缺失。 |
+| **Gate 4: 技术包冻结 (Tech Pack)** | Tech Designer + QA Lead | 1. 尺寸公差表（Grading & Tolerance）合理性审核；<br>2. 明确针迹类型 (Stitch Type) 与针密度 (SPI)；<br>3. 辅料规格与环保限值 (RSL) 固化。 | 《受控版技术规格书 (Approved Tech Pack)》与《DFMEA 分析表》（方法见 [FMEA](doc:PB-FMEA)） | 尺寸公差过于苛刻且脱离面料缩水物理特性；辅料技术参数缺失。 |
 | **Gate 5: 产前样封样 (PP Sample)** | Factory + Sourcing + QA | 1. 生产线实机制作样衣封样；<br>2. 大货用面料、辅料及包装材料 100% 真实匹配；<br>3. 召开产前技术交底会 (Pre-Production Meeting)。 | 《金样/封样标牌 (Golden Sample)》与《产前会 PPM 纪要》 | PP Sample 存在任何 Critical/Major 缺陷，整改直至二次送样合格方可量产。 |
 
 ---

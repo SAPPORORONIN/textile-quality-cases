@@ -4,9 +4,9 @@ title: "纺织服装 Six Sigma DMAIC 精益六西格玛质量改善项目模板"
 docType: "playbook"
 owner: null
 status: "draft"
-version: "2.0.0"
+version: "2.0.1"
 reviewedAt: null
-updatedAt: "2026-10-26"
+updatedAt: "2026-12-13"
 ---
 # 纺织服装 Six Sigma DMAIC 精益六西格玛质量改善项目模板
 
@@ -104,3 +104,11 @@ graph LR
 2. 说明 DOE 的**设计结构**（3×3×2 全因子，不要说成响应曲面）和显著因子。
 3. 指出 DOE 解决不了扭斜，扭斜需要回到纱线捻系数与进纱方式。
 4. 结果按**净节约**报告，并说明测量口径与观察期。
+
+---
+
+## 相关文档
+
+- 轻量版改善循环：[PDCA](doc:PB-PDCA)
+- Measure：[MSA](doc:PB-MSA)、[SPC 与 Cpk](doc:PB-SPC)；Analyze：[帕累托分析](doc:PB-PARETO)、[鱼骨图与 5-Why](doc:PB-RCA)
+- Improve：[DOE](doc:PB-DOE)；Control：[控制计划](doc:PB-QCP)

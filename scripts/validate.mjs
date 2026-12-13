@@ -166,6 +166,31 @@ export function validate() {
     if (d.docType !== 'governance') scanText(d.path, d.content, reg, E, W, false);
   }
 
+  // ---------- 工具标签与方法工具页 ----------
+  // 每个 tools 标签都要在 taxonomy.toolPlaybooks 里对应一份方法工具页；站点据此在案例页显示工具、在工具页列出案例
+  const tp = tx.toolPlaybooks || {};
+  const docById = new Map(docs.map((d) => [d.id, d]));
+  // 没有加载任何方法工具页时（如自测沙盒）只检查对照表是否完整，不检查目标页
+  const havePlaybooks = docs.some((d) => d.docType === 'playbook');
+  for (const v of tx.tools) {
+    const id = tp[v];
+    if (!id) E('registry/taxonomy.json', `工具标签 ${v} 没有对应的方法工具页（toolPlaybooks）`);
+    else if (havePlaybooks && docById.get(id)?.docType !== 'playbook') E('registry/taxonomy.json', `工具标签 ${v} 对应的 ${id} 不是方法工具页`);
+  }
+  for (const k of Object.keys(tp)) if (!tx.tools.includes(k)) E('registry/taxonomy.json', `toolPlaybooks 里的 ${k} 不在 tools 枚举中`);
+
+  // ---------- 文档互链 ----------
+  // 方法工具、SOP、参考、框架、面试文档：至少链出一份其他文档，也至少被一份其他文档链入（治理与模板不要求）
+  const LINKED_TYPES = ['playbook', 'sop', 'reference', 'framework', 'interview'];
+  const outDocs = new Map(docs.map((d) => [d.id, new Set([...d.content.matchAll(LINK)].filter((m) => m[1] === 'doc' && m[2] !== d.id).map((m) => m[2]))]));
+  const inCount = new Map();
+  for (const set of outDocs.values()) for (const t of set) inCount.set(t, (inCount.get(t) || 0) + 1);
+  for (const d of docs) {
+    if (!LINKED_TYPES.includes(d.docType) || GENERATED_DOCS.includes(d.id)) continue;
+    if (!outDocs.get(d.id).size) E(d.path, '没有链接到任何其他文档：至少补一条相关文档链接');
+    if (!inCount.get(d.id)) E(d.path, '没有任何其他文档链接到本文：在相关文档里补一条链接');
+  }
+
   // ---------- 引用 ----------
   const all = [...cases.map((c) => ({ where: c.mdPath, text: c.narrative })), ...cases.filter((c) => c.star).map((c) => ({ where: c.starPath, text: c.star.content })), ...docs.map((d) => ({ where: d.path, text: d.content }))];
   for (const { where, text } of all) {

@@ -119,6 +119,22 @@ for (const c of cases) {
 // 注册表里的指标方向都要有显示名称
 for (const [k, m] of Object.entries(C.metrics)) for (const l of ['zh', 'en']) if (!(I.tIn(l, 'reg.met.dir') || {})[m.direction]) E(`registry/metrics:${k}`, `方向 ${m.direction} 在 i18n.js 中缺少 ${l} 名称`);
 
+// 文档：每份中文文档都要有英文，中英两版的站内链接（doc: 与 case:）要一一对应（目标与次数相同）
+if (!ids.length) {
+  const dw = {};
+  const dctx = vm.createContext({ window: dw });
+  for (const f of ['site/docs-en.js', 'dist/docs-en-gen.js']) vm.runInContext(fs.readFileSync(path.join(root, f), 'utf8').replace(/^\uFEFF/, ''), dctx, { filename: f });
+  const DOCS_EN = { ...(dw.__DOCS_EN__ || {}), ...(dw.__DOCS_EN_GEN__ || {}) };
+  const links = (md) => tally([...String(md || '').matchAll(/\]\((doc|case):([A-Za-z0-9.-]+)/g)].map((m) => `${m[1]}:${m[2]}`));
+  for (const d of C.docs) {
+    const e = DOCS_EN[d.id];
+    if (!e || !e.content) { E(d.id, '文档没有英文版'); continue; }
+    const a = links(d.content), b = links(e.content);
+    const diff = [...new Set([...Object.keys(a), ...Object.keys(b)])].filter((k) => (a[k] || 0) !== (b[k] || 0)).sort();
+    if (diff.length) E(d.id, `中英文档链接不一致：${diff.map((k) => `${k} 中文 ${a[k] || 0} 处、英文 ${b[k] || 0} 处`).join('；')}`);
+  }
+}
+
 for (const x of warnings) console.log('WARN  ' + x);
 for (const x of errors) console.log('ERROR ' + x);
 console.log(`\n英文检查：${cases.length} 个案例（英文讲稿 ${starEnCount} 份），${errors.length} 个错误，${warnings.length} 个警告${strict ? '（--strict）' : ''}`);

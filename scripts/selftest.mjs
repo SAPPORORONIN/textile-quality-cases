@@ -35,6 +35,8 @@ const cases = [
   ['台账加总不符', (d) => editJson(d, (f) => { f.ledger.items.push(['额外', 500000]); }), '加总'],
   ['事故缺少处置', (d) => editJson(d, (f) => { f.disposition = []; }), '必须写处置'],
   ['非法枚举值', (d) => editJson(d, (f) => { f.stage = 'aftersales'; }), 'stage 非法值'],
+  ['工具标签没有对应工具页', (d) => { const p = path.join(d, 'registry', 'taxonomy.json'); const x = JSON.parse(fs.readFileSync(p, 'utf8')); delete x.toolPlaybooks['8D']; fs.writeFileSync(p, JSON.stringify(x)); }, '没有对应的方法工具页'],
+  ['方法工具页没有互链', (d) => { fs.mkdirSync(path.join(d, 'playbooks'), { recursive: true }); fs.writeFileSync(path.join(d, 'playbooks', 'x.md'), '---\nid: "PB-X"\ntitle: "x"\ndocType: "playbook"\nstatus: "draft"\nversion: "1.0.0"\n---\n# x\n'); }, '没有链接到任何其他文档'],
   ['未评审即 approved', (d) => editJson(d, (f) => { f.review.status = 'approved'; }), '必须有技术评审人'],
   ['真实品牌名', (d) => editMd(d, (t) => t + '\n客户是 Walmart。\n'), '真实企业名'],
   ['绝对化措辞', (d) => editMd(d, (t) => t + '\n上市后零投诉。\n'), '禁用表述'],
@@ -71,7 +73,27 @@ const consistency = [
   ['正文引用未登记的 16 CFR', (d) => editMd(d, (t) => t.replace('## 一、 案例背景', '## 一、 案例背景\n\n参照 16 CFR 1632。')), '没有登记在 case.json 的 regulations 中'],
 ];
 
+// 英文检查（check-en.mjs）：在整库副本里把英文文档的一个链接改成纯文本，应报中英链接不一致
+const enChecks = [
+  ['中英文档链接不一致', (d) => { const p = path.join(d, 'site', 'docs-en.js'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace('[GOV-07](doc:GOV-07)', 'GOV-07')); }, '中英文档链接不一致'],
+];
+function fullCopy() {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'caselib-en-'));
+  fs.cpSync(ROOT, dir, { recursive: true, filter: (src) => !/[\\/](\.git|node_modules)$/.test(src) });
+  return dir;
+}
+
 let failed = 0;
+for (const [name, mutate, expect] of enChecks) {
+  const dir = fullCopy();
+  mutate(dir);
+  const r = spawnSync(process.execPath, [path.join(dir, 'scripts', 'check-en.mjs')], { cwd: dir, encoding: 'utf8' });
+  const out = r.stdout + r.stderr;
+  const ok = r.status === 1 && out.includes(expect);
+  console.log(`${ok ? 'PASS' : 'FAIL'}  ${name}`);
+  if (!ok) { failed += 1; console.log(out.split('\n').filter((l) => l.startsWith('ERROR')).slice(0, 5).join('\n')); }
+  fs.rmSync(dir, { recursive: true, force: true });
+}
 for (const [name, mutate, expect] of consistency) {
   const dir = sandbox();
   mutate(dir);

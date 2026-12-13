@@ -4,9 +4,9 @@ title: "纺织品 / 家纺 / 服装 8D 质量问题闭环分析与报告标准�
 docType: "playbook"
 owner: null
 status: "draft"
-version: "2.1.0"
+version: "2.1.1"
 reviewedAt: null
-updatedAt: "2026-10-27"
+updatedAt: "2026-12-13"
 ---
 # 纺织品 / 家纺 / 服装 8D 质量问题闭环分析与报告标准指南
 
@@ -136,3 +136,12 @@ graph TD
 - 本次 COPQ 约 $967,000，由责任工厂按协议承担；客户关系保住，后续 PO 恢复下单。
 - 经验教训纳入《美线家纺质量案例库》；对整理车间负责人与 QA 做 ECN 与特殊工艺培训。
 - **签批**: QA Director，2026-10-20
+
+---
+
+## 相关文档
+
+- 品牌侧的客诉与 8D 程序：[SOP-8D](doc:SOP-8D)
+- D4 根因分析：[鱼骨图与 5-Why](doc:PB-RCA)
+- 选出重复出现的问题：[帕累托分析](doc:PB-PARETO)；8D 关闭后的长期改善：[PDCA](doc:PB-PDCA)
+- D7 标准化写进：[控制计划](doc:PB-QCP)、[FMEA](doc:PB-FMEA)

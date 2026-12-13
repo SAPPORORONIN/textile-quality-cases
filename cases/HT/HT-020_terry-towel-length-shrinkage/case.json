@@ -17,8 +17,7 @@
     "lab"
   ],
   "tools": [
-    "DOE",
-    "PDCA"
+    "DOE"
   ],
   "standards": [
     "AATCC-135",
@@ -50,6 +49,6 @@
     "reviewedAt": null,
     "notes": "自动循环第 1 轮生成，已经独立审计（audits/AUDIT-20261105-loop01.md），待指定评审人按 GOV-01 评审"
   },
-  "version": "1.0.1",
-  "updatedAt": "2026-12-12"
+  "version": "1.0.2",
+  "updatedAt": "2026-12-13"
 }

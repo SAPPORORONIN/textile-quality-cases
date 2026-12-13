@@ -14,7 +14,7 @@
   const EN = window.__CASES_EN__ || {};
   const cl = (c, field) => (getLang() === 'en' && EN[c.id] && EN[c.id][field]) || c[field];
   const REG = window.__REGISTRY_EN__ || {};
-  const DOCS_EN = window.__DOCS_EN__ || {};
+  const DOCS_EN = Object.assign({}, window.__DOCS_EN__ || {}, window.__DOCS_EN_GEN__ || {});
   const rl = (section, id, field) => { const r = REG[section]; return (getLang() === 'en' && r && r[id] && r[id][field]) || undefined; };
   // ---------- Side-by-side (bilingual) mode ----------
   // The UI language decides the primary text; in side-by-side mode the other language is shown alongside.
@@ -163,6 +163,36 @@
   ['q', 'fDomain', 'fStage', 'fType', 'fFailure', 'fReview'].forEach((id) => $(id).addEventListener('input', renderCases));
   $('caseGrid').addEventListener('click', (e) => { const b = e.target.closest('[data-case]'); if (b) location.hash = `case=${b.dataset.case}`; });
 
+  // ---------- Tool tags, case lists on tool pages, and "cited by" ----------
+  // Tag → tool page comes from taxonomy.toolPlaybooks; both lists are built from existing data, so nothing is maintained by hand.
+  const TP = T.toolPlaybooks || {};
+  const toolChip = (tag) => (TP[tag] && docById.has(TP[tag]) ? `<a class="chip" href="#doc=${esc(TP[tag])}">${esc(tag)}</a>` : `<span class="badge">${esc(tag)}</span>`);
+  const citedBy = new Map();
+  for (const d of C.docs) {
+    for (const m of d.content.matchAll(/\]\(doc:([A-Za-z0-9-]+)\)/g)) {
+      if (m[1] === d.id) continue;
+      if (!citedBy.has(m[1])) citedBy.set(m[1], new Set());
+      citedBy.get(m[1]).add(d.id);
+    }
+  }
+  const NO_CITED_BY = ['governance', 'template'];
+  const docFooter = (d) => {
+    let html = '';
+    if (d.docType === 'playbook') {
+      const tags = Object.keys(TP).filter((k) => TP[k] === d.id);
+      const list = C.cases.filter((c) => c.review.status !== 'retired' && c.tools.some((x) => tags.includes(x)));
+      if (list.length) {
+        const groups = Object.keys(T.domains).map((dm) => [dm, list.filter((c) => c.domain === dm)]).filter(([, l]) => l.length);
+        html += `<details class="backlinks"><summary>${t('doc.casesUsing', list.length)}</summary>${groups.map(([dm, l]) => `<h4>${txB('domains', dm)}</h4><ul>${l.map((c) => `<li><a href="#case=${esc(c.id)}">${esc(c.id)}</a> ${B(c.title, EN[c.id] && EN[c.id].title)} <span class="muted">${c.tools.filter((x) => tags.includes(x)).map(esc).join(' · ')}</span></li>`).join('')}</ul>`).join('')}</details>`;
+      }
+    }
+    if (!NO_CITED_BY.includes(d.docType) && citedBy.has(d.id)) {
+      const ids = [...citedBy.get(d.id)].filter((x) => docById.has(x)).sort();
+      if (ids.length) html += `<details class="backlinks"><summary>${t('doc.citedBy', ids.length)}</summary><ul>${ids.map((x) => { const r = docById.get(x); return `<li><a href="#doc=${esc(x)}">${esc(x)}</a> ${B(r.title, docTitleEn(r))}</li>`; }).join('')}</ul></details>`;
+    }
+    return html ? `<hr>${html}` : '';
+  };
+
   // ---------- Reader ----------
   let lastTab = 'home';
   const openReader = (meta, titleHtml, html) => {
@@ -198,6 +228,7 @@
     const regs = [...c.regulations, ...(c.historicalRegulations || [])].map((s) => { const r = C.regulations[s]; const rTitle = (isEn() && regEn('regulations', s, 'title')) || r.title; return `<span class="badge ${r.status === 'rescinded' ? 'bad' : r.verifiedAt ? 'ok' : 'warn'}" title="${esc(rTitle)}">${esc(r.citation)}${r.status === 'rescinded' ? ` (${t('reg.status.rescinded')})` : r.verifiedAt ? '' : ` (${t('reg.toVerify')})`}</span>`; }).join('') || '<span class="muted">—</span>';
     let html = `<div class="facts">
       <div class="factline"><span>${t('fact.product')}：${B(c.product, e.product)}</span>${c.order ? `<span>${t('fact.order')}：${fmt(c.order.quantity)} ${esc(cOrderUnit)}${c.order.fobUsd ? ` · FOB $${c.order.fobUsd}` : ''}</span>` : ''}<span>${t('fact.provenance')}：${esc(tx('provenance', c.provenance))}</span><span>${t('fact.version')} ${esc(c.version)} · ${t('fact.updated')} ${esc(c.updatedAt)}</span></div>
+      ${c.tools.length ? `<div class="factline"><span>${t('fact.tools')}：</span><span class="chips">${c.tools.map(toolChip).join('')}</span></div>` : ''}
       <div class="factline"><span>${t('fact.failureModes')}：</span>${c.failureModes.map((x) => `<span class="badge">${txB('failureModes', x)}</span>`).join('')}</div>
       <div class="factline"><span>${t('fact.standards')}：</span>${std}</div>
       <div class="factline"><span>${t('fact.regulations')}：</span>${regs}</div>
@@ -237,7 +268,7 @@
   function openDoc(id) {
     const d = docById.get(id);
     const strip = (md) => (md ? md.replace(/^#\s+.+\n/, '') : md);
-    openReader(`<span class="badge accent">${esc(d.id)}</span> <span class="badge">${esc(d.docType)}</span> <span class="badge ${d.status === 'approved' ? 'ok' : 'warn'}">${esc(d.status)}</span> <span class="muted">${esc(d.path)}</span>`, B(d.title, docTitleEn(d)), body(strip(d.content), strip(DOCS_EN[d.id] && DOCS_EN[d.id].content)));
+    openReader(`<span class="badge accent">${esc(d.id)}</span> <span class="badge">${esc(d.docType)}</span> <span class="badge ${d.status === 'approved' ? 'ok' : 'warn'}">${esc(d.status)}</span> <span class="muted">${esc(d.path)}</span>`, B(d.title, docTitleEn(d)), body(strip(d.content), strip(DOCS_EN[d.id] && DOCS_EN[d.id].content)) + docFooter(d));
   }
 
   // ---------- Registries ----------
@@ -304,7 +335,7 @@
   const docCard = (d) => `<button class="card" data-doc="${esc(d.id)}"><div class="badges"><span class="badge accent">${esc(d.id)}</span><span class="badge ${d.status === 'approved' ? 'ok' : 'warn'}">${esc(d.status)}</span></div><h3>${B(d.title, docTitleEn(d))}</h3></button>`;
   // Documents grouped by what readers use them for; any document not listed lands under "Other" in its tab.
   const DOC_GROUPS = {
-    toolsList: { types: ['playbook'], groups: [['grp.tools.solve', ['PB-8D', 'PB-RCA', 'PB-DMAIC']], ['grp.tools.prevent', ['PB-FMEA', 'PB-QCP']], ['grp.tools.stats', ['PB-AQL', 'PB-MSA', 'PB-SPC', 'PB-DOE']]] },
+    toolsList: { types: ['playbook'], groups: [['grp.tools.solve', ['PB-8D', 'PB-RCA', 'PB-PARETO', 'PB-PDCA', 'PB-DMAIC']], ['grp.tools.prevent', ['PB-FMEA', 'PB-QCP']], ['grp.tools.stats', ['PB-AQL', 'PB-MSA', 'PB-SPC', 'PB-DOE']]] },
     sopsList: { types: ['sop'], groups: [['grp.sops.base', ['SOP-BASE-00', 'SOP-BASE-01', 'SOP-BASE-02', 'SOP-BASE-03', 'SOP-F04', 'SOP-F12', 'SOP-F13', 'SOP-F14', 'SOP-F16', 'SOP-F17', 'SOP-F18', 'SOP-F24']], ['grp.sops.proc', ['SOP-PPM', 'SOP-IQC', 'SOP-8D', 'SOP-RCL']], ['grp.sops.collab', ['SOP-DFQ', 'SOP-FABRIC', 'SOP-SOURCING', 'SOP-COMPLIANCE']]] },
     refList: { types: ['reference'], groups: [['grp.regs.guides', ['REF-US-REGS', 'REF-CPSIA', 'REF-TEST-MATRIX']]] },
     fwList: { types: ['framework'], groups: [['grp.frameworks', ['FW-QMM', 'FW-SQA', 'FW-COQ', 'FW-QDA']]], noTitle: true },
@@ -340,12 +371,13 @@
     'PB-FMEA': ['FMEA', 'FMEA'], 'PB-QCP': ['控制计划', 'Control plan'], 'PB-DOE': ['DOE 实验设计', 'DOE'],
     'PB-AQL': ['AQL 抽检', 'AQL sampling'], 'PB-SPC': ['SPC 与 Cpk', 'SPC and Cpk'], 'PB-MSA': ['MSA 测量系统分析', 'MSA'],
     'PB-8D': ['8D', '8D'], 'PB-RCA': ['鱼骨图与 5-Why', 'Fishbone and 5-Why'], 'PB-DMAIC': ['DMAIC', 'DMAIC'],
+    'PB-PARETO': ['帕累托分析', 'Pareto analysis'], 'PB-PDCA': ['PDCA', 'PDCA'],
   };
   const LIFECYCLE = [
     ['development', ['SOP-SOURCING', 'SOP-DFQ', 'SOP-FABRIC', 'SOP-PPM', 'SOP-F24'], ['PB-FMEA', 'PB-QCP', 'PB-DOE']],
     ['production', ['SOP-IQC', 'SOP-F04', 'SOP-F12', 'SOP-F13'], ['PB-QCP', 'PB-AQL', 'PB-SPC', 'PB-MSA']],
     ['shipment', ['SOP-F14', 'SOP-F16', 'SOP-F17', 'SOP-COMPLIANCE'], ['PB-AQL']],
-    ['post-market', ['SOP-8D', 'SOP-RCL', 'SOP-F18'], ['PB-8D', 'PB-RCA', 'PB-DMAIC']],
+    ['post-market', ['SOP-8D', 'SOP-RCL', 'SOP-F18'], ['PB-8D', 'PB-RCA', 'PB-PARETO', 'PB-PDCA', 'PB-DMAIC']],
   ];
   const chip = (id) => {
     if (!docById.has(id)) return '';

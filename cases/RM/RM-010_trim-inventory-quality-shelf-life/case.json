@@ -19,7 +19,6 @@
     "raw-material"
   ],
   "tools": [
-    "PDCA",
     "Pareto"
   ],
   "standards": [
@@ -50,6 +49,6 @@
     "reviewedAt": null,
     "notes": "新建案例，待指定评审人签核"
   },
-  "version": "2.2.0",
-  "updatedAt": "2026-12-12"
+  "version": "2.2.1",
+  "updatedAt": "2026-12-13"
 }

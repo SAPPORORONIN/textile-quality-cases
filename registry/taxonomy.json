@@ -1,5 +1,5 @@
 {
-  "version": "2.3.0",
+  "version": "2.4.0",
   "domains": {
     "apparel": "服装",
     "home-textile": "家纺",
@@ -95,7 +95,12 @@
     "logistics-ecommerce": "仓配与电商",
     "finance": "财务与质量成本"
   },
-  "tools": ["8D", "5-Why", "Fishbone", "PFMEA", "DFMEA", "DOE", "SPC", "MSA", "DMAIC", "QCP", "Pareto", "PDCA", "A/B Test", "Kappa"],
+  "tools": ["8D", "5-Why", "Fishbone", "PFMEA", "DFMEA", "DOE", "SPC", "MSA", "DMAIC", "QCP", "Pareto", "PDCA", "A/B Test", "Kappa", "AQL"],
+  "toolPlaybooks": {
+    "8D": "PB-8D", "5-Why": "PB-RCA", "Fishbone": "PB-RCA", "PFMEA": "PB-FMEA", "DFMEA": "PB-FMEA",
+    "DOE": "PB-DOE", "A/B Test": "PB-DOE", "SPC": "PB-SPC", "MSA": "PB-MSA", "Kappa": "PB-MSA",
+    "DMAIC": "PB-DMAIC", "QCP": "PB-QCP", "Pareto": "PB-PARETO", "PDCA": "PB-PDCA", "AQL": "PB-AQL"
+  },
   "ledgerBases": ["FOB", "实际成本", "实际支出", "净损失"],
   "standardStatuses": ["active", "withdrawn"],
   "regulationStatuses": ["in-force", "rescinded"],

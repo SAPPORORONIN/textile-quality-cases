@@ -4,9 +4,9 @@ title: "美标 AATCC / ASTM / ISO 纺织品与家纺检测标准矩阵速查手�
 docType: "reference"
 owner: null
 status: "draft"
-version: "2.0.0"
+version: "2.0.1"
 reviewedAt: null
-updatedAt: "2026-10-26"
+updatedAt: "2026-12-13"
 note: "解释性文档。具体条款以 registry/regulations.json 与 registry/standards.json 为唯一来源，两者冲突时以注册表为准。"
 ---
 # 美标 AATCC / ASTM / ISO 纺织品与家纺检测标准矩阵速查手册
@@ -104,3 +104,11 @@ note: "解释性文档。具体条款以 registry/regulations.json 与 registry/
 | 16 CFR 1632 | 床垫及床垫护垫香烟阴燃，炭长 ≤ 2 in |
 | NFPA 701 | Method 1（≤ 700 g/m²，乙烯基涂层遮光衬布除外）/ Method 2 |
 | CA TB 117-2013 | 软体家具面料香烟阴燃，炭长 ≤ 1.8 in |
+
+---
+
+## 相关文档
+
+- 美国法规的适用范围、限值和例外：[REF-US-REGS](doc:REF-US-REGS)
+- 法规速查索引和测试频率建议：[REF-CPSIA](doc:REF-CPSIA)
+- 工厂送检与报告审核：[SOP-F16](doc:SOP-F16)

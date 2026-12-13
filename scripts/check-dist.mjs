@@ -4,7 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { ROOT } from './lib.mjs';
-import { buildCatalog, buildCasesEn } from './build.mjs';
+import { buildCatalog, buildCasesEn, buildDocsEnGen } from './build.mjs';
 
 const strip = (c) => JSON.stringify({ ...c, builtAt: null, health: { ...c.health, warnings: null } });
 const fail = (msg) => { console.log(`ERROR ${msg}\n运行 npm run build 后把 dist/ 一并提交。`); process.exit(1); };
@@ -31,5 +31,12 @@ if (!fs.existsSync(enPath)) fail('dist/cases-en.js 不存在');
 const en = fs.readFileSync(enPath, 'utf8').trim();
 if (!en.startsWith(EN_PREFIX) || !en.endsWith(';')) fail('dist/cases-en.js 格式不符');
 if (en.slice(EN_PREFIX.length, -1) !== JSON.stringify(buildCasesEn())) fail('dist/cases-en.js 已过期，与各案例目录下的 case.en.json / case.en.md 不一致');
+
+const genPath = path.join(ROOT, 'dist', 'docs-en-gen.js');
+const GEN_PREFIX = 'window.__DOCS_EN_GEN__ = ';
+if (!fs.existsSync(genPath)) fail('dist/docs-en-gen.js 不存在');
+const gen = fs.readFileSync(genPath, 'utf8').trim();
+if (!gen.startsWith(GEN_PREFIX) || !gen.endsWith(';')) fail('dist/docs-en-gen.js 格式不符');
+if (gen.slice(GEN_PREFIX.length, -1) !== JSON.stringify(buildDocsEnGen())) fail('dist/docs-en-gen.js 已过期，英文 STAR 索引与案例不一致');
 
 console.log(`dist/ 与源文件一致（${onDisk.cases.length} 个案例，${onDisk.docs.length} 个文档，版本 ${onDisk.libraryVersion}）`);

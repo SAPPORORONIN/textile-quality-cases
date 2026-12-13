@@ -20,7 +20,8 @@
   "tools": [
     "PDCA",
     "Fishbone",
-    "PFMEA"
+    "PFMEA",
+    "QCP"
   ],
   "standards": [
     "ASTM-D1683"
@@ -61,6 +62,6 @@
     "reviewedAt": null,
     "notes": "基于公开消费者评论数据的 CI 案例草稿，待审计"
   },
-  "version": "1.1.1",
-  "updatedAt": "2026-12-12"
+  "version": "1.1.2",
+  "updatedAt": "2026-12-13"
 }
