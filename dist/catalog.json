@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "libraryVersion": "2.4.1",
-  "builtAt": "2026-12-13T11:42:16.738Z",
+  "builtAt": "2026-12-13T11:50:24.332Z",
   "taxonomy": {
     "version": "2.4.0",
     "domains": {
@@ -509,8 +509,9 @@
       "kind": "terminology",
       "status": "active",
       "notes": "术语标准，不是防钻绒方法",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "D4850-23",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://store.astm.org/d4850-23.html"
     },
     "ASTM-D1424": {
       "org": "ASTM",
@@ -539,8 +540,9 @@
       "title": "家具布接缝纱线滑移",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "D4034/D4034M-26",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://store.astm.org/d4034_d4034m-26.html"
     },
     "ASTM-D1230": {
       "org": "ASTM",
@@ -569,8 +571,9 @@
       "title": "起球（马丁代尔）",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "D4970/D4970M-22(2026)",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://store.astm.org/d4970_d4970m-22r26.html"
     },
     "ASTM-D3786": {
       "org": "ASTM",
@@ -588,8 +591,9 @@
       "title": "顶破强力（钢球）",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "D3787-16(2020)",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://www.astm.org/d3787-16r20.html"
     },
     "ASTM-D5034": {
       "org": "ASTM",
@@ -597,8 +601,9 @@
       "title": "拉伸断裂强力（抓样）",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "D5034-21(2025)",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://store.astm.org/d5034-21r25.html"
     },
     "ASTM-D5035": {
       "org": "ASTM",
@@ -606,8 +611,9 @@
       "title": "纺织品断裂强力与伸长率（条样法）",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "D5035-11(2024)",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://store.astm.org/d5035-11r24.html"
     },
     "ASTM-D1335": {
       "org": "ASTM",
@@ -647,8 +653,9 @@
       "title": "拉链强力",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "D2061-07(2021)",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://store.astm.org/d2061-07r21.html"
     },
     "ASTM-D2594": {
       "org": "ASTM",
@@ -710,8 +717,9 @@
       "title": "确定与确认护理指令的指南",
       "kind": "guide",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "D3938-18(2023)",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://store.astm.org/d3938-18r23.html"
     },
     "ASTM-D3776": {
       "org": "ASTM",
@@ -752,8 +760,9 @@
       "kind": "test-method",
       "status": "active",
       "notes": "名称待核实（英文名称暂记为 Crimp Frequency of Manufactured Staple Fibers）；本库用于填充纤维卷曲数。现行版本与条款号待核实",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "D3937-12(2024)",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://store.astm.org/d3937-12r24.html"
     },
     "ASTM-D7842": {
       "org": "ASTM",
@@ -761,8 +770,9 @@
       "title": "纽扣附着强力测试",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "D7842/D7842M-12(2021)",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://store.astm.org/d7842_d7842m-12r21.html"
     },
     "ASTM-D5585": {
       "org": "ASTM",
@@ -8741,7 +8751,7 @@
       "retired": 0
     },
     "unverifiedRegulations": [],
-    "unverifiedStandards": 34,
+    "unverifiedStandards": 24,
     "totalStandards": 82,
     "totalRegulations": 22,
     "regulationOwnerAssigned": false
