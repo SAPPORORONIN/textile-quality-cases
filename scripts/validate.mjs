@@ -42,6 +42,8 @@ export function validate() {
     for (const k of ['org', 'code', 'title', 'kind', 'status']) if (!s[k]) E(`registry/standards:${id}`, `缺少字段 ${k}`);
     if (!tx.standardStatuses.includes(s.status)) E(`registry/standards:${id}`, `status 非法: ${s.status}`);
     if (s.verifiedAt && !s.sourceUrl) W(`registry/standards:${id}`, '已标记核实但没有 sourceUrl');
+    // 未核实的条目不加 sourceUrl：官方页打不开时不以转载、缓存或镜像代替（GOV-04）
+    if (s.sourceUrl && !s.verifiedAt) E(`registry/standards:${id}`, '有 sourceUrl 但没有 verifiedAt：未核实的条目不加 sourceUrl');
     // edition：现行版本，照录官方目录页的编号；未核实或查不到为 null，不得猜测（GOV-04、GOV-09）
     if (!('edition' in s)) E(`registry/standards:${id}`, '缺少字段 edition（未核实或查不到填 null）');
     else if (s.edition !== null && (typeof s.edition !== 'string' || !s.edition.trim())) E(`registry/standards:${id}`, 'edition 须为非空字符串或 null');
