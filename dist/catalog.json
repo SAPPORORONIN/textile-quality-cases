@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "libraryVersion": "2.4.1",
-  "builtAt": "2026-12-13T09:47:32.065Z",
+  "builtAt": "2026-12-13T12:06:12.243Z",
   "taxonomy": {
     "version": "2.4.0",
     "domains": {
@@ -239,8 +239,9 @@
       "title": "纤维定性分析",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "TM20-2021",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://members.aatcc.org/store/tm20/485/"
     },
     "AATCC-20A": {
       "org": "AATCC",
@@ -248,8 +249,9 @@
       "title": "纤维定量分析",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "TM20A-2025",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://members.aatcc.org/store/tm20a/486/"
     },
     "AATCC-15": {
       "org": "AATCC",
@@ -318,8 +320,9 @@
       "title": "耐水色牢度",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "TM107-2022e",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://members.aatcc.org/store/tm107/519/"
     },
     "AATCC-112": {
       "org": "AATCC",
@@ -378,8 +381,9 @@
       "title": "耐泳池氯水色牢度",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "TM162-2011e2",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://members.aatcc.org/store/tm162/562/"
     },
     "AATCC-165": {
       "org": "AATCC",
@@ -387,8 +391,9 @@
       "title": "地毯耐摩擦色牢度",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "TM165-1999e10(2021)e2",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://members.aatcc.org/store/tm165/565/"
     },
     "AATCC-172": {
       "org": "AATCC",
@@ -396,8 +401,9 @@
       "title": "耐非氯漂色牢度",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "TM172-2010e(2016)e2",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://members.aatcc.org/store/tm172/571/"
     },
     "AATCC-173": {
       "org": "AATCC",
@@ -417,8 +423,9 @@
       "title": "洗后纬斜与扭斜",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "TM179-2025",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://members.aatcc.org/store/tm179/577/"
     },
     "AATCC-TM202": {
       "org": "AATCC",
@@ -427,8 +434,9 @@
       "kind": "test-method",
       "status": "active",
       "notes": "输出为仪器相对手感值 RHV，非等级评分。案例中引用的 5 分制为内部改良方法，须注明与原标准的差异",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "TM202-2012(2020)",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://members.aatcc.org/store/tm202/956/"
     },
     "AATCC-EP1": {
       "org": "AATCC",
@@ -437,8 +445,9 @@
       "kind": "practice",
       "status": "active",
       "notes": "用于色牢度变色评级，不用于缸差评定",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "EP1-2025",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://members.aatcc.org/store/ep001/459/"
     },
     "AATCC-EP2": {
       "org": "AATCC",
@@ -446,8 +455,9 @@
       "title": "沾色灰卡",
       "kind": "practice",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "EP2-2025",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://members.aatcc.org/store/ep002/460/"
     },
     "AATCC-EP6": {
       "org": "AATCC",
@@ -499,8 +509,9 @@
       "kind": "terminology",
       "status": "active",
       "notes": "术语标准，不是防钻绒方法",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "D4850-23",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://store.astm.org/d4850-23.html"
     },
     "ASTM-D1424": {
       "org": "ASTM",
@@ -529,8 +540,9 @@
       "title": "家具布接缝纱线滑移",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "D4034/D4034M-26",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://store.astm.org/d4034_d4034m-26.html"
     },
     "ASTM-D1230": {
       "org": "ASTM",
@@ -559,8 +571,9 @@
       "title": "起球（马丁代尔）",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "D4970/D4970M-22(2026)",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://store.astm.org/d4970_d4970m-22r26.html"
     },
     "ASTM-D3786": {
       "org": "ASTM",
@@ -578,8 +591,9 @@
       "title": "顶破强力（钢球）",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "D3787-16(2020)",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://www.astm.org/d3787-16r20.html"
     },
     "ASTM-D5034": {
       "org": "ASTM",
@@ -587,8 +601,9 @@
       "title": "拉伸断裂强力（抓样）",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "D5034-21(2025)",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://store.astm.org/d5034-21r25.html"
     },
     "ASTM-D5035": {
       "org": "ASTM",
@@ -596,8 +611,9 @@
       "title": "纺织品断裂强力与伸长率（条样法）",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "D5035-11(2024)",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://store.astm.org/d5035-11r24.html"
     },
     "ASTM-D1335": {
       "org": "ASTM",
@@ -637,8 +653,9 @@
       "title": "拉链强力",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "D2061-07(2021)",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://store.astm.org/d2061-07r21.html"
     },
     "ASTM-D2594": {
       "org": "ASTM",
@@ -700,8 +717,9 @@
       "title": "确定与确认护理指令的指南",
       "kind": "guide",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "D3938-18(2023)",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://store.astm.org/d3938-18r23.html"
     },
     "ASTM-D3776": {
       "org": "ASTM",
@@ -742,8 +760,9 @@
       "kind": "test-method",
       "status": "active",
       "notes": "名称待核实（英文名称暂记为 Crimp Frequency of Manufactured Staple Fibers）；本库用于填充纤维卷曲数。现行版本与条款号待核实",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "D3937-12(2024)",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://store.astm.org/d3937-12r24.html"
     },
     "ASTM-D7842": {
       "org": "ASTM",
@@ -751,8 +770,9 @@
       "title": "纽扣附着强力测试",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "D7842/D7842M-12(2021)",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://store.astm.org/d7842_d7842m-12r21.html"
     },
     "ASTM-D5585": {
       "org": "ASTM",
@@ -772,8 +792,9 @@
       "kind": "test-method",
       "status": "active",
       "notes": "破洞 ≤ 1 in 扣 2 分，> 1 in 扣 4 分",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "D5430-26",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://store.astm.org/d5430-26.html"
     },
     "ASTM-B117": {
       "org": "ASTM",
@@ -791,8 +812,9 @@
       "title": "逆反射系数",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "E810-20(2025)",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://www.astm.org/get-involved/technical-committees/committee-e12/subcommittee-e12/jurisdiction-e1210"
     },
     "ASTM-E691": {
       "org": "ASTM",
@@ -800,8 +822,9 @@
       "title": "实验室间研究与精密度",
       "kind": "practice",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "E691-23",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://www.astm.org/jurisdiction-e1120"
     },
     "ASTM-F1816": {
       "org": "ASTM",
@@ -810,8 +833,9 @@
       "kind": "specification",
       "status": "active",
       "notes": "被 16 CFR 1120.3 引用",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "F1816-18(2024)",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://store.astm.org/products-services/standards-and-publications/standards/bos-standards.html?volume=15.11&year=2023&month=november"
     },
     "ASTM-F1506": {
       "org": "ASTM",
@@ -819,8 +843,9 @@
       "title": "电气作业阻燃防电弧服装性能规范",
       "kind": "specification",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "F1506-25",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://www.astm.org/get-involved/technical-committees/committee-f18/subcommittee-f18/jurisdiction-f1865"
     },
     "ASTM-F963": {
       "org": "ASTM",
@@ -829,8 +854,9 @@
       "kind": "specification",
       "status": "active",
       "notes": "玩具标准，不作为服装附件依据",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "F963-23",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://store.astm.org/products-services/standards-and-publications/standards/bos-standards.html?volume=15.11&year=2023&month=november"
     },
     "ANSI-ISEA-107": {
       "org": "ANSI/ISEA",
@@ -839,8 +865,9 @@
       "kind": "specification",
       "status": "active",
       "notes": "按合同指定版本",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "107-2026",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://safetyequipment.org/our-standards/"
     },
     "ANSI-ASQ-Z1.4": {
       "org": "ANSI/ASQ",
@@ -880,8 +907,9 @@
       "title": "软体家具阴燃",
       "kind": "specification",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "TB 117-2013",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://bhgs.dca.ca.gov/about_us/tb117_2013.pdf"
     },
     "IDFB-TEST-RULES": {
       "org": "IDFB",
@@ -909,8 +937,9 @@
       "title": "家庭洗涤与干燥程序",
       "kind": "practice",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "ISO 6330:2021",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://www.iso.org/standard/75934.html"
     },
     "ISO-5077": {
       "org": "ISO",
@@ -918,8 +947,9 @@
       "title": "洗涤后尺寸变化测定",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "ISO 5077:2007",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://www.iso.org/standard/41877.html"
     },
     "ISO-105-E04": {
       "org": "ISO",
@@ -927,8 +957,9 @@
       "title": "耐汗渍色牢度（酸性与碱性）",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "ISO 105-E04:2013",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://www.iso.org/standard/57973.html"
     },
     "ISO-14184-1": {
       "org": "ISO",
@@ -936,8 +967,9 @@
       "title": "游离与水解甲醛（水萃取）",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "ISO 14184-1:2011",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://www.iso.org/standard/55524.html"
     },
     "EN-ISO-14362-1": {
       "org": "ISO",
@@ -945,8 +977,9 @@
       "title": "偶氮染料分解芳香胺",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "ISO 14362-1:2017",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://www.iso.org/standard/68330.html"
     },
     "ISO-17299": {
       "org": "ISO",
@@ -964,8 +997,9 @@
       "title": "检测与校准实验室能力通用要求",
       "kind": "lab-accreditation",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "ISO/IEC 17025:2017",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://committee.iso.org/sites/cascoregulators/home/conformity-assessment/techniques-and-schemes/after/casco-ca-ts-s-testing/casco-ca-ts-s-testing/content/content-col1/content-list-1/standards-assessment/standard-reference@/66912.html"
     },
     "IWTO-47": {
       "org": "IWTO",
@@ -1002,8 +1036,9 @@
       "title": "儿童金属产品总铅",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "CPSC-CH-E1001-08.3",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://www.cpsc.gov/s3fs-public/pdfs/blk_pdf_CPSC-CH-E1001-08_3.pdf"
     },
     "CPSC-CH-E1002": {
       "org": "CPSC",
@@ -1011,8 +1046,9 @@
       "title": "儿童非金属产品总铅",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "CPSC-CH-E1002-08.3",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://www.cpsc.gov/s3fs-public/pdfs/blk_media_CPSC-CH-E1002-08_3.pdf"
     },
     "CPSC-CH-E1003": {
       "org": "CPSC",
@@ -1020,8 +1056,9 @@
       "title": "油漆与表面涂层总铅",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "CPSC-CH-E1003-09.1",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://www.cpsc.gov/s3fs-public/pdfs/blk_pdf_CPSC-CH-E1003-09_1.pdf"
     },
     "CPSC-CH-C1001": {
       "org": "CPSC",
@@ -1029,8 +1066,9 @@
       "title": "邻苯二甲酸酯",
       "kind": "test-method",
       "status": "active",
-      "edition": null,
-      "verifiedAt": null
+      "edition": "CPSC-CH-C1001-09.4",
+      "verifiedAt": "2026-12-13",
+      "sourceUrl": "https://www.cpsc.gov/s3fs-public/CPSC-CH-C1001-09.4_Standard_Operating_Procedure_for_Determination_of_phthalates.pdf?Uaxl4IlPOM6FkTpgas9fFKWLRsOCue0t."
     }
   },
   "regulations": {
@@ -8731,7 +8769,7 @@
       "retired": 0
     },
     "unverifiedRegulations": [],
-    "unverifiedStandards": 44,
+    "unverifiedStandards": 6,
     "totalStandards": 82,
     "totalRegulations": 22,
     "regulationOwnerAssigned": false
