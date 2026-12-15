@@ -7,7 +7,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { QA_ID, MAP_FILE, parseQaBank, checkItemStructure, starQuestions } from './interview.mjs';
 import { MATRIX_ID, parseMatrix, checkMatrixParity } from './defect-map.mjs';
-import { AUDIT_ID, CATALOG_ID, OVERVIEW_ID, TESTREQ_ID, checkAudit, registryIds } from './forms.mjs';
+import { AUDIT_ID, CATALOG_ID, OVERVIEW_ID, TESTREQ_ID, checkAudit, checkTestReq, registryIds } from './forms.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const win = {};
@@ -143,6 +143,7 @@ if (!ids.length) {
   const enAudit = DOCS_EN[AUDIT_ID], enCat = DOCS_EN[CATALOG_ID], enOv = DOCS_EN[OVERVIEW_ID];
   if (enAudit && enCat) checkAudit(enAudit.content, enCat.content, enOv && enOv.content).forEach((m) => E(AUDIT_ID, `英文：${m}`));
   const zhTr = C.docs.find((d) => d.id === TESTREQ_ID), enTr = DOCS_EN[TESTREQ_ID];
+  if (enTr) checkTestReq(enTr.content, C.standards, C.regulations || {}).forEach((m) => E(TESTREQ_ID, `英文：${m}`));
   if (zhTr && enTr) {
     const a = registryIds(zhTr.content).sort().join(' '), b = registryIds(enTr.content).sort().join(' ');
     if (a !== b) E(TESTREQ_ID, `中英文引用的注册表编号不一致：中文 ${a}；英文 ${b}`);

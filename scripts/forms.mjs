@@ -1,7 +1,8 @@
 // 工厂表单（forms/，docType form）的检查：
 // 1. 审核评分表 FORM-AUDIT 的控制点行与 SOP 目录 SOP-BASE-02 逐行一致（编号、顺序、名称含红线标记），
 //    “必查”栏的 ✓ 恰好是红线项加上 SOP-BASE-00 写明的首次评估必查项，汇总表覆盖目录里的每份 SOP 和三条原则；
-// 2. 送测申请单 FORM-TEST-REQ 里用反引号写的注册表编号必须是有效、已核实的标准，或现行有效的法规，并链接检测矩阵。
+// 2. 送测申请单 FORM-TEST-REQ 里用反引号写的注册表编号，以及正文里不加反引号写的标准、法规编号（如 ISO/IEC 17025、16 CFR 1501），
+//    都必须对应注册表里有效、已核实的标准，或现行有效的法规，并链接检测矩阵。
 // 中文由 validate.mjs 调用，英文由 check-en.mjs 调用。
 export const AUDIT_ID = 'FORM-AUDIT';
 export const CATALOG_ID = 'SOP-BASE-02';
@@ -63,8 +64,11 @@ export function checkAudit(auditMd, catalogMd, overviewMd) {
     if (p && !must.has(r.id) && r.must === MUST) out.push(`${r.id}：不是红线项，也不在 ${OVERVIEW_ID} 的首次评估必查清单里，必查栏不写 ${MUST}`);
   }
   const want = [...catalogSops(catalogMd), 'P'].sort().join(',');
-  const have = [...new Set(auditSummary(auditMd))].sort().join(',');
+  const sum = auditSummary(auditMd);
+  const have = [...new Set(sum)].sort().join(',');
   if (want !== have) out.push(`汇总表应逐行列出 ${CATALOG_ID} 的全部 SOP（F-xx）和三条原则（P）`);
+  const dup = [...new Set(sum.filter((x, i) => sum.indexOf(x) !== i))];
+  if (dup.length) out.push(`汇总表有重复的行：${dup.join(' ')}`);
   return out;
 }
 
@@ -72,10 +76,32 @@ export function checkAudit(auditMd, catalogMd, overviewMd) {
 export function registryIds(md) {
   return [...new Set([...String(md || '').matchAll(/`([A-Z][A-Z0-9]*(?:-[A-Z0-9.]+)+)`/g)].map((m) => m[1]))];
 }
+// 正文里不加反引号写的标准、法规编号：返回 [原文, 对应的注册表编号或 null]
+const ORG = /\b(AATCC|ASTM|ISO\/IEC|ISO|EN ISO|NFPA|ANSI\/[A-Z]+|CA TB)\s+([A-Z]{0,3}\d[\dA-Z]*(?:\.[\dA-Z]+)*(?:-\d+(?=\b))?)/g;
+const IDLIKE = /\b((?:AATCC|ASTM|ISO|EN|CPSC|CPSIA|NFPA|ANSI|CFR|CA)-[A-Z0-9]+(?:\.[A-Z0-9]+)*(?:-[A-Z0-9]+(?:\.[A-Z0-9]+)*)*)/g;
+const CFR = /\b16\s*CFR\s*(?:part\s*|§\s*)?(\d{4})/gi;
+export function plainRefs(md, standards, regulations) {
+  const text = String(md || '').replace(/`[^`]*`/g, ' ').replace(/\]\([^)]*\)/g, ']');
+  const all = { ...standards, ...regulations };
+  const out = [];
+  for (const m of text.matchAll(ORG)) {
+    const id = `${m[1]}-${m[2]}`.toUpperCase().replace(/[\s/]+/g, '-');
+    const hit = all[id] ? id : all[id.replace(/-\d+$/, '')] ? id.replace(/-\d+$/, '') : null;
+    out.push([m[0], hit]);
+  }
+  for (const m of text.matchAll(IDLIKE)) out.push([m[1], all[m[1]] ? m[1] : null]);
+  for (const m of text.matchAll(CFR)) {
+    const hit = Object.keys(regulations).find((id) => id.startsWith('CFR-16-') && id.slice(7).split('-').includes(m[1]));
+    out.push([m[0], hit || null]);
+  }
+  return out;
+}
 export function checkTestReq(md, standards, regulations) {
   const out = [];
-  const ids = registryIds(md);
-  if (!ids.length) out.push('没有用反引号写出任何注册表编号');
+  const refs = plainRefs(md, standards, regulations);
+  refs.filter(([, id]) => !id).forEach(([raw]) => out.push(`正文里的“${raw}”在标准或法规注册表中找不到，请写成反引号里的注册表编号`));
+  const ids = [...new Set([...registryIds(md), ...refs.filter(([, id]) => id).map(([, id]) => id)])];
+  if (!registryIds(md).length) out.push('没有用反引号写出任何注册表编号');
   for (const id of ids) {
     const s = standards[id], r = regulations[id];
     if (s) {

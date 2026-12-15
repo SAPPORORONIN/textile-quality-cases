@@ -89,6 +89,7 @@ const enChecks = [
   ['英文检测矩阵同一行编号不同', (d) => { const p = path.join(d, 'site', 'docs-en.js'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace('| Non-chlorine bleach | AATCC 172 |', '| Non-chlorine bleach | AATCC 173 |')); }, '（非氯漂 / Non-chlorine bleach）项目和方法里的编号不一致'],
   ['英文本人经历题示例出现案例中没有的数字', (d) => { const p = path.join(d, 'site', 'docs-en.js'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace('I led 8 QA engineers', 'I led 137 QA engineers')); }, '英文 P1：示例答案的数字在所引案例（APP-012）中找不到：137'],
   ['英文打分表控制点名称与英文目录不一致', (d) => { const p = path.join(d, 'site', 'docs-en.js'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace('[Red line] Compliance evidence for materials | ✓', '[Red line] Material compliance evidence | ✓')); }, '英文：F-04.3：控制点名称应与 SOP-BASE-02 一致'],
+  ['英文送测申请单正文写了注册表里没有的标准', (d) => { const p = path.join(d, 'site', 'docs-en.js'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace('for attachment strength see snaps in 6.2', 'for attachment strength see snaps in 6.2 or ASTM D9999')); }, '英文：正文里的“ASTM D9999”在标准或法规注册表中找不到'],
   ['英文送测申请单编号与中文不一致', (d) => { const p = path.join(d, 'site', 'docs-en.js'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace('`ASTM-D5035`', '`ASTM-D5034`')); }, 'FORM-TEST-REQ: 中英文引用的注册表编号不一致'],
 ];
 
@@ -130,6 +131,9 @@ const fullChecks = [
   ['打分表非必查项打了必查', (d) => editFile(d, 'forms/audit-scoring-sheet.md', (t) => t.replace('| F-01.1 | 文件和样品受控 |  |', '| F-01.1 | 文件和样品受控 | ✓ |')), 'F-01.1：不是红线项，也不在 SOP-BASE-00 的首次评估必查清单里'],
   ['送测申请单引用已作废标准', (d) => editFile(d, 'forms/test-request.md', (t) => t.replace('条样 `ASTM-D5035`', '条样 `ASTM-D5035`、`ASTM-D434`')), 'ASTM-D434 不是有效标准（withdrawn）'],
   ['送测申请单引用未核实标准', (d) => editFile(d, 'forms/test-request.md', (t) => t.replace('条样 `ASTM-D5035`', '条样 `ASTM-D5035`、`ANSI-ASQ-S1`')), 'ANSI-ASQ-S1 尚未核实'],
+  ['送测申请单正文写了注册表里没有的标准', (d) => editFile(d, 'forms/test-request.md', (t) => t.replace('有 ISO/IEC 17025 认可', '有 ISO/IEC 17025 和 ISO 9999 认可')), '正文里的“ISO 9999”在标准或法规注册表中找不到'],
+  ['送测申请单正文写了已作废标准', (d) => editFile(d, 'forms/test-request.md', (t) => t.replace('有 ISO/IEC 17025 认可', '有 ISO/IEC 17025 认可，能做 ASTM D434')), 'ASTM-D434 不是有效标准（withdrawn）'],
+  ['打分表汇总表重复一行', (d) => editFile(d, 'forms/audit-scoring-sheet.md', (t) => t.replace(/^(\| F-01 \|.*\n)/m, '$1$1')), '汇总表有重复的行：F-01'],
   ['送测申请单没有链接检测矩阵', (d) => editFile(d, 'forms/test-request.md', (t) => t.replaceAll('(doc:REF-TEST-MATRIX)', '')), '要链接检测矩阵 REF-TEST-MATRIX'],
   ['讲稿问法行号超出范围', (d) => editMap(d, (m) => { m.entries.find((e) => e.id === 'Q1').cases[0][1] = 9; }), '超出范围'],
   ['对照表题号与题库不一致', (d) => editMap(d, (m) => { m.entries.pop(); }), '题号与题库不一致'],
