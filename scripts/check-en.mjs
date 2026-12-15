@@ -7,6 +7,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { QA_ID, MAP_FILE, parseQaBank, checkItemStructure, starQuestions } from './interview.mjs';
 import { MATRIX_ID, parseMatrix, checkMatrixParity } from './defect-map.mjs';
+import { AUDIT_ID, CATALOG_ID, OVERVIEW_ID, TESTREQ_ID, checkAudit, registryIds } from './forms.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const win = {};
@@ -138,6 +139,14 @@ if (!ids.length) {
   // 检测矩阵：中英文表格形状一致，英文缺陷图谱才能按位置取到同一行的英文
   const zhMx = C.docs.find((d) => d.id === MATRIX_ID);
   if (zhMx && DOCS_EN[MATRIX_ID]) checkMatrixParity(parseMatrix(zhMx.content), parseMatrix(DOCS_EN[MATRIX_ID].content)).forEach((m) => E(MATRIX_ID, m));
+  // 工厂表单：英文评估打分表与英文 SOP 目录逐行一致；英文送测申请单引用的注册表编号与中文相同
+  const enAudit = DOCS_EN[AUDIT_ID], enCat = DOCS_EN[CATALOG_ID], enOv = DOCS_EN[OVERVIEW_ID];
+  if (enAudit && enCat) checkAudit(enAudit.content, enCat.content, enOv && enOv.content).forEach((m) => E(AUDIT_ID, `英文：${m}`));
+  const zhTr = C.docs.find((d) => d.id === TESTREQ_ID), enTr = DOCS_EN[TESTREQ_ID];
+  if (zhTr && enTr) {
+    const a = registryIds(zhTr.content).sort().join(' '), b = registryIds(enTr.content).sort().join(' ');
+    if (a !== b) E(TESTREQ_ID, `中英文引用的注册表编号不一致：中文 ${a}；英文 ${b}`);
+  }
   // 英文题库：题号、模块与中文一一对应，每题按英文固定结构写，对应案例与对照表一致
   const zhQa = C.docs.find((d) => d.id === QA_ID);
   const enQa = DOCS_EN[QA_ID];

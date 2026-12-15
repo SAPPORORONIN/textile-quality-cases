@@ -6,6 +6,7 @@ import vm from 'node:vm';
 import { ROOT } from './lib.mjs';
 import { QA_ID, MAP_FILE, parseQaBank, starQuestions, checkMap, checkItemStructure } from './interview.mjs';
 import { DM_ID, DM_FILE, MATRIX_ID, parseMatrix, checkDefectMap } from './defect-map.mjs';
+import { AUDIT_ID, CATALOG_ID, OVERVIEW_ID, TESTREQ_ID, checkAudit, checkTestReq } from './forms.mjs';
 
 const TODAY = new Date();
 const daysSince = (d) => (d ? Math.floor((TODAY - new Date(d)) / 86400000) : Infinity);
@@ -192,8 +193,8 @@ export function validate() {
   for (const k of Object.keys(tp)) if (!tx.tools.includes(k)) E('registry/taxonomy.json', `toolPlaybooks 里的 ${k} 不在 tools 枚举中`);
 
   // ---------- 文档互链 ----------
-  // 方法工具、SOP、参考、框架、面试文档：至少链出一份其他文档，也至少被一份其他文档链入（治理与模板不要求）
-  const LINKED_TYPES = ['playbook', 'sop', 'reference', 'framework', 'interview'];
+  // 方法工具、SOP、参考、框架、面试文档、工厂表单：至少链出一份其他文档，也至少被一份其他文档链入（治理与模板不要求）
+  const LINKED_TYPES = ['playbook', 'sop', 'reference', 'framework', 'interview', 'form'];
   const outDocs = new Map(docs.map((d) => [d.id, new Set([...d.content.matchAll(LINK)].filter((m) => m[1] === 'doc' && m[2] !== d.id).map((m) => m[2]))]));
   const inCount = new Map();
   for (const set of outDocs.values()) for (const t of set) inCount.set(t, (inCount.get(t) || 0) + 1);
@@ -202,6 +203,17 @@ export function validate() {
     if (!outDocs.get(d.id).size) E(d.path, '没有链接到任何其他文档：至少补一条相关文档链接');
     if (!inCount.get(d.id)) E(d.path, '没有任何其他文档链接到本文：在相关文档里补一条链接');
   }
+
+  // ---------- 工厂表单 ----------
+  // 审核评分表的控制点行与 SOP 目录逐行一致、必查标记与红线和首次评估必查清单一致；送测申请单只写有效且已核实的方法和现行法规
+  const auditDoc = docs.find((d) => d.id === AUDIT_ID);
+  if (auditDoc) {
+    const cat = docById.get(CATALOG_ID), ov = docById.get(OVERVIEW_ID);
+    if (!cat) E(auditDoc.path, `缺少 ${CATALOG_ID}，无法核对控制点`);
+    else checkAudit(auditDoc.content, cat.content, ov ? ov.content : '').forEach((m) => E(auditDoc.path, m));
+  }
+  const trDoc = docs.find((d) => d.id === TESTREQ_ID);
+  if (trDoc) checkTestReq(trDoc.content, reg.standards, reg.regulations).forEach((m) => E(trDoc.path, m));
 
   // ---------- 面试题库与题目→案例对照表 ----------
   // 题库在时才检查：题号与 registry/interview-map.json 一一对应；题库题、行为题有 2–3 个带讲稿的案例，问法行号有效；每题按固定结构写；本人经历题不配案例，框架部分不链接案例，示例答案按固定结构写、数字能在所引案例中找到

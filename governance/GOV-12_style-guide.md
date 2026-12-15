@@ -4,9 +4,9 @@ title: "文风规范"
 docType: "governance"
 owner: null
 status: "draft"
-version: "0.1.0"
+version: "0.1.1"
 reviewedAt: null
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-15"
 ---
 # 文风规范
 
@@ -62,7 +62,7 @@ updatedAt: "2026-12-13"
 - 版本号写三段 x.y.z：第一次评审前用 0.x.y，评审通过后从 1.0.0 起；文字修正升修订号，内容变化升次版本（[GOV-07](doc:GOV-07)）。正文提到版本写“0.6.0 版”或“version 0.6.0”，不写 `v0.6` 或 `0.6`。
 
 ## 6. 标题与编号
-- 文档 ID 前缀对应类型（自动检查）：GOV 治理、PB 方法工具、SOP 作业程序、REF 参考、FW 管理框架、INT 面试、TPL 模板；案例 APP、HT、RM、SYS 加三位流水号，永不复用。
+- 文档 ID 前缀对应类型（自动检查）：GOV 治理、PB 方法工具、SOP 作业程序、REF 参考、FW 管理框架、INT 面试、TPL 模板、FORM 工厂表单；案例 APP、HT、RM、SYS 加三位流水号，永不复用。
 - front matter 的 `title` 与正文一级标题一致（自动检查），中英文各自一致。
 - 标题写内容，不加“权威”“宝典”“卓越”“实战”“经典”等修饰词，正文小标题也一样（照录面试官原话的问句除外）；编号放在标题末尾的括号里，如“变更控制 SOP（F-24）”。
 - 新文件名用小写英文加连字符（`f24-change-control.md`）；治理文件用 `GOV-NN_slug.md`。

@@ -15,8 +15,8 @@ const args = process.argv.slice(2);
 const FIX = args.includes('--fix');
 const LIST = args.includes('--list');
 const jsonOut = args.includes('--json') ? args[args.indexOf('--json') + 1] : null;
-const DOC_DIRS = { governance: 'GOV', playbooks: 'PB', sops: 'SOP', references: 'REF', frameworks: 'FW', interview: 'INT', templates: 'TPL' };
-const DOC_PREFIX = { governance: 'GOV', playbook: 'PB', sop: 'SOP', reference: 'REF', framework: 'FW', interview: 'INT', template: 'TPL' };
+const DOC_DIRS = { governance: 'GOV', playbooks: 'PB', sops: 'SOP', references: 'REF', frameworks: 'FW', interview: 'INT', templates: 'TPL', forms: 'FORM' };
+const DOC_PREFIX = { governance: 'GOV', playbook: 'PB', sop: 'SOP', reference: 'REF', framework: 'FW', interview: 'INT', template: 'TPL', form: 'FORM' };
 const SKIP_KEYS = new Set(['id', 'case', 'standards', 'regulations', 'historicalRegulations', 'tags', 'tools', 'metric', 'sourceUrl', 'sources', 'url', 'version', 'status', 'createdAt', 'updatedAt', 'reviewedAt', 'verifiedAt', 'domain', 'stage', 'category', 'failureModes', 'basis', 'decision', 'author', 'technicalReviewer', 'complianceReviewer', 'provenance']);
 const HYPE = /权威|宝典|卓越|实战|终极|顶级|经典|全攻略|Ultimate|Definitive|Authoritative/;
 

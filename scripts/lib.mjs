@@ -2,8 +2,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 export const ROOT = process.cwd();
-export const DOC_DIRS = ['governance', 'playbooks', 'sops', 'references', 'frameworks', 'interview', 'templates'];
-export const DOC_TYPES = ['governance', 'playbook', 'sop', 'reference', 'framework', 'interview', 'template'];
+export const DOC_DIRS = ['governance', 'playbooks', 'sops', 'references', 'frameworks', 'interview', 'templates', 'forms'];
+export const DOC_TYPES = ['governance', 'playbook', 'sop', 'reference', 'framework', 'interview', 'template', 'form'];
 
 const readJson = (rel) => JSON.parse(fs.readFileSync(path.join(ROOT, rel), 'utf8'));
 const rel = (abs) => path.relative(ROOT, abs).replaceAll(path.sep, '/');

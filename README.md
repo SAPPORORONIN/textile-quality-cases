@@ -42,6 +42,7 @@ npm run snapshot
 | `frameworks/` | 质量架构论（成熟度模型、COQ、供应商架构、数据架构） | 是 |
 | `interview/` | 高频问答、冲突情景（STAR 索引由构建生成） | 是 |
 | `templates/` | 新案例模板、评审记录模板 | 是 |
+| `forms/` | 工厂表单：评估打分表、纠正措施表、让步接收与返修申请单、送测申请单（配合工厂 SOP 基座使用） | 是 |
 | `scripts/` | 校验器、构建脚本、校验器自测、英文版检查（`check-en.mjs`）、构建产物检查（`check-dist.mjs`）、健康度快照（`snapshot.mjs`）、覆盖情况（`coverage.mjs`） | 是 |
 | `health/history.json` | 健康度快照：各时间点的警告数、案例与文档状态、法规与标准核实进度 | 否，由 `npm run snapshot` 写入 |
 | `.github/workflows/validate.yml` | 每次推送与拉取请求自动运行全套检查 | 是 |

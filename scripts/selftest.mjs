@@ -88,6 +88,8 @@ const enChecks = [
   ['英文检测矩阵少一行', (d) => { const p = path.join(d, 'site', 'docs-en.js'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace('| Non-chlorine bleach | AATCC 172 | Peroxide bleaches | Color change ≥ 4 |\\n', '')); }, '中英文检测矩阵的表格形状不一致'],
   ['英文检测矩阵同一行编号不同', (d) => { const p = path.join(d, 'site', 'docs-en.js'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace('| Non-chlorine bleach | AATCC 172 |', '| Non-chlorine bleach | AATCC 173 |')); }, '（非氯漂 / Non-chlorine bleach）项目和方法里的编号不一致'],
   ['英文本人经历题示例出现案例中没有的数字', (d) => { const p = path.join(d, 'site', 'docs-en.js'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace('I led 8 QA engineers', 'I led 137 QA engineers')); }, '英文 P1：示例答案的数字在所引案例（APP-012）中找不到：137'],
+  ['英文打分表控制点名称与英文目录不一致', (d) => { const p = path.join(d, 'site', 'docs-en.js'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace('[Red line] Compliance evidence for materials | ✓', '[Red line] Material compliance evidence | ✓')); }, '英文：F-04.3：控制点名称应与 SOP-BASE-02 一致'],
+  ['英文送测申请单编号与中文不一致', (d) => { const p = path.join(d, 'site', 'docs-en.js'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace('`ASTM-D5035`', '`ASTM-D5034`')); }, 'FORM-TEST-REQ: 中英文引用的注册表编号不一致'],
 ];
 
 // dist/ 检查（check-dist.mjs）：index.html 的 dist/ 缓存键要按文件内容生成，在整库副本里注入错误
@@ -122,6 +124,13 @@ const fullChecks = [
   ['本人经历题示例出现案例中没有的数字', (d) => editFile(d, 'interview/qa-bank.md', (t) => t.replace('我带 8 名 QA 工程师', '我带 137 名 QA 工程师')), 'P1：示例答案的数字在所引案例（APP-012）中找不到：137'],
   ['本人经历题示例数字写进替换提示后不报', (d) => editFile(d, 'interview/qa-bank.md', (t) => t.replace('我带 8 名 QA 工程师', '我带 137 名 QA 工程师').replace('团队人数（8 名是示例数字）', '团队人数（137 名是示例数字）')), null],
   ['反问示例缺少示例提问', (d) => editFile(d, 'interview/qa-bank.md', (t) => t.replace('**示例提问**', '**提问**')), 'P5：示例答案缺少固定结构「示例提问」'],
+  ['打分表漏了一个控制点', (d) => editFile(d, 'forms/audit-scoring-sheet.md', (t) => t.replace(/^\| F-01\.1 \|.*\n/m, '')), '控制点行与 SOP-BASE-02 不一致：缺少 F-01.1'],
+  ['打分表控制点名称与目录不一致', (d) => editFile(d, 'forms/audit-scoring-sheet.md', (t) => t.replace('| F-02.1 | 按岗位培训 |', '| F-02.1 | 岗位培训 |')), 'F-02.1：控制点名称应与 SOP-BASE-02 一致'],
+  ['打分表红线项没有打必查', (d) => editFile(d, 'forms/audit-scoring-sheet.md', (t) => t.replace('| F-04.3 | 【红线】材料合规证据 | ✓ |', '| F-04.3 | 【红线】材料合规证据 |  |')), 'F-04.3：红线项的必查栏要写 ✓'],
+  ['打分表非必查项打了必查', (d) => editFile(d, 'forms/audit-scoring-sheet.md', (t) => t.replace('| F-01.1 | 文件和样品受控 |  |', '| F-01.1 | 文件和样品受控 | ✓ |')), 'F-01.1：不是红线项，也不在 SOP-BASE-00 的首次评估必查清单里'],
+  ['送测申请单引用已作废标准', (d) => editFile(d, 'forms/test-request.md', (t) => t.replace('条样 `ASTM-D5035`', '条样 `ASTM-D5035`、`ASTM-D434`')), 'ASTM-D434 不是有效标准（withdrawn）'],
+  ['送测申请单引用未核实标准', (d) => editFile(d, 'forms/test-request.md', (t) => t.replace('条样 `ASTM-D5035`', '条样 `ASTM-D5035`、`ANSI-ASQ-S1`')), 'ANSI-ASQ-S1 尚未核实'],
+  ['送测申请单没有链接检测矩阵', (d) => editFile(d, 'forms/test-request.md', (t) => t.replaceAll('(doc:REF-TEST-MATRIX)', '')), '要链接检测矩阵 REF-TEST-MATRIX'],
   ['讲稿问法行号超出范围', (d) => editMap(d, (m) => { m.entries.find((e) => e.id === 'Q1').cases[0][1] = 9; }), '超出范围'],
   ['对照表题号与题库不一致', (d) => editMap(d, (m) => { m.entries.pop(); }), '题号与题库不一致'],
   ['练习案例不是对照表第一个', (d) => editFile(d, 'interview/qa-bank.md', (t) => t.replace('（以 [APP-012](case:APP-012) 练习）', '（以 [SYS-001](case:SYS-001) 练习）')), 'Q1：2 分钟版的练习案例'],
