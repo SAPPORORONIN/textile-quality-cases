@@ -4,9 +4,9 @@ title: "化学品与限用物质管理 SOP（F-04，RSL / MRSL）"
 docType: "sop"
 owner: null
 status: "draft"
-version: "0.1.0"
+version: "0.1.1"
 reviewedAt: null
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-15"
 ---
 # 化学品与限用物质管理 SOP（F-04，RSL / MRSL）
 
@@ -20,7 +20,7 @@ updatedAt: "2026-12-13"
 | :--- | :--- |
 | 编号 / 名称 | F-04 化学品与法规符合性管理（RSL / MRSL） |
 | 所属阶段 | S0 体系基础，贯穿 S2 开发至 S9 出货，见 [全流程地图](doc:SOP-BASE-01) |
-| 版本 / 生效日期 | 0.1.0 / 待定 |
+| 版本 / 生效日期 | 0.1.1 / 待定 |
 | 编制 / 审核 / 批准 | 化学品管理员 / 质量主管 / 厂长 |
 | 适用产品线 | 服装、家纺 |
 
@@ -46,7 +46,7 @@ updatedAt: "2026-12-13"
 ### 4. 引用文件
 - 标准与法规：ZDHC MRSL、AFIRM RSL；CPSIA 第 101 条（儿童产品基材含铅，16 CFR 1303 涂层含铅）、16 CFR 1307（玩具和儿童护理用品中的邻苯二甲酸酯）；加州 65 号提案；多个州对纺织品中有意添加 PFAS 的限制（如加州 AB 1817）。适用范围和限值以官方文本为准。
 - 品牌要求：品牌 RSL、测试频次要求、供应商声明格式。
-- 关联 SOP：[SOP-F16](doc:SOP-F16) 送检与报告审核、F-05 面辅料厂与外发厂管理、F-10 来料检验、F-23 现场环境与仓储、[SOP-COMPLIANCE](doc:SOP-COMPLIANCE)、[REF-CPSIA](doc:REF-CPSIA)。
+- 关联 SOP：[SOP-F16](doc:SOP-F16) 送检与报告审核、[SOP-F05](doc:SOP-F05) 面辅料厂与外发厂管理、[SOP-F10](doc:SOP-F10) 来料检验、[SOP-F23](doc:SOP-F23) 现场环境与仓储、[SOP-COMPLIANCE](doc:SOP-COMPLIANCE)、[REF-CPSIA](doc:REF-CPSIA)。
 
 ### 5. 职责
 
@@ -129,3 +129,4 @@ updatedAt: "2026-12-13"
 | 版本 | 日期 | 变更内容 | 变更人 |
 | :--- | :--- | :--- | :--- |
 | 0.1.0 | 2026-12-13 | 按基座 F-04 展开成作业程序初稿 | 化学品管理员 |
+| 0.1.1 | 2026-12-15 | 关联 SOP 中新展开的工厂 SOP 改为链接 | 化学品管理员 |

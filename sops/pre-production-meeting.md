@@ -4,9 +4,9 @@ title: "产前会（Pre-Production Meeting）标准作业程序"
 docType: "sop"
 owner: null
 status: "draft"
-version: "2.1.1"
+version: "2.1.2"
 reviewedAt: null
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-15"
 ---
 # 产前会（Pre-Production Meeting）标准作业程序
 
@@ -45,7 +45,7 @@ updatedAt: "2026-12-13"
 | 更新后的控制计划 | 按工厂记录控制要求 | 工厂品质经理 |
 
 ### 对应的工厂 SOP
-本程序是品牌这一侧的做法。工厂那一侧见 [SOP-BASE-02](doc:SOP-BASE-02) 的 F-09 产前评审与试产、F-08 控制计划、F-24 变更控制；开线后的首件和巡检见 [SOP-F12](doc:SOP-F12)。
+本程序是品牌这一侧的做法。工厂那一侧见 [SOP-F09](doc:SOP-F09) 产前评审与试产、[SOP-F08](doc:SOP-F08) 生产流程图、风险评估与控制计划、[SOP-F24](doc:SOP-F24) 变更控制，控制点见 [SOP-BASE-02](doc:SOP-BASE-02)；开线后的首件和巡检见 [SOP-F12](doc:SOP-F12)。
 
 ---
 

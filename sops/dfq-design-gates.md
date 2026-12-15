@@ -4,9 +4,9 @@ title: "QA 与产品设计研发（PDD）协同：设计阶段质量前置风控
 docType: "sop"
 owner: null
 status: "draft"
-version: "2.1.2"
+version: "2.1.3"
 reviewedAt: null
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-15"
 ---
 # QA 与产品设计研发（PDD）协同：设计阶段质量前置风控（DFQ）标准作业程序
 
@@ -30,7 +30,7 @@ updatedAt: "2026-12-13"
 | 驳回或放行结论 | A | C | C | R | I | I | I |
 
 ### 对应的工厂 SOP
-设计阶段定下的要求，到工厂要落到打样、批核和控制计划上，见 [SOP-BASE-02](doc:SOP-BASE-02) 的 F-07 开发打样与样品批核、F-08 控制计划、F-24 变更控制；产前会见 [SOP-PPM](doc:SOP-PPM)。
+设计阶段定下的要求，到工厂要落到打样、批核和控制计划上，见 [SOP-F07](doc:SOP-F07) 开发打样与样品批核、[SOP-F08](doc:SOP-F08) 生产流程图、风险评估与控制计划、[SOP-F24](doc:SOP-F24) 变更控制，控制点见 [SOP-BASE-02](doc:SOP-BASE-02)；产前会见 [SOP-PPM](doc:SOP-PPM)。
 
 ---
 

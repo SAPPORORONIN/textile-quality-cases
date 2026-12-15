@@ -4,9 +4,9 @@ title: "颜色管理 SOP（F-21）"
 docType: "sop"
 owner: null
 status: "draft"
-version: "0.2.0"
+version: "0.2.1"
 reviewedAt: null
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-15"
 ---
 # 颜色管理 SOP（F-21）
 
@@ -20,7 +20,7 @@ updatedAt: "2026-12-13"
 | :--- | :--- |
 | 编号 / 名称 | F-21 颜色管理（对色条件、色卡与色差带） |
 | 所属阶段 | S2 开发打样、S4 来料检验、S5 裁剪、S7 中查尾查，见 [全流程地图](doc:SOP-BASE-01) |
-| 版本 / 生效日期 | 0.1.0 / 待定 |
+| 版本 / 生效日期 | 0.2.1 / 待定 |
 | 编制 / 审核 / 批准 | 技术部或实验室、质量部 / 质量负责人 / 厂长 |
 | 适用产品线 | 服装、家纺 |
 
@@ -50,7 +50,7 @@ updatedAt: "2026-12-13"
 ### 4. 引用文件
 - 标准与法规：AATCC EP9（纺织品色差目视评定）、ASTM D1729（不透明材料颜色和色差目视评定）；需要仪器测色时按 AATCC EP6 测量、AATCC EP14 计算色差（EP14 取代已撤销的 AATCC 173，推荐 CIEDE2000 为首选公式，也允许 CMC(l:c)），用哪个公式和容差由品牌规定；ISO 9001:2015 第 7.1.5 条（监视和测量资源，适用于灯箱和测色仪）。
 - 品牌要求：品牌规定的主光源和辅助光源、色差容差、色差带的格式和批核流程、同色异谱要求。
-- 关联 SOP：F-02 色觉测试和培训、F-03 设备校准、F-07 样品批核、F-10 来料检验、[SOP-F11](doc:SOP-F11) 裁剪分档、[SOP-F14](doc:SOP-F14) 尾查与终检、[SOP-F15](doc:SOP-F15) 不合格品控制、[SOP-F17](doc:SOP-F17) 包装对色、[SOP-F18](doc:SOP-F18) 缸号追溯、[SOP-F24](doc:SOP-F24) 变更控制；品牌侧见 [SOP-FABRIC](doc:SOP-FABRIC)、[SOP-IQC](doc:SOP-IQC)。
+- 关联 SOP：[SOP-F02](doc:SOP-F02) 色觉测试和培训、[SOP-F03](doc:SOP-F03) 设备校准、[SOP-F07](doc:SOP-F07) 样品批核、[SOP-F10](doc:SOP-F10) 来料检验、[SOP-F11](doc:SOP-F11) 裁剪分档、[SOP-F14](doc:SOP-F14) 尾查与终检、[SOP-F15](doc:SOP-F15) 不合格品控制、[SOP-F17](doc:SOP-F17) 包装对色、[SOP-F18](doc:SOP-F18) 缸号追溯、[SOP-F24](doc:SOP-F24) 变更控制；品牌侧见 [SOP-FABRIC](doc:SOP-FABRIC)、[SOP-IQC](doc:SOP-IQC)。
 
 ### 5. 职责
 
@@ -144,3 +144,4 @@ updatedAt: "2026-12-13"
 | :--- | :--- | :--- | :--- |
 | 0.1.0 | 2026-12-13 | 按基座 F-21 展开成作业程序初稿 | 技术部、质量部 |
 | 0.2.0 | 2026-12-13 | 引用文件：AATCC 173 已撤销，色差计算改引 AATCC EP14 | 技术部、质量部 |
+| 0.2.1 | 2026-12-15 | 关联 SOP 中新展开的工厂 SOP 改为链接 | 技术部、质量部 |

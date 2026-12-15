@@ -4,9 +4,9 @@ title: "面辅料来料检验标准作业程序"
 docType: "sop"
 owner: null
 status: "draft"
-version: "2.3.0"
+version: "2.3.1"
 reviewedAt: null
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-15"
 ---
 # 面辅料来料检验标准作业程序
 
@@ -38,7 +38,7 @@ updatedAt: "2026-12-13"
 - **记录**：见第五节。
 
 ### 对应的工厂 SOP
-工厂自己怎么做来料检验和放行，见 [SOP-BASE-02](doc:SOP-BASE-02) 的 F-10 面辅料来料检验与放行、F-05 面辅料厂与外发厂管理；不合格品控制见 [SOP-F15](doc:SOP-F15)，颜色管理见 [SOP-F21](doc:SOP-F21)；测试报告怎么审核见 [SOP-F16](doc:SOP-F16)，材料的限用物质证据见 [SOP-F04](doc:SOP-F04)。
+工厂自己怎么做来料检验和放行，见 [SOP-F10](doc:SOP-F10) 面辅料来料检验与放行；供应商和外发厂怎么评估和考核，见 [SOP-F05](doc:SOP-F05) 面辅料厂与外发厂管理；控制点见 [SOP-BASE-02](doc:SOP-BASE-02)；不合格品控制见 [SOP-F15](doc:SOP-F15)，颜色管理见 [SOP-F21](doc:SOP-F21)；测试报告怎么审核见 [SOP-F16](doc:SOP-F16)，材料的限用物质证据见 [SOP-F04](doc:SOP-F04)。
 
 ---
 

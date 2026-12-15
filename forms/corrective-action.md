@@ -4,7 +4,7 @@ title: "纠正措施表"
 docType: "form"
 owner: null
 status: "draft"
-version: "0.1.0"
+version: "0.1.1"
 reviewedAt: null
 updatedAt: "2026-12-15"
 ---
@@ -95,7 +95,7 @@ updatedAt: "2026-12-15"
 ## 九、相关文档
 
 - 8D 的做法和参考时限：[PB-8D](doc:PB-8D)；根因分析方法：[PB-RCA](doc:PB-RCA)
-- 纠正措施的控制点（F-19）：[SOP-BASE-02](doc:SOP-BASE-02)
+- 纠正措施的控制点（F-19）：[SOP-BASE-02](doc:SOP-BASE-02)；完整作业程序：[SOP-F19](doc:SOP-F19)
 - 品牌侧的客诉 8D：[SOP-8D](doc:SOP-8D)
 - 不合格品处置和返工：[SOP-F15](doc:SOP-F15)
 
@@ -104,3 +104,4 @@ updatedAt: "2026-12-15"
 | 版本 | 日期 | 变更内容 | 变更人 |
 | :--- | :--- | :--- | :--- |
 | 0.1.0 | 2026-12-15 | 初稿：按 SOP-BASE-02 的 F-19 控制点和 PB-8D 步骤编制 | 质量部 |
+| 0.1.1 | 2026-12-15 | 相关文档加上纠正措施的完整作业程序 SOP-F19 | 质量部 |

@@ -4,9 +4,9 @@ title: "标识、追溯与批次管理 SOP（F-18）"
 docType: "sop"
 owner: null
 status: "draft"
-version: "0.1.1"
+version: "0.1.2"
 reviewedAt: null
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-15"
 ---
 # 标识、追溯与批次管理 SOP（F-18）
 
@@ -20,7 +20,7 @@ updatedAt: "2026-12-13"
 | :--- | :--- |
 | 编号 / 名称 | F-18 标识、追溯与批次管理 |
 | 所属阶段 | 贯穿 S4 来料检验至 S10 客诉与改进，见 [全流程地图](doc:SOP-BASE-01) |
-| 版本 / 生效日期 | 0.1.1 / 待定 |
+| 版本 / 生效日期 | 0.1.2 / 待定 |
 | 编制 / 审核 / 批准 | 质量部、仓库 / 厂长 / 厂长 |
 | 适用产品线 | 服装、家纺 |
 
@@ -49,7 +49,7 @@ updatedAt: "2026-12-13"
 ### 4. 引用文件
 - 标准与法规：ISO 9001:2015 第 8.5.2 条（标识和可追溯性）；儿童产品追溯标签上的批次信息要能对上本 SOP 的成品批号，标签要求见 [SOP-F17](doc:SOP-F17) 和 [REF-CPSIA](doc:REF-CPSIA)。
 - 品牌要求：品牌质量手册中的批次标识、追溯时限和模拟追溯要求。
-- 关联 SOP：F-01 文件与记录控制、F-10 来料检验、[SOP-F11](doc:SOP-F11) 裁剪、[SOP-F12](doc:SOP-F12) 缝制过程控制、[SOP-F14](doc:SOP-F14) 出货放行、[SOP-F15](doc:SOP-F15) 不合格品控制、[SOP-F17](doc:SOP-F17) 包装与出货、F-19 客诉与通报、[SOP-F21](doc:SOP-F21) 颜色管理、[SOP-F24](doc:SOP-F24) 变更控制；品牌侧见 [SOP-IQC](doc:SOP-IQC) 来料检验、[SOP-RCL](doc:SOP-RCL) 召回与市场纠正。
+- 关联 SOP：[SOP-F01](doc:SOP-F01) 文件与记录控制、[SOP-F10](doc:SOP-F10) 来料检验、[SOP-F11](doc:SOP-F11) 裁剪、[SOP-F12](doc:SOP-F12) 缝制过程控制、[SOP-F14](doc:SOP-F14) 出货放行、[SOP-F15](doc:SOP-F15) 不合格品控制、[SOP-F17](doc:SOP-F17) 包装与出货、[SOP-F19](doc:SOP-F19) 客诉与通报、[SOP-F21](doc:SOP-F21) 颜色管理、[SOP-F24](doc:SOP-F24) 变更控制；品牌侧见 [SOP-IQC](doc:SOP-IQC) 来料检验、[SOP-RCL](doc:SOP-RCL) 召回与市场纠正。
 
 ### 5. 职责
 
@@ -139,3 +139,4 @@ updatedAt: "2026-12-13"
 | :--- | :--- | :--- | :--- |
 | 0.1.0 | 2026-12-13 | 按基座 F-18 展开成作业程序初稿 | 质量部 |
 | 0.1.1 | 2026-12-13 | 关联 SOP 中已展开的工厂 SOP 改为链接 | 质量部 |
+| 0.1.2 | 2026-12-15 | 关联 SOP 中新展开的工厂 SOP 改为链接 | 质量部 |

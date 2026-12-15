@@ -4,9 +4,9 @@ title: "客户投诉与 8D 关闭标准作业程序"
 docType: "sop"
 owner: null
 status: "draft"
-version: "2.1.2"
+version: "2.1.3"
 reviewedAt: null
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-15"
 ---
 # 客户投诉与 8D 关闭标准作业程序
 
@@ -45,7 +45,7 @@ updatedAt: "2026-12-13"
 | 重复问题台账 | 电子，长期 | QA 经理 |
 
 ### 对应的工厂 SOP
-工厂收到通报后怎么围堵、怎么改 SOP 和控制计划，见 [SOP-BASE-02](doc:SOP-BASE-02) 的 F-19 客诉、通报与纠正措施、F-20 质量目标与持续改进，不合格品的隔离和处置见 [SOP-F15](doc:SOP-F15)；方法见 [PB-8D](doc:PB-8D)。
+工厂收到通报后怎么围堵、怎么改 SOP 和控制计划，见 [SOP-F19](doc:SOP-F19) 客诉、通报与纠正措施；数据怎么进周会、月度评审和管理评审，见 [SOP-F20](doc:SOP-F20) 质量目标、评审与持续改进；不合格品的隔离和处置见 [SOP-F15](doc:SOP-F15)；控制点见 [SOP-BASE-02](doc:SOP-BASE-02)，方法见 [PB-8D](doc:PB-8D)。
 
 ---
 

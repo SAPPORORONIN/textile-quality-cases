@@ -1,5 +1,14 @@
 # 变更日志
 
+## 未发布（工厂 SOP 基座补齐：再展开 12 份，24 份全部写完）
+- **补写缺失的 6 份**：新增 sops/f01-document-sample-record-control.md（SOP-F01 文件、样品与记录控制）、f02-training-skills-calibration.md（SOP-F02 培训、岗位技能矩阵与判定校准）、f03-measurement-equipment-calibration.md（SOP-F03 检测设备校准与测量系统）、f20-quality-objectives-review-improvement.md（SOP-F20 质量目标、评审与持续改进）、f22-equipment-process-parameters.md（SOP-F22 生产与厂务设备、工装和关键工艺参数）、f23-environment-warehousing.md（SOP-F23 现场环境与仓储）。
+- **补全原先部分覆盖的 6 份**：新增 sops/f05-supplier-subcontractor-management.md（SOP-F05 面辅料厂与外发厂管理）、f07-sample-development-approval.md（SOP-F07 开发打样与样品批核）、f08-process-flow-risk-control-plan.md（SOP-F08 生产流程图、风险评估与控制计划）、f09-pre-production-review-pilot-run.md（SOP-F09 产前评审与试产）、f10-incoming-inspection-release.md（SOP-F10 面辅料来料检验与放行）、f19-complaints-notification-corrective-action.md（SOP-F19 客诉、通报与纠正措施）。从工厂视角写，品牌侧做法链接到 SOP-PPM、SOP-IQC、SOP-8D、SOP-DFQ、SOP-FABRIC、SOP-SOURCING，不重复。
+- **写法**：12 份都按统一 SOP 模板写，第 8 节控制点与 SOP-BASE-02 逐行一致（含红线标注）；每份引用本库案例；没有出处的数值标“常见做法”，以品牌要求为准；中英文同步。JAX 于 2026-12-15 要求写这 12 份，并参考公开的行业资料（质量管理体系的公开解读、检验机构公开的质量计划与防霉资料、上市面料和成衣企业公开的报告、行业培训项目公开的课程说明），全部用自己的话写，公开页面不写机构名称。
+- **基座更新**：SOP-BASE-02 0.8.0 的 12 份链接到完整 SOP；SOP-BASE-03 0.8.0 映射更新为 24 份全部展开，品牌侧 SOP 一列注明对应的工厂 SOP；SOP-BASE-00 0.8.0 后续工作一节列出 24 份。
+- **互链**：SOP-F04、F06、F11、F12、F13、F15、F16、F17、F18、F21、F24 的“关联 SOP”中新展开的工厂 SOP 改为链接（各升一个小版本）；品牌侧 SOP-8D 2.1.3、SOP-DFQ 2.1.3、SOP-IQC 2.3.1、SOP-FABRIC 2.1.3、SOP-PPM 2.1.2、SOP-RCL 2.1.3 链到对应的工厂 SOP；FORM-CAP 0.1.1 链到 SOP-F19。中英文同步。
+- **复核后修改**（JAX 2026-12-15 同意）：SOP-F12、SOP-F16 中厂内可能涉及安全或法规的问题由“当天”改为“立即”通知品牌，与 SOP-F15、SOP-F19 和红线一致；SOP-F19 围堵 24 小时改引 PB-8D（D1–D3 参考 24–72 h，取下限），并写明比品牌侧 SOP-8D 的 48 小时更严；SOP-F10 面料抽检保留工厂底线 10%，品牌按供应商等级定了比例的按品牌比例，加严至少 30%；SOP-F07 附件拉力 15 lbf 保持 10 s 注明出处 16 CFR 1500.52；SOP-F03 验针机按 SOP-F13 每班开机、中途、收班前各点检一次。中英文同步。
+- **站点**：工厂 SOP 基座分组列出 24 份；首页“按流程找 SOP”说明改为 24 份作业程序；生命周期地图加入新展开的 12 份。缓存键 docs-en.js v=23、i18n.js v=15、app.js v=18，dist 缓存键由构建盖章更新。
+
 ## 未发布（工厂表单：新增 4 份表单和 FORM 文档类型）
 - **新增文档类型** `form`（目录 `forms/`，ID 前缀 FORM）：校验器、文风检查、站点导航（“作业程序”页新增“工厂表单”一组）同步支持；[GOV-09](doc:GOV-09) 2.4.0 新增第 6 节“文档类型与目录”，[GOV-12](doc:GOV-12) 0.1.1 前缀清单加 FORM。GOV-09 第 6 节经库主批准（2026-12-15），`reviewedAt` 为 2026-12-15。
 - **FORM-AUDIT 工厂评估打分表**：按 SOP-BASE-02 的 107 个控制点（含三条贯穿原则）逐行打分，A 至 E 取证代码，红线项与 SOP-BASE-00 写明的首次评估必查项标“必查”；汇总、结论分档沿用 SOP-BASE-00。自动检查：控制点编号、顺序、名称与 SOP-BASE-02 逐行一致，必查标记与红线和必查清单一致，汇总表不重复（中英文各查一遍）。

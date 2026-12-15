@@ -4,9 +4,9 @@ title: "订单与合同评审 SOP（F-06）"
 docType: "sop"
 owner: null
 status: "draft"
-version: "0.2.0"
+version: "0.2.1"
 reviewedAt: null
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-15"
 ---
 # 订单与合同评审 SOP（F-06）
 
@@ -20,7 +20,7 @@ updatedAt: "2026-12-13"
 | :--- | :--- |
 | 编号 / 名称 | F-06 订单与合同评审 |
 | 所属阶段 | S1 接单与合同评审，见 [全流程地图](doc:SOP-BASE-01) |
-| 版本 / 生效日期 | 0.2.0 / 待定 |
+| 版本 / 生效日期 | 0.2.1 / 待定 |
 | 编制 / 审核 / 批准 | 业务跟单 / 质量部 / 厂长 |
 | 适用产品线 | 服装、家纺 |
 
@@ -48,7 +48,7 @@ updatedAt: "2026-12-13"
 ### 4. 引用文件
 - 标准与法规：ISO 9001:2015 第 8.2 条（产品和服务的要求，含要求的确定、评审和更改）；儿童睡衣按 16 CFR 1615 / 1616 判定类型；儿童产品、绳带、标签和填充物等法规见 [REF-US-REGS](doc:REF-US-REGS)，测试项目见 [REF-TEST-MATRIX](doc:REF-TEST-MATRIX)。
 - 品牌要求：品牌质量手册、技术包、测试要求、标签和包装手册、外发加工的报备规定。
-- 关联 SOP：F-01 文件控制、F-05 供方和外发厂管理、F-07 样品批核、F-08 风险评估与控制计划、F-09 产前评审、[SOP-F16](doc:SOP-F16) 送检、[SOP-F17](doc:SOP-F17) 包装与标签、[SOP-F24](doc:SOP-F24) 变更控制；品牌侧见 [SOP-SOURCING](doc:SOP-SOURCING) 产能评估、[SOP-COMPLIANCE](doc:SOP-COMPLIANCE) 合规把关、[SOP-DFQ](doc:SOP-DFQ) 设计门禁。
+- 关联 SOP：[SOP-F01](doc:SOP-F01) 文件控制、[SOP-F05](doc:SOP-F05) 供方和外发厂管理、[SOP-F07](doc:SOP-F07) 样品批核、[SOP-F08](doc:SOP-F08) 风险评估与控制计划、[SOP-F09](doc:SOP-F09) 产前评审、[SOP-F16](doc:SOP-F16) 送检、[SOP-F17](doc:SOP-F17) 包装与标签、[SOP-F24](doc:SOP-F24) 变更控制；品牌侧见 [SOP-SOURCING](doc:SOP-SOURCING) 产能评估、[SOP-COMPLIANCE](doc:SOP-COMPLIANCE) 合规把关、[SOP-DFQ](doc:SOP-DFQ) 设计门禁。
 
 ### 5. 职责
 
@@ -140,3 +140,4 @@ updatedAt: "2026-12-13"
 | :--- | :--- | :--- | :--- |
 | 0.1.0 | 2026-12-13 | 按基座 F-06 展开成作业程序初稿 | 业务跟单、质量部 |
 | 0.2.0 | 2026-12-13 | 写明有条件接单的范围：只限不涉及安全和法规的项目；涉及安全或法规的要求，包括专项法规品类的判定和儿童睡衣的类型，接单前必须有品牌书面确认（第 7 节第 9、10 步，第 9 节）；第 9 步判定标准改为每条在接单前有书面回复，或已写进有条件接单的条件并写明补回复期限 | 业务跟单、质量部 |
+| 0.2.1 | 2026-12-15 | 关联 SOP 中新展开的工厂 SOP 改为链接 | 业务跟单、质量部 |

@@ -336,7 +336,7 @@
   // Documents grouped by what readers use them for; any document not listed lands under "Other" in its tab.
   const DOC_GROUPS = {
     toolsList: { types: ['playbook'], groups: [['grp.tools.solve', ['PB-8D', 'PB-RCA', 'PB-PARETO', 'PB-PDCA', 'PB-DMAIC']], ['grp.tools.prevent', ['PB-FMEA', 'PB-QCP']], ['grp.tools.stats', ['PB-AQL', 'PB-MSA', 'PB-SPC', 'PB-DOE']]] },
-    sopsList: { types: ['sop', 'form'], groups: [['grp.sops.base', ['SOP-BASE-00', 'SOP-BASE-01', 'SOP-BASE-02', 'SOP-BASE-03', 'SOP-F04', 'SOP-F06', 'SOP-F11', 'SOP-F12', 'SOP-F13', 'SOP-F14', 'SOP-F15', 'SOP-F16', 'SOP-F17', 'SOP-F18', 'SOP-F21', 'SOP-F24']], ['grp.sops.forms', ['FORM-AUDIT', 'FORM-CAP', 'FORM-CONCESSION', 'FORM-TEST-REQ']], ['grp.sops.proc', ['SOP-PPM', 'SOP-IQC', 'SOP-8D', 'SOP-RCL']], ['grp.sops.collab', ['SOP-DFQ', 'SOP-FABRIC', 'SOP-SOURCING', 'SOP-COMPLIANCE']]] },
+    sopsList: { types: ['sop', 'form'], groups: [['grp.sops.base', ['SOP-BASE-00', 'SOP-BASE-01', 'SOP-BASE-02', 'SOP-BASE-03', 'SOP-F01', 'SOP-F02', 'SOP-F03', 'SOP-F04', 'SOP-F05', 'SOP-F06', 'SOP-F07', 'SOP-F08', 'SOP-F09', 'SOP-F10', 'SOP-F11', 'SOP-F12', 'SOP-F13', 'SOP-F14', 'SOP-F15', 'SOP-F16', 'SOP-F17', 'SOP-F18', 'SOP-F19', 'SOP-F20', 'SOP-F21', 'SOP-F22', 'SOP-F23', 'SOP-F24']], ['grp.sops.forms', ['FORM-AUDIT', 'FORM-CAP', 'FORM-CONCESSION', 'FORM-TEST-REQ']], ['grp.sops.proc', ['SOP-PPM', 'SOP-IQC', 'SOP-8D', 'SOP-RCL']], ['grp.sops.collab', ['SOP-DFQ', 'SOP-FABRIC', 'SOP-SOURCING', 'SOP-COMPLIANCE']]] },
     refList: { types: ['reference'], groups: [['grp.regs.guides', ['REF-US-REGS', 'REF-CPSIA', 'REF-TEST-MATRIX', 'REF-DEFECT-MAP']]] },
     fwList: { types: ['framework'], groups: [['grp.frameworks', ['FW-QMM', 'FW-SQA', 'FW-COQ', 'FW-QDA']]], noTitle: true },
     intList: { types: ['interview'], groups: [['grp.int.main', ['INT-QA-BANK', 'INT-QUESTION-MAP', 'INT-STAR-INDEX', 'INT-CONFLICT']], ['grp.int.rule', ['GOV-08']]] },
@@ -369,16 +369,19 @@
     'SOP-F14': ['尾查、终检与放行', 'Final inspection and release'], 'SOP-F16': ['送检与报告审核', 'Testing and report review'],
     'SOP-F13': ['断针与利器管控', 'Needles and sharp tools'], 'SOP-F17': ['包装、标签与出货', 'Packing, labels and shipment'], 'SOP-F24': ['变更控制', 'Change control'], 'SOP-F18': ['标识与追溯', 'Identification and traceability'],
     'SOP-F06': ['订单与合同评审', 'Order and contract review'], 'SOP-F11': ['裁剪控制', 'Cutting control'], 'SOP-F15': ['不合格品与返工', 'Nonconforming product and rework'], 'SOP-F21': ['颜色管理', 'Color management'],
+    'SOP-F01': ['文件、样品与记录', 'Documents, samples and records'], 'SOP-F02': ['培训与判定校准', 'Training and judgment calibration'], 'SOP-F03': ['检测设备校准', 'Equipment calibration'], 'SOP-F05': ['面辅料厂与外发厂', 'Suppliers and subcontractors'],
+    'SOP-F07': ['打样与样品批核', 'Sampling and sample approval'], 'SOP-F08': ['流程图与控制计划', 'Flow chart and control plan'], 'SOP-F09': ['产前评审与试产', 'Pre-production review and trial run'], 'SOP-F10': ['来料检验与放行', 'Incoming inspection and release'],
+    'SOP-F19': ['客诉与纠正措施', 'Complaints and corrective action'], 'SOP-F20': ['质量目标与改进', 'Quality objectives and improvement'], 'SOP-F22': ['设备与工艺参数', 'Equipment and process parameters'], 'SOP-F23': ['现场环境与仓储', 'Workplace and storage'],
     'PB-FMEA': ['FMEA', 'FMEA'], 'PB-QCP': ['控制计划', 'Control plan'], 'PB-DOE': ['DOE 实验设计', 'DOE'],
     'PB-AQL': ['AQL 抽检', 'AQL sampling'], 'PB-SPC': ['SPC 与 Cpk', 'SPC and Cpk'], 'PB-MSA': ['MSA 测量系统分析', 'MSA'],
     'PB-8D': ['8D', '8D'], 'PB-RCA': ['鱼骨图与 5-Why', 'Fishbone and 5-Why'], 'PB-DMAIC': ['DMAIC', 'DMAIC'],
     'PB-PARETO': ['帕累托分析', 'Pareto analysis'], 'PB-PDCA': ['PDCA', 'PDCA'],
   };
   const LIFECYCLE = [
-    ['development', ['SOP-SOURCING', 'SOP-F06', 'SOP-DFQ', 'SOP-FABRIC', 'SOP-F21', 'SOP-PPM', 'SOP-F24'], ['PB-FMEA', 'PB-QCP', 'PB-DOE']],
-    ['production', ['SOP-IQC', 'SOP-F04', 'SOP-F11', 'SOP-F12', 'SOP-F13', 'SOP-F15'], ['PB-QCP', 'PB-AQL', 'PB-SPC', 'PB-MSA']],
-    ['shipment', ['SOP-F14', 'SOP-F16', 'SOP-F17', 'SOP-COMPLIANCE'], ['PB-AQL']],
-    ['post-market', ['SOP-8D', 'SOP-RCL', 'SOP-F18'], ['PB-8D', 'PB-RCA', 'PB-PARETO', 'PB-PDCA', 'PB-DMAIC']],
+    ['development', ['SOP-SOURCING', 'SOP-F05', 'SOP-F06', 'SOP-DFQ', 'SOP-F01', 'SOP-F07', 'SOP-FABRIC', 'SOP-F21', 'SOP-F08', 'SOP-PPM', 'SOP-F09', 'SOP-F24'], ['PB-FMEA', 'PB-QCP', 'PB-DOE']],
+    ['production', ['SOP-IQC', 'SOP-F10', 'SOP-F04', 'SOP-F02', 'SOP-F03', 'SOP-F22', 'SOP-F11', 'SOP-F12', 'SOP-F13', 'SOP-F15'], ['PB-QCP', 'PB-AQL', 'PB-SPC', 'PB-MSA']],
+    ['shipment', ['SOP-F14', 'SOP-F16', 'SOP-F23', 'SOP-F17', 'SOP-COMPLIANCE'], ['PB-AQL']],
+    ['post-market', ['SOP-8D', 'SOP-F19', 'SOP-RCL', 'SOP-F18', 'SOP-F20'], ['PB-8D', 'PB-RCA', 'PB-PARETO', 'PB-PDCA', 'PB-DMAIC']],
   ];
   const chip = (id) => {
     if (!docById.has(id)) return '';
