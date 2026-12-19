@@ -1,5 +1,5 @@
 {
-  "version": "2.11.0",
+  "version": "2.12.0",
   "notes": "检测方法与标准的唯一来源。status=withdrawn 或 kind=terminology 的条目不得作为案例的验收方法引用。verifiedAt 为空表示尚未逐条对照官方目录核实。edition 是现行版本，照录发布机构官方目录页上的编号，只在核实时填写，未核实或查不到为 null。",
   "standards": {
     "AATCC-8": { "org": "AATCC", "code": "TM8", "title": "耐摩擦色牢度（Crockmeter）", "kind": "test-method", "status": "active", "notes": "湿摩摩擦布含水率 65 ± 5% 是最敏感变量", "edition": "TM8-2016e(2022)e", "verifiedAt": "2026-12-13", "sourceUrl": "https://members.aatcc.org/store/tm8/481/" },
@@ -51,6 +51,9 @@
     "ASTM-D2244": { "org": "ASTM", "code": "D2244", "title": "仪器色差计算", "kind": "practice", "status": "active", "edition": "D2244-25", "verifiedAt": "2026-12-13", "sourceUrl": "https://store.astm.org/d2244-25.html" },
     "ASTM-D3938": { "org": "ASTM", "code": "D3938", "title": "确定与确认护理指令的指南", "kind": "guide", "status": "active", "edition": "D3938-18(2023)", "verifiedAt": "2026-12-13", "sourceUrl": "https://store.astm.org/d3938-18r23.html" },
     "ASTM-D3776": { "org": "ASTM", "code": "D3776", "title": "织物单位面积质量（克重）", "kind": "test-method", "status": "active", "edition": "D3776/D3776M-20(2025)", "verifiedAt": "2026-12-13", "sourceUrl": "https://store.astm.org/d3776_d3776m-20r25.html" },
+    "ASTM-D3774": { "org": "ASTM", "code": "D3774", "title": "织物幅宽", "kind": "test-method", "status": "active", "notes": "测机织物或针织物的幅宽和可用幅宽，可在整卷、整匹或短样上测，有两种操作程序可选；本库用于来料检验和裁剪前的幅宽核对。条款号待核实", "edition": "D3774-18(2024)", "verifiedAt": "2026-12-19", "sourceUrl": "https://store.astm.org/d3774-18r24.html" },
+    "ASTM-D1909": { "org": "ASTM", "code": "D1909", "title": "纺织纤维商业回潮率与商业公差表", "kind": "specification", "status": "active", "notes": "列出各类纺织纤维的商业回潮率和商业公差，主要用于纤维买卖时确定商业重量，也用于纱线线密度和纤维混纺比分析。回潮率以绝干重量为基准，厂内水分仪读的多为含水率，两者不能直接比较（见 SOP-F23 术语）。条款号待核实", "edition": "D1909-13(2026)", "verifiedAt": "2026-12-19", "sourceUrl": "https://store.astm.org/d1909-13r26.html" },
+    "ASTM-D2495": { "org": "ASTM", "code": "D2495", "title": "棉的烘箱法含水率", "kind": "test-method", "status": "active", "notes": "用烘箱烘干测棉的含水率，适用于原棉、加工中的棉和棉废料，经双方约定也可用于棉混纺。条款号待核实", "edition": "D2495-07(2024)", "verifiedAt": "2026-12-19", "sourceUrl": "https://store.astm.org/d2495-07r24.html" },
     "ASTM-D204": { "org": "ASTM", "code": "D204", "title": "缝纫线试验方法", "kind": "test-method", "status": "active", "notes": "Standard Test Methods for Sewing Threads；本库用于缝纫线线密度与单纱断裂强力。条款号待核实", "edition": "D204-02(2021)", "verifiedAt": "2026-12-13", "sourceUrl": "https://store.astm.org/d0204-02r21.html" },
     "ASTM-D737": { "org": "ASTM", "code": "D737", "title": "纺织品透气性", "kind": "test-method", "status": "active", "notes": "Standard Test Method for Air Permeability of Textile Fabrics；标准条件为压差 125 Pa、测试面积 38 cm²，标准允许另选压差或面积，此时须注明。条款号待核实", "edition": "D737-18(2023)", "verifiedAt": "2026-12-13", "sourceUrl": "https://store.astm.org/d0737-18r23.html" },
     "ASTM-D3937": { "org": "ASTM", "code": "D3937", "title": "人造短纤维卷曲频率", "kind": "test-method", "status": "active", "notes": "名称待核实（英文名称暂记为 Crimp Frequency of Manufactured Staple Fibers）；本库用于填充纤维卷曲数。现行版本与条款号待核实", "edition": "D3937-12(2024)", "verifiedAt": "2026-12-13", "sourceUrl": "https://store.astm.org/d3937-12r24.html" },

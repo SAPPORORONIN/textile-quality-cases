@@ -142,14 +142,15 @@ export const PLACEHOLDER = /\{\{([A-Z]+-\d{3}(?:\.[A-Za-z0-9-]+)+)\}\}/g;
 export const LINK = /\]\((case|doc|star):([A-Z0-9.-]+)\)/g;
 
 // 从文本中取出数字（用于 STAR 讲稿“只引用本案已有数字”的检查）。
-// 支持千分位、“万”、M、K；每个数字带上按显示精度允许的舍入误差（“约 89 万”可以对应 886,000）。
-const MULT = { '万': 1e4, M: 1e6, K: 1e3, k: 1e3 };
+// 支持千分位、“万”、M、K 和英文 million、thousand（如“6 million”按 6,000,000、“25 thousand”按 25,000）；
+// 每个数字带上按显示精度允许的舍入误差（“约 89 万”可以对应 886,000，“1.55 million”可以对应 1,553,000）。
+const MULT = { '万': 1e4, M: 1e6, K: 1e3, k: 1e3, million: 1e6, thousand: 1e3 };
 export function extractNumbers(text) {
   const clean = String(text || '')
     .replace(/\]\([^)]*\)/g, ']')            // 链接目标
     .replace(/\b[A-Z]{2,}-\d+\b/g, ' ');      // GOV-08、SYS-003 这类编号
   const out = [];
-  for (const m of clean.matchAll(/(?<![\d.])(\d{1,3}(?:,\d{3})+|\d+)(\.\d+)?\s*(万|M(?![A-Za-z])|K(?![A-Za-z])|k(?![A-Za-z]))?/g)) {
+  for (const m of clean.matchAll(/(?<![\d.])(\d{1,3}(?:,\d{3})+|\d+)(\.\d+)?\s*(万|million(?![A-Za-z])|thousand(?![A-Za-z])|M(?![A-Za-z])|K(?![A-Za-z])|k(?![A-Za-z]))?/g)) {
     const raw = m[1].replaceAll(',', '') + (m[2] || '');
     const mult = MULT[m[3]] || 1;
     const dec = m[2] ? m[2].length - 1 : 0;

@@ -88,6 +88,9 @@ const enChecks = [
   ['英文检测矩阵少一行', (d) => { const p = path.join(d, 'site', 'docs-en.js'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace('| Non-chlorine bleach | AATCC 172 | Peroxide bleaches | Color change ≥ 4 |\\n', '')); }, '中英文检测矩阵的表格形状不一致'],
   ['英文检测矩阵同一行编号不同', (d) => { const p = path.join(d, 'site', 'docs-en.js'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace('| Non-chlorine bleach | AATCC 172 |', '| Non-chlorine bleach | AATCC 173 |')); }, '（非氯漂 / Non-chlorine bleach）项目和方法里的编号不一致'],
   ['英文本人经历题示例出现案例中没有的数字', (d) => { const p = path.join(d, 'site', 'docs-en.js'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace('I led 8 QA engineers', 'I led 137 QA engineers')); }, '英文 P1：示例答案的数字在所引案例（APP-012）中找不到：137'],
+  ['英文本人经历题示例的 million 数字按倍数核对', (d) => { const p = path.join(d, 'site', 'docs-en.js'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace('about 6 million units a year. In one quarter', 'about 9 million units a year. In one quarter')); }, '英文 P1：示例答案的数字在所引案例（APP-012）中找不到：9 million'],
+  ['英文本人经历题示例的 thousand 数字按倍数核对', (d) => { const p = path.join(d, 'site', 'docs-en.js'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace('I led 8 QA engineers', 'I led 8 QA engineers and 7 thousand line workers')); }, '英文 P1：示例答案的数字在所引案例（APP-012）中找不到：7 thousand'],
+  ['英文本人经历题示例数字写进替换提示后不报', (d) => { const p = path.join(d, 'site', 'docs-en.js'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace('I led 8 QA engineers', 'I led 137 QA engineers').replace('team size (8 is an example figure)', 'team size (137 is an example figure)')); }, null],
   ['英文打分表控制点名称与英文目录不一致', (d) => { const p = path.join(d, 'site', 'docs-en.js'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace('[Red line] Compliance evidence for materials | ✓', '[Red line] Material compliance evidence | ✓')); }, '英文：F-04.3：控制点名称应与 SOP-BASE-02 一致'],
   ['英文送测申请单正文写了注册表里没有的标准', (d) => { const p = path.join(d, 'site', 'docs-en.js'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace('for attachment strength see snaps in 6.2', 'for attachment strength see snaps in 6.2 or ASTM D9999')); }, '英文：正文里的“ASTM D9999”在标准或法规注册表中找不到'],
   ['英文送测申请单编号与中文不一致', (d) => { const p = path.join(d, 'site', 'docs-en.js'); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace('`ASTM-D5035`', '`ASTM-D5034`')); }, 'FORM-TEST-REQ: 中英文引用的注册表编号不一致'],
@@ -217,7 +220,7 @@ for (const [name, mutate, expect] of enChecks) {
   mutate(dir);
   const r = spawnSync(process.execPath, [path.join(dir, 'scripts', 'check-en.mjs')], { cwd: dir, encoding: 'utf8' });
   const out = r.stdout + r.stderr;
-  const ok = r.status === 1 && out.includes(expect);
+  const ok = expect === null ? r.status === 0 : r.status === 1 && out.includes(expect);
   console.log(`${ok ? 'PASS' : 'FAIL'}  ${name}`);
   if (!ok) { failed += 1; console.log(out.split('\n').filter((l) => l.startsWith('ERROR')).slice(0, 5).join('\n')); }
   fs.rmSync(dir, { recursive: true, force: true });

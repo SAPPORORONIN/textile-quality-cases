@@ -1,5 +1,14 @@
 # 变更日志
 
+## 未发布（下一批：紧身型装饰件 6 mm、登记 3 项 ASTM 标准、英文控制点措辞、F-05 范围、英文数字检查）
+- **紧身型儿童睡衣装饰件**：[REF-US-REGS](doc:REF-US-REGS) 2.3.0 第二节第 2 条补 16 CFR 1615.1(o)(2) / 1616.2(m)(2)：面料、装饰或饰边（如花边、贴布、缎带）从在服装外表面的附着点算起，伸出不得超过 6 mm（1/4 in），超过的不符合紧身型定义；同一条也补进法规注册表 CFR-16-1615-1616 条目（registry/regulations.json 2.2.0）。数值和原文按 eCFR 1615（页面注明更新至 2026-10-22）和 1616（更新至 2026-12-17）核对，英文版引用法规原句。[SOP-F07](doc:SOP-F07) 0.1.1 第 7 步紧身型款式核对写明这个数值和出处。中英文同步。
+- **登记 3 项标准**（registry/standards.json 2.12.0）：ASTM-D3774 织物幅宽（D3774-18(2024)）、ASTM-D1909 纺织纤维商业回潮率与商业公差表（D1909-13(2026)）、ASTM-D2495 棉的烘箱法含水率（D2495-07(2024)），名称、现行状态和版本按 ASTM 官方商店目录页核对，`sourceUrl` 指向各自目录页，`verifiedAt` 2026-12-19，说明只写用途和适用范围，条款号待核实。这 3 项已被 SOP-F10、SOP-F11、SOP-F23 和基座目录引用，此前未登记。标准共 85 项，未核实的仍为 6 项。英文注册表同步。
+- **英文控制点措辞**：SOP-F04 0.1.2、SOP-F12 0.1.3、SOP-F14 0.1.2、SOP-F16 0.1.3 英文版第 8 节共 20 行控制点改为与英文版 SOP-BASE-02 逐字一致（中文原本一致，未改）。24 份工厂 SOP 英文第 8 节现在都与英文目录逐行一致。
+- **F-05 范围**：SOP-BASE-02 0.8.1 F-05 范围补充绒、绗缝、压胶外发，与 SOP-F05 一致；控制点未改（FORM-AUDIT 不受影响）。中英文同步。
+- **英文数字检查**：scripts/lib.mjs 的 extractNumbers 识别英文 million、thousand（“6 million”按 6,000,000，“25 thousand”按 25,000，按显示精度允许舍入），此前按 6、25 处理，10 以内的被跳过，英文示例答案和讲稿里这种写法的数字实际没查到。面试示例答案数字核对（scripts/interview.mjs）随之生效，现有 P1–P4 中英文全部通过。
+- **自测**：新增 3 项英文示例答案检查（million 数字不在所引案例中、thousand 数字不在所引案例中、示例数字写进替换提示后不报）；英文检查的自测循环支持“应通过”项。
+- **站点**：缓存键 registry-en.js v=11、docs-en.js v=24，dist 缓存键由构建盖章更新。
+
 ## 未发布（工厂 SOP 基座补齐：再展开 12 份，24 份全部写完）
 - **补写缺失的 6 份**：新增 sops/f01-document-sample-record-control.md（SOP-F01 文件、样品与记录控制）、f02-training-skills-calibration.md（SOP-F02 培训、岗位技能矩阵与判定校准）、f03-measurement-equipment-calibration.md（SOP-F03 检测设备校准与测量系统）、f20-quality-objectives-review-improvement.md（SOP-F20 质量目标、评审与持续改进）、f22-equipment-process-parameters.md（SOP-F22 生产与厂务设备、工装和关键工艺参数）、f23-environment-warehousing.md（SOP-F23 现场环境与仓储）。
 - **补全原先部分覆盖的 6 份**：新增 sops/f05-supplier-subcontractor-management.md（SOP-F05 面辅料厂与外发厂管理）、f07-sample-development-approval.md（SOP-F07 开发打样与样品批核）、f08-process-flow-risk-control-plan.md（SOP-F08 生产流程图、风险评估与控制计划）、f09-pre-production-review-pilot-run.md（SOP-F09 产前评审与试产）、f10-incoming-inspection-release.md（SOP-F10 面辅料来料检验与放行）、f19-complaints-notification-corrective-action.md（SOP-F19 客诉、通报与纠正措施）。从工厂视角写，品牌侧做法链接到 SOP-PPM、SOP-IQC、SOP-8D、SOP-DFQ、SOP-FABRIC、SOP-SOURCING，不重复。

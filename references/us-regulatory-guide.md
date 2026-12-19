@@ -4,9 +4,9 @@ title: "美国市场纺织品 / 家纺 / 服装 法律法规与安全合规指�
 docType: "reference"
 owner: null
 status: "draft"
-version: "2.2.1"
+version: "2.3.0"
 reviewedAt: null
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-19"
 note: "解释性文档。具体条款以 registry/regulations.json 与 registry/standards.json 为唯一来源，两者冲突时以注册表为准。"
 ---
 # 美国市场纺织品 / 家纺 / 服装 法律法规与安全合规指南
@@ -56,6 +56,7 @@ note: "解释性文档。具体条款以 registry/regulations.json 与 registry/
 - **紧身睡衣**：不受 1615/1616 的性能要求约束，但仍须符合 1610。必须满足 1615.1(o) / 1616.2(m) 的各部位最大尺寸表（法规对面料种类没有条件），有尺码标签，并按 1615/1616 规定的格式设置吊牌与永久标签。吊牌警示语为：
   > *"For child's safety, garment should fit snugly. This garment is not flame resistant. Loose-fitting garment is more likely to catch fire."*
   永久标签写 “Wear Snug-fitting, Not Flame Resistant”。吊牌颜色、字号与位置以法规原文为准。
+  **装饰件**：1615.1(o)(2) / 1616.2(m)(2) 规定，面料、装饰或饰边（如花边、贴布、缎带）从在服装外表面的附着点算起，伸出不得超过 6 mm（1/4 in）；超过的就不符合紧身型定义。
 
 ### 3. 地毯 / 床垫 / 家具
 | 法规 | 适用 | 核心要求 |

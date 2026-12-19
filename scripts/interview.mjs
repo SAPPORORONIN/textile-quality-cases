@@ -65,7 +65,7 @@ function checkOwnExample(body, lang, frameEnd) {
 // 示例答案的数字：有 30 秒版的示例答案，从“示例答案”到“替换提示”之前出现的数字，都要能在示例答案链接的案例里找到。
 // 口径同 STAR 讲稿“只引用本案已有数字”（validate checkStar）：按完整数字匹配，允许按显示精度舍入，10 以内的整数不查。
 // 案例里没有、示例自己加的数字，要在替换提示里写在含“示例数字”（英文 example figure）的那一条，这一条里的数字不再报。
-// 不查的部分：结构标记行（如“30 秒版”）、题号引用（Q10、B3）；英文 million、thousand 这类词不换算（数值在 10 以内的照例跳过）。
+// 不查的部分：结构标记行（如“30 秒版”）、题号引用（Q10、B3）。英文 million、thousand 按倍数换算（“6 million”按 6,000,000 核对，不再当作 10 以内的整数跳过）。
 // caseText(id) 返回该案例可核对的全部文本（叙述加结构化字段），案例不存在时返回 null。
 export function checkOwnExampleNumbers(body, lang, caseText) {
   const X = OWN_EXAMPLE[lang];
