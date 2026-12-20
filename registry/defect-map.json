@@ -35,14 +35,14 @@
     {"id":"returns-data-quality","kind":"process","matrixRows":[]},
     {"id":"lab-measurement","kind":"process","matrixRows":[]},
     {"id":"traceability","kind":"process","matrixRows":[]},
-    {"id":"foreign-object","kind":"product","matrixRows":[]},
+    {"id":"foreign-object","kind":"product","matrixRows":["外观检验"],"note":{"zh":"检测矩阵的“外观检验”一行只覆盖面料上看得见的疵点和夹杂物；断针等金属异物靠金属探测，检测矩阵没有对应方法，管控见[断针、利器与金属异物管控](doc:SOP-F13)。","en":"The \"Visual inspection\" row of the test matrix covers only defects and contaminants visible on the fabric; metal foreign objects such as broken needles are found by metal detection, which has no method in the test matrix; see [Broken Needle, Sharp Tool and Metal Contamination Control](doc:SOP-F13)."}},
     {"id":"supplier-governance","kind":"process","matrixRows":[]},
     {"id":"cost-of-quality","kind":"process","matrixRows":[]},
-    {"id":"hand-feel","kind":"product","matrixRows":[]},
-    {"id":"loft-loss","kind":"product","matrixRows":[]},
+    {"id":"hand-feel","kind":"product","matrixRows":["手感"]},
+    {"id":"loft-loss","kind":"product","matrixRows":["蓬松度"]},
     {"id":"noise","kind":"product","matrixRows":[]},
-    {"id":"opacity","kind":"product","matrixRows":[]},
-    {"id":"prickle","kind":"product","matrixRows":[]},
-    {"id":"weight-deficiency","kind":"product","matrixRows":[]}
+    {"id":"opacity","kind":"product","matrixRows":["透光"]},
+    {"id":"prickle","kind":"product","matrixRows":["刺痒"]},
+    {"id":"weight-deficiency","kind":"product","matrixRows":["克重"]}
   ]
 }

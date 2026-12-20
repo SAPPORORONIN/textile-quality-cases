@@ -4,9 +4,9 @@ title: "面试使用规范"
 docType: "governance"
 owner: null
 status: "approved"
-version: "2.0.0"
-reviewedAt: "2026-10-26"
-updatedAt: "2026-10-26"
+version: "2.1.0"
+reviewedAt: "2026-12-20"
+updatedAt: "2026-12-20"
 ---
 # 面试使用规范
 
@@ -29,3 +29,5 @@ updatedAt: "2026-10-26"
 - [STAR 索引](doc:INT-STAR-INDEX)：每个案例的 STAR 讲稿入口；
 - [高频问答](doc:INT-QA-BANK)：回答框架与法规要点；
 - [跨部门冲突情景](doc:INT-CONFLICT)：情景练习。
+
+[高频问答](doc:INT-QA-BANK)模块十本人经历题（P1–P5）的示例答案是虚构示例，只用来看结构和回答方式，**不能当作本人经历讲**；面试时按第 3 节换成你自己能举证的经历。
