@@ -1,5 +1,13 @@
 # 变更日志
 
+## 未发布（删除自动扩充循环、修复 Windows 本机检查、新增 CLAUDE.md）
+- **删除自动扩充循环**：库主 2026-12-22 要求删除。删去 `loop/` 目录和 GOV-11（中英文），编号 GOV-11 不再使用；GOV-00 2.1.1 清单去掉该行，GOV-10 2.1.1 第 2 节去掉对它的引用，`reviewedAt` 为 2026-12-22，中英文同步。循环写的 15 个案例和审计报告都保留，`author` 仍为 `auto-loop`。第 1 轮删掉的 APP-019 编号留空，不再使用。
+- **修复 Windows 本机检查**：新增 `.gitattributes`，全库统一用 LF 换行。此前 Windows 签出成 CRLF，校验器自测、英文检查和 `dist/` 检查会误报。
+- **新增 CLAUDE.md**：Claude 在本项目工作时的说明，写明事实来源、哪些事要先得到库主同意、检查到什么程度。
+- **GitHub Actions**：补上一致性检查和文风检查，与 `npm run check` 一致。
+- **README**：更新目录和“当前状态”中过时的说明。
+- **站点**：缓存键 docs-en.js v=27，dist 缓存键由构建盖章更新。
+
 ## 未发布（下一批：检测矩阵补 6 行、GOV-09 与 GOV-08 库主批准）
 - **检测矩阵补 6 行**：[REF-TEST-MATRIX](doc:REF-TEST-MATRIX) 2.1.0 第三节加克重（ASTM D3776）、蓬松度（羽绒按客户指定的 IDFB 测试规则部分与版本；化纤填充按客户方法，卷曲数参照 ASTM D3937 作筛查）、透光（AATCC 224）、刺痒（IWTO-47 测纤维直径分布）、手感（AATCC TM202，输出相对手感值 RHV）；第四节加外观检验（ASTM D5430）。方法只用注册表已有的条目；AATCC 224 和 IWTO-47 在注册表中仍是未核实，行里写明未核实，不写版本和数值；判定值都按客户。D3776 的选项 A–D、D3937 的名称和范围、D5430 的目视检验范围、TM202 输出 RHV 按 ASTM、AATCC 官方目录页核对。中英文同步。
 - **缺陷图谱挂上新行**（registry/defect-map.json）：weight-deficiency → 克重；loft-loss → 蓬松度；opacity → 透光；prickle → 刺痒；hand-feel → 手感；foreign-object → 外观检验，加中英文说明：外观检验只覆盖面料上看得见的疵点和夹杂物，断针等金属异物靠金属探测，管控见 SOP-F13。

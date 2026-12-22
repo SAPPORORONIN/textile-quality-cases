@@ -1,6 +1,6 @@
 name: validate
 
-# 每次推送与拉取请求都运行校验器、校验器自测、英文检查，并确认 dist/ 已随源文件重新构建。
+# 每次推送与拉取请求都运行校验器、校验器自测、英文、一致性与文风检查，并确认 dist/ 已随源文件重新构建。
 # 项目没有第三方依赖，不需要 npm install。
 
 on:
@@ -26,3 +26,7 @@ jobs:
         run: npm run check:dist
       - name: 英文检查（0 错误）
         run: npm run check:en
+      - name: 一致性检查
+        run: npm run check:consistency
+      - name: 文风检查
+        run: npm run check:style

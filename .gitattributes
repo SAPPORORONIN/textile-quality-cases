@@ -1,0 +1,2 @@
+# 全库统一用 LF 换行：校验脚本按 \n 解析，Windows 签出成 CRLF 会误报
+* text=auto eol=lf

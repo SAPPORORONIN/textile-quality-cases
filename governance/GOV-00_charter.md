@@ -4,9 +4,9 @@ title: "案例库章程与适用范围"
 docType: "governance"
 owner: null
 status: "approved"
-version: "2.1.0"
-reviewedAt: "2026-11-11"
-updatedAt: "2026-11-11"
+version: "2.1.1"
+reviewedAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 # 案例库章程与适用范围
 
@@ -50,7 +50,6 @@ updatedAt: "2026-11-11"
 | GOV-08 | [面试使用规范](doc:GOV-08) | 如何正当地用案例准备面试 |
 | GOV-09 | [分类体系与注册表维护](doc:GOV-09) | taxonomy、标准、法规、指标注册表的维护规则 |
 | GOV-10 | [独立审计](doc:GOV-10) | 审计代理的定位、权限、严重度与发现处理 |
-| GOV-11 | [自动扩充循环](doc:GOV-11) | 自动作者的权限边界、放行条件、停机方式与产物的评审地位 |
 
 ## 6. 成功标准
 - 校验器零错误；警告数逐季下降；
