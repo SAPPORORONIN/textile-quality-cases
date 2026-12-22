@@ -4,7 +4,7 @@ title: "案例库章程与适用范围"
 docType: "governance"
 owner: null
 status: "approved"
-version: "2.1.1"
+version: "2.1.2"
 reviewedAt: "2026-12-22"
 updatedAt: "2026-12-22"
 ---
@@ -50,6 +50,7 @@ updatedAt: "2026-12-22"
 | GOV-08 | [面试使用规范](doc:GOV-08) | 如何正当地用案例准备面试 |
 | GOV-09 | [分类体系与注册表维护](doc:GOV-09) | taxonomy、标准、法规、指标注册表的维护规则 |
 | GOV-10 | [独立审计](doc:GOV-10) | 审计代理的定位、权限、严重度与发现处理 |
+| GOV-12 | [文风规范](doc:GOV-12)（草稿，待评审） | 全站文字的统一写法；自动检查的规则由 `npm run check:style` 检查 |
 
 ## 6. 成功标准
 - 校验器零错误；警告数逐季下降；
